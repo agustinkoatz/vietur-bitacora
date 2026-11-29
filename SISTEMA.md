@@ -20,6 +20,7 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 | 17:30 vie | Mail "Newton \| Resumen semanal" a Agustín y versión informativa a Alberto | Newton PM |
 | 18:30 L-V sin feriados | Mail "Resumen de ventas" | Gerente de Ventas (Google Cloud) |
 | 19:07 vie | Respaldo de la bitácora en Drive | ORQ |
+| 14:53 dom | Control semanal de agentes (versión liviana) | ORQ |
 | 19:37 L-V | Consolidación de DECISIONES.md en reglas y dominios | ORQ |
 
 ## Cuentas
