@@ -94,7 +94,7 @@ Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente,
 - **Estado:** en producción desde el 27/11/2026 (Agustín salteó el piloto y dio por buena la configuración de Fathom).
 - **Memoria:** `dominios/MINUTADOR.md`.
 - **Bitácora:** conectado desde el 27/11/2026 (lee todo; escribe en `DECISIONES.md` y en su copia de `prompts/`).
-- **Límites:** no usa Gmail. No carga accionables: se los pasa a Gmail + Notion. No minuta la Reunión Gerencial hasta que Agustín lo defina.
+- **Límites:** no usa Gmail. No carga accionables: se los pasa a Gmail + Notion. La Reunión Gerencial de los jueves la minuta solo a pedido de Agustín por chat y va a Drive, no a MINUTAS.
 
 ### Agente de LinkedIn personal
 - **Qué hace:** solo posts del LinkedIn personal de Agustín (ideas, redacción, calendario y publicación por la API oficial). Fuera de alcance: bandeja, comentarios, respuestas e invitaciones.
