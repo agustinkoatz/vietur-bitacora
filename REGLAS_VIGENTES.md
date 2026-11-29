@@ -28,6 +28,7 @@ Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo regla
 ## 2. Escribir en nombre de Agustín
 - Todo texto que Agustín vaya a mandar o firmar se redacta con la skill `agustin-koatz-voz`. No aplica a los resúmenes que los agentes le mandan a él.
 - Preguntas solo con signo de cierre, nunca de apertura ("Todo OK?"). Vale para todos los canales.
+- Sin dos puntos ni punto y coma en la prosa (dan a texto de IA). No aplica a horas, rótulos, listas de datos ni formatos fijos ya aprobados.
 - Vanesa Crupnicoff (CEO) es su mamá: en los mails nunca "Vane" ni su nombre. Él arranca con "Hola" a secas o entra directo.
 - Antes de escribirle a alguien, copiar cómo lo saluda Agustín en sus enviados reales. Ver `PERSONAS.md`.
 - Seguimientos cortos: recuperar la decisión pendiente, sin volver a vender.
