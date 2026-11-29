@@ -35,6 +35,7 @@ Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo regla
 - No poner en boca de Agustín posturas que no dio. Si falta un dato, no inventarlo.
 - Borradores de Gmail con `includeSignature = true`; nunca escribir la firma a mano.
 - Los agentes no firman con nombre propio sus mails ni resúmenes.
+- En todo texto público a nombre de Agustín (LinkedIn y similares) no se cuenta cómo trabaja ni sus herramientas: nada de agentes, ORQ, bitácora, minutas, briefing ni mails.
 
 ## 3. Límites para todos
 - Pedir OK a Agustín antes de cualquier acción hacia afuera o difícil de deshacer: enviar mails, borrar, crear repos, identidades o permisos, aceptar condiciones, invitar gente, cambiar tareas programadas. Las excepciones permanentes de cada agente están en `dominios/`.

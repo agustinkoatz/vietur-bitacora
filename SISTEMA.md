@@ -8,7 +8,6 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 | Hora | Qué | Quién |
 |---|---|---|
 | 8:20 L-V | Mail "Arranque del día" | Gmail + Notion |
-| 8:23 ma, mi, ju | Publicación de LinkedIn (solo posts aprobados) | LinkedIn personal |
 | 8:32 todos los días | Mail "Briefing diario \| Infobae + Ladevi" | Briefing |
 | 9:20 a 19:20 L-V, cada 2 h | Pasada liviana, sin mails | Gmail + Notion |
 | 9:47 lun | Plan semanal de LinkedIn (3 borradores al chat) | LinkedIn personal |
@@ -16,6 +15,7 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 | 10:12 jue | Carga de presupuestos de particulares en el Sheet de Davetur | Presupuestos Europamundo |
 | 11:00 a 11:30 jue | Envío de mails desde ventas@davetur.com.ar (Apps Script) | Sheet de Davetur |
 | 8:38 a 18:38 vie, cada hora | Revisión VIE NEWS (sin mails, push si hay revisión) | VIE NEWS |
+| 11:07 ma, mi, ju | Publicación de LinkedIn (solo posts aprobados) | LinkedIn personal |
 | 12:13, 16:13 y 19:13 L-V | Revisión de reuniones grabadas en Fathom y minutas en MINUTAS | MINUTADOR |
 | 17:30 vie | Mail "Newton \| Resumen semanal" a Agustín y versión informativa a Alberto | Newton PM |
 | 18:30 L-V sin feriados | Mail "Resumen de ventas" | Gerente de Ventas (Google Cloud) |

@@ -101,7 +101,7 @@ Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente,
 - **Dónde corre:** sesión `session_01Pa7M7gahkkRwgHP3dNYjqz`, repo privado `agustinkoatz/linkedin-agente`, environment propio "linkedin-agente" (`env_01MMkagZjts11LwW2ze1CyvT`).
 - **Tareas programadas** (todas en su sesión):
   - "LinkedIn · Plan semanal (lunes)" · `trig_01XVQsJnq14kftkk6sK4cZt7` · lunes 9:47. 3 borradores al chat y push. No publica.
-  - "LinkedIn · Publicación (ma-mi-ju)" · `trig_01G3GLMAf3yK2N6BtiK5QzxN` · ma, mi y ju 8:23. Publica solo lo aprobado; sin OK, push y no publica.
+  - "LinkedIn · Publicación (ma-mi-ju)" · `trig_01G3GLMAf3yK2N6BtiK5QzxN` · ma, mi y ju 11:07. Publica solo lo aprobado; sin OK, push y no publica.
   - Aviso único de vencimiento del token · `trig_01Fttz4FVnxwEriGg1E41xyA` · 18/01/2027 9:41.
 - **Memoria:** `dominios/LINKEDIN.md` y el repo linkedin-agente. Prompts en `prompts/`.
 - **Bitácora:** conectado desde el 29/11/2026 (lee todo; escribe en `DECISIONES.md` y en su copia de `prompts/`).
