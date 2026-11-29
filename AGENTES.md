@@ -96,8 +96,18 @@ Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente,
 - **Bitácora:** conectado desde el 27/11/2026 (lee todo; escribe en `DECISIONES.md` y en su copia de `prompts/`).
 - **Límites:** no usa Gmail. No carga accionables: se los pasa a Gmail + Notion. No minuta la Reunión Gerencial hasta que Agustín lo defina.
 
+### Agente de LinkedIn personal
+- **Qué hace:** solo posts del LinkedIn personal de Agustín (ideas, redacción, calendario y publicación por la API oficial). Fuera de alcance: bandeja, comentarios, respuestas e invitaciones.
+- **Dónde corre:** sesión `session_01Pa7M7gahkkRwgHP3dNYjqz`, repo privado `agustinkoatz/linkedin-agente`, environment propio "linkedin-agente" (`env_01MMkagZjts11LwW2ze1CyvT`).
+- **Tareas programadas** (todas en su sesión):
+  - "LinkedIn · Plan semanal (lunes)" · `trig_01XVQsJnq14kftkk6sK4cZt7` · lunes 9:47. 3 borradores al chat y push. No publica.
+  - "LinkedIn · Publicación (ma-mi-ju)" · `trig_01G3GLMAf3yK2N6BtiK5QzxN` · ma, mi y ju 8:23. Publica solo lo aprobado; sin OK, push y no publica.
+  - Aviso único de vencimiento del token · `trig_01Fttz4FVnxwEriGg1E41xyA` · 18/01/2027 9:41.
+- **Memoria:** `dominios/LINKEDIN.md` y el repo linkedin-agente. Prompts en `prompts/`.
+- **Bitácora:** conectado desde el 29/11/2026 (lee todo; escribe en `DECISIONES.md` y en su copia de `prompts/`).
+- **Límites:** nada se publica sin OK de Agustín para ese post; solo API oficial; nada confidencial ni inventado; no envía mails. Costo estimado ~USD 6 por mes.
+
 ## Sesiones que no son agentes
-- "Agente de LinkedIn personal" (`session_01Pa7M7gahkkRwgHP3dNYjqz`): **en diseño** desde el 29/11/2026. Manejaría el LinkedIn personal de Agustín (posts con la skill de voz, publicación solo con su OK, avisos de mensajes y comentarios desde las notificaciones por mail). Sin tareas programadas ni conexión a la bitácora todavía. Se registra como agente cuando Agustín lo apruebe.
 
 - "SKILL DE REDACCIÓN AK" (`session_01Pa7M7j6DKwDYBhcHx765QF`): armó la skill `agustin-koatz-voz`, que ya está activa en la cuenta. Archivada el 25/11/2026 con OK de Agustín.
 - "GMAIL AGENT" (`session_01Pa7M7ecfGShHe2Fa2hUt58`): archivada, reemplazada por Gmail + Notion.

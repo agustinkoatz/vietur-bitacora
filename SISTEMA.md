@@ -8,8 +8,10 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 | Hora | Qué | Quién |
 |---|---|---|
 | 8:20 L-V | Mail "Arranque del día" | Gmail + Notion |
+| 8:23 ma, mi, ju | Publicación de LinkedIn (solo posts aprobados) | LinkedIn personal |
 | 8:32 todos los días | Mail "Briefing diario \| Infobae + Ladevi" | Briefing |
 | 9:20 a 19:20 L-V, cada 2 h | Pasada liviana, sin mails | Gmail + Notion |
+| 9:47 lun | Plan semanal de LinkedIn (3 borradores al chat) | LinkedIn personal |
 | 10:00 y tarde L-V | SESIÓN 60' en Calendar | Agustín (el agente las ajusta) |
 | 10:12 jue | Carga de presupuestos de particulares en el Sheet de Davetur | Presupuestos Europamundo |
 | 11:00 a 11:30 jue | Envío de mails desde ventas@davetur.com.ar (Apps Script) | Sheet de Davetur |
@@ -23,7 +25,7 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 ## Cuentas
 - Claude: cuenta del Gmail personal de Agustín (en las 2 notebooks y el iPhone). Con la cuenta de VIETUR no se ven las sesiones.
 - Trabajo: agustin@vietur.com.ar (Gmail, Calendar, Drive, Docs conectados en claude.ai).
-- GitHub: usuario `agustinkoatz`. Repos privados: `vietur-bitacora` (esta bitácora), `vietur-gerente-ventas`, `vietur-blog`.
+- GitHub: usuario `agustinkoatz`. Repos privados: `vietur-bitacora` (esta bitácora), `vietur-gerente-ventas`, `linkedin-agente`, `vietur-blog`.
 
 ## Notion (centro de comando)
 - **FUPS** 📌 · página https://app.notion.com/p/4227be59807c8103be48cff4e760ca0f · base `4227be59807c81fbb4cce75dcd5bcc11` · data source `collection://4227be59-807c-81bf-ac34-000b2bc0a31f` · vistas "📋 Todos" `view://4227be59-807c-81b8-a469-000cb8001655` y "👥 Por persona".
@@ -72,6 +74,7 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 
 ## Claude Code en la nube
 - Environment "Default" `env_01Nsza3Uv6Gkb1kr1aumtVw4` (personal): red limitada + infobae.com, www.infobae.com, argentina.ladevi.info. Su setup script instala `/opt/briefing/briefing.py`.
+- Environment "linkedin-agente" `env_01MMkagZjts11LwW2ze1CyvT` (personal): hosts de PhocusWire, Phocuswright, Ladevi e Infobae; el token de LinkedIn vive ahí como network secret. PhocusWire bloquea la descarga directa (Cloudflare) y se lee con el buscador web.
 - Conector Gmail de la tarea del briefing: `0d2eed2b-963c-49f7-a394-e218ff236d20`.
 - Permisos de conectores por herramienta: claude.ai/customize/connectors. Si Gmail pide "sign in again", Agustín desconecta y reconecta Gmail en claude.ai.
 - Las sesiones en la nube no pueden crear repos de GitHub: los crea Agustín en github.com y se conectan después.
@@ -89,6 +92,7 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 - 02/12/2026 9:00: revisión semanal del briefing.
 - Mediados de diciembre 2026: avisar a Agustín para recargar el crédito de Anthropic de Gerente de Ventas (prepago sin recarga automática; ~USD 3,30 al 25/11).
 - ~21/02/2027: fin de la prueba gratuita de Google Cloud. Avisar antes para "activar cuenta completa".
+- 18/01/2027: aviso del vencimiento del token de LinkedIn (vence ~28/01/2027). Agustín tiene que renovarlo con su login.
 - Marzo 2027: preguntar si VIETUR trabaja el Jueves Santo (25/03/2027).
 - 2/12/2026 13:15: primera corrida real de MINUTADOR (ORBIS reunion de presentacion).
 - 3/12/2026: primera corrida automática de Presupuestos Europamundo (carga 10:12, envío 11:00-11:30, chequeo del agente 11:45).
