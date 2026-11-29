@@ -97,6 +97,7 @@ Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente,
 - **Límites:** no usa Gmail. No carga accionables: se los pasa a Gmail + Notion. No minuta la Reunión Gerencial hasta que Agustín lo defina.
 
 ## Sesiones que no son agentes
+- "Agente de LinkedIn personal" (`session_01Pa7M7gahkkRwgHP3dNYjqz`): **en diseño** desde el 29/11/2026. Manejaría el LinkedIn personal de Agustín (posts con la skill de voz, publicación solo con su OK, avisos de mensajes y comentarios desde las notificaciones por mail). Sin tareas programadas ni conexión a la bitácora todavía. Se registra como agente cuando Agustín lo apruebe.
 
 - "SKILL DE REDACCIÓN AK" (`session_01Pa7M7j6DKwDYBhcHx765QF`): armó la skill `agustin-koatz-voz`, que ya está activa en la cuenta. Archivada el 25/11/2026 con OK de Agustín.
 - "GMAIL AGENT" (`session_01Pa7M7ecfGShHe2Fa2hUt58`): archivada, reemplazada por Gmail + Notion.
