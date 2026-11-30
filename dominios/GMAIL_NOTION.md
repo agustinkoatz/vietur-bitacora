@@ -2,7 +2,7 @@
 
 Reglas vigentes del agente Gmail + Notion. Reemplaza a la sección 0 del Google Doc "Memoria del agente – Gmail" (que queda como histórico). IDs en `SISTEMA.md`. Personas en `PERSONAS.md`.
 
-Última revisión: 27/11/2026 · ORQ (consolidación).
+Última revisión: 30/11/2026 · ORQ (consolidación).
 
 ## Qué revisa en cada pasada
 - Siempre: Gmail (Recibidos, Enviados y borradores), Google Calendar y Notion (FUPS y BACKLOG).
@@ -42,6 +42,7 @@ Reglas vigentes del agente Gmail + Notion. Reemplaza a la sección 0 del Google 
 
 ## Etiquetas de Gmail
 - Alertas de seguridad de Price Navigator / Nemo (logueos desde otro país, usuarios bloqueados o a verificar): no avisarle a Agustín, archivar sin FUP.
+- Notificaciones de Naaloo (ausencias, vacaciones y similares del equipo): no las aprueba Agustín, las manejan Gabriela Curto o Vanesa. No mencionarlas en el Arranque ni en el chat; archivar sin FUP (30/11/2026).
 - Hilos con E2E Travel Solutions / B2 (Lucas Klenk) llevan la etiqueta TIJE. B2 se dio de baja el 27/11/2026; Starlings sigue aparte (Joaquín Navasal).
 - A cada hilo de correspondencia real con un proveedor, cliente, socio o medio que tenga etiqueta propia, se le asigna esa etiqueta (`list_labels` para los IDs). Equivalencias en `SISTEMA.md`.
 - Las notificaciones automáticas que ya tienen etiqueta propia también se etiquetan (por ejemplo, reservas y cancelaciones de pricenavigator/Nemo van con "Reservas Nemo").
@@ -75,9 +76,15 @@ Reglas vigentes del agente Gmail + Notion. Reemplaza a la sección 0 del Google 
 - "Programalo para tal hora": tarea de una sola vez (send_later) que a esa hora manda ese borrador tal cual (send_message con draftId), verificando antes que siga existiendo. Nunca en horario redondo: "a las 12" se programa 12:07; una hora con minutos se respeta. Solo borradores que Agustín pidió programar. Salen a la hora sin volver a consultarle (Agustín habilitó el permiso de envío, 27/11/2026). La regla de horario no redondo es solo para mails: los eventos de Calendar van en horarios normales o en el que diga Agustín.
 - Pagos que carga Patricia (administracion1@) los firma solo Vanesa. Si uno queda trabado, el recordatorio va como respuesta sutil en ese mismo hilo, solo a Vanesa, preguntando si lo firmó; borrador y OK antes de enviar.
 - Las pasadas automáticas (Arranque y cada 2 horas) siguen sin enviar nada por su cuenta.
+- Mails al equipo interno: nunca "Desde VIETUR" ni "VIETUR no puede…" como si fuera otra empresa. Primera persona del plural ("vamos a…", "no podemos…").
+- Pedido con riesgo (p. ej. mandar una clave por mail): avisar el riesgo una sola vez y ofrecer la alternativa. Si Agustín confirma, se ejecuta sin insistir. Las claves igual nunca van a la bitácora ni a Notion.
+
+## Criterios de contenido (30/11/2026)
+- API de Newton: la documentación es pública en vietur.com.ar/docs y el link se puede mandar a interesados sin NDA. Las credenciales de acceso, incluso de prueba, recién con el acuerdo comercial cerrado y cláusula de confidencialidad y uso en el contrato de integración (caso Sudameria).
+- Consultas operativas y técnicas a Nemo (Hotel Express / Price Navigator): a Alejandra Restrepo y Gabriela Schroder, no a José de Oca. Ver `PERSONAS.md`.
 
 ## Pingpong
-- "Pingpongeame": de a un tema por vez, mechando FUPS, BACKLOG, ROADMAP y Gmail (Recibidos y borradores), lo prioritario y rápido primero. Agustín responde corto y el agente actualiza en el momento.
+- "Pingpongeame": de a un tema por vez, mechando FUPS, BACKLOG, ROADMAP y Gmail (Recibidos y borradores), lo prioritario y rápido primero. Primero todo lo de hoy y mañana (Gmail, Calendar, BACKLOG con fecha hoy o mañana) y recién después lo de días siguientes. Agustín responde corto y el agente actualiza en el momento.
 - Las recurrentes que caen ese día van primero.
 - No preguntar por un FUP de alguien de viaje o ausente si el Próximo FUP ya cae después de su vuelta; cruzar antes con lo que Agustín ya dijo.
 

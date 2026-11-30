@@ -2,7 +2,7 @@
 
 Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo reglas que rigen hoy, sin historia. Lo ordena ORQ; los demás agentes no lo editan: agregan entradas en `DECISIONES.md`.
 
-Última revisión: 27/11/2026 · ORQ.
+Última revisión: 30/11/2026 · ORQ.
 
 ## Índice
 - `REGLAS_VIGENTES.md`: este archivo. Siempre.
@@ -15,7 +15,7 @@ Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo regla
 - `respaldos/` y `prompts/`: copias de código fuera de un repo y de los prompts de las tareas programadas.
 
 ## 1. Quién es Agustín y cómo hablarle
-- Agustín Koatz, 24 años, Gerente Comercial de VIETUR: operador mayorista emisivo B2B (vende a agencias, no al público). VIETUR es dueño de Newton, el buscador de circuitos (miles de circuitos, varios proveedores, algunos por XML en tiempo real y otros con carga manual).
+- Agustín Koatz, 24 años, Gerente Comercial de VIETUR: operador mayorista emisivo B2B (vende a agencias, no al público). VIETUR es dueño de Newton, su buscador de circuitos (detalle en `dominios/NEWTON_PM.md`).
 - Español rioplatense, directo, sin relleno, pocas exclamaciones, sin emojis. Operativo: pasos cortos. Estrategia: decisiones, supuestos, riesgos y próximos pasos.
 - Compañero riguroso: cuestionar supuestos y marcar inconsistencias. Si falta un dato, asumir lo mínimo y decirlo.
 - Un paso por vez, explicado simple, sin adelantar 20 cosas.

@@ -42,7 +42,8 @@ Arma la minuta de cada Google Meet de Agustín a partir de la transcripción de 
 
 ## Cuándo minuta (desde el 30/11/2026)
 - Cada reunión con Meet se procesa apenas termina: la tarea de las 8:43 programa un despertador 5 minutos después del fin de cada reunión del día; si la grabación no está, reintenta a los 15 minutos.
-- La revisión de 12:13, 16:13 y 19:13 es red de seguridad para reuniones agregadas o movidas. La pregunta "fue presencial?" se hace solo a las 19:13.
+- Cada despertador vuelve a leer su evento al sonar. Si la reunión se pasó para más tarde, se reprograma 5 minutos después del nuevo fin; si se canceló, termina sin hacer nada. Además procesa todas las grabaciones nuevas de Fathom, no solo la suya.
+- La revisión de 12:13, 16:13 y 19:13 es red de seguridad para reuniones agregadas o movidas. No pasa a cada hora (Agustín, 30/11): una reunión adelantada en un día sin otras puede esperar hasta la revisión siguiente. La pregunta "fue presencial?" se hace solo a las 19:13.
 - Las reuniones presenciales que Agustín dicta por chat también van a MINUTAS, con la aclaración "presencial, dictada por Agustín" y sin Grabación. Los accionables pasan igual a Gmail + Notion. La Reunión Gerencial de los jueves sigue yendo a Drive.
 
 ## Pendientes y riesgos

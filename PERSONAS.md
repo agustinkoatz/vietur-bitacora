@@ -46,7 +46,8 @@ Quién es quién y cómo los trata Agustín. Antes de redactar a alguien, copiar
 
 ## Externos
 - **Eli (María Elizabeth Baigorria)**, Universal Assistance (mariabaigorria@universal-assistance.com), GSA del interior: "Hola Eli, cómo estás?" y cierra con "Un beso".
-- **Matías Yaskowiak**: diseñador del VIE NEWS (recibe "Solicitud Newsletter Resumen Semanal"). Tiene etiqueta propia en Gmail.
+- **Matías Yaskowiak "Mati"** (myaskowiak@gmail.com): diseñador del VIE NEWS (recibe "Solicitud Newsletter Resumen Semanal"). Sigue trabajando en VIE con piezas y newsletters; los pedidos del equipo a Mati son normales (el "sacá todo lo de Mati" del 27/11 era solo para una charla puntual). Tiene etiqueta propia en Gmail.
+- **Nemo (Hotel Express / Price Navigator)**: consultas operativas y técnicas a **Alejandra Restrepo** y **Gabriela Schroder**, no a José de Oca (Agustín, 30/11/2026).
 - **Carmen Ramírez** (carmen.ramirez@europamundo.com): Europamundo. Recibe el reporte de ventas mensual.
 - **comercial@europamundo.com**: manda el reporte de ventas mensual de VIETUR.
 - **"Pablo" de Davetur**: firma de los mails a particulares que salen de ventas@davetur.com.ar. Davetur funciona como agencia minorista para que VIETUR no contacte al público como mayorista.

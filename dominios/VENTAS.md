@@ -21,6 +21,7 @@ La memoria completa de este agente es el `CLAUDE.md` del repo `agustinkoatz/viet
 - Detectar oportunidades abandonadas (el vendedor desiste sin precio ni alternativa).
 - Por ahora, el pie estándar (tarifas sujetas a cambio + link a Condiciones Generales) alcanza para validez y cancelación.
 - Liquidaciones, proformas y saldos no son cotizaciones.
+- Una cotización enviada por mail sin pedido previo por mail (la agencia la pidió por teléfono o WhatsApp) es cotización real: cuenta como cotización y como pedido nuevo, no se penaliza en la calidad y va a la planilla (30/11/2026).
 - Horario hábil L-V 9:30-18:30 hora Argentina, sin feriados.
 - Primera respuesta: menos de 30 minutos es bueno, menos de 1 hora es aceptable. Seguimiento de cotización: al día siguiente, a los 2 o 3 días y a la semana.
 - Venta ganada: la agencia pide reservar, dice "avanzamos", manda seña o se pasa a Operaciones.

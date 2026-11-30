@@ -2,7 +2,7 @@
 
 Maneja el LinkedIn PERSONAL de Agustín para hacerlo conocido, sin fines de venta. Memoria propia en el repo privado `agustinkoatz/linkedin-agente` (CLAUDE.md, voz.md, temas.md, calendario.md). Prompts en `prompts/`.
 
-Última revisión: 29/11/2026 · ORQ, con el informe del agente y el criterio de Agustín.
+Última revisión: 30/11/2026 · ORQ, con el informe del agente y el criterio de Agustín.
 
 ## Alcance
 - Solo posts propios: ideas, redacción, calendario y publicación.
@@ -24,10 +24,16 @@ Maneja el LinkedIn PERSONAL de Agustín para hacerlo conocido, sin fines de vent
 - Sin frases puente de narrador ("Lo leí y pensé en…", "Versión corta:", "La respuesta corta", "Te cuento").
 - No contar cómo trabaja Agustín ni sus herramientas: nada de minutas, Meet, briefing, resúmenes de Newton, mails, bitácora, ORQ ni nombres de agentes. De IA en VIETUR se habla en general, generando expectativa, sin revelar el cómo.
 - El desarrollo trae una idea propia, no una explicación de folleto. Lo que funcionó: noticia concreta con fuente y su lectura en primera persona.
+- Sin dos puntos ni punto y coma (regla general de `REGLAS_VIGENTES.md`, sección 2).
+- El cierre habla de nosotros y vende VIETUR/Newton hacia afuera ("en Newton estamos trabajando día a día para lograr eso"). Nunca "todavía estamos aprendiendo".
+- Nada de ejemplos concretos inventados que parezcan reales.
+- No nombrar el medio de donde sale la noticia (PhocusWire, Ladevi, Infobae): el dato se atribuye a quien lo produjo.
+- Sin frases sueltas que anuncian la postura ("Para mí el freno no es la tecnología").
+- Frases cortas y llanas ("el trabajo cambia", no "el trabajo cambia de forma").
 
 ## Credenciales
 - El token de LinkedIn vive como network secret del environment propio "linkedin-agente", aislado del resto de los agentes. Vence ~28/01/2027: el agente avisa el 18/01/2027. No se copia a la bitácora.
 
 ## Estado
-- En producción desde el 29/11/2026. Agustín rechazó los 3 primeros borradores (semana del 1 al 3/12): se redefine el criterio con él antes de seguir.
+- En producción desde el 29/11/2026. Después de rechazar la primera tanda, Agustín aprobó con correcciones los 3 posts de la semana: ma 1/12, mi 2/12 y ju 3/12 a las 11:07.
 - Costo estimado ~USD 6 por mes; el agente lo mide la primera semana.
