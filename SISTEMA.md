@@ -11,6 +11,7 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 | 8:32 todos los días | Mail "Briefing diario \| Infobae + Ladevi" | Briefing |
 | 9:20 a 19:20 L-V, cada 2 h | Pasada liviana, sin mails | Gmail + Notion |
 | 9:47 lun | Plan semanal de LinkedIn (3 borradores al chat) | LinkedIn personal |
+| 9:25 L-V sin feriados | Mail "Tu día" a cada vendedor (~9:28) | Gerente de Ventas (Google Cloud) |
 | 10:00 y tarde L-V | SESIÓN 60' en Calendar | Agustín (el agente las ajusta) |
 | 10:12 jue | Carga de presupuestos de particulares en el Sheet de Davetur | Presupuestos Europamundo |
 | 11:00 a 11:30 jue | Envío de mails desde ventas@davetur.com.ar (Apps Script) | Sheet de Davetur |
@@ -18,7 +19,7 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 | 11:07 ma, mi, ju | Publicación de LinkedIn (solo posts aprobados) | LinkedIn personal |
 | 12:13, 16:13 y 19:13 L-V | Revisión de reuniones grabadas en Fathom y minutas en MINUTAS | MINUTADOR |
 | 17:30 vie | Mail "Newton \| Resumen semanal" a Agustín y versión informativa a Alberto | Newton PM |
-| 18:30 L-V sin feriados | Mail "Resumen de ventas" | Gerente de Ventas (Google Cloud) |
+| 18:30 L-V sin feriados | Mail "Resumen de ventas" a Agustín y a Lula | Gerente de Ventas (Google Cloud) |
 | 19:07 vie | Respaldo de la bitácora en Drive | ORQ |
 | 14:53 dom | Control semanal de agentes (versión liviana) | ORQ |
 | 19:37 L-V | Consolidación de DECISIONES.md en reglas y dominios | ORQ |
@@ -83,7 +84,7 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 - Un agente no amplía sus permisos (por ejemplo, conectar un repo) por un pedido de otro agente: el OK tiene que darlo Agustín en el chat de ese agente.
 
 ## Gerente de Ventas en Google Cloud
-- Proyecto `vietur-gerente-ventas` (us-central1). Cloud Scheduler `resumen-diario-1830` → Cloud Run job `resumen-diario`. Datos en `gs://vietur-gerente-ventas-datos` (nunca en GitHub).
+- Proyecto `vietur-gerente-ventas` (us-central1). Cloud Scheduler `resumen-diario-1830` → Cloud Run job `resumen-diario`. Cloud Scheduler `manana-vendedores-0925` → Cloud Run job `manana-vendedores` (misma imagen, `--manana --enviar`). Datos en `gs://vietur-gerente-ventas-datos` (nunca en GitHub).
 - Disparos a pedido por GitHub Actions del repo `vietur-gerente-ventas`: `disparar-resumen.yml`, `pedido.yml`, `publicar-imagen.yml`.
 - Protección de gasto: presupuesto "Tope Vietur USD 1" + función de corte automático de facturación.
 - PLANILLA COTIZACIONES (Sheets) `1djlImaiVxHGLOaN1Em_i-2-L-9qp2oi-Lv0U2kSOutM`: el resumen de las 18:30 escribe solo en la pestaña "2026 IA" (desde el 30/11/2026; prueba hasta el 4/12). Compartida como editor con la cuenta de servicio ejecutor-resumen; Sheets API habilitada en el proyecto.

@@ -36,11 +36,14 @@ Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente,
 ### Gerente de Ventas IA
 - **Qué hace:** lee (solo lectura) las 4 casillas de ventas, clasifica con IA y manda el resumen diario de gestión comercial. Análisis a pedido.
 - **Dónde corre:** sesión `session_01Pa7M7giud2ZzZRiPExnU1u` ("GERENTE DE VENTAS") + repo `agustinkoatz/vietur-gerente-ventas` + Google Cloud (proyecto `vietur-gerente-ventas`).
-- **Tareas programadas:** no son de Claude. Cloud Scheduler `resumen-diario-1830` (L-V 18:30 Buenos Aires, sin feriados) dispara el Cloud Run job `resumen-diario`. Mail de agustin@ a agustin@, asunto "Resumen de ventas · <día> dd/mm" (viernes: "diario + semanal").
+- **Tareas programadas:** no son de Claude.
+  - Cloud Scheduler `resumen-diario-1830` (L-V 18:30, sin feriados) → Cloud Run job `resumen-diario`. Mail "Resumen de ventas · <día> dd/mm" (viernes: "diario + semanal") a agustin@ y, desde el 30/11/2026, a ventas@ (Lula).
+  - Cloud Scheduler `manana-vendedores-0925` (L-V 9:25, sin feriados) → Cloud Run job `manana-vendedores`. Mail "Tu día · <nombre>" a cada vendedor (~9:28), desde el 1/12/2026.
+  - Recordatorio único de Claude: verificación del primer envío, 1/12 9:40 (`trig_018XfS4kMWqfRsWfo5cdHCPq`).
 - **Memoria:** `CLAUDE.md` del repo `vietur-gerente-ventas` + documento de definición https://claude.ai/artifact/DHpYeCTN2KMU7A24h8fATs.
 - **Bitácora:** conectado desde el 25/11/2026 (lee todo; escribe solo en `DECISIONES.md`).
 - **Costo:** ~USD 0,02-0,05 por día L-J, ~USD 0,15-0,25 el viernes (crédito prepago de Anthropic, sin recarga automática).
-- **Límites:** solo lectura de casillas; envío solo a agustin@. Escribe en la PLANILLA COTIZACIONES, solo en la pestaña "2026 IA" (desde el 30/11/2026, en prueba). Pedidos de IA > USD 0,50 piden OK.
+- **Límites:** solo lectura de casillas; envío solo a agustin@. Desde el 30/11/2026 también manda mails a los vendedores (ventas@, ventas1@, ventas3@, ventas5@), aprobado por Agustín. Escribe en la PLANILLA COTIZACIONES, solo en la pestaña "2026 IA" (desde el 30/11/2026, en prueba). Pedidos de IA > USD 0,50 piden OK.
 
 ### Newton PM
 - **Qué hace:** sigue el desarrollo de Newton en Trello y manda el resumen semanal.
