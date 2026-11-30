@@ -2,7 +2,7 @@
 
 El prompt completo está en la tarea programada `trig_016aycM1ajNRYeRc9SQyrvBU`. La memoria del agente es el Google Doc "Newton | Historial de resúmenes semanales" (`1zr_57QoClJHvNZ9syn2tXRy0QJKRB4nik1gDjIYKX5w`). Acá van las reglas que no están en el prompt o que conviene tener a mano.
 
-Última revisión: 27/11/2026 · ORQ, con el volcado del agente.
+Última revisión: 30/11/2026 · ORQ, con el volcado del agente.
 
 - Objetivo de Agustín: enterarse de cómo viene el desarrollo sin entrar a Trello ni consultarle a Eduardo.
 - Resumen semanal los viernes 17:30 (antes era jueves). Solo semanal, sin mensual. Mail a agustin@vietur.com.ar.
@@ -16,6 +16,7 @@ El prompt completo está en la tarea programada `trig_016aycM1ajNRYeRc9SQyrvBU`.
   - Tono informativo, no dramático, sin ocultar hechos: incluye resoluciones, incidentes ya resueltos y el trabajo de Gustavo.
   - Saca: alertas de seguridad, trabados, dudas de costos, lo no confirmado en producción y riesgos abiertos. Sin links a Trello, sin jerga técnica y sin pie de "Fuente".
   - Ejemplo aprobado en `prompts/trig_016aycM1ajNRYeRc9SQyrvBU_newton_semanal.md`.
+- **Diseño (desde el 30/11/2026):** los dos mails de los viernes usan el diseño del resumen que armó Eduardo: franja oscura de encabezado, cuadros de números y títulos de sección en barras de color, sin horas ni emojis. El de Agustín suma pastillas con la cantidad de tarjetas por lista. Solo cambia el diseño: el contenido sigue el formato aprobado el 23/11. Plantillas HTML en `prompts/trig_016aycM1ajNRYeRc9SQyrvBU_newton_semanal.md`.
 - El formato no se toca hasta que Agustín pida cambios.
 - Consultas ad hoc en el chat de la sesión del agente, leyendo Trello en vivo. **No archivar esa sesión**: ahí caen el resumen y las consultas.
 - Nota técnica: `list_activity` de Trello falla con adjuntos borrados; filtrar por tipos sin adjuntos.
