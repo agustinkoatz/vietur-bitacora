@@ -40,7 +40,7 @@ Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente,
 - **Memoria:** `CLAUDE.md` del repo `vietur-gerente-ventas` + documento de definición https://claude.ai/artifact/DHpYeCTN2KMU7A24h8fATs.
 - **Bitácora:** conectado desde el 25/11/2026 (lee todo; escribe solo en `DECISIONES.md`).
 - **Costo:** ~USD 0,02-0,05 por día L-J, ~USD 0,15-0,25 el viernes (crédito prepago de Anthropic, sin recarga automática).
-- **Límites:** solo lectura de casillas; envío solo a agustin@. Pedidos de IA > USD 0,50 piden OK.
+- **Límites:** solo lectura de casillas; envío solo a agustin@. Escribe en la PLANILLA COTIZACIONES, solo en la pestaña "2026 IA" (desde el 30/11/2026, en prueba). Pedidos de IA > USD 0,50 piden OK.
 
 ### Newton PM
 - **Qué hace:** sigue el desarrollo de Newton en Trello y manda el resumen semanal.

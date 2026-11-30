@@ -86,6 +86,7 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 - Proyecto `vietur-gerente-ventas` (us-central1). Cloud Scheduler `resumen-diario-1830` → Cloud Run job `resumen-diario`. Datos en `gs://vietur-gerente-ventas-datos` (nunca en GitHub).
 - Disparos a pedido por GitHub Actions del repo `vietur-gerente-ventas`: `disparar-resumen.yml`, `pedido.yml`, `publicar-imagen.yml`.
 - Protección de gasto: presupuesto "Tope Vietur USD 1" + función de corte automático de facturación.
+- PLANILLA COTIZACIONES (Sheets) `1djlImaiVxHGLOaN1Em_i-2-L-9qp2oi-Lv0U2kSOutM`: el resumen de las 18:30 escribe solo en la pestaña "2026 IA" (desde el 30/11/2026; prueba hasta el 4/12). Compartida como editor con la cuenta de servicio ejecutor-resumen; Sheets API habilitada en el proyecto.
 - Detalle técnico completo: `CLAUDE.md` del repo `vietur-gerente-ventas`.
 
 ## Vencimientos del sistema (ORQ los vigila)
@@ -96,6 +97,7 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 - 18/01/2027: aviso del vencimiento del token de LinkedIn (vence ~28/01/2027). Agustín tiene que renovarlo con su login.
 - Marzo 2027: preguntar si VIETUR trabaja el Jueves Santo (25/03/2027).
 - 2/12/2026 13:15: primera corrida real de MINUTADOR (ORBIS reunion de presentacion).
+- 4/12/2026: fin de la semana de prueba de la PLANILLA COTIZACIONES (pestaña "2026 IA"), Agustín decide si sigue.
 - 3/12/2026: primera corrida automática de Presupuestos Europamundo (carga 10:12, envío 11:00-11:30, chequeo del agente 11:45).
 - ~1/12/2026: llega el reporte de ventas de noviembre de Europamundo (carga a pedido).
 

@@ -2,11 +2,13 @@
 
 La memoria completa de este agente es el `CLAUDE.md` del repo `agustinkoatz/vietur-gerente-ventas` y el documento de definición https://claude.ai/artifact/DHpYeCTN2KMU7A24h8fATs. Acá va solo el resumen que otros agentes necesitan.
 
-Última revisión: 29/11/2026 · ORQ, con el volcado del agente.
+Última revisión: 30/11/2026 · ORQ, con el volcado del agente.
 
 ## Qué hace
 - Lee en solo lectura las casillas ventas@, ventas1@, ventas3@ y ventas5@, clasifica cada mail con IA y manda el "Resumen de ventas" diario a agustin@ a las 18:30 (L-V, sin feriados). Viernes: diario + semanal.
 - Corre en Google Cloud (Cloud Scheduler + Cloud Run), no como tarea programada de Claude. Ver `SISTEMA.md`.
+
+- Desde el 30/11/2026 el resumen de las 18:30 también llena la PLANILLA COTIZACIONES, solo en la pestaña "2026 IA". Semana de prueba hasta el 4/12, en paralelo con la carga de los vendedores. Ver `SISTEMA.md`.
 
 ## Criterios de Agustín sobre ventas
 - Viernes, bloque semanal: los destinos y los meses de viaje van en tablitas (desde el 4/12/2026).
