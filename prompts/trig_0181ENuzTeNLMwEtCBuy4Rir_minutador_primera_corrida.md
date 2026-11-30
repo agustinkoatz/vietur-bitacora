@@ -1,6 +1,6 @@
 # trig_0181ENuzTeNLMwEtCBuy4Rir · MINUTADOR · primera corrida real
 
-Estado: **vigente**. Una sola vez, sin repetición. Dispara el 02/12/2026 a las 13:15 (hora Argentina) en la sesión de MINUTADOR (`session_01Pa7M7g2Na4ZgaoacJGgF67`). Creada con `send_later` a pedido de Agustín; reprogramada el 27/11 con `update_trigger` porque el Onboarding Victoria es presencial.
+Estado: **eliminada el 30/11/2026** (no corre). El circuito completo quedó probado con la call de Lara (Benteveo) del 30/11, y ORBIS lo toma su propio despertador. Una sola vez, sin repetición. Dispara el 02/12/2026 a las 13:15 (hora Argentina) en la sesión de MINUTADOR (`session_01Pa7M7g2Na4ZgaoacJGgF67`). Creada con `send_later` a pedido de Agustín; reprogramada el 27/11 con `update_trigger` porque el Onboarding Victoria es presencial.
 
 Resumen del prompt:
 1. `git pull` de la bitácora y releer `REGLAS_VIGENTES.md` y `dominios/MINUTADOR.md`.
