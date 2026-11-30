@@ -92,10 +92,10 @@ Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente,
 ### MINUTADOR
 - **Qué hace:** minuta las Google Meet de Agustín con la transcripción de Fathom, guarda la minuta en MINUTAS (Notion) y le pasa los accionables a Gmail + Notion.
 - **Dónde corre:** sesión `session_01Pa7M7g2Na4ZgaoacJGgF67` ("MINUTADOR DE REUNIONES").
-- **Tareas programadas:**
-  - Primera corrida real · `trig_0181ENuzTeNLMwEtCBuy4Rir` · única, 2/12/2026 13:15, en su sesión. Minuta de "ORBIS reunion de presentacion" (2/12 12:00-13:00), accionables a Gmail + Notion e informe a Agustín. (Se movió del 1/12: el Onboarding Victoria es presencial.)
-  - "MINUTADOR · Revisión de reuniones (3 por día)" · `trig_012PazVzVcQJu5gBwPhj7tRw` · L-V 12:13, 16:13 y 19:13, en su sesión. Avisa solo si procesó algo.
-- **Estado:** en producción desde el 27/11/2026 (Agustín salteó el piloto y dio por buena la configuración de Fathom).
+- **Tareas programadas** (todas en su sesión):
+  - "MINUTADOR · Agenda del día (despertadores)" · `trig_01HFxFJKDoYFxajQA9WZPn8w` · L-V 8:43. Programa un despertador único (send_later) 5 minutos después del fin de cada reunión con Meet; si la grabación no está, reintenta a los 15 minutos. No reporta.
+  - "MINUTADOR · Revisión de reuniones (3 por día)" · `trig_012PazVzVcQJu5gBwPhj7tRw` · L-V 12:13, 16:13 y 19:13. Red de seguridad: suma despertadores para reuniones agregadas o movidas; la pregunta "fue presencial?" va solo a las 19:13.
+- **Estado:** en producción desde el 27/11/2026. Circuito completo probado el 30/11 (MINUTA-2, con 4 accionables cargados por Gmail + Notion).
 - **Memoria:** `dominios/MINUTADOR.md`.
 - **Bitácora:** conectado desde el 27/11/2026 (lee todo; escribe en `DECISIONES.md` y en su copia de `prompts/`).
 - **Límites:** no usa Gmail. No carga accionables: se los pasa a Gmail + Notion. La Reunión Gerencial de los jueves la minuta solo a pedido de Agustín por chat y va a Drive, no a MINUTAS.

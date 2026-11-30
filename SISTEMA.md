@@ -17,7 +17,8 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 | 11:00 a 11:30 jue | Envío de mails desde ventas@davetur.com.ar (Apps Script) | Sheet de Davetur |
 | 8:38 a 18:38 vie, cada hora | Revisión VIE NEWS (sin mails, push si hay revisión) | VIE NEWS |
 | 11:07 ma, mi, ju | Publicación de LinkedIn (solo posts aprobados) | LinkedIn personal |
-| 12:13, 16:13 y 19:13 L-V | Revisión de reuniones grabadas en Fathom y minutas en MINUTAS | MINUTADOR |
+| 8:43 L-V | Agenda de despertadores: cada reunión con Meet se minuta 5 minutos después de terminar | MINUTADOR |
+| 12:13, 16:13 y 19:13 L-V | Red de seguridad de minutas (reuniones agregadas o movidas) | MINUTADOR |
 | 17:30 vie | Mail "Newton \| Resumen semanal" a Agustín y versión informativa a Alberto | Newton PM |
 | 18:30 L-V sin feriados | Mail "Resumen de ventas" a Agustín y a Lula | Gerente de Ventas (Google Cloud) |
 | 19:07 vie | Respaldo de la bitácora en Drive | ORQ |
@@ -97,7 +98,6 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 - ~21/02/2027: fin de la prueba gratuita de Google Cloud. Avisar antes para "activar cuenta completa".
 - 18/01/2027: aviso del vencimiento del token de LinkedIn (vence ~28/01/2027). Agustín tiene que renovarlo con su login.
 - Marzo 2027: preguntar si VIETUR trabaja el Jueves Santo (25/03/2027).
-- 2/12/2026 13:15: primera corrida real de MINUTADOR (ORBIS reunion de presentacion).
 - 4/12/2026: fin de la semana de prueba de la PLANILLA COTIZACIONES (pestaña "2026 IA"), Agustín decide si sigue.
 - 3/12/2026: primera corrida automática de Presupuestos Europamundo (carga 10:12, envío 11:00-11:30, chequeo del agente 11:45).
 - ~1/12/2026: llega el reporte de ventas de noviembre de Europamundo (carga a pedido).

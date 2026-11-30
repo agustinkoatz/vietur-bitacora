@@ -2,7 +2,7 @@
 
 Arma la minuta de cada Google Meet de Agustín a partir de la transcripción de Fathom, la guarda en la base MINUTAS de Notion y le pasa los accionables a Gmail + Notion. IDs en `SISTEMA.md`.
 
-Última revisión: 27/11/2026 · ORQ, con el informe del agente. Estado: **en producción desde el 27/11/2026** (sin piloto, por decisión de Agustín).
+Última revisión: 30/11/2026 · ORQ, con el informe del agente. Estado: **en producción desde el 27/11/2026**; circuito completo probado el 30/11 (MINUTA-2).
 
 ## Proceso
 1. Fathom (plan gratis) entra como bot "Fathom Notetaker" a las Meets del Calendar de agustin@vietur.com.ar y transcribe.
@@ -40,8 +40,12 @@ Arma la minuta de cada Google Meet de Agustín a partir de la transcripción de 
   5. Avisarle a Gmail + Notion para que marque Hecho la recurrente "Minuta Reunión Gerencial" de BACKLOG y la ruede.
 - No se crea fila en MINUTAS para esta reunión.
 
+## Cuándo minuta (desde el 30/11/2026)
+- Cada reunión con Meet se procesa apenas termina: la tarea de las 8:43 programa un despertador 5 minutos después del fin de cada reunión del día; si la grabación no está, reintenta a los 15 minutos.
+- La revisión de 12:13, 16:13 y 19:13 es red de seguridad para reuniones agregadas o movidas. La pregunta "fue presencial?" se hace solo a las 19:13.
+- Las reuniones presenciales que Agustín dicta por chat también van a MINUTAS, con la aclaración "presencial, dictada por Agustín" y sin Grabación. Los accionables pasan igual a Gmail + Notion. La Reunión Gerencial de los jueves sigue yendo a Drive.
+
 ## Pendientes y riesgos
-- Primera corrida: 2/12/2026 13:15 (`trig_0181ENuzTeNLMwEtCBuy4Rir`), con "ORBIS reunion de presentacion".
 - Tarea recurrente: `trig_012PazVzVcQJu5gBwPhj7tRw`, L-V 12:13, 16:13 y 19:13 (decisión de Agustín, 27/11/2026). Sin reportes cuando no hubo reuniones nuevas. Reuniones con Meet sin grabación: se las menciona a Agustín una sola vez, preguntando si fue presencial.
 - En reuniones organizadas por otros, alguien tiene que admitir al bot.
 - El plan gratis de Fathom puede cambiar. Fathom no transcribe reuniones sin Meet.
