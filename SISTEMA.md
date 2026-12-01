@@ -20,6 +20,7 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 | 8:43 L-V | Agenda de despertadores: cada reunión con Meet se minuta 5 minutos después de terminar | MINUTADOR |
 | 12:13, 16:13 y 19:13 L-V | Red de seguridad de minutas (reuniones agregadas o movidas) | MINUTADOR |
 | 17:30 vie | Mail "Newton \| Resumen semanal" a Agustín y versión informativa a Alberto | Newton PM |
+| 18:25 L-V | Pregunta en el chat si puntúa el día; si Agustín dice que sí, análisis de cierre | Gmail + Notion |
 | 18:30 L-V sin feriados | Mail "Resumen de ventas" a Agustín y a Lula | Gerente de Ventas (Google Cloud) |
 | 19:07 vie | Respaldo de la bitácora en Drive | ORQ |
 | 14:53 dom | Control semanal de agentes (versión liviana) | ORQ |
