@@ -46,7 +46,7 @@ Quién es quién y cómo los trata Agustín. Antes de redactar a alguien, copiar
 - **Lara Crupnicoff**: miembro del tablero de Trello de Newton, sin actividad y rol desconocido. No es la Lara de Producto (esa es Lara Fernández Ayoroa).
 
 ## Externos
-- **Eli (María Elizabeth Baigorria)**, Universal Assistance (maria.baigorria@universal-assistance.com, con punto; sin punto rebota), GSA del interior. No es Elisabet Schachenmayr de VIETUR: "Hola Eli, cómo estás?" y cierra con "Un beso".
+- **Eli (María Elizabeth Baigorria)**, Universal Assistance (maria.baigorria@universal-assistance.com, con punto; sin punto rebota), GSA del interior. No es Elisabet Schachenmayr de VIETUR. Saludo: "Hola Eli, cómo estás?" y cierra con "Un beso".
 - **Matías Yaskowiak "Mati"** (myaskowiak@gmail.com): diseñador del VIE NEWS (recibe "Solicitud Newsletter Resumen Semanal"). Sigue trabajando en VIE con piezas y newsletters; los pedidos del equipo a Mati son normales (el "sacá todo lo de Mati" del 27/11 era solo para una charla puntual). Tiene etiqueta propia en Gmail.
 - **Nemo (Hotel Express / Price Navigator)**: consultas operativas y técnicas a **Alejandra Restrepo** y **Gabriela Schroder**, no a José de Oca (Agustín, 30/11/2026).
 - **Carmen Ramírez** (carmen.ramirez@europamundo.com): Europamundo. Recibe el reporte de ventas mensual.
