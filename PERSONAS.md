@@ -56,6 +56,8 @@ Quién es quién y cómo los trata Agustín. Antes de redactar a alguien, copiar
 
 ## Cuentas clave
 - **CMS Travel** (Belgrano): agencia cliente que Agustín le pasó a Cele (12/05/2026). En BACKLOG/FUPS figura como "CMS".
+- **Cartera de Cele (desde 01/12/2026):** Outlet de Viajes, De Turista, Cinco Soles (nombre a confirmar), Sobre Ruedas y Mupu. **Turismo Ballester** pasa a Victoria Luciani. Fuente: minuta presencial del 01/12 con Naty y Cele, dictada por Agustín (https://app.notion.com/p/4297be59807c814990eaff10d6fbd4bf).
+- **Outlet de Viajes**: todavía no es cliente (vende Europamundo y grupales con Piamonte). Cele va con Naty y Lula a intentar ganarla.
 - **Lucas Klenk** (lklenk@e2etravelsolutions.com), E2E Travel Solutions: B2 dado de baja el 27/11/2026. **Joaquín Navasal**: Starlings, sigue aparte.
 - **Proveedor prioritario:** Europamundo (presencia en VIE NEWS cuando hay novedad comercial).
 - **Cuentas grandes:** TIJE, Europamundo.
