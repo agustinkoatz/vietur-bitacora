@@ -63,7 +63,7 @@ Quién es quién y cómo los trata Agustín. Antes de redactar a alguien, copiar
 - **Proveedor prioritario:** Europamundo (presencia en VIE NEWS cuando hay novedad comercial).
 - **Cuentas grandes:** TIJE, Europamundo.
 - **Proveedores frecuentes:** Special Tours, Surland, Europamundo, VPT, Euroriente, Civitatis, receptivos.
-- **Competidores mayoristas:** Piamonte, Juliá Tours, TIP Travel, Ola, Top Dest, Trayecto Uno, Tucano Tours, Juan Toselli, Freeway.
+- **Competidores mayoristas:** Piamonte, Juliá Tours, TIP Travel, Ola, Top Dest, Trayecto Uno, Tucano Tours, Juan Toselli, Freeway. Freeway es operador mayorista, no agencia: antes de proponer un paso con un actor, chequear qué tipo de actor es (Agustín, 01/12/2026).
 - **Clientes de Newton:** Aero, Action Travel, Empretur, Europa BA, Eurovips, FYA Tour, Go Travel Res, Grupo 8, Igmar Viajes, Intercity, Jumping, Mediterránea, Mitika, Nites Travel, Soles & Fun, Station Travel, The Travel Store, TKT Travel, Top Dest, Tucano Tours, Viajes Fama (México).
 - **Agencias enfriadas (ago-nov 2026):** Gramitour, Tresor Travel, ameviajes, Melincue EVT, Abax, BH Travel.
 - Las equivalencias dominio → etiqueta de Gmail están en `SISTEMA.md`.
