@@ -2,7 +2,7 @@
 
 Quién es quién y cómo los trata Agustín. Antes de redactar a alguien, copiar cómo lo saluda Agustín en sus enviados reales a esa persona. Para escribir en su nombre: skill `agustin-koatz-voz`.
 
-Última revisión: 25/11/2026.
+Última revisión: 01/12/2026 · ORQ (consolidación).
 
 ## Agustín
 - Agustín Koatz, 24 años, Gerente Comercial de VIETUR. Casilla de trabajo: agustin@vietur.com.ar. Administra el Google Workspace vietur.com.ar.
@@ -42,6 +42,7 @@ Quién es quién y cómo los trata Agustín. Antes de redactar a alguien, copiar
 - **Eduardo Denuble "Edu"** (producto@buscadornewton.com.ar): PM / referente de producto de Newton. Cuenta como equipo para FUP.
 - **Nicolás Rosso** y **Fraan Sanchez**: devs.
 - **Gustavo Cabral "Gus"** (gustavo@buscadornewton.com.ar): carga de contenidos de Newton (requisitos, condiciones); prueba y valida del lado de VIETUR. Rol tomado de mails y del tablero, sin confirmar por Agustín. "Hola Gus".
+- **Gustavo Hamui**: otro Gustavo. "Reunión Gustavo Hamui" (invitación de Naty, 10/12) no tiene nada que ver con la tarea mensual "Coord Reunión c/ Gustavo". No cruzarlas.
 - **Gabriela Faingold**: de TEX (proveedor integrado por API en Newton); aparece en el tablero de Trello hablando del CMS de TEX. Confirmado por Agustín (27/11/2026).
 - **Lara Crupnicoff**: miembro del tablero de Trello de Newton, sin actividad y rol desconocido. No es la Lara de Producto (esa es Lara Fernández Ayoroa).
 

@@ -2,7 +2,7 @@
 
 Carga mensual del reporte de ventas que Europamundo le manda a VIETUR en la solapa VENTA EUROPAMUNDO de la planilla Numbers. IDs en `SISTEMA.md`.
 
-Última revisión: 27/11/2026 · ORQ, con el informe del agente.
+Última revisión: 01/12/2026 · ORQ (consolidación).
 
 ## Proceso (solo a pedido, sin tarea programada)
 1. En Gmail (agustin@vietur.com.ar), buscar "Reporte de Ventas VIETUR (ARGENTINA) del DD/MM/AAAA al DD/MM/AAAA". Lo manda comercial@europamundo.com a Alberto, Vanesa y Carmen Ramírez; Vanesa se lo reenvía a Agustín. Una versión por mes.
@@ -13,7 +13,7 @@ Carga mensual del reporte de ventas que Europamundo le manda a VIETUR en la sola
    - Comparación: por métrica, filas 2026 / 2025 / VAR. % pegadas (plazas netas, vendidas, canceladas, pax viajados, Clásica plazas netas y Clásica pax). ACUM. COMP. suma solo los meses que existen en los dos años.
    - Todo por fórmula (SUM, IF/SUMPRODUCT), separador ";" por el locale es_ES.
 4. Verificar releyendo la solapa: los totales por Serie tienen que cerrar con el TOTAL del reporte.
-- Datos cargados: ene-2025 a oct-2026. Feb-jul y nov 2025 salen del Excel "Europamundo_Vietur_2025.xlsx" que mandó Vanesa el 27/11.
+- Datos cargados: ene-2025 a nov-2026 (nov 2026: 40 plazas netas, 60 vendidas y 20 canceladas, 28 pax viajados; reenviado por Vanesa el 1/12). En el reporte nuevo, nov 2025 figura con 100 netas contra 99 del cierre original: se mantiene el original. Feb-jul y nov 2025 salen del Excel "Europamundo_Vietur_2025.xlsx" que mandó Vanesa el 27/11.
 - Europamundo manda el reporte del mes anterior entre el día 1 y el 5.
 
 ## Criterios de Agustín
@@ -28,7 +28,7 @@ Carga mensual del reporte de ventas que Europamundo le manda a VIETUR en la sola
 - Gmail solo lectura. Mails solo con OK de Agustín. A Vanesa: "Hola" a secas, meses uno debajo del otro, sin mencionar la planilla.
 
 ## Pendientes y riesgos
-- Cargar noviembre 2026 (~1/12) y diciembre 2026 (principios de enero).
+- Cargar diciembre 2026 (principios de enero).
 - Se le pidió a Vanesa (26/11) que Europamundo sume a Agustín al envío directo. Sin respuesta. Hoy los reportes dependen de que Vanesa los reenvíe.
 - Europamundo corrige meses anteriores (diferencias de 1 a 7 plazas): se usa el cierre original.
 - Si cambia el locale de la planilla, revisar las fórmulas.

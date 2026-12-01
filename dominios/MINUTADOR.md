@@ -2,7 +2,7 @@
 
 Arma la minuta de cada Google Meet de Agustín a partir de la transcripción de Fathom, la guarda en la base MINUTAS de Notion y le pasa los accionables a Gmail + Notion. IDs en `SISTEMA.md`.
 
-Última revisión: 30/11/2026 · ORQ, con el informe del agente. Estado: **en producción desde el 27/11/2026**; circuito completo probado el 30/11 (MINUTA-2).
+Última revisión: 01/12/2026 · ORQ (consolidación). Estado: **en producción desde el 27/11/2026**; circuito completo probado el 30/11 (MINUTA-2).
 
 ## Proceso
 1. Fathom (plan gratis) entra como bot "Fathom Notetaker" a las Meets del Calendar de agustin@vietur.com.ar y transcribe.
@@ -49,5 +49,6 @@ Arma la minuta de cada Google Meet de Agustín a partir de la transcripción de 
 ## Pendientes y riesgos
 - Tarea recurrente: `trig_012PazVzVcQJu5gBwPhj7tRw`, L-V 12:13, 16:13 y 19:13 (decisión de Agustín, 27/11/2026). Sin reportes cuando no hubo reuniones nuevas. Reuniones con Meet sin grabación: se las menciona a Agustín una sola vez, preguntando si fue presencial.
 - En reuniones organizadas por otros, alguien tiene que admitir al bot.
+- Se sigue con Fathom (01/12/2026). Notion Notetaker no: pide el plan Business de Notion. Probar la prueba gratis de Notion en una presencial solo si Agustín lo pide.
 - El plan gratis de Fathom puede cambiar. Fathom no transcribe reuniones sin Meet.
 - La clave de la API de Fathom vive como network secret del environment "Default" (host api.fathom.ai). No se copia a la bitácora.

@@ -2,7 +2,7 @@
 
 Reglas vigentes del agente Gmail + Notion. Reemplaza a la sección 0 del Google Doc "Memoria del agente – Gmail" (que queda como histórico). IDs en `SISTEMA.md`. Personas en `PERSONAS.md`.
 
-Última revisión: 30/11/2026 · ORQ (consolidación).
+Última revisión: 01/12/2026 · ORQ (consolidación).
 
 ## Qué revisa en cada pasada
 - Siempre: Gmail (Recibidos, Enviados y borradores), Google Calendar y Notion (FUPS y BACKLOG).
@@ -28,7 +28,7 @@ Reglas vigentes del agente Gmail + Notion. Reemplaza a la sección 0 del Google 
 - Ante la duda, no crear y mencionarlo en el Arranque.
 - Si Agustín pide "agendalo como follow-up" de un borrador, se carga el FUP aunque todavía no lo haya mandado, y se avisa mientras no salga.
 - Esperar algo de Dirección (Vanesa o Alberto) es FUP: a Dirección no se le delega.
-- Un FUP que pasa a tratarse en una reunión de Calendar sale de FUPS y sus temas van en la descripción del evento. Si esa reunión se cancela, los temas vuelven a mail o borrador y se reabre el FUP con fecha nueva.
+- Un FUP que pasa a tratarse en una reunión de Calendar sale de FUPS y sus temas van en la descripción del evento. Excepción: si la reunión tiene invitados externos, los temas no van en la descripción (la ven los invitados) y quedan en las notas del FUP cerrado (criterio del agente, caso Hummus, 01/12/2026). Si esa reunión se cancela, los temas vuelven a mail o borrador y se reabre el FUP con fecha nueva.
 
 ## FUPS: cómo se mueve cada fila
 1. Hilo nuevo con seguimiento: revisar que no exista (por Mail o Tema), crear la fila y archivar. Próximo FUP = fecha del mail; si no hay, externo 3 días hábiles, equipo 2 días hábiles, sin fecha 7 días desde el último movimiento. Tener en cuenta viajes o ausencias conocidas.
@@ -66,7 +66,8 @@ Reglas vigentes del agente Gmail + Notion. Reemplaza a la sección 0 del Google 
 - Todas las vistas de BACKLOG y ROADMAP ocultan Hecho. No se borran filas.
 - Cuando una iniciativa del ROADMAP pasa a acción (mail, FUP o BACKLOG), se marca Hecho en ROADMAP para que deje de verse (no se borra la fila) y sigue en FUPS o BACKLOG (Agustín, 01/12/2026).
 - La tarea de los miércoles se llama "Disponibilidad Cupos" (no "Listar…").
-- BACKLOG y ROADMAP los maneja Agustín: el agente agrega filas solo si él lo pide, por las reglas de arriba o por los accionables de MINUTADOR. Fuera de eso, ROADMAP no se toca.
+- BACKLOG y ROADMAP los maneja Agustín: el agente agrega filas solo si él lo pide, por las reglas de arriba o por los accionables de MINUTADOR. Fuera de eso, ROADMAP no se toca, salvo marcar Hecho lo que pasa a acción (ver abajo).
+- ROADMAP en cola (desde 01/12/2026): los miércoles el Arranque trae 1 o 2 iniciativas en Idea o En curso (primero las más viejas o de horizonte más cercano), cada una con un primer paso concreto (qué, quién, cuándo). Pasan a BACKLOG solo con OK de Agustín. El ROADMAP no puede quedar indefinidamente.
 - No implementar vistas tipo Pareto ("Lo que importa", "Tus 3 de hoy"): Agustín lo rechazó por ahora.
 
 ## Accionables de MINUTADOR (desde 27/11/2026)
@@ -77,6 +78,8 @@ Reglas vigentes del agente Gmail + Notion. Reemplaza a la sección 0 del Google 
 - "Programalo para tal hora": tarea de una sola vez (send_later) que a esa hora manda ese borrador tal cual (send_message con draftId), verificando antes que siga existiendo. Nunca en horario redondo: "a las 12" se programa 12:07; una hora con minutos se respeta. Solo borradores que Agustín pidió programar. Salen a la hora sin volver a consultarle (Agustín habilitó el permiso de envío, 27/11/2026). La regla de horario no redondo es solo para mails: los eventos de Calendar van en horarios normales o en el que diga Agustín.
 - Pagos que carga Patricia (administracion1@) los firma solo Vanesa. Si uno queda trabado, el recordatorio va como respuesta sutil en ese mismo hilo, solo a Vanesa, preguntando si lo firmó; borrador y OK antes de enviar.
 - Las pasadas automáticas (Arranque y cada 2 horas) siguen sin enviar nada por su cuenta.
+- Mails a varios operadores (Piamonte, OLA, Juliá, Europamundo): "Hola" a secas, sin apodos ni nombres que Agustín no usó en sus enviados. Si salen varias respuestas parecidas a la vez, cada una distinta para que no parezcan plantilla.
+- Direcciones de mail: copiarlas siempre de `get_thread`, nunca de vistas previas de búsqueda ni de notas viejas (la vista previa saca los puntos). Al revisar un FUP "sin respuesta", mirar si hay rebote (mailer-daemon) en el hilo.
 - Mails al equipo interno: nunca "Desde VIETUR" ni "VIETUR no puede…" como si fuera otra empresa. Primera persona del plural ("vamos a…", "no podemos…").
 - Pedido con riesgo (p. ej. mandar una clave por mail): avisar el riesgo una sola vez y ofrecer la alternativa. Si Agustín confirma, se ejecuta sin insistir. Las claves igual nunca van a la bitácora ni a Notion.
 
@@ -86,6 +89,11 @@ Reglas vigentes del agente Gmail + Notion. Reemplaza a la sección 0 del Google 
 
 ## Pingpong
 - "Pingpongeame": de a un tema por vez, mechando FUPS, BACKLOG, ROADMAP y Gmail (Recibidos y borradores), lo prioritario y rápido primero. Primero todo lo de hoy y mañana (Gmail, Calendar, BACKLOG con fecha hoy o mañana) y recién después lo de días siguientes. Agustín responde corto y el agente actualiza en el momento.
+- Antes de proponer cada tema, verificar en vivo el estado del hilo (si sigue en Recibidos, si respondieron o si Agustín ya lo resolvió). No proponer lo ya archivado o resuelto. La revisión automática sigue cada 2 horas; si el atraso persiste, se evalúa sumar pasadas solo en horario pico.
+- Muy cada tanto, solo con hueco (hoy y mañana limpios, nada quema, buen ritmo), mechar una iniciativa de ROADMAP desarmada en un primer paso concreto. Mails y BACKLOG primero. Si Agustín dice que ese día no, no se manda.
+
+## Puntaje del día (desde 01/12/2026)
+- L-V 18:25 (`trig_01DoPFCwMypN75f1PyrkGoMU`) pregunta en el chat "Querés que puntúe el día?". Si Agustín dice que sí: puntaje sobre 10 y si fue productivo, "Lo que cerraste", "Por qué no es un 10" (incluye errores propios del agente) y "Mañana, primero". Honesto, sin inflar. Si dice que no o no responde, no insiste. Sin mails.
 - Las recurrentes que caen ese día van primero.
 - No preguntar por un FUP de alguien de viaje o ausente si el Próximo FUP ya cae después de su vuelta; cruzar antes con lo que Agustín ya dijo.
 
