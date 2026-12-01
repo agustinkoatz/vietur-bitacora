@@ -30,7 +30,7 @@ Quién es quién y cómo los trata Agustín. Antes de redactar a alguien, copiar
 | Nicolás | ventas5@ | Ventas | |
 | Sheila | operaciones@ | Operaciones | Shei |
 | Celeste Buglione | comercial1@ | Comercial | Cele |
-| Victoria Luciani | (a crear) | Comercial, ingresa el 01/12/2026 | |
+| Victoria Luciani | comercial2@ | Comercial, ingresa el 01/12/2026 | |
 | Elisabet Schachenmayr | comercialbhi@ | Comercial de Bahía Blanca. No es la Eli de UA: ante "Eli" sin contexto, preguntar cuál | Eli |
 | Uri Rajsfus | grupos@ | Grupos y Turismo Religioso. Viaja el 30/11 | Uri |
 
