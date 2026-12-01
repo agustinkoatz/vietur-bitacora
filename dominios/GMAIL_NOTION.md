@@ -64,6 +64,7 @@ Reglas vigentes del agente Gmail + Notion. Reemplaza a la sección 0 del Google 
 - Si Agustín crea en Calendar un evento verde de día completo (colorId 10): cargarlo en BACKLOG (título exacto, Fecha, Repite si es serie, descripción completa en Notas), verificar la fila y borrarlo de Calendar directo, sin preguntar. Avisar en el resumen.
 - Tarea trabada porque depende de que otra persona mande algo: sale de BACKLOG (con OK de Agustín) y pasa a FUP a esa persona, con la tarea en Notas. Cuando responde, vuelve a BACKLOG y se avisa. BACKLOG tiene solo lo que Agustín puede hacer ya.
 - Todas las vistas de BACKLOG y ROADMAP ocultan Hecho. No se borran filas.
+- Cuando una iniciativa del ROADMAP pasa a acción (mail, FUP o BACKLOG), se marca Hecho en ROADMAP para que deje de verse (no se borra la fila) y sigue en FUPS o BACKLOG (Agustín, 01/12/2026).
 - La tarea de los miércoles se llama "Disponibilidad Cupos" (no "Listar…").
 - BACKLOG y ROADMAP los maneja Agustín: el agente agrega filas solo si él lo pide, por las reglas de arriba o por los accionables de MINUTADOR. Fuera de eso, ROADMAP no se toca.
 - No implementar vistas tipo Pareto ("Lo que importa", "Tus 3 de hoy"): Agustín lo rechazó por ahora.
