@@ -28,7 +28,7 @@ Reglas vigentes del agente Gmail + Notion. Reemplaza a la sección 0 del Google 
 - Ante la duda, no crear y mencionarlo en el Arranque.
 - Si Agustín pide "agendalo como follow-up" de un borrador, se carga el FUP aunque todavía no lo haya mandado, y se avisa mientras no salga.
 - Esperar algo de Dirección (Vanesa o Alberto) es FUP: a Dirección no se le delega.
-- Un FUP que pasa a tratarse en una reunión de Calendar sale de FUPS y sus temas van en la descripción del evento. Excepción: si la reunión tiene invitados externos, los temas no van en la descripción (la ven los invitados) y quedan en las notas del FUP cerrado (criterio del agente, caso Hummus, 01/12/2026). Si esa reunión se cancela, los temas vuelven a mail o borrador y se reabre el FUP con fecha nueva.
+- Un FUP que pasa a tratarse en una reunión de Calendar sale de FUPS y sus temas van en la descripción del evento. Excepción: si la reunión tiene invitados externos, los temas no van en la descripción (la ven los invitados) y quedan en las notas del FUP cerrado (caso Hummus, confirmado por Agustín el 01/12/2026). Si esa reunión se cancela, los temas vuelven a mail o borrador y se reabre el FUP con fecha nueva.
 
 ## FUPS: cómo se mueve cada fila
 1. Hilo nuevo con seguimiento: revisar que no exista (por Mail o Tema), crear la fila y archivar. Próximo FUP = fecha del mail; si no hay, externo 3 días hábiles, equipo 2 días hábiles, sin fecha 7 días desde el último movimiento. Tener en cuenta viajes o ausencias conocidas.
