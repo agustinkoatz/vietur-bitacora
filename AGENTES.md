@@ -34,7 +34,7 @@ Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente,
   - `trig_013FCJ8eU6Xuo2VHLAansR4M` · una sola vez, viernes 04/12/2026 9:52: "Integración Juliá Travel x Newton" a Rodrigo Gragera (Rosiane Rockenbach en copia). No sale si escribieron sobre la integración desde el 01/12. Aprobado por Agustín el 01/12.
 - **Memoria:** `dominios/GMAIL_NOTION.md` de esta bitácora (desde el 25/11/2026). El Google Doc "Memoria del agente – Gmail" es histórico y está bloqueado contra edición. Prompts vigentes en `prompts/`.
 - **Repo:** conectado a `vietur-bitacora` (lee todo; escribe solo en `DECISIONES.md`).
-- **Permisos:** etiquetar (sin crear etiquetas), archivar solo FUP cargados y el informe de backup, escribir en FUPS y BACKLOG según reglas, borrar eventos verdes ya pasados a BACKLOG y SESIÓN 60' según la regla de Gabriela.
+- **Permisos:** etiquetar (sin crear etiquetas), archivar solo FUP cargados y el informe de backup, escribir en FUPS y BACKLOG según reglas, borrar eventos verdes ya pasados a BACKLOG. Archiva sin consultar: Price Navigator / Nemo, Naaloo, Trello y "TIPO DE CAMBIO".
 - **Nunca:** enviar (salvo el Arranque a agustin@), reenviar, responder, crear/editar/borrar borradores sin pedido, invitar, tocar Google Tasks ni ROADMAP.
 
 ### Gerente de Ventas IA
@@ -63,7 +63,7 @@ Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente,
 - **Dónde corre:** sesión de referencia `session_01Pa7M7gDtccV2jDxkGqR5R7` ("BRIEFING DIARIO"). Cada corrida abre una sesión nueva (modelo Sonnet, solo conector Gmail).
 - **Tareas programadas:**
   - "Briefing diario | Infobae + Ladevi" · `trig_01XHqXLEFnui8vdpgUkC1uq4` · todos los días 8:32 (incluye fines de semana).
-  - "Revisión semanal del briefing" · `trig_015KHpgTgTP8KqjBQRSy9h1z` · una sola vez, 02/12/2026 9:00, en la sesión de referencia. Propone ajustes, no los aplica.
+  - "Revisión semanal del briefing" · `trig_015KHpgTgTP8KqjBQRSy9h1z` · una sola vez, 02/12/2026 9:00, en la sesión de referencia. Ya corrió: cerró sin cambios.
 - **Bitácora:** la sesión de referencia está conectada desde el 25/11/2026 (lee todo; escribe en `DECISIONES.md` y en su copia de `prompts/`). Las corridas diarias no la leen, para no subir el costo.
 - **Límites:** un mail por día a agustin@, control de duplicados antes de enviar.
 

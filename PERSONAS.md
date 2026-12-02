@@ -2,7 +2,7 @@
 
 Quién es quién y cómo los trata Agustín. Antes de redactar a alguien, copiar cómo lo saluda Agustín en sus enviados reales a esa persona. Para escribir en su nombre: skill `agustin-koatz-voz`.
 
-Última revisión: 01/12/2026 · ORQ (consolidación).
+Última revisión: 02/12/2026 · ORQ (consolidación).
 
 ## Agustín
 - Agustín Koatz, 24 años, Gerente Comercial de VIETUR. Casilla de trabajo: agustin@vietur.com.ar. Administra el Google Workspace vietur.com.ar.
@@ -18,7 +18,7 @@ Quién es quién y cómo los trata Agustín. Antes de redactar a alguien, copiar
 | Persona | Casilla | Rol | Apodo |
 |---|---|---|---|
 | Federico Zurro | fzurro@ | Gerente de Administración | |
-| Gabriela Curto | gabicurto@, administracion2@ | Jefa de Administración y RRHH. Sus mails de modalidad o feriados ajustan las SESIÓN 60' | Gabi |
+| Gabriela Curto | gabicurto@, administracion2@ | Jefa de Administración y RRHH | Gabi |
 | Patricia Robson | administracion1@ | Administración | Pato, Patri |
 | Adriana Sarno | administracion@ | Administración, cobranzas de facturas Newton (TKT, TIJE) | |
 | Natalia Godino | desarrollo@ | Gerente de Desarrollo Estratégico. Recibe altas de agencias (sin FUP) | Naty |
@@ -47,6 +47,7 @@ Quién es quién y cómo los trata Agustín. Antes de redactar a alguien, copiar
 - **Lara Crupnicoff**: miembro del tablero de Trello de Newton, sin actividad y rol desconocido. No es la Lara de Producto (esa es Lara Fernández Ayoroa).
 
 ## Externos
+- **Splendid Travel**: Amal Youssef (amal.youssef@splendidtravel.info). FITUR 2027: Cin maneja la agenda de reuniones; cena anual de Splendid el 21/01/2027 en Madrid, VIETUR confirmó 2 lugares (nombres a definir).
 - **Eli (María Elizabeth Baigorria)**, Universal Assistance (maria.baigorria@universal-assistance.com, con punto; sin punto rebota), GSA del interior. No es Elisabet Schachenmayr de VIETUR. Saludo: "Hola Eli, cómo estás?" y cierra con "Un beso".
 - **Matías Yaskowiak "Mati"** (myaskowiak@gmail.com): diseñador del VIE NEWS (recibe "Solicitud Newsletter Resumen Semanal"). Sigue trabajando en VIE con piezas y newsletters; los pedidos del equipo a Mati son normales (el "sacá todo lo de Mati" del 27/11 era solo para una charla puntual). Tiene etiqueta propia en Gmail.
 - **Nemo (Hotel Express / Price Navigator)**: consultas operativas y técnicas a **Alejandra Restrepo** y **Gabriela Schroder**, no a José de Oca (Agustín, 30/11/2026).

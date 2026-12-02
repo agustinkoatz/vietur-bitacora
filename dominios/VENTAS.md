@@ -2,7 +2,7 @@
 
 La memoria completa de este agente es el `CLAUDE.md` del repo `agustinkoatz/vietur-gerente-ventas` y el documento de definición https://claude.ai/artifact/DHpYeCTN2KMU7A24h8fATs. Acá va solo el resumen que otros agentes necesitan.
 
-Última revisión: 01/12/2026 · ORQ (consolidación).
+Última revisión: 02/12/2026 · ORQ (consolidación).
 
 ## Qué hace
 - Lee en solo lectura las casillas ventas@, ventas1@, ventas3@ y ventas5@, clasifica cada mail con IA y manda el "Resumen de ventas" diario a agustin@ a las 18:30 (L-V, sin feriados). Viernes: diario + semanal.
@@ -10,7 +10,7 @@ La memoria completa de este agente es el `CLAUDE.md` del repo `agustinkoatz/viet
 
 - Desde el 30/11/2026 el resumen de las 18:30 también llena la PLANILLA COTIZACIONES, solo en la pestaña "2026 IA". Semana de prueba hasta el 4/12, en paralelo con la carga de los vendedores. Ver `SISTEMA.md`.
 
-- Desde el 1/12/2026, L-V hábiles a las ~9:28, cada vendedor recibe "Tu día · <nombre>" con sus pendientes: Nicolás (ventas5@), Maribel (ventas1@), Aixa (ventas3@) y Lula (ventas@). En "lo que prometiste" va solo lo comercial, sin promesas administrativas. Se muestran todos los casos de cada bloque, seguimientos incluidos, cada uno con su link, sin cortar con "y N más" (01/12/2026).
+- Desde el 1/12/2026, L-V hábiles a las ~9:28, cada vendedor recibe "Tu día · <nombre>" con sus pendientes: Nicolás (ventas5@), Maribel (ventas1@), Aixa (ventas3@) y Lula (ventas@). En "lo que prometiste" va solo lo comercial, sin promesas administrativas. Se muestran todos los casos de cada bloque, seguimientos incluidos, cada uno con su link de Gmail en el formato que abre siempre, sin cortar con "y N más". El resumen de la tarde aclara que el detalle completo está en ese mail.
 - Desde el 02/12/2026 el resumen de las 18:30 vuelve a ser solo para agustin@ y el párrafo arranca otra vez con "Mirá Agustín,". Lula sigue con su mail de las 9:28.
 
 ## Criterios de Agustín sobre ventas
@@ -21,6 +21,7 @@ La memoria completa de este agente es el `CLAUDE.md` del repo `agustinkoatz/viet
 - Detectar oportunidades abandonadas (el vendedor desiste sin precio ni alternativa).
 - Por ahora, el pie estándar (tarifas sujetas a cambio + link a Condiciones Generales) alcanza para validez y cancelación.
 - Liquidaciones, proformas y saldos no son cotizaciones.
+- Una consulta cuenta como respondida si contestó otro vendedor o cualquier dirección de la misma agencia. Pedir datos para seguir cotizando u ofrecer otra modalidad (regular en vez de grupal) no es desistir. Si la agencia siguió escribiendo después del vendedor, nunca es perdida ni abandonada. La hora de cada mail se toma de Gmail (02/12/2026, quejas de Lula y Maribel, caso Kolek).
 - Una cotización enviada por mail sin pedido previo por mail (la agencia la pidió por teléfono o WhatsApp) es cotización real: cuenta como cotización y como pedido nuevo, no se penaliza en la calidad y va a la planilla (30/11/2026).
 - Horario hábil L-V 9:30-18:30 hora Argentina, sin feriados.
 - Primera respuesta: menos de 30 minutos es bueno, menos de 1 hora es aceptable. Seguimiento de cotización: al día siguiente, a los 2 o 3 días y a la semana.

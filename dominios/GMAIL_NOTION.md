@@ -2,7 +2,7 @@
 
 Reglas vigentes del agente Gmail + Notion. Reemplaza a la sección 0 del Google Doc "Memoria del agente – Gmail" (que queda como histórico). IDs en `SISTEMA.md`. Personas en `PERSONAS.md`.
 
-Última revisión: 01/12/2026 · ORQ (consolidación).
+Última revisión: 02/12/2026 · ORQ (consolidación).
 
 ## Qué revisa en cada pasada
 - Siempre: Gmail (Recibidos, Enviados y borradores), Google Calendar y Notion (FUPS y BACKLOG).
@@ -42,6 +42,7 @@ Reglas vigentes del agente Gmail + Notion. Reemplaza a la sección 0 del Google 
 
 ## Etiquetas de Gmail
 - Alertas de seguridad de Price Navigator / Nemo (logueos desde otro país, usuarios bloqueados o a verificar): no avisarle a Agustín, archivar sin FUP.
+- Notificaciones de Trello (do-not-reply@trello.com) y el mail diario "TIPO DE CAMBIO" de Administración: archivar directo, sin consultar, en todas las pasadas (02/12/2026).
 - Notificaciones de Naaloo (ausencias, vacaciones y similares del equipo): no las aprueba Agustín, las manejan Gabriela Curto o Vanesa. No mencionarlas en el Arranque ni en el chat; archivar sin FUP (30/11/2026).
 - Hilos con E2E Travel Solutions / B2 (Lucas Klenk) llevan la etiqueta TIJE. B2 se dio de baja el 27/11/2026; Starlings sigue aparte (Joaquín Navasal).
 - A cada hilo de correspondencia real con un proveedor, cliente, socio o medio que tenga etiqueta propia, se le asigna esa etiqueta (`list_labels` para los IDs). Equivalencias en `SISTEMA.md`.
@@ -55,9 +56,9 @@ Reglas vigentes del agente Gmail + Notion. Reemplaza a la sección 0 del Google 
 - "Haceme acordar", "agendame" o "recordame" sin decir "calendario" = tarea en BACKLOG con fecha, nada en Calendar. A Calendar va solo si Agustín nombra calendario, una reunión o un llamado con horario.
 - "Presupuestos Europamundo" ya no es tarea de BACKLOG: lo hace el agente Presupuestos Europamundo (27/11/2026).
 - "CMS" en BACKLOG o FUPS ("Agendar Reunión CMS") es una agencia, casi seguro CMS Travel (Belgrano, cliente que Agustín le pasó a Cele). No confundir con el CMS de la web VIE ni con el admin de Newton.
-- Las tareas con fecha viven en BACKLOG (propiedad Fecha; Repite si se repiten). Calendar queda para reuniones, eventos con horario y las SESIÓN 60'.
+- Las tareas con fecha viven en BACKLOG (propiedad Fecha; Repite si se repiten). Calendar queda para reuniones y eventos con horario.
 - Si Agustín pide en el chat agendar una tarea para una fecha, va a BACKLOG, no a Calendar.
-- Sin Fecha = backlog libre para las Sesiones 60'.
+- Sin Fecha = backlog libre.
 - Repetitivas: una sola fila por tarea. Si está en Hecho, cualquier pasada (Arranque o cada 2 horas) le mueve la Fecha a la próxima ocurrencia futura y la vuelve a Pendiente. Las vencidas sin Hecho las maneja solo el Arranque: quedan en "Hoy y atrasadas" y se avisa; si llega la ocurrencia siguiente sin Hecho, se rueda a la fecha actual y se avisa que la anterior no se marcó. Nunca más de una ocurrencia pendiente.
 - Días no hábiles (solo repetitivas): si la ocurrencia cae sábado, domingo, feriado o no laborable en Argentina, va al día hábil anterior. La siguiente se calcula desde el día original. Verificar en argentina.gob.ar/interior/feriados.
 - Tareas únicas: mantienen la fecha que eligió Agustín. Al marcarlas Hecho quedan así.
@@ -80,6 +81,8 @@ Reglas vigentes del agente Gmail + Notion. Reemplaza a la sección 0 del Google 
 - Las pasadas automáticas (Arranque y cada 2 horas) siguen sin enviar nada por su cuenta.
 - Mails a varios operadores (Piamonte, OLA, Juliá, Europamundo): "Hola" a secas, sin apodos ni nombres que Agustín no usó en sus enviados. Si salen varias respuestas parecidas a la vez, cada una distinta para que no parezcan plantilla.
 - Direcciones de mail: copiarlas siempre de `get_thread`, nunca de vistas previas de búsqueda ni de notas viejas (la vista previa saca los puntos). Al revisar un FUP "sin respuesta", mirar si hay rebote (mailer-daemon) en el hilo.
+- Agradecimientos: menos estructura y menos tono de IA; si hay un pedido comercial, sutil ("para lo que necesites de este destino u otros, sabés que estamos"). Para pedir una llamada: "me gustaría que hablemos unos minutos", no "te quiero llamar". Llamadas que Agustín pide por teléfono no llevan Meet.
+- FAM con el DET y Splendid: Agustín no viajó (fue Lula con agentes). En mails sobre ese FAM, escribir desde lo que le contaron ("me contaron que", "Lula me contó"), nunca como si hubiera estado.
 - Mails al equipo interno: nunca "Desde VIETUR" ni "VIETUR no puede…" como si fuera otra empresa. Primera persona del plural ("vamos a…", "no podemos…").
 - Pedido con riesgo (p. ej. mandar una clave por mail): avisar el riesgo una sola vez y ofrecer la alternativa. Si Agustín confirma, se ejecuta sin insistir. Las claves igual nunca van a la bitácora ni a Notion.
 
@@ -88,6 +91,8 @@ Reglas vigentes del agente Gmail + Notion. Reemplaza a la sección 0 del Google 
 - Consultas operativas y técnicas a Nemo (Hotel Express / Price Navigator): a Alejandra Restrepo y Gabriela Schroder, no a José de Oca. Ver `PERSONAS.md`.
 
 ## Pingpong
+- "Mis recibidos" (limpiar o pingpongear) = solo la solapa Principal (`in:inbox category:primary`). Promociones, Social y avisos no cuentan: él no los ve. "De abajo para arriba" = del más viejo al más nuevo de lo que tiene a la vista.
+- "Next" = lo anterior queda resuelto y se pasa al siguiente tema, sin repreguntar ni resumir.
 - "Pingpongeame": de a un tema por vez, mechando FUPS, BACKLOG, ROADMAP y Gmail (Recibidos y borradores), lo prioritario y rápido primero. Primero todo lo de hoy y mañana (Gmail, Calendar, BACKLOG con fecha hoy o mañana) y recién después lo de días siguientes. Agustín responde corto y el agente actualiza en el momento.
 - Antes de proponer cada tema, verificar en vivo el estado del hilo (si sigue en Recibidos, si respondieron o si Agustín ya lo resolvió). No proponer lo ya archivado o resuelto. La revisión automática sigue cada 2 horas; si el atraso persiste, se evalúa sumar pasadas solo en horario pico.
 - Muy cada tanto, solo con hueco (hoy y mañana limpios, nada quema, buen ritmo), mechar una iniciativa de ROADMAP desarmada en un primer paso concreto. Mails y BACKLOG primero. Si Agustín dice que ese día no, no se manda.
@@ -107,13 +112,11 @@ Reglas vigentes del agente Gmail + Notion. Reemplaza a la sección 0 del Google 
 - Si un borrador con FUP ya salió: Último movimiento = fecha real de envío. Si no salió, avisar.
 - Nunca enviar, editar ni borrar borradores sin pedido explícito en el chat.
 
-## Calendar y SESIÓN 60'
+## Calendar
 - Calendar: no crear ni editar eventos salvo pedido explícito en el chat. Sin invitados, salvo que Agustín lo pida.
-- Excepciones permanentes de borrado: eventos verdes ya pasados a BACKLOG y ajustes de SESIÓN 60' por la regla de Gabriela. Hay permiso permanente para la herramienta de borrar eventos, pero se borra solo eso o lo que Agustín pida.
+- Excepción permanente de borrado: eventos verdes ya pasados a BACKLOG. Hay permiso permanente para la herramienta de borrar eventos, pero se borra solo eso o lo que Agustín pida.
 - Cruce con FUPS: si un FUP esperaba agendar o confirmar una reunión y el evento ya está (próximos 30 días), cerrar el FUP con nota del evento. Si una reunión del día trata temas de FUP, mencionarlo.
-- SESIÓN 60' (método de foco): L-V 10:00-11:00; Ma, Mi y Vi 14:30-15:30; Ju 15:00-16:00. Color grafito (colorId 8). Sin tareas en la descripción: en la sesión Agustín escribe al chat y se despejan tareas de BACKLOG y ROADMAP.
-- No agendar reuniones encima de una SESIÓN 60' sin avisarle. En el Arranque, marcar superposiciones.
-- Regla de Gabriela Curto (gabicurto@ o administracion2@): si manda un mail de modalidad de trabajo, feriados o días festivos (aunque llegue por infovie@ o foros), ajustar las SESIÓN 60' directo, sin preguntar: borrar solo las ocurrencias en feriados o días no laborables y las que quedan después del corte en jornadas cortas. Nunca la serie completa. Avisarlo en el resumen.
+- Agustín dejó de usar los bloques SESIÓN 60' (02/12/2026): no cuentan como ocupado al proponer horarios.
 - Horario laboral 9:30-18:30. Oficina L, Ma y Ju; home office Mi y Vi. Mejores días: Ma y Ju.
 - "Reunión Planificación" (jueves 12-13) la organiza Vanesa: no se toca.
 

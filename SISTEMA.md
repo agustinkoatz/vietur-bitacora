@@ -12,7 +12,6 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 | 9:20 a 19:20 L-V, cada 2 h | Pasada liviana, sin mails | Gmail + Notion |
 | 9:47 lun | Plan semanal de LinkedIn (3 borradores al chat) | LinkedIn personal |
 | 9:25 L-V sin feriados | Mail "Tu día" a cada vendedor (~9:28) | Gerente de Ventas (Google Cloud) |
-| 10:00 y tarde L-V | SESIÓN 60' en Calendar | Agustín (el agente las ajusta) |
 | 10:12 jue | Carga de presupuestos de particulares en el Sheet de Davetur | Presupuestos Europamundo |
 | 11:00 a 11:30 jue | Envío de mails desde ventas@davetur.com.ar (Apps Script) | Sheet de Davetur |
 | 8:38 a 18:38 vie, cada hora | Revisión VIE NEWS (sin mails, push si hay revisión) | VIE NEWS |
@@ -41,8 +40,7 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 - **ROADMAP** 🧭 · página https://app.notion.com/p/4227be59807c8134a8c1eed0a4d3b7a4 · base `4227be59807c8178a9dde2dc7f553a36` · data source `collection://4227be59-807c-814b-b5c7-000b935bbdca`. Lo maneja Agustín.
 
 ## Google Calendar (agustin@vietur.com.ar)
-- SESIÓN 60' (colorId 8): series `ghm4f1l1pfld52njk7c2r9e4lc` (L-V 10-11), `fsr5gn4dfcoie8jfeaog0uh2s8` (Ma, Mi, Vi 14:30-15:30), `bojckk6obocfdn3eg896uji6oc` (Ju 15-16).
-- Colores: reuniones en azul por defecto, personales en violeta, SESIÓN 60' en grafito. El verde de día completo (colorId 10) ya no se usa: si aparece, va a BACKLOG.
+- Colores: reuniones en azul por defecto, personales en violeta. El verde de día completo (colorId 10) ya no se usa: si aparece, va a BACKLOG.
 
 ## Gmail
 - Link estándar a un hilo: `https://mail.google.com/mail/?authuser=agustin@vietur.com.ar#all/THREAD_ID`

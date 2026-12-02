@@ -18,3 +18,4 @@ Reglas y sistemas que ya no rigen. Solo para consulta: ningún agente debe aplic
 - **Gmail + Notion, 26/11/2026:** "mandale un mail a X" = envío directo de mails internos cortos. Reemplazado el mismo día por: borrador, mostrarlo y enviar solo con el sí de Agustín.
 - **Dámaris Barzante** (producto2@): escribía los textos del VIE NEWS; ya no está en VIETUR desde el 27/11/2026.
 - **Gmail + Notion, 26/11/2026:** armaba la minuta de la Reunión Gerencial de los jueves en Drive. Desde el 27/11/2026 la arma MINUTADOR a pedido de Agustín.
+- **SESIÓN 60'** (bloques de foco en Calendar, L-V 10-11; Ma, Mi y Vi 14:30-15:30; Ju 15-16; grafito, series en el historial de `SISTEMA.md`) y la regla de Gabriela Curto que las ajustaba por feriados o modalidad: Agustín dejó de usarlas el 02/12/2026 ("no me resultó").
