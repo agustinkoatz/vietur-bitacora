@@ -41,7 +41,7 @@ Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente,
 - **Qué hace:** lee (solo lectura) las 4 casillas de ventas, clasifica con IA y manda el resumen diario de gestión comercial. Análisis a pedido.
 - **Dónde corre:** sesión `session_01Pa7M7giud2ZzZRiPExnU1u` ("GERENTE DE VENTAS") + repo `agustinkoatz/vietur-gerente-ventas` + Google Cloud (proyecto `vietur-gerente-ventas`).
 - **Tareas programadas:** no son de Claude.
-  - Cloud Scheduler `resumen-diario-1830` (L-V 18:30, sin feriados) → Cloud Run job `resumen-diario`. Mail "Resumen de ventas · <día> dd/mm" (viernes: "diario + semanal") a agustin@ y, desde el 30/11/2026, a ventas@ (Lula).
+  - Cloud Scheduler `resumen-diario-1830` (L-V 18:30, sin feriados) → Cloud Run job `resumen-diario`. Mail "Resumen de ventas · <día> dd/mm" (viernes: "diario + semanal") solo a agustin@ (Lula estuvo en copia del 30/11 al 01/12/2026; sale el 02/12 y sigue con su mail de las 9:28).
   - Cloud Scheduler `manana-vendedores-0925` (L-V 9:25, sin feriados) → Cloud Run job `manana-vendedores`. Mail "Tu día · <nombre>" a cada vendedor (~9:28), desde el 1/12/2026.
   - Recordatorio único de Claude: verificación del primer envío, 1/12 9:40 (`trig_018XfS4kMWqfRsWfo5cdHCPq`).
 - **Memoria:** `CLAUDE.md` del repo `vietur-gerente-ventas` + documento de definición https://claude.ai/artifact/DHpYeCTN2KMU7A24h8fATs.

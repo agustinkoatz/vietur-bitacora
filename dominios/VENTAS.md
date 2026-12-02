@@ -11,7 +11,7 @@ La memoria completa de este agente es el `CLAUDE.md` del repo `agustinkoatz/viet
 - Desde el 30/11/2026 el resumen de las 18:30 también llena la PLANILLA COTIZACIONES, solo en la pestaña "2026 IA". Semana de prueba hasta el 4/12, en paralelo con la carga de los vendedores. Ver `SISTEMA.md`.
 
 - Desde el 1/12/2026, L-V hábiles a las ~9:28, cada vendedor recibe "Tu día · <nombre>" con sus pendientes: Nicolás (ventas5@), Maribel (ventas1@), Aixa (ventas3@) y Lula (ventas@). En "lo que prometiste" va solo lo comercial, sin promesas administrativas. Se muestran todos los casos de cada bloque, seguimientos incluidos, cada uno con su link, sin cortar con "y N más" (01/12/2026).
-- Desde el 30/11/2026 el resumen de las 18:30 va a agustin@ y a ventas@ (Lula). El párrafo les habla a los dos, sin exponerla.
+- Desde el 02/12/2026 el resumen de las 18:30 vuelve a ser solo para agustin@ y el párrafo arranca otra vez con "Mirá Agustín,". Lula sigue con su mail de las 9:28.
 
 ## Criterios de Agustín sobre ventas
 - Viernes, bloque semanal: los destinos y los meses de viaje van en tablitas (desde el 4/12/2026).
