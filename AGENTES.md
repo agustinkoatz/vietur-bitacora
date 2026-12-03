@@ -88,7 +88,7 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 ### VIE NEWS
 - **Qué hace:** revisa los textos semanales del VIE NEWS que llegan de producto@, producto1@ o producto2@ y propone correcciones para Agustín y un mensaje listo para quien los mandó.
 - **Dónde corre:** sesión `session_01Pa7M7gLunZMuKat5FFgVVh` ("VIE NEWS").
-- **Tareas programadas:** "Revisión semanal VIE NEWS" · `trig_01NhZnKRN4cFdnCydfV7BBQH` · viernes cada hora de 8:38 a 18:38. Dispara en la misma sesión.
+- **Tareas programadas:** "Revisión semanal VIE NEWS" · `trig_01NhZnKRN4cFdnCydfV7BBQH` · viernes cada hora de 8:38 a 18:38. Dispara en la misma sesión. Control de corte única `trig_01XR3ywVRJyag9YSEX5xYfa9` · 18/12/2026 19:00: si desde el 03/12 no hubo análisis con cambios, pausa la tarea.
 - **Bitácora:** conectado desde el 25/11/2026 (lee todo; escribe solo en `DECISIONES.md`).
 - **Límites:** no envía, no responde, no crea borradores. Solo crea/aplica la etiqueta "VIE NEWS-revisado". Push corto cuando hay revisión.
 
@@ -116,7 +116,9 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 - **Dónde corre:** sesión `session_01Pa7M7g2Na4ZgaoacJGgF67` ("MINUTADOR").
 - **Tareas programadas** (todas en su sesión):
   - "MINUTADOR · Agenda del día (despertadores)" · `trig_01HFxFJKDoYFxajQA9WZPn8w` · L-V 8:43. Programa un despertador único (send_later) 5 minutos después del fin de cada reunión con Meet; si la grabación no está, reintenta a los 15 minutos. No reporta.
-  - "MINUTADOR · Revisión de reuniones (3 por día)" · `trig_012PazVzVcQJu5gBwPhj7tRw` · L-V 12:13, 16:13 y 18:20 (desde el 03/12/2026). Red de seguridad: suma despertadores para reuniones agregadas o movidas; a las 18:20, pregunta del día con las reuniones sin minuta.
+  - "MINUTADOR · Revisión de reuniones (12:13 y 16:13)" · `trig_012PazVzVcQJu5gBwPhj7tRw` · L-V 12:13 y 16:13. Red de seguridad: suma despertadores para reuniones agregadas o movidas.
+  - "MINUTADOR · Revisión y pregunta del día (18:20)" · `trig_018xMR6Gr1fgFr9rGQYhMNxF` · L-V 18:20 (reemplaza a la de las 19:13 desde el 03/12/2026). Misma revisión + una línea con las reuniones del día sin minuta para que Agustín elija cuáles dictar.
+  - Corte única · `trig_01TYoP1igoZ8u18MyoSJpvHP` · 17/12/2026 18:40. Si Tactiq no armó ninguna minuta sola, apaga despertadores y revisiones de 12:13 y 16:13; quedan la de 18:20 y el dictado.
 - **Estado:** en producción desde el 27/11/2026. La única minuta de grabación (MINUTA-2, 30/11) se hizo a pedido por chat, no sola: el circuito automático con Tactiq todavía no armó ninguna minuta sola (al 03/12). Corte el 17/12/2026.
 - **Memoria:** `dominios/MINUTADOR.md`.
 - **Bitácora:** conectado desde el 27/11/2026 (lee todo; escribe en `DECISIONES.md` y en su copia de `prompts/`).
