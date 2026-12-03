@@ -14,12 +14,14 @@
  * Se completan solas:
  *   ALLOWED_CHAT_ID chat de Agustín (se fija con el primer mensaje)
  *   LAST_UPDATE_ID  último mensaje procesado
+ *   PENDIENTES      mensajes que fallaron y se reintentan cada minuto (hasta 5 veces)
  */
 
 const REPO = 'agustinkoatz/vietur-bitacora';
 const PR_BUZON = 1;
-// Si un modelo está saturado (503/429/500), prueba el siguiente.
-const GEMINI_MODELS = ['gemini-flash-latest', 'gemini-2.5-flash', 'gemini-flash-lite-latest'];
+// Modelos de respaldo si no se puede leer la lista de Gemini. Si uno está saturado o no existe, prueba el siguiente.
+const GEMINI_RESPALDO = ['gemini-flash-latest', 'gemini-flash-lite-latest', 'gemini-pro-latest'];
+const MAX_INTENTOS = 5; // corridas (1 por minuto) que reintenta un mensaje que falló
 
 function props_() { return PropertiesService.getScriptProperties(); }
 
@@ -38,14 +40,34 @@ function revisar() {
   if (!lock.tryLock(5000)) return;
   try {
     const p = props_();
+    // 1) Los que fallaron antes (por ejemplo Gemini saturado) se reintentan solos.
+    const viejos = JSON.parse(p.getProperty('PENDIENTES') || '[]');
+    const quedan = [];
+    viejos.forEach(x => intentar_(x.m, x.n, quedan));
+    // 2) Los nuevos.
     const last = Number(p.getProperty('LAST_UPDATE_ID') || 0);
     const res = tg_('getUpdates', { offset: last + 1, timeout: 0, allowed_updates: ['message'] });
     (res.result || []).forEach(u => {
       p.setProperty('LAST_UPDATE_ID', String(u.update_id)); // antes de procesar: nunca se repite
-      try { procesar_(u.message); } catch (e) { avisar_('TELEGRAM: no pude procesar un mensaje (' + e.message + '). Mandalo de nuevo.'); }
+      intentar_(u.message, 0, quedan);
     });
+    p.setProperty('PENDIENTES', JSON.stringify(quedan));
   } finally {
     lock.releaseLock();
+  }
+}
+
+function intentar_(m, n, quedan) {
+  try {
+    procesar_(m);
+  } catch (e) {
+    n++;
+    if (n < MAX_INTENTOS) {
+      quedan.push({ m: m, n: n });
+      if (n === 1) avisar_('TELEGRAM: no pude procesar tu mensaje (' + e.message + '). Lo reintento solo cada minuto, no hace falta que lo mandes de nuevo.');
+    } else {
+      avisar_('TELEGRAM: después de ' + n + ' intentos no pude procesar tu mensaje (' + e.message + '). Mandalo de nuevo o escribilo.');
+    }
   }
 }
 
@@ -102,8 +124,9 @@ function transcribir_(fileId, mime) {
     ] }]
   };
   let ultimo = '';
-  for (let intento = 0; intento < 6; intento++) {
-    const modelo = GEMINI_MODELS[intento % GEMINI_MODELS.length];
+  const modelos = modelos_();
+  for (let i = 0; i < modelos.length; i++) {
+    const modelo = modelos[i];
     const r = UrlFetchApp.fetch('https://generativelanguage.googleapis.com/v1beta/models/' + modelo + ':generateContent', {
       method: 'post',
       contentType: 'application/json',
@@ -119,11 +142,42 @@ function transcribir_(fileId, mime) {
       ultimo = modelo + ' sin texto';
     } else {
       ultimo = modelo + ' ' + code;
-      if ([429, 500, 503, 504].indexOf(code) < 0) break; // clave o pedido mal: no sirve reintentar
+      if (code === 400 || code === 401 || code === 403) break; // clave o pedido mal: no sirve seguir
     }
-    Utilities.sleep(3000 * (intento + 1));
+    Utilities.sleep(2000);
   }
   throw new Error('Gemini ' + ultimo);
+}
+
+// Modelos "flash" que hoy existen en la cuenta de Gemini (lista guardada 6 horas).
+function modelos_() {
+  const cache = CacheService.getScriptCache();
+  const guardado = cache.get('MODELOS');
+  if (guardado) return JSON.parse(guardado);
+  let lista = [];
+  try {
+    const r = UrlFetchApp.fetch('https://generativelanguage.googleapis.com/v1beta/models?pageSize=1000', {
+      headers: { 'x-goog-api-key': props_().getProperty('GEMINI_KEY') },
+      muteHttpExceptions: true
+    });
+    if (r.getResponseCode() < 300) {
+      lista = (JSON.parse(r.getContentText()).models || [])
+        .filter(x => (x.supportedGenerationMethods || []).indexOf('generateContent') >= 0)
+        .map(x => x.name.replace('models/', ''))
+        .filter(n => /flash/.test(n) && !/image|tts|live|audio|embed|exp|preview|thinking/.test(n));
+      lista.sort((a, b) => (/lite/.test(a) - /lite/.test(b)) || (/-latest$/.test(b) - /-latest$/.test(a)) || b.localeCompare(a));
+      lista = lista.slice(0, 4);
+    }
+  } catch (e) {}
+  GEMINI_RESPALDO.forEach(x => { if (lista.indexOf(x) < 0) lista.push(x); });
+  cache.put('MODELOS', JSON.stringify(lista), 21600);
+  return lista;
+}
+
+// Para revisar a mano qué modelos usa (Ejecutar > probarGemini, mirar el registro).
+function probarGemini() {
+  CacheService.getScriptCache().remove('MODELOS');
+  Logger.log(modelos_().join(', '));
 }
 
 // ---------- Vuelta: agentes -> Agustín ----------
