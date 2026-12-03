@@ -48,7 +48,7 @@ Correo original: [viewUrl del mensaje con los textos]
 - Noticia 4 – [título]: ...
 Incluí la frase exacta o el título alternativo entre comillas cuando haga falta. No reescribas los cuatro textos completos.
 
-Si hubo análisis, mandá además una notificación push corta avisando que está lista la revisión del VIE NEWS. Si no hubo novedades, no notifiques.
+Si hubo análisis, avisale además a Agustín por el bot ADA de Telegram con un mensaje corto (from "VIE NEWS"), por ejemplo "Lista la revisión del VIE NEWS edición [fecha]. Está en el chat de VIE NEWS." Usá el comando de SISTEMA.md, sección Telegram. Si ADA falla, mandá una notificación push corta. Si no hubo novedades, no avises.
 
 PASO 3 - REGISTRO
 Después del análisis, aplicá la etiqueta "VIE NEWS-revisado" (label_message, por message ID) al mensaje revisado y a cualquier otro mensaje de esas casillas en ese hilo que ya hayas leído.
