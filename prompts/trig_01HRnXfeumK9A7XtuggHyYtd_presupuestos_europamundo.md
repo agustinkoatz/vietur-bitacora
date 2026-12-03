@@ -1,6 +1,6 @@
 # trig_01HRnXfeumK9A7XtuggHyYtd · Presupuestos Europamundo (jueves)
 
-Versión VIGENTE (aplicada y verificada con get_trigger el 27/11/2026). Agente dueño: Presupuestos Europamundo (session_01Pa7M7iZHUiTBACpS1TXn7o).
+Versión VIGENTE (aplicada y verificada con get_trigger el 03/12/2026, suma el paso 9 de aviso por ADA). Agente dueño: Presupuestos Europamundo (session_01Pa7M7iZHUiTBACpS1TXn7o).
 Cron: `CRON_TZ=America/Argentina/Buenos_Aires 12 10 * * 4` (jueves 10:12 ART). Corre en sesión nueva por disparo, con el conector Google Sheets configurado en la tarea. Notificación push al terminar.
 Usuario y clave del portal REDACTADOS en esta copia: viven solo en el prompt de la tarea.
 
@@ -21,6 +21,7 @@ PASOS
 6. Pegá con append_values (range 'Listado de Presupuestos (1)'!A1) exactamente las filas de append.json, sin cambiar nada. Las filas tienen 12 columnas; la J NO debe decir ENVIADO.
 7. Verificá con get_values que las filas nuevas quedaron al final y que la cantidad coincide.
 8. Cerrá con un resumen corto: cuántos se pegaron, cuántos se descartaron y por qué (lista breve del reporte), y cualquier anomalía. No toques ninguna otra fila, no borres nada, no mandes mails.
+9. Al final, también si la corrida falló o frenó en un control, avisale a Agustín por Telegram (bot ADA) con el resumen del paso 8, corto y sin mails ni nombres de particulares. Armá msg.json con python3 y json.dumps: {"from":"PRESUPUESTOS EM","text":"<resumen>"}. Mandalo con: curl -sL "https://script.google.com/macros/s/AKfycbyjyuXC2Q7KEi7V9buG2I57kVjcCvWAbnmNHfCEQpVfq-HX5p6vqVgaLy9r9mXmyw42SQ/exec" -H "Content-Type: application/json" --data @msg.json  (sin -X POST). Si la respuesta no es {"ok":true}, reintentá una vez y decilo en el resumen.
 
 === em_download.js ===
 // Uso: EMU=usuario EMP=clave NODE_PATH=$(npm root -g) node em_download.js <carpeta>
