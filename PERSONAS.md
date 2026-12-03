@@ -2,7 +2,7 @@
 
 Quién es quién y cómo los trata Agustín. Antes de redactar a alguien, copiar cómo lo saluda Agustín en sus enviados reales a esa persona. Para escribir en su nombre: skill `agustin-koatz-voz`.
 
-Última revisión: 02/12/2026 · ORQ (consolidación).
+Última revisión: 03/12/2026 · ORQ (revisión del sistema, con datos de GMAIL).
 
 ## Agustín
 - Agustín Koatz, 24 años, Gerente Comercial de VIETUR. Casilla de trabajo: agustin@vietur.com.ar. Administra el Google Workspace vietur.com.ar.
@@ -49,13 +49,46 @@ Quién es quién y cómo los trata Agustín. Antes de redactar a alguien, copiar
 ## Externos
 - **Splendid Travel**: Amal Youssef (amal.youssef@splendidtravel.info). FITUR 2027: Cin maneja la agenda de reuniones; cena anual de Splendid el 21/01/2027 en Madrid, VIETUR confirmó 2 lugares (nombres a definir).
 - **Eli (María Elizabeth Baigorria)**, Universal Assistance (maria.baigorria@universal-assistance.com, con punto; sin punto rebota), GSA del interior. No es Elisabet Schachenmayr de VIETUR. Saludo: "Hola Eli, cómo estás?" y cierra con "Un beso".
-- **Matías Yaskowiak "Mati"** (myaskowiak@gmail.com): diseñador del VIE NEWS (recibe "Solicitud Newsletter Resumen Semanal"). Sigue trabajando en VIE con piezas y newsletters; los pedidos del equipo a Mati son normales (el "sacá todo lo de Mati" del 27/11 era solo para una charla puntual). Tiene etiqueta propia en Gmail.
+- **Matías Yaskowiak "Mati"** (m.yaskowiak@gmail.com, con punto; sin punto es la vista previa de búsqueda): diseñador del VIE NEWS (recibe "Solicitud Newsletter Resumen Semanal"). Sigue trabajando en VIE con piezas y newsletters; los pedidos del equipo a Mati son normales (el "sacá todo lo de Mati" del 27/11 era solo para una charla puntual). Tiene etiqueta propia en Gmail.
 - **Nemo (Hotel Express / Price Navigator)**: consultas operativas y técnicas a **Alejandra Restrepo** y **Gabriela Schroder**, no a José de Oca (Agustín, 30/11/2026).
 - **Carmen Ramírez** (carmen.ramirez@europamundo.com): Europamundo. Recibe el reporte de ventas mensual.
 - **comercial@europamundo.com**: manda el reporte de ventas mensual de VIETUR.
 - **"Pablo" de Davetur**: firma de los mails a particulares que salen de ventas@davetur.com.ar. Davetur funciona como agencia minorista para que VIETUR no contacte al público como mayorista.
 - **Lucas Osuna** (lucasozuna@gmail.com): lista negra de Presupuestos Europamundo, nunca se le escribe.
 - Estilo con externos: "Hola [Nombre], cómo estás?", contexto en 1-2 líneas, pedido explícito, cierre "Quedo atento" o "Un abrazo". Sin abreviaturas informales.
+
+## Cómo escribirle (copiado de los Enviados de Agustín, nov-dic 2026)
+Antes de redactar, mirar esta lista. Si la persona no está, copiar el saludo de sus Enviados reales. (*) = borrador que armó GMAIL y Agustín aprobó, no texto espontáneo suyo.
+- **Vanesa:** "Hola" a secas o directo. Corto y operativo ("Ok mandame"). Nunca su nombre.
+- **Alberto:** "Hola" a secas en el primer mail. En las respuestas, directo y corto ("Algo así…", "Espero tu OK").
+- **Edu (Newton):** "Hola Edu" o "Hola Edu, cómo va?". Firme sin retar, con "La idea es que…" y la prioridad explícita.
+- **Cin:** "Hola Cin" al arrancar un tema. En hilos, directo sin saludo.
+- **Lula:** "Hola Lu". Una línea ("Cotizamos nosotros").
+- **Naty:** "Naty," o "Naty" sin "Hola", directo. Pide con "porfa".
+- **Cele:** "Hola Cele" (*).
+- **Victoria Luciani:** "Hola Victoria, buen día" (es nueva, más formal). En respuestas, "Listo".
+- **Patricia:** "Hola" a secas. Las facturas van sin texto, solo el adjunto.
+- **Adriana:** "Gracias Adri".
+- **Maribel:** "Hola Mari".
+- **Sheila:** "Shei b día" o "Shei" y directo, informal y con humor.
+- **Lucas Ozuna (Europamundo):** "Hola Lucas, cómo estás?" o "Hola Lucas". Cierra "Un abzo".
+- **Facu Carassale (Aero):** "Hola Facu, cómo estás?", cierra "Saludos". **Gerardo (Aero):** "Hola Gerardo, buen día", cierra "Quedo atento".
+- **Vero Patrón Sanchez (Report):** "Hola Vero", cierra "Saludos".
+- **Vitor (Abreu):** "Hola Vitor, cómo estás?" o "Hola Vitor, buen día". Cierra "Un abrazo".
+- **Rodrigo (Juliá):** "Hola Rodrigo, cómo estás?", cierra "Quedo atento" o "Un saludo" (*).
+- **Eli (UA):** "Hola Eli, cómo estás?", cierra "Un beso".
+
+## Nombres repetidos (ante la duda, mirar la casilla y la empresa; si no alcanza, preguntar)
+- **Eli:** Elisabet Schachenmayr (comercialbhi@, VIETUR Bahía Blanca) · María Elizabeth Baigorria (maria.baigorria@universal-assistance.com, UA).
+- **Gustavo:** Gustavo Cabral "Gus" (gustavo@buscadornewton.com.ar, contenidos de Newton; es el de "Coord Reunión c/ Gustavo" y honorarios 2027) · Gustavo Hamui (reunión del 10/12 convocada por Naty, rol a confirmar) · gustavom@piamonte.com (Piamonte, competidor; aparece en copia en hilos de Europamundo).
+- **Lucas:** Lucas Ozuna (lucaso@europamundo.com, Director Comercial América de Europamundo) · Lucas Osuna (lucasozuna@gmail.com, lista negra de Presupuestos, nunca se le escribe) · lucas@juliatours.com.ar (Juliá, competidor) · Lucas Klenk (E2E/B2). Ozuna y Osuna se confunden fácil: chequear la casilla siempre.
+- **Lara:** Lara Fernández Ayoroa (producto1@) · Lara Crupnicoff (tablero de Trello de Newton) · lara@benteveo.com (Benteveo, usuarios y autologin).
+- **CMS:** CMS Travel (agencia de Belgrano, cartera de Cele) · el CMS de la web de Armstrong Viajes (lo hizo Marcelo Kreyness) · el CMS de TEX (Gabriela Faingold).
+- **Gabriela:** Gabriela Curto "Gabi" (gabicurto@, administracion2@) · la casilla gabriela@vietur.com.ar (recibe avisos de DigitalOcean y Cloudflare; a confirmar si es Gabi) · Gabriela Faingold (TEX) · Gabriela Schroder (Nemo).
+- **Naty:** Natalia Godino (desarrollo@) · "Naty V", ex empleada (sus accesos se reasignaron el 27/11).
+- **Vero / Victoria:** Vero = Verónica Patrón Sanchez (Report, veronica@mardigraf.com.ar) · Victoria = Victoria Luciani (comercial2@).
+- **Mati:** solo Matías Yaskowiak.
+- **Freeway:** operador mayorista competidor, no agencia.
 
 ## Cuentas clave
 - **CMS Travel** (Belgrano): agencia cliente que Agustín le pasó a Cele (12/05/2026). En BACKLOG/FUPS figura como "CMS".
