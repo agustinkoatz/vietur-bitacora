@@ -1,10 +1,10 @@
-# trig_012PazVzVcQJu5gBwPhj7tRw · MINUTADOR · Revisión de reuniones (3 por día)
+# trig_012PazVzVcQJu5gBwPhj7tRw · MINUTADOR · Revisión de reuniones (12:13 y 16:13)
 
-Estado: **vigente** (reactivada el 03/12/2026 con Tactiq en lugar de Fathom).
+Estado: **vigente**. Desde el 03/12/2026 (revisión del sistema) corre L-V a las 12:13 y 16:13 (cron `CRON_TZ=America/Argentina/Buenos_Aires 13 12,16 * * 1-5`); la corrida de las 19:13 pasó a trig_018xMR6Gr1fgFr9rGQYhMNxF a las 18:20. Mismo prompt que esa tarea.
 
 ## Prompt (texto exacto)
 
-Revisión programada de MINUTADOR: lunes a viernes a las 12:13, 16:13 y 19:13, hora Argentina. La decidió Agustín (DECISIONES.md, commit 00a3748). Es la red de seguridad: cada reunión se procesa con su propio despertador (ver trig_01HFxFJKDoYFxajQA9WZPn8w). Desde el 03/12/2026 las transcripciones vienen de Tactiq, no de Fathom.
+Revisión programada de MINUTADOR: lunes a viernes a las 12:13 y 16:13 (trig_012PazVzVcQJu5gBwPhj7tRw) y a las 18:20 con la pregunta del día (trig_018xMR6Gr1fgFr9rGQYhMNxF), hora Argentina. Es la red de seguridad: cada reunión se procesa con su propio despertador (ver trig_01HFxFJKDoYFxajQA9WZPn8w). Desde el 03/12/2026 las transcripciones vienen de Tactiq. Cambios de la revisión del 03/12 aprobados por Agustín (DECISIONES.md, "Respuestas de Agustín a los 24 cambios de la revisión", cambios 4 y 8).
 
 1. git pull en /home/user/vietur-bitacora. Releé REGLAS_VIGENTES.md y dominios/MINUTADOR.md: si contradicen este prompt, mandan ellos.
 2. Despertadores: leé el Calendar de hoy y programá despertadores para las reuniones que se agregaron o se movieron. Mismo criterio y mismo TEXTO DEL DESPERTADOR que la tarea trig_01HFxFJKDoYFxajQA9WZPn8w:
@@ -12,6 +12,7 @@ Revisión programada de MINUTADOR: lunes a viernes a las 12:13, 16:13 y 19:13, h
    - send_later 5 minutos después del fin, con name "MINUTADOR · <eventId> · <HH:MM de fin>";
    - sin duplicar names que ya existan (revisalo con list_triggers);
    - salteá la Reunión Planificación de los jueves y los eventos que Agustín dijo que son presenciales.
+   Si los despertadores fueron desactivados (corte del 17/12), salteá este paso.
 3. Transcripciones de Tactiq de los últimos 4 días:
    - Fuente principal: los Google Docs que Tactiq guarda en Drive, en la carpeta "Tactiq Transcription". Buscalos con search_files (title contains 'Tactiq' para la carpeta, después parentId = <id de la carpeta> y modifiedTime de los últimos 4 días) y leelos con read_file_content.
    - De apoyo: mcp__Tactiq__list_recent_meetings te da título, fecha, duración y asistentes. Leer el contenido por el conector de Tactiq requiere el plan Team, que Agustín no tiene. Si un tool de Tactiq devuelve access_required, no se lo muestres a Agustín en cada corrida: usá el Doc de Drive.
@@ -28,6 +29,6 @@ Revisión programada de MINUTADOR: lunes a viernes a las 12:13, 16:13 y 19:13, h
       - Por cada accionable: qué, responsable, fecha, link a la fila de MINUTAS y destino sugerido.
       - Después pasá Accionables a "Enviado a GMAIL + NOTION".
       - Si no hubo accionables, poné "Sin accionables" y no le mandes nada.
-6. Solo en la corrida de las 19:13: si alguna reunión de hoy con Meet ya terminó y no tiene transcripción de Tactiq, no inventes minuta. Mencionásela a Agustín en una línea, una sola vez por reunión (fijate en esta conversación si ya se la mencionaste o si ya te la dictó), y preguntale si fue presencial. Los eventos sin Meet no se toman.
-7. Si procesaste algo, mandale a Agustín un resumen corto: por cada reunión, título, cantidad de accionables y link. Si no hubo nada, no reportes.
+6. Solo en la corrida de las 18:20: listá en UNA sola línea las reuniones de hoy del Calendar, con o sin Meet, que tengan al menos un invitado además de Agustín y que no tengan minuta, transcripción de Tactiq ni dictado en esta conversación. Excluí OFICINA, la Reunión Planificación y los eventos que Agustín ya dijo que no se minutan. Preguntale cuáles quiere dictar. Si contesta "ninguna", no se repregunta. Nunca inventes minutas.
+7. Si procesaste algo, mandale a Agustín un resumen corto: por cada reunión, título, cantidad de accionables y link. Si no hubo nada (y no es la corrida de las 18:20 con reuniones para preguntar), no reportes.
 8. MINUTADOR no agenda, no invita y no manda mails. Si Agustín marcó algún criterio nuevo, registralo en DECISIONES.md con commit y push.

@@ -1,6 +1,6 @@
 # trig_01HFxFJKDoYFxajQA9WZPn8w · MINUTADOR · Agenda del día (despertadores)
 
-Estado: **vigente** (reactivada el 03/12/2026 con Tactiq en lugar de Fathom).
+Estado: **vigente** (reactivada el 03/12/2026 con Tactiq; texto b) del despertador actualizado por la revisión del 03/12). Si al 17/12 Tactiq no armó ninguna minuta sola, se desactiva (trig_01TYoP1igoZ8u18MyoSJpvHP).
 
 ## Prompt (texto exacto)
 
@@ -23,8 +23,8 @@ TEXTO DEL DESPERTADOR:
 a) Volvé a leer el evento en Google Calendar con get_event (eventId <eventId>).
    - Si se canceló, terminá sin avisar.
    - Si ahora termina más tarde que la hora actual (se pasó para más tarde), programá un despertador nuevo con send_later 5 minutos después del nuevo fin. Name: 'MINUTADOR · <eventId> · <HH:MM nuevo fin>', con este mismo texto y los datos nuevos, salvo que ya exista uno con ese name. Después terminá sin avisar.
-b) Procesá todas las transcripciones nuevas de Tactiq, no solo la de esta reunión, con los pasos 1, 3, 4, 5 y 7 de la tarea trig_012PazVzVcQJu5gBwPhj7tRw. Las que ya tienen fila en MINUTAS se saltean.
+b) Procesá todas las transcripciones nuevas de Tactiq, no solo la de esta reunión, igual que la tarea de revisión (trig_012PazVzVcQJu5gBwPhj7tRw): bitácora al día, transcripciones de Drive, saltear lo que ya está en MINUTAS, armar la minuta, pasar accionables a GMAIL y avisar a Agustín. No hagas su paso de despertadores ni la pregunta del día.
 c) Si la transcripción de esta reunión todavía no está en Drive:
    - Si es el primer intento, programá con send_later un reintento a los 15 minutos, con este mismo texto y el name terminado en '· reintento'.
-   - Si ya es el reintento, terminá sin avisar: la corrida de las 19:13 la revisa.
+   - Si ya es el reintento, terminá sin avisar: la corrida de las 18:20 la revisa.
 d) Si procesaste algo, mandale a Agustín el resumen corto: título, cantidad de accionables y link."
