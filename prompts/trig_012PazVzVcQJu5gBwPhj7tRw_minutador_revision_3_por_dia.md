@@ -1,6 +1,6 @@
 # trig_012PazVzVcQJu5gBwPhj7tRw · MINUTADOR · Revisión de reuniones (3 por día)
 
-Estado: **vigente** (prompt actualizado el 30/11/2026: pasó a ser red de seguridad de los despertadores por reunión). Cron `CRON_TZ=America/Argentina/Buenos_Aires 13 12,16,19 * * 1-5`: lunes a viernes a las 12:13, 16:13 y 19:13. Dispara en la sesión de MINUTADOR (`session_01Pa7M7g2Na4ZgaoacJGgF67`). Creada el 27/11/2026 a pedido de Agustín, vía ORQ (DECISIONES.md, commit 00a3748). Primer disparo: 27/11/2026 a las 19:13.
+Estado: **PAUSADA desde el 03/12/2026** (enabled=false). Se deja Fathom. Se reactiva con el prompt adaptado a Tactiq cuando esté configurado. Cron `CRON_TZ=America/Argentina/Buenos_Aires 13 12,16,19 * * 1-5`: lunes a viernes a las 12:13, 16:13 y 19:13. Dispara en la sesión de MINUTADOR (`session_01Pa7M7g2Na4ZgaoacJGgF67`). Creada el 27/11/2026 a pedido de Agustín, vía ORQ (DECISIONES.md, commit 00a3748). Primer disparo: 27/11/2026 a las 19:13.
 
 ## Prompt (texto exacto)
 

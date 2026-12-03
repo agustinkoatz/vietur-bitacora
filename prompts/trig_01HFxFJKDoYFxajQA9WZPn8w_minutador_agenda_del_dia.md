@@ -1,6 +1,6 @@
 # trig_01HFxFJKDoYFxajQA9WZPn8w · MINUTADOR · Agenda del día (despertadores)
 
-Estado: **vigente**. Cron `CRON_TZ=America/Argentina/Buenos_Aires 43 8 * * 1-5`: lunes a viernes a las 8:43. Corre en la sesión de MINUTADOR (`session_01Pa7M7g2Na4ZgaoacJGgF67`). Creada el 30/11/2026 a pedido de Agustín, para que cada reunión se procese apenas termina. Primer disparo: 01/12/2026 a las 8:43. Prompt actualizado el 30/11/2026: el despertador vuelve a leer el evento (reuniones movidas o canceladas) y procesa todas las grabaciones nuevas.
+Estado: **PAUSADA desde el 03/12/2026** (enabled=false). Se deja Fathom. Se reactiva con el prompt adaptado a Tactiq cuando esté configurado. Cron `CRON_TZ=America/Argentina/Buenos_Aires 43 8 * * 1-5`: lunes a viernes a las 8:43. Corre en la sesión de MINUTADOR (`session_01Pa7M7g2Na4ZgaoacJGgF67`). Creada el 30/11/2026 a pedido de Agustín, para que cada reunión se procese apenas termina. Primer disparo: 01/12/2026 a las 8:43. Prompt actualizado el 30/11/2026: el despertador vuelve a leer el evento (reuniones movidas o canceladas) y procesa todas las grabaciones nuevas.
 
 ## Prompt (texto exacto)
 
