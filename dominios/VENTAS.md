@@ -2,7 +2,7 @@
 
 La memoria completa de este agente es el `CLAUDE.md` del repo `agustinkoatz/vietur-gerente-ventas` y el documento de definición https://claude.ai/artifact/DHpYeCTN2KMU7A24h8fATs. Acá va solo el resumen que otros agentes necesitan.
 
-Última revisión: 02/12/2026 · ORQ (consolidación).
+Última revisión: 03/12/2026 · ORQ (revisión del sistema).
 
 ## Qué hace
 - Lee en solo lectura las casillas ventas@, ventas1@, ventas3@ y ventas5@, clasifica cada mail con IA y manda el "Resumen de ventas" diario a agustin@ a las 18:30 (L-V, sin feriados). Viernes: diario + semanal.
@@ -35,3 +35,8 @@ La memoria completa de este agente es el `CLAUDE.md` del repo `agustinkoatz/viet
 
 ## Ausencias
 - Lula viajó del 20 al 29/11/2026 con el fam tour de agentes a Dubái: en esos días no se la juzga por sus números y se marca lo suyo sin cubrir (`vietur/config.py`, AUSENCIAS). Su casilla la cubren entre Maribel, Aixa y Nicolás, sin asignación fija.
+
+## Revisión del 03/12/2026 (Agustín)
+- Crédito de Anthropic: Agustín cargó USD 20 el 03/12/2026. VENTAS lleva el saldo estimado y le avisa en el resumen de las 18:30 cuando se está por acabar, para que cargue más.
+- Antes de activar un cambio que vean los vendedores: vista previa a Agustín, links con formato de Gmail y un caso por vendedor revisado.
+- Permiso de solo lectura en Google Cloud para ver si el job terminó: aprobado "si le sirve".

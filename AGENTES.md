@@ -5,12 +5,12 @@ Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente,
 Última revisión: 03/12/2026 · ORQ.
 
 ## Nombres (desde el 03/12/2026)
-Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Usar siempre estos nombres.
+Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Usar siempre estos nombres. Agustín también dice "Daily Work" o "CEO" (GMAIL), "PM de Newton" (NEWTON) y "Gerente de Ventas" (VENTAS). Los nombres quedan como están (Agustín, 03/12/2026).
 
 | Nombre | Agente | Sesión |
 |---|---|---|
 | ORQ | Orquestador | `session_01Pa7M7i8kbivcgUX2CUsG3j` |
-| GMAIL | Gmail + Notion (también Calendar, FUPS, BACKLOG, ROADMAP) | `session_01Pa7M7gUAcBbeZbqXmQUbpR` |
+| GMAIL | Asistente diario: Gmail, Calendar y Notion (FUPS, BACKLOG, ROADMAP) | `session_01Pa7M7gUAcBbeZbqXmQUbpR` |
 | VENTAS | Gerente de Ventas IA | `session_01Pa7M7giud2ZzZRiPExnU1u` |
 | NEWTON | Newton PM | `session_01Pa7M7iGhqNWQFj1a8omqsq` |
 | BRIEFING | Briefing diario (sesión de referencia) | `session_01Pa7M7gDtccV2jDxkGqR5R7` |
@@ -38,7 +38,7 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
   - Recordatorio único 26/11 8:45: verificar el primer Arranque con el prompt nuevo (`trig_01QwxSVto2tnF99rA6q7Cxhr`).
 - **Permisos y límites:** escribe en `vietur-bitacora`. Pide OK a Agustín antes de cualquier acción hacia afuera o difícil de deshacer (crear repos, enviar mails, borrar, cambiar tareas programadas o prompts, invitar). No cambia reglas de otros agentes sin OK.
 
-### GMAIL · Gmail + Notion
+### GMAIL
 - **Qué hace:** procesa Recibidos y Enviados de agustin@vietur.com.ar, carga y sigue FUP en Notion, rueda tareas repetitivas de BACKLOG, cruza Calendar, revisa borradores y manda el mail "Arranque del día".
 - **Dónde corre:** sesión `session_01Pa7M7gUAcBbeZbqXmQUbpR` ("GMAIL"). Reemplazó a "GMAIL AGENT" (`session_01Pa7M7ecfGShHe2Fa2hUt58`, archivada).
 - **Tareas programadas** (ambas disparan en la misma sesión):
@@ -115,11 +115,11 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 - **Dónde corre:** sesión `session_01Pa7M7g2Na4ZgaoacJGgF67` ("MINUTADOR").
 - **Tareas programadas** (todas en su sesión):
   - "MINUTADOR · Agenda del día (despertadores)" · `trig_01HFxFJKDoYFxajQA9WZPn8w` · L-V 8:43. Programa un despertador único (send_later) 5 minutos después del fin de cada reunión con Meet; si la grabación no está, reintenta a los 15 minutos. No reporta.
-  - "MINUTADOR · Revisión de reuniones (3 por día)" · `trig_012PazVzVcQJu5gBwPhj7tRw` · L-V 12:13, 16:13 y 19:13. Red de seguridad: suma despertadores para reuniones agregadas o movidas; la pregunta "fue presencial?" va solo a las 19:13.
-- **Estado:** en producción desde el 27/11/2026. Circuito completo probado el 30/11 (MINUTA-2, con 4 accionables cargados por Gmail + Notion).
+  - "MINUTADOR · Revisión de reuniones (3 por día)" · `trig_012PazVzVcQJu5gBwPhj7tRw` · L-V 12:13, 16:13 y 18:20 (desde el 03/12/2026). Red de seguridad: suma despertadores para reuniones agregadas o movidas; a las 18:20, pregunta del día con las reuniones sin minuta.
+- **Estado:** en producción desde el 27/11/2026. La única minuta de grabación (MINUTA-2, 30/11) se hizo a pedido por chat, no sola: el circuito automático con Tactiq todavía no armó ninguna minuta sola (al 03/12). Corte el 17/12/2026.
 - **Memoria:** `dominios/MINUTADOR.md`.
 - **Bitácora:** conectado desde el 27/11/2026 (lee todo; escribe en `DECISIONES.md` y en su copia de `prompts/`).
-- **Límites:** no usa Gmail. No carga accionables: se los pasa a Gmail + Notion. La Reunión Gerencial de los jueves la minuta solo a pedido de Agustín por chat y va a Drive, no a MINUTAS.
+- **Límites:** no usa Gmail. No carga accionables: se los pasa a GMAIL. La Reunión Gerencial de los jueves la minuta solo a pedido de Agustín por chat y va a Drive, no a MINUTAS.
 
 ### LINKEDIN · LinkedIn personal
 - **Qué hace:** solo posts del LinkedIn personal de Agustín (ideas, redacción, calendario y publicación por la API oficial). Fuera de alcance: bandeja, comentarios, respuestas e invitaciones.

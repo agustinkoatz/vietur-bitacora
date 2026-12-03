@@ -2,7 +2,7 @@
 
 Carga semanal de los presupuestos de PARTICULARES del portal de Europamundo en el Sheet de Davetur, que después los contacta por mail. IDs en `SISTEMA.md`. Prompt vigente en `prompts/trig_01HRnXfeumK9A7XtuggHyYtd_presupuestos_europamundo.md` (con credenciales redactadas).
 
-Última revisión: 27/11/2026 · ORQ, con el informe del agente.
+Última revisión: 03/12/2026 · ORQ (revisión del sistema).
 
 ## Contexto de negocio
 - VIETUR es distribuidor oficial de Europamundo. Europamundo comparte con sus mayoristas oficiales (4, VIETUR es uno) los presupuestos que se arman en su web, de particulares y de agencias. Los otros 3 reciben los mismos datos: la velocidad importa.
@@ -27,7 +27,7 @@ Carga semanal de los presupuestos de PARTICULARES del portal de Europamundo en e
   - un mail "Particular" que también fue cotizado por una agencia.
 - Lista negra: Lucas Osuna (lucasozuna@gmail.com), nunca.
 - Fuera: mails propios o de Europamundo (vietur, davetur, europamundo), dominios mal escritos, los que parecen basura y los de viajes que ya salieron.
-- Dominio de empresa sin palabras de turismo: dudoso, no se manda (criterio conservador del agente).
+- Dominio de empresa, educativo o de gobierno sin palabras de turismo: no se manda (confirmado por Agustín el 03/12/2026).
 - Un mail por persona por corrida (el presupuesto más reciente). Entre semanas distintas sí se puede repetir.
 - Ventana: del día siguiente al último presupuesto cargado hasta ayer.
 - Topes: la carga no pega con 0 o más de 80; el Apps Script no envía con más de 80 pendientes. Siempre hay resumen a agustin@vietur.com.ar.
@@ -37,9 +37,14 @@ Carga semanal de los presupuestos de PARTICULARES del portal de Europamundo en e
 - Usuario y clave del portal: viven solo en el prompt real de la tarea `trig_01HRnXfeumK9A7XtuggHyYtd`. Es un usuario dedicado a esto, autorizado por Agustín. No se copian a la bitácora ni a memorias. Si cambia la clave, el agente actualiza ese prompt con OK de Agustín en su chat.
 
 ## Riesgos conocidos
-- Primera corrida automática: jueves 3/12. El agente tiene un chequeo a las 11:45 (`trig_01FdvCnzYhzbroXFFaNVpAL1`).
+- Primera corrida automática OK el 03/12/2026: 29 cargados y enviados. Costo aprobado ~USD 0,56 por corrida.
+- Decidido que no (03/12/2026): definir quién contesta ventas@davetur y contar respuestas. No volver a proponerlo salvo que cambie algo.
 - Si la carga tarda más de ~50 minutos, el envío corre antes y no manda nada esa semana. Los mails salen el jueves siguiente.
 - Si Europamundo cambia el Excel o el login, la tarea falla sin pegar (control de encabezados).
 - El código del Apps Script vive en el Sheet; copia en `respaldos/davetur_apps_script/Codigo.gs`.
 - Opción de baja en los mails: Agustín decidió no agregarla (27/11/2026). No volver a proponerla.
 - Correrlo 2 veces por semana para ganar velocidad: sugerido, no decidido.
+
+## Cambios
+- Todo cambio de horario o de regla se aplica en un solo paso: cron y texto del prompt juntos, `get_trigger` para verificar, copia en `prompts/` y entrada en `DECISIONES.md`.
+- La tarea corre en sesión nueva con el conector Google Sheets configurado en la propia tarea (excepción de REGLAS §4).

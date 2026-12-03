@@ -2,7 +2,7 @@
 
 El prompt completo está en la tarea programada `trig_01XHqXLEFnui8vdpgUkC1uq4`. Acá van las reglas que no están en el prompt.
 
-Última revisión: 02/12/2026 · ORQ (consolidación).
+Última revisión: 03/12/2026 · ORQ (revisión del sistema).
 
 - Modelo Sonnet, no Opus, para bajar el consumo. Cambios que suban el costo piden OK. Referencia: USD 1,00 por corrida (25/11).
 - Las notas se leen completas, no solo el comienzo (Agustín rechazó el recorte de lectura).
@@ -15,3 +15,9 @@ El prompt completo está en la tarea programada `trig_01XHqXLEFnui8vdpgUkC1uq4`.
 - Cambios a la tarea, al script o al environment: solo con OK de Agustín.
 - El script `/opt/briefing/briefing.py` lo instala el setup script del environment "Default". El respaldo en Drive está desactualizado (ver `SISTEMA.md`).
 - El envío automático necesita que la herramienta de envío del conector de Gmail esté en "permitido", no en "pedir aprobación". El 27/11 estaba en aprobación y el briefing quedó en borrador hasta que Agustín lo habilitó.
+
+## Revisión del 03/12/2026 (Agustín)
+- 8 notas es un máximo, no una meta. Nada de notas previas a un hecho sin datos propios (formaciones probables, coberturas en vivo sin resultado).
+- Cada dato del radar sale de una nota leída hoy, nunca de un briefing anterior.
+- Que el briefing llegó lo controla GMAIL en su revisión de las 9:20. Si el envío falla por el permiso de Gmail, BRIEFING deja borrador y manda push "BRIEFING EN BORRADOR".
+- Decidido que no: control propio a las 9:05 y pasar datos del briefing a otros agentes ("ningún dato del briefing sirve a nadie más que a mí").

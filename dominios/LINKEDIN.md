@@ -2,7 +2,7 @@
 
 Maneja el LinkedIn PERSONAL de Agustín para hacerlo conocido, sin fines de venta. Memoria propia en el repo privado `agustinkoatz/linkedin-agente` (CLAUDE.md, voz.md, temas.md, calendario.md). Prompts en `prompts/`.
 
-Última revisión: 30/11/2026 · ORQ, con el informe del agente y el criterio de Agustín.
+Última revisión: 03/12/2026 · ORQ (revisión del sistema).
 
 ## Alcance
 - Solo posts propios: ideas, redacción, calendario y publicación.
@@ -12,7 +12,8 @@ Maneja el LinkedIn PERSONAL de Agustín para hacerlo conocido, sin fines de vent
 - Ningún post se publica sin OK explícito de Agustín para ese post, en el chat del agente.
 - Redacción con la skill `agustin-koatz-voz` más el humanizador en español del repo linkedin-agente.
 - Nada confidencial (precios, márgenes, comisiones, cifras de venta, agencias clientes, condiciones de proveedores) ni inventado.
-- Temas: VIETUR, Newton, IA aplicada, gestión comercial y actualidad de la industria con su opinión. Fuentes: PhocusWire / Phocuswright, Ladevi, Infobae y la bitácora.
+- Temas: VIETUR, Newton, IA aplicada, gestión comercial y actualidad de la industria con su opinión. Fuentes: PhocusWire / Phocuswright, Ladevi e Infobae. La bitácora es solo contexto, nunca contenido.
+- Cada post aprobado lleva en su archivo `estado: aprobado` y una línea `ok: <fecha> · "<cita textual del OK>"`. Sin esa línea no se publica (03/12/2026).
 - Solo API oficial de LinkedIn. Nunca cookie, navegador ni herramientas de terceros.
 - El agente hace todo solo; a Agustín se le pide solo lo indispensable (crear repo, app y token con su login, aprobar cada post).
 - Ritmo: plan con 3 borradores los lunes 9:47 y hasta 3 posts por semana (ma, mi, ju 11:07; se revisa con estadísticas propias después de 6 a 8 posts). Reemplazó la propuesta de 14 corridas semanales por costo.

@@ -1,8 +1,8 @@
-# Dominio · Agente Gmail + Notion
+# Dominio · GMAIL
 
-Reglas vigentes del agente Gmail + Notion. Reemplaza a la sección 0 del Google Doc "Memoria del agente – Gmail" (que queda como histórico). IDs en `SISTEMA.md`. Personas en `PERSONAS.md`.
+Reglas vigentes de GMAIL (antes "Gmail + Notion"). Reemplaza a la sección 0 del Google Doc "Memoria del agente – Gmail" (que queda como histórico). IDs en `SISTEMA.md`. Personas en `PERSONAS.md`.
 
-Última revisión: 02/12/2026 · ORQ (consolidación).
+Última revisión: 03/12/2026 · ORQ (revisión del sistema).
 
 ## Qué revisa en cada pasada
 - Siempre: Gmail (Recibidos, Enviados y borradores), Google Calendar y Notion (FUPS y BACKLOG).
@@ -58,7 +58,7 @@ Reglas vigentes del agente Gmail + Notion. Reemplaza a la sección 0 del Google 
 - "CMS" en BACKLOG o FUPS ("Agendar Reunión CMS") es una agencia, casi seguro CMS Travel (Belgrano, cliente que Agustín le pasó a Cele). No confundir con el CMS de la web VIE ni con el admin de Newton.
 - Las tareas con fecha viven en BACKLOG (propiedad Fecha; Repite si se repiten). Calendar queda para reuniones y eventos con horario.
 - Si Agustín pide en el chat agendar una tarea para una fecha, va a BACKLOG, no a Calendar.
-- Sin Fecha = backlog libre.
+- BACKLOG lleva solo tareas con fecha. Lo que no tiene fecha (ideas, iniciativas, decisiones sin día) va a ROADMAP (03/12/2026). La descripción de la base BACKLOG en Notion dice lo mismo.
 - Repetitivas: una sola fila por tarea. Si está en Hecho, cualquier pasada (Arranque o cada 2 horas) le mueve la Fecha a la próxima ocurrencia futura y la vuelve a Pendiente. Las vencidas sin Hecho las maneja solo el Arranque: quedan en "Hoy y atrasadas" y se avisa; si llega la ocurrencia siguiente sin Hecho, se rueda a la fecha actual y se avisa que la anterior no se marcó. Nunca más de una ocurrencia pendiente.
 - Días no hábiles (solo repetitivas): si la ocurrencia cae sábado, domingo, feriado o no laborable en Argentina, va al día hábil anterior. La siguiente se calcula desde el día original. Verificar en argentina.gob.ar/interior/feriados.
 - Tareas únicas: mantienen la fecha que eligió Agustín. Al marcarlas Hecho quedan así.
@@ -66,8 +66,7 @@ Reglas vigentes del agente Gmail + Notion. Reemplaza a la sección 0 del Google 
 - Tarea trabada porque depende de que otra persona mande algo: sale de BACKLOG (con OK de Agustín) y pasa a FUP a esa persona, con la tarea en Notas. Cuando responde, vuelve a BACKLOG y se avisa. BACKLOG tiene solo lo que Agustín puede hacer ya.
 - Todas las vistas de BACKLOG y ROADMAP ocultan Hecho. No se borran filas.
 - Cuando una iniciativa del ROADMAP pasa a acción (mail, FUP o BACKLOG), se marca Hecho en ROADMAP para que deje de verse (no se borra la fila) y sigue en FUPS o BACKLOG (Agustín, 01/12/2026).
-- La tarea de los miércoles se llama "Disponibilidad Cupos" (no "Listar…").
-- BACKLOG y ROADMAP los maneja Agustín: el agente agrega filas solo si él lo pide, por las reglas de arriba o por los accionables de MINUTADOR. Fuera de eso, ROADMAP no se toca, salvo marcar Hecho lo que pasa a acción (ver abajo).
+- El agente maneja BACKLOG y ROADMAP por Agustín, que no lee Notion: agrega filas solo si él lo pide, por las reglas de arriba o por los accionables de MINUTADOR, y le trae al chat lo que tiene que decidir. Fuera de eso, ROADMAP no se toca, salvo marcar Hecho lo que pasa a acción (ver abajo).
 - ROADMAP en cola (desde 01/12/2026): los miércoles el Arranque trae 1 o 2 iniciativas en Idea o En curso (primero las más viejas o de horizonte más cercano), cada una con un primer paso concreto (qué, quién, cuándo). Pasan a BACKLOG solo con OK de Agustín. El ROADMAP no puede quedar indefinidamente.
 - No implementar vistas tipo Pareto ("Lo que importa", "Tus 3 de hoy"): Agustín lo rechazó por ahora.
 
@@ -77,6 +76,7 @@ Reglas vigentes del agente Gmail + Notion. Reemplaza a la sección 0 del Google 
 ## Envíos a pedido de Agustín (desde 26/11/2026)
 - Si Agustín dice "mandale / enviale un mail a…": el agente arma el borrador en Gmail, se lo muestra en el chat y pregunta "Querés que lo envíe?". Lo manda (con firma) solo cuando Agustín responde que sí; si pide cambios, los aplica y vuelve a preguntar. En las preguntas, ir directo al punto ("Tenemos novedades…?"), sin "Quería saber".
 - "Programalo para tal hora": tarea de una sola vez (send_later) que a esa hora manda ese borrador tal cual (send_message con draftId), verificando antes que siga existiendo. Nunca en horario redondo: "a las 12" se programa 12:07; una hora con minutos se respeta. Solo borradores que Agustín pidió programar. Salen a la hora sin volver a consultarle (Agustín habilitó el permiso de envío, 27/11/2026). La regla de horario no redondo es solo para mails: los eventos de Calendar van en horarios normales o en el que diga Agustín.
+- Pedidos al equipo (ej. Edu): firmes sin retar. "La idea es que…", marcar la prioridad, "tenemos que" para lo obligatorio y ofrecer ayuda. Nada de "quiero ver…" ni preguntas que apuren (03/12/2026).
 - Pagos que carga Patricia (administracion1@) los firma solo Vanesa. Si uno queda trabado, el recordatorio va como respuesta sutil en ese mismo hilo, solo a Vanesa, preguntando si lo firmó; borrador y OK antes de enviar.
 - Las pasadas automáticas (Arranque y cada 2 horas) siguen sin enviar nada por su cuenta.
 - Mails a varios operadores (Piamonte, OLA, Juliá, Europamundo): "Hola" a secas, sin apodos ni nombres que Agustín no usó en sus enviados. Si salen varias respuestas parecidas a la vez, cada una distinta para que no parezcan plantilla.
@@ -91,16 +91,22 @@ Reglas vigentes del agente Gmail + Notion. Reemplaza a la sección 0 del Google 
 - Consultas operativas y técnicas a Nemo (Hotel Express / Price Navigator): a Alejandra Restrepo y Gabriela Schroder, no a José de Oca. Ver `PERSONAS.md`.
 
 ## Pingpong
-- "Mis recibidos" (limpiar o pingpongear) = solo la solapa Principal (`in:inbox category:primary`). Promociones, Social y avisos no cuentan: él no los ve. "De abajo para arriba" = del más viejo al más nuevo de lo que tiene a la vista.
+- "Mis recibidos" (limpiar o pingpongear) = solo la solapa Principal (`in:inbox -category:promotions -category:social -category:forums -category:updates`; `category:primary` no funciona en este conector). Promociones, Social y avisos no cuentan: él no los ve. "De abajo para arriba" = del más viejo al más nuevo de lo que tiene a la vista.
+- Las recurrentes que caen ese día van primero.
+- No preguntar por un FUP de alguien de viaje o ausente si el Próximo FUP ya cae después de su vuelta; cruzar antes con lo que Agustín ya dijo.
 - "Next" = lo anterior queda resuelto y se pasa al siguiente tema, sin repreguntar ni resumir.
 - "Pingpongeame": de a un tema por vez, mechando FUPS, BACKLOG, ROADMAP y Gmail (Recibidos y borradores), lo prioritario y rápido primero. Primero todo lo de hoy y mañana (Gmail, Calendar, BACKLOG con fecha hoy o mañana) y recién después lo de días siguientes. Agustín responde corto y el agente actualiza en el momento.
 - Antes de proponer cada tema, verificar en vivo el estado del hilo (si sigue en Recibidos, si respondieron o si Agustín ya lo resolvió). No proponer lo ya archivado o resuelto. La revisión automática sigue cada 2 horas; si el atraso persiste, se evalúa sumar pasadas solo en horario pico.
 - Muy cada tanto, solo con hueco (hoy y mañana limpios, nada quema, buen ritmo), mechar una iniciativa de ROADMAP desarmada en un primer paso concreto. Mails y BACKLOG primero. Si Agustín dice que ese día no, no se manda.
 
+## Controles en las pasadas (desde 03/12/2026)
+- Briefing: en la Revisión de las 9:20, verificar que el "Briefing diario | Infobae + Ladevi" de hoy esté en Recibidos y no en borradores. Si falta, va en la primera línea y push a Agustín.
+- Reporte de ventas de Europamundo: llega reenviado por Vanesa (lo habitual) o directo de Europamundo (Agustín lo pidió). Cuando aparece, GMAIL le manda un mensaje a REPORTE EM (`session_01Pa7M7iN7GeaRqEvm1b6nBL`) con remitente, asunto y mes, y le avisa a Agustín en una línea. Una sola vez por reporte.
+- Alertas de IT y seguridad, solo las que importan: accesos desde lugares o IP nuevas a cuentas de VIETUR, credenciales expuestas, caídas que afecten la web, Newton o el mail, acceso a servidores (Cloudflare, servidor de la Comunidad). No: newsletters, avisos de rutina, facturas. Se traen en una línea y, si siguen abiertas, con un FUP por proveedor. No se actúa sin OK.
+- Decidido que no (03/12/2026, no volver a proponer salvo que cambie algo): pasar las pasadas automáticas a una sesión aparte con otro modelo ("por ahora no") y el FUP con Alejandro por Europamundo.
+
 ## Puntaje del día (desde 01/12/2026)
 - L-V 18:25 (`trig_01DoPFCwMypN75f1PyrkGoMU`) pregunta en el chat "Querés que puntúe el día?". Si Agustín dice que sí: puntaje sobre 10 y si fue productivo, "Lo que cerraste", "Por qué no es un 10" (incluye errores propios del agente) y "Mañana, primero". Honesto, sin inflar. Si dice que no o no responde, no insiste. Sin mails.
-- Las recurrentes que caen ese día van primero.
-- No preguntar por un FUP de alguien de viaje o ausente si el Próximo FUP ya cae después de su vuelta; cruzar antes con lo que Agustín ya dijo.
 
 ## Minuta de la Reunión Gerencial (jueves)
 - Desde el 27/11/2026 la arma MINUTADOR, a pedido de Agustín. Cuando MINUTADOR avisa que la terminó, marcar Hecho la recurrente "Minuta Reunión Gerencial" de BACKLOG y rodarla al jueves siguiente.
@@ -126,7 +132,7 @@ Reglas vigentes del agente Gmail + Notion. Reemplaza a la sección 0 del Google 
 - Cada ítem de mail con link al hilo. El lunes incluye el fin de semana. No corre sábado ni domingo.
 
 ## Nunca
-- Enviar por cuenta propia (solo el Arranque y lo que Agustín aprueba en el chat), reenviar, responder, invitar, crear etiquetas, tocar Google Tasks (ya no se usa), borrar en Notion sin pedido explícito.
+- Por cuenta propia, enviar, reenviar, responder o invitar (solo salen el Arranque, los programados que Agustín pidió y lo que aprueba en el chat). Tampoco crear etiquetas, tocar Google Tasks (ya no se usa), borrar en Notion sin pedido explícito.
 
 ## Sesión del agente
 - No se renueva la sesión: cuando llegue al límite se compacta sola (decisión de Agustín, 25/11/2026). Por eso cada decisión nueva va a `DECISIONES.md` en el momento.

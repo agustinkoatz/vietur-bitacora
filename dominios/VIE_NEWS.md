@@ -2,7 +2,7 @@
 
 El prompt completo está en la tarea programada `trig_01NhZnKRN4cFdnCydfV7BBQH`. Acá va el criterio que no está en el prompt.
 
-Última revisión: 27/11/2026 · ORQ, con el volcado del agente.
+Última revisión: 03/12/2026 · ORQ (revisión del sistema).
 
 - La tarea dispara en la misma sesión, sin crear una sesión nueva en cada disparo (Agustín no quiere que se acumulen sesiones).
 - Criterio de Agustín, deducido del análisis de prueba del 23/11 y **pendiente de confirmar** con él:
@@ -14,3 +14,8 @@ El prompt completo está en la tarea programada `trig_01NhZnKRN4cFdnCydfV7BBQH`.
 - Los textos llegan de producto@, producto1@ o producto2@vietur.com.ar (Dámaris Barzante ya no está en VIETUR desde el 27/11/2026). Por ahora los mandan Cinthia Sznaider o Lara Fernández Ayoroa, de Producto; todavía no hay reemplazo de Dámaris. Cinthia los aprueba y define los cambios finales.
 - Las respuestas cortas de quien manda los textos en el hilo ("Perfecto", "Gracias", envío de imágenes) no son una edición nueva: se etiquetan "VIE NEWS-revisado" sin análisis.
 - El horario queda como está (viernes 8:38 a 18:38), aunque a veces compita con la aprobación de Cinthia (Agustín, 25/11/2026).
+
+## Revisión del 03/12/2026 (Agustín)
+- Corte el 18/12/2026: si desde el 03/12 no hubo ningún análisis con cambios recomendados, se pausa la tarea; si aportó, sigue. El control lo programa VIE NEWS en su sesión.
+- El mensaje para quien mandó los textos se redacta con la skill `agustin-koatz-voz` y el saludo de `PERSONAS.md`, sin apodos que Agustín no use.
+- Decidido que no: corrida extra los lunes.

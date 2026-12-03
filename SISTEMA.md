@@ -2,28 +2,29 @@
 
 Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciales: las claves y los datos de facturación no van acá.
 
-Última revisión: 25/11/2026 · ORQ.
+Última revisión: 03/12/2026 · ORQ.
 
 ## Mapa del día (hora de Buenos Aires)
 | Hora | Qué | Quién |
 |---|---|---|
-| 8:20 L-V | Mail "Arranque del día" | Gmail + Notion |
-| 8:32 todos los días | Mail "Briefing diario \| Infobae + Ladevi" | Briefing |
-| 9:20 a 19:20 L-V, cada 2 h | Pasada liviana, sin mails | Gmail + Notion |
-| 9:47 lun | Plan semanal de LinkedIn (3 borradores al chat) | LinkedIn personal |
-| 9:25 L-V sin feriados | Mail "Tu día" a cada vendedor (~9:28) | Gerente de Ventas (Google Cloud) |
-| 10:12 jue | Carga de presupuestos de particulares en el Sheet de Davetur | Presupuestos Europamundo |
+| 8:20 L-V | Mail "Arranque del día" | GMAIL |
+| 8:32 todos los días | Mail "Briefing diario \| Infobae + Ladevi" | BRIEFING |
+| 9:20 a 19:20 L-V, cada 2 h | Pasada liviana, sin mails | GMAIL |
+| 9:47 lun | Plan semanal de LinkedIn (3 borradores al chat) | LINKEDIN |
+| 9:25 L-V sin feriados | Mail "Tu día" a cada vendedor (~9:28) | VENTAS (Google Cloud) |
+| 10:12 jue | Carga de presupuestos de particulares en el Sheet de Davetur | PRESUPUESTOS EM |
 | 11:00 a 11:30 jue | Envío de mails desde ventas@davetur.com.ar (Apps Script) | Sheet de Davetur |
 | 8:38 a 18:38 vie, cada hora | Revisión VIE NEWS (sin mails, push si hay revisión) | VIE NEWS |
-| 11:07 ma, mi, ju | Publicación de LinkedIn (solo posts aprobados) | LinkedIn personal |
+| 11:07 ma, mi, ju | Publicación de LinkedIn (solo posts aprobados) | LINKEDIN |
 | 8:43 L-V | Agenda de despertadores: cada reunión con Meet se minuta 5 minutos después de terminar (Tactiq) | MINUTADOR |
-| 12:13, 16:13 y 19:13 L-V | Red de seguridad de minutas (reuniones agregadas o movidas) | MINUTADOR |
-| 17:30 vie | Mail "Newton \| Resumen semanal" a Agustín y versión informativa a Alberto | Newton PM |
-| 18:25 L-V | Pregunta en el chat si puntúa el día; si Agustín dice que sí, análisis de cierre | Gmail + Notion |
-| 18:30 L-V sin feriados | Mail "Resumen de ventas" solo a Agustín | Gerente de Ventas (Google Cloud) |
+| 12:13, 16:13 y 18:20 L-V | Red de seguridad de minutas (reuniones agregadas o movidas); a las 18:20, pregunta del día con las reuniones sin minuta | MINUTADOR |
+| 17:30 vie (llega 17:35-17:40) | Mail "Newton \| Resumen semanal" a Agustín y versión informativa a Alberto | NEWTON |
+| 18:25 L-V | Pregunta en el chat si puntúa el día; si Agustín dice que sí, análisis de cierre | GMAIL |
+| 18:30 L-V sin feriados | Mail "Resumen de ventas" solo a Agustín | VENTAS (Google Cloud) |
 | 19:07 vie | Respaldo de la bitácora en Drive | ORQ |
 | 14:53 dom | Control semanal de agentes (versión liviana) | ORQ |
-| 19:37 L-V | Consolidación de DECISIONES.md en reglas y dominios | ORQ |
+| 19:37 L-V | Consolidación de DECISIONES.md en reglas y dominios, y pase de entradas "PARA <AGENTE>:" | ORQ |
+| Día 2 de cada mes (o siguiente hábil), 10:13 | Revisión mensual del sistema (lista de cambios sí/no para Agustín) | ORQ |
 
 ## Cuentas
 - Claude: cuenta del Gmail personal de Agustín (en las 2 notebooks y el iPhone). Con la cuenta de VIETUR no se ven las sesiones.
@@ -46,6 +47,7 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 - Link estándar a un hilo: `https://mail.google.com/mail/?authuser=agustin@vietur.com.ar#all/THREAD_ID`
 - Equivalencias dominio → etiqueta: europamundo.com → Europamundo · tije.travel → TIJE · e2etravelsolutions.com (B2) → TIJE · tauruszone.com → Taurus · abreutours.com → ABREU · nites.travel → Nites · sudameria.com.ar → Sudameria · vemsadmc.com → Vemsa · splendidtravel.info → Splendid (+ "Fam Dubai 20/11/2026") · dubaidet.ae → Of de Turismo Dubai · tucanotours.com.ar → Tucano Tours · reps-group.com → Avis · conexiontravel.com → Conexion Travel · pipeline.es → Orbis · gotravelres.com → Viajes Fama MX · tktravel → TKT Travel · Comunidad VIETUR → Comunidad Vietur · CVs → Curriculums · producto@buscadornewton.com.ar → Eduardo Denuble · pricenavigator/Nemo → Reservas Nemo · Wamos → Wamos · Report → Report · Matías Yaskowiak → su etiqueta · EDUVIE → Eduvie Academia 2026 · erkitech.com.ar → Erkitech.
 - IDs de etiquetas: se sacan con `list_labels` en cada pasada (no se copian acá para que no queden viejos).
+- Permiso de envío del conector de Gmail: queda en "permitido". Lo usan BRIEFING, NEWTON, GMAIL y los envíos programados. No se cambia sin avisar a ORQ (el 27/11 un briefing quedó en borrador por esto).
 - Etiquetas de otros agentes: "VIE NEWS-revisado" (VIE NEWS), "GEA-procesado".
 
 ## Drive
@@ -75,6 +77,7 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 - Listas: SPRINT 1 `6ac3c8b25f4ee3fae6169f98` · MEJORAS - ROAD MAP `6ad150965d29587cceacac24` · PRIORIDAD `6ac3caab87c53bfa0ac8247e` · EN PROCESO `6ac3c8b25f4ee3fae6169f99` · TERMINADOS MES 1 `6ac3c9677706750d52070518` · TERMINADOS MES 2 `6aea273c032e8d441d60f8c3` · PENDIENTE DE RESPUESTA CLIENTE `6ac420c768a3aa91155d39f3` · INFORMACION `6ac3c8ef20a8d43a55343152` · MEJORAS ROAD MAP FINALIZADO `6ae252b8acdc3dacfe8cdca5`.
 
 ## Claude Code en la nube
+- Plan de Claude de Agustín: Max de USD 100 (03/12/2026). Sin cobros extra; si se agota el límite, se frenan todos los agentes. El costo de cada sesión (cost_usd) es consumo del plan a precio de lista, no una factura.
 - Environment "Default" `env_01Nsza3Uv6Gkb1kr1aumtVw4` (personal): red limitada + infobae.com, www.infobae.com, argentina.ladevi.info. Su setup script instala `/opt/briefing/briefing.py`.
 - Environment "linkedin-agente" `env_01MMkagZjts11LwW2ze1CyvT` (personal): hosts de PhocusWire, Phocuswright, Ladevi e Infobae; el token de LinkedIn vive ahí como network secret. PhocusWire bloquea la descarga directa (Cloudflare) y se lee con el buscador web.
 - Conector Gmail de la tarea del briefing: `0d2eed2b-963c-49f7-a394-e218ff236d20`.
@@ -91,15 +94,15 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 - Detalle técnico completo: `CLAUDE.md` del repo `vietur-gerente-ventas`.
 
 ## Vencimientos del sistema (ORQ los vigila)
-- 27/11/2026: primer envío automático de Newton PM (validar mail y que se sume la semana al Doc). Primera revisión VIE NEWS en producción.
-- 02/12/2026 9:00: revisión semanal del briefing.
-- Mediados de diciembre 2026: avisar a Agustín para recargar el crédito de Anthropic de Gerente de Ventas (prepago sin recarga automática; ~USD 3,30 al 25/11).
+- Crédito de Anthropic de VENTAS (prepago, sin recarga automática): Agustín cargó USD 20 el 03/12/2026. VENTAS lleva el saldo estimado y le avisa en el resumen de las 18:30 cuando se está por acabar.
 - ~21/02/2027: fin de la prueba gratuita de Google Cloud. Avisar antes para "activar cuenta completa".
 - 18/01/2027: aviso del vencimiento del token de LinkedIn (vence ~28/01/2027). Agustín tiene que renovarlo con su login.
 - Marzo 2027: preguntar si VIETUR trabaja el Jueves Santo (25/03/2027).
 - 4/12/2026: fin de la semana de prueba de la PLANILLA COTIZACIONES (pestaña "2026 IA"), Agustín decide si sigue.
-- 3/12/2026: primera corrida automática de Presupuestos Europamundo (carga 10:12, envío 11:00-11:30, chequeo del agente 11:45).
-- ~1/12/2026: llega el reporte de ventas de noviembre de Europamundo (carga a pedido).
+- 17/12/2026 18:40: corte de MINUTADOR. Si Tactiq no armó ninguna minuta sola, se apagan despertadores y revisiones y quedan el dictado y la pregunta de las 18:20.
+- 18/12/2026 19:00: corte de VIE NEWS. Si no aportó nada desde el 03/12, se pausa.
+- 04/01/2027: primera revisión mensual del sistema (el 02/01 cae sábado).
+- Día 1 a 5 de cada mes: llega el reporte de ventas de Europamundo (GMAIL lo detecta y se lo pasa a REPORTE EM).
 
 ## Feriados Argentina (referencia)
 08/12, 25/12, 01/01, Carnaval 08 y 09/02/2027, 24/03, Jueves Santo 25/03/2027 (no laborable), Viernes Santo 26/03/2027, 02/04, 01/05, 25/05, 17/06 (trasladable), 20/06, 09/07, 17/08 (trasladable), 12/10 (trasladable), 20/11 (trasladable). Verificar siempre en argentina.gob.ar/interior/feriados.

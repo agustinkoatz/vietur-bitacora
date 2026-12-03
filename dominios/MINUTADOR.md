@@ -1,8 +1,8 @@
 # Dominio · MINUTADOR
 
-Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Tactiq desde el 03/12/2026; antes Fathom), la guarda en la base MINUTAS de Notion y le pasa los accionables a Gmail + Notion. IDs en `SISTEMA.md`.
+Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Tactiq desde el 03/12/2026; antes Fathom), la guarda en la base MINUTAS de Notion y le pasa los accionables a GMAIL. IDs en `SISTEMA.md`.
 
-Última revisión: 03/12/2026 · ORQ, con el aviso del agente. Estado: **en producción con Tactiq desde el 03/12/2026** (sin prueba aparte: la primera reunión real con Meet en Chrome sirve de prueba y MINUTADOR le informa a Agustín si el Doc llegó a Drive).
+Última revisión: 03/12/2026 · ORQ (revisión del sistema).
 
 ## Herramienta (desde el 03/12/2026)
 - Tactiq: extensión de Chrome sin bot, instalada por Agustín, con acceso a Calendar y Drive. Transcribe los subtítulos de Meet y guarda cada transcripción como Google Doc en la carpeta "Tactiq Transcription" de Drive. MINUTADOR lee los Docs desde ahí.
@@ -16,42 +16,46 @@ Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Ta
 3. Las cruza con Google Calendar: solo eventos con Google Meet, organizados por Agustín o por otros.
 4. Arma la minuta: fecha, participantes, temática, resumen y accionables (qué, responsable, fecha y si va a FUPS, BACKLOG o ROADMAP).
 5. Crea la fila en MINUTAS (Notion).
-6. Le pasa los accionables a Gmail + Notion con `send_message`, citando la entrada de `DECISIONES.md` del 27/11 sobre ese traspaso. Por cada accionable: qué hacer, responsable, fecha, link a la minuta y si sugiere FUPS, BACKLOG o ROADMAP. El destino final lo decide Gmail + Notion. Gmail + Notion carga directo en FUPS, BACKLOG o ROADMAP, sin pedir OK (Agustín, 27/11/2026).
-- Gmail + Notion los carga en Notion. Ningún mail, invitación ni evento sale por un pedido de MINUTADOR sin OK de Agustín.
+6. Le pasa los accionables a GMAIL con `send_message`, citando la entrada de `DECISIONES.md` del 27/11 sobre ese traspaso. Por cada accionable: qué hacer, responsable, fecha, link a la minuta y si sugiere FUPS, BACKLOG o ROADMAP. El destino final lo decide GMAIL. GMAIL carga directo en FUPS, BACKLOG o ROADMAP, sin pedir OK (Agustín, 27/11/2026).
+- GMAIL los carga en Notion. Ningún mail, invitación ni evento sale por un pedido de MINUTADOR sin OK de Agustín.
 - Detecta reuniones nuevas comparando los Docs de Tactiq con el campo Grabación de MINUTAS, que guarda el link del Doc.
 
 ## Reglas de Agustín
 - Minutar todas sus reuniones de Google Meet, propias o de otros.
 - Las reuniones presenciales no se minutan por Tactiq aunque el evento tenga link de Meet. Si hay duda, preguntarle a Agustín.
 - La minuta lleva fecha, participantes, temática, resumen y accionables. Lo más importante son los accionables.
-- Los accionables los carga Gmail + Notion, no MINUTADOR.
+- Los accionables los carga GMAIL, no MINUTADOR.
 - Herramienta gratuita: Tactiq (plan sin costo).
 - Base MINUTAS separada, al lado de FUPS, BACKLOG y ROADMAP.
 - Nombres y roles de participantes: según `PERSONAS.md`.
 
-## Propuestas del agente, sin confirmar por Agustín
-- No minutar eventos sin Meet (SESIÓN 60', almuerzos, llamados).
-- Si una reunión no tiene transcripción, no inventar la minuta y marcarlo.
+- Eventos sin Meet: no se toman solos; se minutan si Agustín los dicta (03/12/2026).
+- Sin transcripción no hay minuta inventada.
+- MINUTADOR no agenda, no invita ni manda mails: los pedidos de agenda van a GMAIL.
+- Pregunta del día a las 18:20 (no 19:13, "ya estoy en mi casa", 03/12/2026): una sola línea con las reuniones de hoy, con o sin Meet, con al menos un invitado además de Agustín y sin minuta, transcripción ni dictado. Excluye OFICINA, la Reunión Planificación y lo que Agustín ya dijo que no se minuta. Si contesta "ninguna", no se repregunta.
+- Corte el 17/12/2026 (Agustín, 03/12): si hasta ese día Tactiq no armó ninguna minuta sola, se apagan los despertadores y las revisiones de las 12:13 y 16:13, y quedan el dictado y la pregunta de las 18:20.
+
+## Propuesta del agente, sin confirmar por Agustín
 - Avisar a los externos que hay un notetaker.
 
 ## Reunión Gerencial de los jueves (desde el 27/11/2026)
 - En el Calendar se llama "Reunión Planificación"; Agustín la llama "Reunión Gerencial". Jueves 12 a 13, presencial: no se transcribe.
 - MINUTADOR la minuta **solo cuando Agustín se lo pide por chat**, después de que termina la reunión (o cuando termine, si se movió en el Calendar). El contenido lo dicta Agustín: no inventar temas ni decisiones.
 - **No va a Notion.** Mantiene formato y ubicación: carpeta de minutas de Drive (ver `SISTEMA.md`).
-- Procedimiento (el mismo que usaba Gmail + Notion):
+- Procedimiento (el mismo que usaba GMAIL):
   1. Buscar en la carpeta la última minuta "N. Reunion Gerencial DDMMAAAA" (la 22 es del 26/11/2026).
   2. Duplicarla con `copy_file` en la misma carpeta y titularla "N+1. Reunion Gerencial DDMMAAAA" (fecha de la reunión, sin barras ni guiones).
   3. Reemplazar el contenido respetando el formato: **Día y hora** (ej. "Jueves 26 de Noviembre de 2026." y "Horario: 12:00 hs."), **Participantes**, **Temas trabajados**, con un título en negrita por tema y un párrafo debajo. Editar con el skill google-workspace (references/docs.md): leer, editar con `requiredRevisionId` y verificar.
   4. Verificar el resultado y mandarle a Agustín el link.
-  5. Avisarle a Gmail + Notion para que marque Hecho la recurrente "Minuta Reunión Gerencial" de BACKLOG y la ruede.
+  5. Avisarle a GMAIL para que marque Hecho la recurrente "Minuta Reunión Gerencial" de BACKLOG y la ruede.
 - No se crea fila en MINUTAS para esta reunión.
 
 ## Cuándo minuta (desde el 30/11/2026)
 - Cada reunión con Meet se procesa apenas termina: la tarea de las 8:43 programa un despertador 5 minutos después del fin de cada reunión del día; si la transcripción no está, reintenta a los 15 minutos.
 - Cada despertador vuelve a leer su evento al sonar. Si la reunión se pasó para más tarde, se reprograma 5 minutos después del nuevo fin; si se canceló, termina sin hacer nada. Además procesa todas las transcripciones nuevas, no solo la suya.
-- La revisión de 12:13, 16:13 y 19:13 es red de seguridad para reuniones agregadas o movidas. No pasa a cada hora (Agustín, 30/11): una reunión adelantada en un día sin otras puede esperar hasta la revisión siguiente. La pregunta "fue presencial?" se hace solo a las 19:13.
-- Las reuniones presenciales que Agustín dicta por chat también van a MINUTAS, con la aclaración "presencial, dictada por Agustín" y sin Grabación. Los accionables pasan igual a Gmail + Notion. La Reunión Gerencial de los jueves sigue yendo a Drive.
+- La revisión de 12:13, 16:13 y 18:20 es red de seguridad para reuniones agregadas o movidas. No pasa a cada hora (Agustín, 30/11): una reunión adelantada en un día sin otras puede esperar hasta la revisión siguiente. La pregunta del día se hace solo a las 18:20.
+- Las reuniones presenciales que Agustín dicta por chat también van a MINUTAS, con la aclaración "presencial, dictada por Agustín" y sin Grabación. Los accionables pasan igual a GMAIL. La Reunión Gerencial de los jueves sigue yendo a Drive.
 
 ## Pendientes y riesgos
-- Tarea recurrente: `trig_012PazVzVcQJu5gBwPhj7tRw`, L-V 12:13, 16:13 y 19:13 (decisión de Agustín, 27/11/2026). Sin reportes cuando no hubo reuniones nuevas. Reuniones con Meet sin grabación: se las menciona a Agustín una sola vez, preguntando si fue presencial.
+- Tarea recurrente: `trig_012PazVzVcQJu5gBwPhj7tRw`, L-V 12:13, 16:13 y 18:20 (18:20 desde el 03/12/2026; antes 19:13). Sin reportes cuando no hubo reuniones nuevas.
 - Notion Notetaker no: pide el plan Business de Notion.

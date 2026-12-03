@@ -2,17 +2,20 @@
 
 Carga mensual del reporte de ventas que Europamundo le manda a VIETUR en la solapa VENTA EUROPAMUNDO de la planilla Numbers. IDs en `SISTEMA.md`.
 
-Última revisión: 01/12/2026 · ORQ (consolidación).
+Última revisión: 03/12/2026 · ORQ (revisión del sistema).
 
-## Proceso (solo a pedido, sin tarea programada)
-1. En Gmail (agustin@vietur.com.ar), buscar "Reporte de Ventas VIETUR (ARGENTINA) del DD/MM/AAAA al DD/MM/AAAA". Lo manda comercial@europamundo.com a Alberto, Vanesa y Carmen Ramírez; Vanesa se lo reenvía a Agustín. Una versión por mes.
+## Proceso (sin tarea programada: lo dispara GMAIL cuando llega el reporte, o Agustín a pedido)
+1. En Gmail (agustin@vietur.com.ar), buscar "Reporte de Ventas VIETUR (ARGENTINA) del DD/MM/AAAA al DD/MM/AAAA". Lo manda comercial@europamundo.com a Alberto, Vanesa y Carmen Ramírez; Vanesa se lo reenvía a Agustín (lo habitual); Agustín pidió que Europamundo se lo mande directo, así que puede llegar de las dos formas. GMAIL lo detecta y avisa a REPORTE EM con remitente, asunto y mes. Una versión por mes.
 2. El reporte viene en el cuerpo del mail. Trae, por Serie (Asia / Oceanía, Clásica, Concursos, Global Market, KANNAK, Land Cruise, Más Incluído, México / Caribe, Oriente Medio / África, Turista, USA / Canadá, Carta de Viajes), plazas vendidas, canceladas y total neto, más pax viajados en el mes y una columna "Año Anterior".
 3. Cargar en la solapa VENTA EUROPAMUNDO:
    - Cuadro EUROPAMUNDO 2026 (B2:O50): plazas netas por Serie, TOTAL PLAZAS (NETO), VENDIDAS, CANCELADAS; pax viajados por Serie y TOTAL PAX VIAJADOS; al final, COMPARACIÓN VS MISMO MES 2025.
    - Cuadro EUROPAMUNDO 2025 (B52:O81): misma estructura, sin comparación.
-   - Comparación: por métrica, filas 2026 / 2025 / VAR. % pegadas (plazas netas, vendidas, canceladas, pax viajados, Clásica plazas netas y Clásica pax). ACUM. COMP. suma solo los meses que existen en los dos años.
+   - Comparación: por métrica, filas 2026 / 2025 / VAR. % pegadas (plazas netas, vendidas, pax viajados, Clásica plazas netas y Clásica pax). Canceladas: filas 2026 / 2025 / DIF. (diferencia absoluta), porque las bases chicas dan porcentajes sin sentido (03/12/2026). Las series Concursos, KANNAK y Land Cruise (0 en 23 meses) no se muestran (03/12/2026). ACUM. COMP. suma solo los meses que existen en los dos años.
    - Todo por fórmula (SUM, IF/SUMPRODUCT), separador ";" por el locale es_ES.
 4. Verificar releyendo la solapa: los totales por Serie tienen que cerrar con el TOTAL del reporte.
+5. Registrar en `DECISIONES.md` el mes cargado y cualquier diferencia entre la columna "Año Anterior" y el cierre original ya cargado, y avisarle a Agustín en una línea.
+6. Un link de Gmail web (…#inbox/FMfcg…) no sirve para la API: buscar por asunto con el mes.
+- Decidido que no (03/12/2026): tarea programada propia para buscar el reporte.
 - Datos cargados: ene-2025 a nov-2026 (nov 2026: 40 plazas netas, 60 vendidas y 20 canceladas, 28 pax viajados; reenviado por Vanesa el 1/12). En el reporte nuevo, nov 2025 figura con 100 netas contra 99 del cierre original: se mantiene el original. Feb-jul y nov 2025 salen del Excel "Europamundo_Vietur_2025.xlsx" que mandó Vanesa el 27/11.
 - Europamundo manda el reporte del mes anterior entre el día 1 y el 5.
 
