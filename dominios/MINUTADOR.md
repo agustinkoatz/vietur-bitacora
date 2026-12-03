@@ -2,12 +2,13 @@
 
 Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Tactiq desde el 03/12/2026; antes Fathom), la guarda en la base MINUTAS de Notion y le pasa los accionables a Gmail + Notion. IDs en `SISTEMA.md`.
 
-Última revisión: 03/12/2026 · ORQ, con el aviso del agente. Estado: **en producción con Tactiq desde el 03/12/2026** (falta probarlo con la primera Meet transcripta).
+Última revisión: 03/12/2026 · ORQ, con el aviso del agente. Estado: **en producción con Tactiq desde el 03/12/2026** (sin prueba aparte: la primera reunión real con Meet en Chrome sirve de prueba y MINUTADOR le informa a Agustín si el Doc llegó a Drive).
 
 ## Herramienta (desde el 03/12/2026)
 - Tactiq: extensión de Chrome sin bot, instalada por Agustín, con acceso a Calendar y Drive. Transcribe los subtítulos de Meet y guarda cada transcripción como Google Doc en la carpeta "Tactiq Transcription" de Drive. MINUTADOR lee los Docs desde ahí.
 - El conector "Tactiq" de Claude sirve solo para listar reuniones (título, fecha, asistentes). Leer el contenido por el conector requiere el plan Team, que no se paga.
 - Fathom quedó dado de baja del todo (falló al entrar a las reuniones; Agustín borró la cuenta y la clave). Las notas de Gemini en Meet no están disponibles en el Workspace (Business Starter).
+- Tactiq transcribe solo las Meets abiertas en Chrome en la compu con la extensión. Las que Agustín hace desde el celular no se transcriben y se minutan por dictado.
 
 ## Proceso
 1. Tactiq transcribe las Meets de Agustín y deja el Google Doc en "Tactiq Transcription" (Drive).
