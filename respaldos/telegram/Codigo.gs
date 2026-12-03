@@ -18,7 +18,8 @@
 
 const REPO = 'agustinkoatz/vietur-bitacora';
 const PR_BUZON = 1;
-const GEMINI_MODEL = 'gemini-flash-latest';
+// Si un modelo está saturado (503/429/500), prueba el siguiente.
+const GEMINI_MODELS = ['gemini-flash-latest', 'gemini-2.5-flash', 'gemini-flash-lite-latest'];
 
 function props_() { return PropertiesService.getScriptProperties(); }
 
@@ -100,16 +101,29 @@ function transcribir_(fileId, mime) {
       { inline_data: { mime_type: mime.split(';')[0], data: Utilities.base64Encode(blob.getBytes()) } }
     ] }]
   };
-  const r = UrlFetchApp.fetch('https://generativelanguage.googleapis.com/v1beta/models/' + GEMINI_MODEL + ':generateContent', {
-    method: 'post',
-    contentType: 'application/json',
-    headers: { 'x-goog-api-key': props_().getProperty('GEMINI_KEY') },
-    payload: JSON.stringify(body),
-    muteHttpExceptions: true
-  });
-  if (r.getResponseCode() >= 300) throw new Error('Gemini ' + r.getResponseCode());
-  const j = JSON.parse(r.getContentText());
-  return (j.candidates[0].content.parts || []).map(x => x.text || '').join('').trim();
+  let ultimo = '';
+  for (let intento = 0; intento < 6; intento++) {
+    const modelo = GEMINI_MODELS[intento % GEMINI_MODELS.length];
+    const r = UrlFetchApp.fetch('https://generativelanguage.googleapis.com/v1beta/models/' + modelo + ':generateContent', {
+      method: 'post',
+      contentType: 'application/json',
+      headers: { 'x-goog-api-key': props_().getProperty('GEMINI_KEY') },
+      payload: JSON.stringify(body),
+      muteHttpExceptions: true
+    });
+    const code = r.getResponseCode();
+    if (code < 300) {
+      const j = JSON.parse(r.getContentText());
+      const t = ((j.candidates && j.candidates[0].content && j.candidates[0].content.parts) || []).map(x => x.text || '').join('').trim();
+      if (t) return t;
+      ultimo = modelo + ' sin texto';
+    } else {
+      ultimo = modelo + ' ' + code;
+      if ([429, 500, 503, 504].indexOf(code) < 0) break; // clave o pedido mal: no sirve reintentar
+    }
+    Utilities.sleep(3000 * (intento + 1));
+  }
+  throw new Error('Gemini ' + ultimo);
 }
 
 // ---------- Vuelta: agentes -> Agustín ----------
