@@ -110,6 +110,7 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 - Marzo 2027: preguntar si VIETUR trabaja el Jueves Santo (25/03/2027).
 - 4/12/2026: fin de la semana de prueba de la PLANILLA COTIZACIONES (pestaña "2026 IA"), Agustín decide si sigue.
 - 17/12/2026 18:40: corte de MINUTADOR. Si Tactiq no armó ninguna minuta sola, se apagan despertadores y revisiones y quedan el dictado y la pregunta de las 18:20.
+- 17/12/2026: ORQ le pregunta a Agustín si se apagan las push donde ya avisa ADA (hoy van las dos, de respaldo).
 - 18/12/2026 19:00: corte de VIE NEWS. Si no aportó nada desde el 03/12, se pausa.
 - 04/01/2027: primera revisión mensual del sistema (el 02/01 cae sábado).
 - ~03/12/2027: vence el token de GitHub "ADA Telegram" (Agustín le puso un año). Avisar en noviembre 2027 para renovarlo y cargarlo en las propiedades del script.
