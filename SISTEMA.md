@@ -16,8 +16,8 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 | 11:00 a 11:30 jue | Envío de mails desde ventas@davetur.com.ar (Apps Script) | Sheet de Davetur |
 | 8:38 a 18:38 vie, cada hora | Revisión VIE NEWS (sin mails, push si hay revisión) | VIE NEWS |
 | 11:07 ma, mi, ju | Publicación de LinkedIn (solo posts aprobados) | LinkedIn personal |
-| 8:43 L-V | Agenda de despertadores: cada reunión con Meet se minuta 5 minutos después de terminar | MINUTADOR |
-| 12:13, 16:13 y 19:13 L-V | Red de seguridad de minutas (reuniones agregadas o movidas) | MINUTADOR |
+| 8:43 L-V | Agenda de despertadores de minutas. PAUSADA desde el 03/12 (cambio a Tactiq) | MINUTADOR |
+| 12:13, 16:13 y 19:13 L-V | Red de seguridad de minutas. PAUSADA desde el 03/12 (cambio a Tactiq) | MINUTADOR |
 | 17:30 vie | Mail "Newton \| Resumen semanal" a Agustín y versión informativa a Alberto | Newton PM |
 | 18:25 L-V | Pregunta en el chat si puntúa el día; si Agustín dice que sí, análisis de cierre | Gmail + Notion |
 | 18:30 L-V sin feriados | Mail "Resumen de ventas" solo a Agustín | Gerente de Ventas (Google Cloud) |
@@ -57,10 +57,11 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 - Respaldo del script del briefing: `respaldos/briefing/` de este repo (el de Drive está desactualizado).
 - Manual de voz (respaldo de la skill): Google Doc `1jKZeyYBfFHyHsfyap2GqBaqzP4gwFBnooxBFMGe4lZE`.
 
-## MINUTAS y Fathom
+## MINUTAS y transcripciones
 - MINUTAS (Notion): página https://app.notion.com/p/4257be59807c81fe883bc72ca211296f · base `4257be59-807c-81a7-8034-e6bdf9823829` · data source `collection://4257be59-807c-81e0-81c8-000b9fd31e10`.
   - Propiedades: Reunión (título), Fecha, Participantes, Temática, Tipo (Equipo, Dirección, Externo), Accionables (Pendiente de pase, Enviado a GMAIL + NOTION, Cargados, Sin accionables), Cantidad accionables, Grabación (URL de Fathom), Evento Calendar (URL), N° (prefijo MINUTA).
-- Fathom (plan gratis): bot "Fathom Notetaker" en las Meets de agustin@vietur.com.ar. API api.fathom.ai; la clave vive como network secret del environment "Default".
+- Tactiq (desde el 03/12/2026): extensión de Chrome sin bot; transcripciones como Google Docs en la carpeta de Drive "Tactiq Transcription".
+- Fathom: dado de baja el 03/12/2026. Su network secret (api.fathom.ai, environment "Default") lo borra Agustín.
 
 ## Europamundo
 - Portal: europamundo-online.com (hosts permitidos en el environment Default). Usuario dedicado; la clave vive solo en el prompt de `trig_01HRnXfeumK9A7XtuggHyYtd`.

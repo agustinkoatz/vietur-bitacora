@@ -1,8 +1,16 @@
 # Dominio · MINUTADOR
 
-Arma la minuta de cada Google Meet de Agustín a partir de la transcripción de Fathom, la guarda en la base MINUTAS de Notion y le pasa los accionables a Gmail + Notion. IDs en `SISTEMA.md`.
+Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Tactiq desde el 03/12/2026; antes Fathom), la guarda en la base MINUTAS de Notion y le pasa los accionables a Gmail + Notion. IDs en `SISTEMA.md`.
 
-Última revisión: 01/12/2026 · ORQ (consolidación). Estado: **en producción desde el 27/11/2026**; circuito completo probado el 30/11 (MINUTA-2).
+Última revisión: 03/12/2026 · ORQ, con el aviso del agente. Estado: **automático en pausa desde el 03/12/2026**, cambiando de Fathom a Tactiq.
+
+## Estado actual (03/12/2026)
+- Fathom dado de baja: falló al entrar a las reuniones. Las notas de Gemini en Meet no están disponibles en el Workspace (Business Starter).
+- Nueva herramienta: Tactiq, extensión de Chrome sin bot. Transcribe los subtítulos de Meet y guarda cada transcripción como Google Doc en la carpeta "Tactiq Transcription" de Drive; MINUTADOR las lee desde ahí. Agustín la está instalando.
+- `trig_01HFxFJKDoYFxajQA9WZPn8w` (agenda 8:43) y `trig_012PazVzVcQJu5gBwPhj7tRw` (revisión 3 por día) están PAUSADAS y sin despertadores pendientes. MINUTADOR las reactiva con el prompt adaptado a Tactiq y le avisa a ORQ.
+- Mientras tanto, las minutas salen solo por dictado de Agustín.
+- La clave de Fathom (network secret de api.fathom.ai en el environment "Default") la borra Agustín desde la configuración del entorno.
+- El proceso y los horarios de abajo describen el circuito con Fathom; se actualizan cuando quede el de Tactiq.
 
 ## Proceso
 1. Fathom (plan gratis) entra como bot "Fathom Notetaker" a las Meets del Calendar de agustin@vietur.com.ar y transcribe.
@@ -48,7 +56,4 @@ Arma la minuta de cada Google Meet de Agustín a partir de la transcripción de 
 
 ## Pendientes y riesgos
 - Tarea recurrente: `trig_012PazVzVcQJu5gBwPhj7tRw`, L-V 12:13, 16:13 y 19:13 (decisión de Agustín, 27/11/2026). Sin reportes cuando no hubo reuniones nuevas. Reuniones con Meet sin grabación: se las menciona a Agustín una sola vez, preguntando si fue presencial.
-- En reuniones organizadas por otros, alguien tiene que admitir al bot.
-- Se sigue con Fathom (01/12/2026). Notion Notetaker no: pide el plan Business de Notion. Probar la prueba gratis de Notion en una presencial solo si Agustín lo pide.
-- El plan gratis de Fathom puede cambiar. Fathom no transcribe reuniones sin Meet.
-- La clave de la API de Fathom vive como network secret del environment "Default" (host api.fathom.ai). No se copia a la bitácora.
+- Notion Notetaker no: pide el plan Business de Notion.

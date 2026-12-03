@@ -111,11 +111,11 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 - **Límites:** Gmail en solo lectura; mails solo con OK de Agustín. Solo toca la solapa VENTA EUROPAMUNDO.
 
 ### MINUTADOR
-- **Qué hace:** minuta las Google Meet de Agustín con la transcripción de Fathom, guarda la minuta en MINUTAS (Notion) y le pasa los accionables a Gmail + Notion.
+- **Qué hace:** minuta las Google Meet de Agustín con la transcripción de Tactiq (desde el 03/12/2026; antes Fathom), guarda la minuta en MINUTAS (Notion) y le pasa los accionables a Gmail + Notion.
 - **Dónde corre:** sesión `session_01Pa7M7g2Na4ZgaoacJGgF67` ("MINUTADOR").
 - **Tareas programadas** (todas en su sesión):
-  - "MINUTADOR · Agenda del día (despertadores)" · `trig_01HFxFJKDoYFxajQA9WZPn8w` · L-V 8:43. Programa un despertador único (send_later) 5 minutos después del fin de cada reunión con Meet; si la grabación no está, reintenta a los 15 minutos. No reporta.
-  - "MINUTADOR · Revisión de reuniones (3 por día)" · `trig_012PazVzVcQJu5gBwPhj7tRw` · L-V 12:13, 16:13 y 19:13. Red de seguridad: suma despertadores para reuniones agregadas o movidas; la pregunta "fue presencial?" va solo a las 19:13.
+  - "MINUTADOR · Agenda del día (despertadores)" · `trig_01HFxFJKDoYFxajQA9WZPn8w` · L-V 8:43 · **PAUSADA desde el 03/12/2026** (cambio a Tactiq). Programa un despertador único (send_later) 5 minutos después del fin de cada reunión con Meet; si la grabación no está, reintenta a los 15 minutos. No reporta.
+  - "MINUTADOR · Revisión de reuniones (3 por día)" · `trig_012PazVzVcQJu5gBwPhj7tRw` · L-V 12:13, 16:13 y 19:13 · **PAUSADA desde el 03/12/2026** (cambio a Tactiq). Red de seguridad: suma despertadores para reuniones agregadas o movidas; la pregunta "fue presencial?" va solo a las 19:13.
 - **Estado:** en producción desde el 27/11/2026. Circuito completo probado el 30/11 (MINUTA-2, con 4 accionables cargados por Gmail + Notion).
 - **Memoria:** `dominios/MINUTADOR.md`.
 - **Bitácora:** conectado desde el 27/11/2026 (lee todo; escribe en `DECISIONES.md` y en su copia de `prompts/`).
