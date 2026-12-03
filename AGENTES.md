@@ -34,7 +34,8 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 - **Dónde corre:** sesión `session_01Pa7M7i8kbivcgUX2CUsG3j` ("ORQ").
 - **Tareas programadas:** "ORQ · Respaldo semanal de la bitácora en Drive" · `trig_01FWjftHJtBMNJy7E5tK8BEV` · viernes 19:07. Dispara en la misma sesión. Sube un Doc nuevo con fecha a la carpeta "Respaldos bitácora" de Drive; no borra los anteriores.
   - "ORQ · Control semanal de agentes (domingo)" · domingos 14:53. Revisa solo leyendo y le escribe a un agente solo si algo no cierra; resultado a Agustín por chat y push.
-  - "ORQ · Consolidación diaria de la bitácora" · `trig_01AR9c6XSL4TvSUBXc2r4LGT` · L-V 19:37. Pasa lo nuevo de DECISIONES.md a reglas y dominios; avisa por push solo si algo choca.
+  - "ORQ · Consolidación diaria de la bitácora" · `trig_01AR9c6XSL4TvSUBXc2r4LGT` · L-V 19:37. Pasa lo nuevo de DECISIONES.md a reglas y dominios, pasa las entradas "PARA <AGENTE>:" y los cambios de personas a los agentes; avisa por push solo si algo choca.
+  - "ORQ · Revisión mensual del sistema de agentes" · `trig_01QDy6ib9X47Hpm12DCGTGNu` · día 2 de cada mes 10:13 (si no es hábil, se reprograma al siguiente hábil). Consulta a los agentes y le trae a Agustín la lista de cambios para aprobar sí/no. Primera: 04/01/2027.
   - Recordatorio único 26/11 8:45: verificar el primer Arranque con el prompt nuevo (`trig_01QwxSVto2tnF99rA6q7Cxhr`).
 - **Permisos y límites:** escribe en `vietur-bitacora`. Pide OK a Agustín antes de cualquier acción hacia afuera o difícil de deshacer (crear repos, enviar mails, borrar, cambiar tareas programadas o prompts, invitar). No cambia reglas de otros agentes sin OK.
 
