@@ -27,4 +27,4 @@ b) Procesá todas las transcripciones nuevas de Tactiq, no solo la de esta reuni
 c) Si la transcripción de esta reunión todavía no está en Drive:
    - Si es el primer intento, programá con send_later un reintento a los 15 minutos, con este mismo texto y el name terminado en '· reintento'.
    - Si ya es el reintento, terminá sin avisar: la corrida de las 18:20 la revisa.
-d) Si procesaste algo, mandale a Agustín el resumen corto: título, cantidad de accionables y link."
+d) Si procesaste algo, mandale a Agustín el resumen corto (título, cantidad de accionables y link) por ADA (Telegram, comando de SISTEMA.md sección Telegram, "from":"MINUTADOR") y también en este chat."
