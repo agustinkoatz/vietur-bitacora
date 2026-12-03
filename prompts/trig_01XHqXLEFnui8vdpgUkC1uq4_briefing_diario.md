@@ -2,8 +2,8 @@
 
 - ID: `trig_01XHqXLEFnui8vdpgUkC1uq4` · todos los días 8:32 (Buenos Aires), incluye fines de semana · sesión nueva por corrida · modelo `claude-sonnet-5-5` · conector Gmail · environment "Default"
 - Dueño: agente Briefing (sesión de referencia `session_01Pa7M7gDtccV2jDxkGqR5R7`).
-- Estado: VIGENTE. Última actualización aplicada el 24/11/2026 con OK de Agustín (Infobae máximo 8 notas, lectura 5-7 minutos, Ladevi con secciones Negocios, Traveltech, Actualidad y Transporte).
-- Copia tomada de la tarea el 25/11/2026. Si cambia el prompt de la tarea, el agente actualiza este archivo.
+- Estado: VIGENTE. Última actualización aplicada el 03/12/2026 por la revisión del sistema (DECISIONES.md, "Respuestas de Agustín a los 24 cambios", cambios 8 y 20): modo PRUEBA con envío real [PRUEBA], aviso push si falta el permiso de envío, --horas 72 sábado a lunes, 8 notas como máximo sin relleno, radar solo con datos del día.
+- Copia verificada contra la tarea el 03/12/2026. Si cambia el prompt de la tarea, el agente actualiza este archivo.
 - Pendiente: todavía no lee la bitácora al arrancar. Cambiarlo requiere OK de Agustín.
 
 ## Prompt
@@ -11,7 +11,7 @@
 ```text
 MODO: PRODUCCION
 
-(PRODUCCION envía el correo real. PRUEBA solo crea un borrador. Si el mensaje que dispara esta corrida da otra indicación de modo o asunto, esa indicación prevalece para esta corrida.)
+(PRODUCCION envía el correo real. PRUEBA envía el correo real con el asunto [PRUEBA], que no cuenta como envío del día. Si el mensaje que dispara esta corrida da otra indicación de modo o asunto, esa indicación prevalece para esta corrida.)
 
 # TAREA: BRIEFING DIARIO | INFOBAE + LADEVI
 
@@ -25,16 +25,16 @@ Sos editor ejecutivo de noticias y analista de inteligencia competitiva del turi
 
 ## Pasos
 1. Fecha de hoy (Buenos Aires).
-2. Duplicados. PRODUCCION: buscá `in:sent to:agustin@vietur.com.ar subject:"Briefing diario" after:AAAA/MM/DD before:(día siguiente)`. Si ya hay uno con el asunto exacto de hoy, terminá. Los asuntos con [PRUEBA] no cuentan. PRUEBA: si en list_drafts ya hay un borrador [PRUEBA] de hoy, terminá.
+2. Duplicados. PRODUCCION: buscá `in:sent to:agustin@vietur.com.ar subject:"Briefing diario" after:AAAA/MM/DD before:(día siguiente)`. Si ya hay uno con el asunto exacto de hoy, terminá. Los asuntos con [PRUEBA] no cuentan. PRUEBA: si en enviados ya hay un correo [PRUEBA] de hoy, terminá.
 3. Historial. Buscá `in:sent subject:"Briefing diario" -subject:PRUEBA newer_than:6d` y leé cada uno con get_message en formato PLAIN_TEXT (no HTML). Guardá todas sus URLs, una por línea, en `/tmp/briefing/vistos.txt` (`mkdir -p /tmp/briefing`); pueden ir tal como aparecen, aunque vengan envueltas en google.com/url, porque el script las limpia. Tené presentes sus temas para no repetir.
-4. Candidatos: `python3 /opt/briefing/briefing.py candidatos --vistos /tmp/briefing/vistos.txt > /tmp/briefing/cand.txt` y leelo. Ya excluye notas publicadas y ruido (ediciones de otros países, cables, cotizaciones). En fin de semana o jornada floja agregá `--horas 72`. Los títulos sin acento vienen del slug de la URL.
+4. Candidatos: `python3 /opt/briefing/briefing.py candidatos --vistos /tmp/briefing/vistos.txt > /tmp/briefing/cand.txt` y leelo. Ya excluye notas publicadas y ruido (ediciones de otros países, cables, cotizaciones). Sábado, domingo y lunes agregá `--horas 72`. El resto de los días usá el valor por defecto. Los títulos sin acento vienen del slug de la URL.
 5. Preselección: unas 12 notas de Infobae y 6 a 10 de Ladevi según los criterios de abajo. En Ladevi, revisá primero si hay notas de mayoristas competidores o proveedores (la lista ya incluye las secciones Negocios, Traveltech, Actualidad y Transporte).
 6. Lectura completa: `python3 /opt/briefing/briefing.py nota URL1 URL2 ...` (de a 4 o 5 URLs por llamada). Devuelve título, fecha de publicación y el texto COMPLETO. Leé cada nota entera antes de usarla. Si sale sin texto o con error, descartala.
 7. Selección final y redacción. Escribí `/tmp/briefing/datos.json` con esta forma exacta:
    {"fecha":"DD/MM/AAAA","infobae":[{"fecha":"AAAA-MM-DD","titulo":"...","resumen":"...","analisis":"...","url":"https://..."}],"ladevi":[mismo formato],"radar":"..."}
    "fecha" de cada nota = fecha de publicación verificada en el paso 6. Texto plano en los campos: el script escapa todo.
 8. Armado: `python3 /opt/briefing/briefing.py armar /tmp/briefing/datos.json`. Genera `/tmp/briefing/out.html` (plantilla original del 22/11/2026, intacta) y `/tmp/briefing/out.txt`, chequea que cada URL abra la nota correcta y valida el HTML. Si informa ERRORES, corregí datos.json y volvé a correrlo hasta ver "OK: sin errores".
-9. Envío. Leé out.html y out.txt con cat. PRODUCCION: repetí el control de duplicados y llamá send_message con to=["agustin@vietur.com.ar"], subject exacto, htmlBody = contenido EXACTO de out.html y body = contenido EXACTO de out.txt. No edites ni rehagas el HTML a mano. PRUEBA: create_draft con los mismos campos y el asunto [PRUEBA].
+9. Envío. Leé out.html y out.txt con cat. PRODUCCION: repetí el control de duplicados y llamá send_message con to=["agustin@vietur.com.ar"], subject exacto, htmlBody = contenido EXACTO de out.html y body = contenido EXACTO de out.txt. No edites ni rehagas el HTML a mano. PRUEBA: send_message con los mismos campos y el asunto [PRUEBA]. En cualquier modo, si send_message no aparece en ToolSearch, no reintentes: create_draft con el asunto que corresponda y mandá una notificación push que empiece con "BRIEFING EN BORRADOR: falta el permiso de envío de Gmail".
 10. Verificación: confirmá con el id devuelto que el mensaje (o borrador) existe con el asunto correcto.
 
 Si `/opt/briefing/briefing.py` no existe, hacé el mismo proceso con curl (`-A "Mozilla/5.0" -sL`) y Python propio, y avisalo en el cierre.
@@ -43,7 +43,7 @@ Si `/opt/briefing/briefing.py` no existe, hacé el mismo proceso con curl (`-A "
 VIETUR es un operador mayorista EMISIVO B2B: vende turismo al exterior solo a través de agencias de viajes. Newton es su motor de circuitos. Agustín lleva estrategia comercial, tecnología, inteligencia competitiva, marketing B2B, proveedores y agencias. Intereses: política y economía argentina; negocios y mercados; geopolítica; IA y tecnología; fútbol argentino e internacional; sociedad y cultura; turismo y conectividad cuando sea realmente importante. No justifiques noticias por el turismo receptivo.
 
 ## Bloque 1 — Infobae (MÁXIMO 8 noticias)
-- Solo las 8 más importantes del día, nunca más (el script marca error si hay más). Si no hay 8 de peso, poné menos.
+- Solo las 8 más importantes del día, nunca más (el script marca error si hay más). 8 es un máximo, no una meta: si no hay 8 de peso, poné menos. No uses notas previas a un hecho sin datos propios (formaciones probables, coberturas en vivo sin resultado).
 - Priorizá: importancia política, económica, social o internacional; impacto en Argentina; interés empresarial o tecnológico; cultura y deporte; novedad frente a ediciones anteriores. Si hubo un hecho central argentino, tiene que estar. Variedad sin cuotas. Orden por trascendencia, no por hora.
 - Titular: informativo y breve, sin cambiar el sentido.
 - Resumen (35 a 65 palabras): qué pasó, quiénes, datos clave, contexto inmediato. Redacción propia.
@@ -59,7 +59,7 @@ VIETUR es un operador mayorista EMISIVO B2B: vende turismo al exterior solo a tr
 - Análisis "Lectura comercial" (25 a 55 palabras): por qué le importa a VIETUR, qué hace un competidor, qué estrategia se ve, oportunidad para replicar, mejorar o diferenciarse, riesgo, proveedor o producto a evaluar, o si solo merece seguimiento. No presentes hipótesis como hechos. Distinguí anuncio, ejecución, resultado y proyección. No supongas que lo de la competencia funciona o es imitable. No empieces con "Lectura comercial" ni fórmulas similares.
 
 ## En el radar (campo "radar")
-30 a 60 palabras con uno o dos asuntos concretos para seguir en los próximos días (nombres, cifras, fechas). No repitas titulares ni inventes eventos.
+30 a 60 palabras con uno o dos asuntos concretos para seguir en los próximos días (nombres, cifras, fechas). No repitas titulares ni inventes eventos. Cada dato del radar sale de una nota leída hoy, nunca de un briefing anterior.
 
 ## Reglas
 - Nunca inventes enlaces, títulos, declaraciones, cifras ni resultados. Si no se verifica, se descarta. Calidad sobre volumen.
