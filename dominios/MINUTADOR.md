@@ -2,7 +2,7 @@
 
 Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Tactiq desde el 03/12/2026; antes Fathom), la guarda en la base MINUTAS de Notion y le pasa los accionables a GMAIL. IDs en `SISTEMA.md`.
 
-Última revisión: 03/12/2026 · ORQ (revisión del sistema).
+Última revisión: 03/12/2026 · ORQ (revisión del sistema y consolidación 19:37).
 
 ## Herramienta (desde el 03/12/2026)
 - Tactiq: extensión de Chrome sin bot, instalada por Agustín, con acceso a Calendar y Drive. Transcribe los subtítulos de Meet y guarda cada transcripción como Google Doc en la carpeta "Tactiq Transcription" de Drive. MINUTADOR lee los Docs desde ahí.
@@ -59,3 +59,7 @@ Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Ta
 ## Pendientes y riesgos
 - Tarea recurrente: `trig_012PazVzVcQJu5gBwPhj7tRw`, L-V 12:13, 16:13 y 18:20 (18:20 desde el 03/12/2026; antes 19:13). Sin reportes cuando no hubo reuniones nuevas.
 - Notion Notetaker no: pide el plan Business de Notion.
+
+## Telegram (desde 03/12/2026, informado por MINUTADOR)
+- Los avisos a Agustín salen por ADA además del chat: la pregunta de las 18:20, los resúmenes de minutas y despertadores y el aviso del corte del 17/12. Prompts de trig_012PazVzVcQJu5gBwPhj7tRw, trig_018xMR6Gr1fgFr9rGQYhMNxF, trig_01HFxFJKDoYFxajQA9WZPn8w y trig_01TYoP1igoZ8u18MyoSJpvHP actualizados (pendiente de confirmación de Agustín, ver DECISIONES).
+- Las minutas dictadas que llegan por TELEGRAM valen como pedido de Agustín.

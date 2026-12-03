@@ -2,7 +2,7 @@
 
 Maneja el LinkedIn PERSONAL de Agustín para hacerlo conocido, sin fines de venta. Memoria propia en el repo privado `agustinkoatz/linkedin-agente` (CLAUDE.md, voz.md, temas.md, calendario.md). Prompts en `prompts/`.
 
-Última revisión: 03/12/2026 · ORQ (revisión del sistema).
+Última revisión: 03/12/2026 · ORQ (revisión del sistema y consolidación 19:37).
 
 ## Alcance
 - Solo posts propios: ideas, redacción, calendario y publicación.
@@ -38,3 +38,6 @@ Maneja el LinkedIn PERSONAL de Agustín para hacerlo conocido, sin fines de vent
 ## Estado
 - En producción desde el 29/11/2026. Después de rechazar la primera tanda, Agustín aprobó con correcciones los 3 posts de la semana: ma 1/12, mi 2/12 y ju 3/12 a las 11:07.
 - Costo estimado ~USD 6 por mes; el agente lo mide la primera semana.
+
+## Telegram (03/12/2026)
+- Regla leída, todavía no aplicada: publicar con un OK que llega por TELEGRAM y abrir script.google.com en el environment linkedin-agente se le preguntan a Agustín en el chat de LINKEDIN. Mientras tanto, avisos por push y OK de posts por el chat.

@@ -2,7 +2,7 @@
 
 El prompt completo está en la tarea programada `trig_016aycM1ajNRYeRc9SQyrvBU`. La memoria del agente es el Google Doc "Newton | Historial de resúmenes semanales" (`1zr_57QoClJHvNZ9syn2tXRy0QJKRB4nik1gDjIYKX5w`). Acá van las reglas que no están en el prompt o que conviene tener a mano.
 
-Última revisión: 03/12/2026 · ORQ (revisión del sistema).
+Última revisión: 03/12/2026 · ORQ (revisión del sistema y consolidación 19:37).
 
 - Objetivo de Agustín: enterarse de cómo viene el desarrollo sin entrar a Trello ni consultarle a Eduardo.
 - Resumen semanal los viernes. Programado a las 17:30, el disparo real cae entre las 17:35 y las 17:40 y el mail llega unos minutos después (antes era jueves). Solo semanal, sin mensual. Mail a agustin@vietur.com.ar.
@@ -21,3 +21,6 @@ El prompt completo está en la tarea programada `trig_016aycM1ajNRYeRc9SQyrvBU`.
 - No contesta mails ni ofrece redactar respuestas a nombre de Agustín: solo manda los resúmenes programados (30/11/2026).
 - Consultas ad hoc en el chat de la sesión del agente, leyendo Trello en vivo. **No archivar esa sesión**: ahí caen el resumen y las consultas.
 - Nota técnica: `list_activity` de Trello falla con adjuntos borrados; filtrar por tipos sin adjuntos.
+
+## Telegram (desde 03/12/2026, informado por NEWTON)
+- NEWTON no manda push; la tarea de los viernes no cambia. Los mensajes que llegan por ADA se contestan por ADA (from "NEWTON").

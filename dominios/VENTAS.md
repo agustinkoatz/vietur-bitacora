@@ -2,7 +2,7 @@
 
 La memoria completa de este agente es el `CLAUDE.md` del repo `agustinkoatz/vietur-gerente-ventas` y el documento de definición https://claude.ai/artifact/DHpYeCTN2KMU7A24h8fATs. Acá va solo el resumen que otros agentes necesitan.
 
-Última revisión: 03/12/2026 · ORQ (revisión del sistema).
+Última revisión: 03/12/2026 · ORQ (revisión del sistema y consolidación 19:37).
 
 ## Qué hace
 - Lee en solo lectura las casillas ventas@, ventas1@, ventas3@ y ventas5@, clasifica cada mail con IA y manda el "Resumen de ventas" diario a agustin@ a las 18:30 (L-V, sin feriados). Viernes: diario + semanal.
@@ -40,3 +40,6 @@ La memoria completa de este agente es el `CLAUDE.md` del repo `agustinkoatz/viet
 - Crédito de Anthropic: Agustín cargó USD 20 el 03/12/2026. VENTAS lleva el saldo estimado y le avisa en el resumen de las 18:30 cuando se está por acabar, para que cargue más.
 - Antes de activar un cambio que vean los vendedores: vista previa a Agustín, links con formato de Gmail y un caso por vendedor revisado.
 - Permiso de solo lectura en Google Cloud para ver si el job terminó: aprobado "si le sirve".
+
+## Telegram (desde 03/12/2026, informado por VENTAS)
+- Respuestas y avisos (lo que termina, verificaciones) por ADA firmados VENTAS. El resumen de las 18:30 y los mails de las 9:28 siguen por mail. Anotado también en el CLAUDE.md de vietur-gerente-ventas.

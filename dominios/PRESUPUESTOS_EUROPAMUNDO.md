@@ -2,7 +2,7 @@
 
 Carga semanal de los presupuestos de PARTICULARES del portal de Europamundo en el Sheet de Davetur, que después los contacta por mail. IDs en `SISTEMA.md`. Prompt vigente en `prompts/trig_01HRnXfeumK9A7XtuggHyYtd_presupuestos_europamundo.md` (con credenciales redactadas).
 
-Última revisión: 03/12/2026 · ORQ (revisión del sistema).
+Última revisión: 03/12/2026 · ORQ (revisión del sistema y consolidación 19:37).
 
 ## Contexto de negocio
 - VIETUR es distribuidor oficial de Europamundo. Europamundo comparte con sus mayoristas oficiales (4, VIETUR es uno) los presupuestos que se arman en su web, de particulares y de agencias. Los otros 3 reciben los mismos datos: la velocidad importa.
@@ -48,3 +48,6 @@ Carga semanal de los presupuestos de PARTICULARES del portal de Europamundo en e
 ## Cambios
 - Todo cambio de horario o de regla se aplica en un solo paso: cron y texto del prompt juntos, `get_trigger` para verificar, copia en `prompts/` y entrada en `DECISIONES.md`.
 - La tarea corre en sesión nueva con el conector Google Sheets configurado en la propia tarea (excepción de REGLAS §4).
+
+## Telegram (desde 03/12/2026)
+- Respuestas y avisos por ADA, firmados "PRESUPUESTOS EM". La tarea de los jueves (trig_01HRnXfeumK9A7XtuggHyYtd) hoy avisa por push desde la configuración de la tarea; el paso 9 que manda el resumen por ADA espera el OK de Agustín.

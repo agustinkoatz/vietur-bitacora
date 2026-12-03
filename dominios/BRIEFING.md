@@ -2,7 +2,7 @@
 
 El prompt completo está en la tarea programada `trig_01XHqXLEFnui8vdpgUkC1uq4`. Acá van las reglas que no están en el prompt.
 
-Última revisión: 03/12/2026 · ORQ (revisión del sistema).
+Última revisión: 03/12/2026 · ORQ (revisión del sistema y consolidación 19:37).
 
 - Modelo Sonnet, no Opus, para bajar el consumo. Cambios que suban el costo piden OK. Referencia: USD 1,00 por corrida (25/11).
 - Las notas se leen completas, no solo el comienzo (Agustín rechazó el recorte de lectura).
@@ -21,3 +21,6 @@ El prompt completo está en la tarea programada `trig_01XHqXLEFnui8vdpgUkC1uq4`.
 - Cada dato del radar sale de una nota leída hoy, nunca de un briefing anterior.
 - Que el briefing llegó lo controla GMAIL en su revisión de las 9:20. Si el envío falla por el permiso de Gmail, BRIEFING deja borrador y manda push "BRIEFING EN BORRADOR".
 - Decidido que no: control propio a las 9:05 y pasar datos del briefing a otros agentes ("ningún dato del briefing sirve a nadie más que a mí").
+
+## Telegram (desde 03/12/2026, informado por BRIEFING)
+- El aviso "BRIEFING EN BORRADOR: falta el permiso de envío de Gmail" (paso 9 de trig_01XHqXLEFnui8vdpgUkC1uq4) sale por push y también por ADA. El briefing sigue por mail.

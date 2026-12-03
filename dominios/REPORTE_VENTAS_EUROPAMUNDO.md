@@ -2,7 +2,7 @@
 
 Carga mensual del reporte de ventas que Europamundo le manda a VIETUR en la solapa VENTA EUROPAMUNDO de la planilla Numbers. IDs en `SISTEMA.md`.
 
-Última revisión: 03/12/2026 · ORQ (revisión del sistema).
+Última revisión: 03/12/2026 · ORQ (revisión del sistema y consolidación 19:37).
 
 ## Proceso (sin tarea programada: lo dispara GMAIL cuando llega el reporte, o Agustín a pedido)
 1. En Gmail (agustin@vietur.com.ar), buscar "Reporte de Ventas VIETUR (ARGENTINA) del DD/MM/AAAA al DD/MM/AAAA". Lo manda comercial@europamundo.com a Alberto, Vanesa y Carmen Ramírez; Vanesa se lo reenvía a Agustín (lo habitual); Agustín pidió que Europamundo se lo mande directo, así que puede llegar de las dos formas. GMAIL lo detecta y avisa a REPORTE EM con remitente, asunto y mes. Una versión por mes.

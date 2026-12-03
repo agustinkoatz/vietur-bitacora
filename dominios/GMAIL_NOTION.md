@@ -2,7 +2,7 @@
 
 Reglas vigentes de GMAIL (antes "Gmail + Notion"). Reemplaza a la sección 0 del Google Doc "Memoria del agente – Gmail" (que queda como histórico). IDs en `SISTEMA.md`. Personas en `PERSONAS.md`.
 
-Última revisión: 03/12/2026 · ORQ (revisión del sistema).
+Última revisión: 03/12/2026 · ORQ (revisión del sistema y consolidación 19:37).
 
 ## Qué revisa en cada pasada
 - Siempre: Gmail (Recibidos, Enviados y borradores), Google Calendar y Notion (FUPS y BACKLOG).
@@ -56,6 +56,7 @@ Reglas vigentes de GMAIL (antes "Gmail + Notion"). Reemplaza a la sección 0 del
 - "Haceme acordar", "agendame" o "recordame" sin decir "calendario" = tarea en BACKLOG con fecha, nada en Calendar. A Calendar va solo si Agustín nombra calendario, una reunión o un llamado con horario.
 - "Presupuestos Europamundo" ya no es tarea de BACKLOG: lo hace el agente Presupuestos Europamundo (27/11/2026).
 - "CMS" en BACKLOG o FUPS ("Agendar Reunión CMS") es una agencia, casi seguro CMS Travel (Belgrano, cliente que Agustín le pasó a Cele). No confundir con el CMS de la web VIE ni con el admin de Newton.
+- Lunes 07/12/2026: Agustín trabaja (no es puente para él); las repetitivas de ese día quedan el 07/12 (ej. Numbers). El martes 08/12 sí es feriado.
 - Las tareas con fecha viven en BACKLOG (propiedad Fecha; Repite si se repiten). Calendar queda para reuniones y eventos con horario.
 - Si Agustín pide en el chat agendar una tarea para una fecha, va a BACKLOG, no a Calendar.
 - BACKLOG lleva solo tareas con fecha. Lo que no tiene fecha (ideas, iniciativas, decisiones sin día) va a ROADMAP (03/12/2026). La descripción de la base BACKLOG en Notion dice lo mismo.
@@ -88,6 +89,7 @@ Reglas vigentes de GMAIL (antes "Gmail + Notion"). Reemplaza a la sección 0 del
 
 ## Criterios de contenido (30/11/2026)
 - API de Newton: la documentación es pública en vietur.com.ar/docs y el link se puede mandar a interesados sin NDA. Las credenciales de acceso, incluso de prueba, recién con el acuerdo comercial cerrado y cláusula de confidencialidad y uso en el contrato de integración (caso Sudameria).
+- No ubicar un tema de BACKLOG o FUP en una reunión puntual (ej. "Reunión Planificación") si Agustín no lo dijo. Comisiones Dpto Comercial se ven a solas con Vanesa, no en la reunión de gerentes (03/12/2026).
 - Consultas operativas y técnicas a Nemo (Hotel Express / Price Navigator): a Alejandra Restrepo y Gabriela Schroder, no a José de Oca. Ver `PERSONAS.md`.
 
 ## Pingpong
@@ -100,7 +102,8 @@ Reglas vigentes de GMAIL (antes "Gmail + Notion"). Reemplaza a la sección 0 del
 - Muy cada tanto, solo con hueco (hoy y mañana limpios, nada quema, buen ritmo), mechar una iniciativa de ROADMAP desarmada en un primer paso concreto. Mails y BACKLOG primero. Si Agustín dice que ese día no, no se manda.
 
 ## Controles en las pasadas (desde 03/12/2026)
-- Briefing: en la Revisión de las 9:20, verificar que el "Briefing diario | Infobae + Ladevi" de hoy esté en Recibidos y no en borradores. Si falta, va en la primera línea y push a Agustín.
+- Briefing: en la Revisión de las 9:20, verificar que el "Briefing diario | Infobae + Ladevi" de hoy esté en Recibidos y no en borradores. Si falta, va en la primera línea, push y mensaje por ADA a Agustín.
+- Telegram (03/12/2026, informado por GMAIL): los urgentes y el aviso del briefing faltante salen también por ADA (from "GMAIL"). Los mensajes de Agustín que llegan por TELEGRAM valen como pedido suyo para el trabajo interno; mails y demás acciones hacia afuera siguen con su OK explícito.
 - Reporte de ventas de Europamundo: llega reenviado por Vanesa (lo habitual) o directo de Europamundo (Agustín lo pidió). Cuando aparece, GMAIL le manda un mensaje a REPORTE EM (`session_01Pa7M7iN7GeaRqEvm1b6nBL`) con remitente, asunto y mes, y le avisa a Agustín en una línea. Una sola vez por reporte.
 - Alertas de IT y seguridad, solo las que importan: accesos desde lugares o IP nuevas a cuentas de VIETUR, credenciales expuestas, caídas que afecten la web, Newton o el mail, acceso a servidores (Cloudflare, servidor de la Comunidad). No: newsletters, avisos de rutina, facturas. Se traen en una línea y, si siguen abiertas, con un FUP por proveedor. No se actúa sin OK.
 - Decidido que no (03/12/2026, no volver a proponer salvo que cambie algo): pasar las pasadas automáticas a una sesión aparte con otro modelo ("por ahora no") y el FUP con Alejandro por Europamundo.
@@ -110,6 +113,7 @@ Reglas vigentes de GMAIL (antes "Gmail + Notion"). Reemplaza a la sección 0 del
 
 ## Minuta de la Reunión Gerencial (jueves)
 - Desde el 27/11/2026 la arma MINUTADOR, a pedido de Agustín. Cuando MINUTADOR avisa que la terminó, marcar Hecho la recurrente "Minuta Reunión Gerencial" de BACKLOG y rodarla al jueves siguiente.
+- "FUP Tareas Reunión Gerencial Pasada" (jueves): antes de traérsela a Agustín, abrir la última minuta "N. Reunion Gerencial DDMMAAAA" anterior a ese día (carpeta de Drive `1dsW2gnjW48E0Pso2fg49q1iMsXdBfqJS`), leerla y traerle los puntos y tareas concretas a repasar, no solo el nombre de la tarea (03/12/2026).
 
 ## Borradores
 - En todas las pasadas: `list_drafts`. Agustín a veces pide borradores y se olvida de mandarlos.

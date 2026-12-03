@@ -2,7 +2,7 @@
 
 Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciales: las claves y los datos de facturación no van acá.
 
-Última revisión: 03/12/2026 · ORQ.
+Última revisión: 03/12/2026 · ORQ (consolidación 19:37).
 
 ## Mapa del día (hora de Buenos Aires)
 | Hora | Qué | Quién |
@@ -35,8 +35,8 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 - **FUPS** 📌 · página https://app.notion.com/p/4227be59807c8103be48cff4e760ca0f · base `4227be59807c81fbb4cce75dcd5bcc11` · data source `collection://4227be59-807c-81bf-ac34-000b2bc0a31f` · vistas "📋 Todos" `view://4227be59-807c-81b8-a469-000cb8001655` y "👥 Por persona".
 - **BACKLOG** 🗂️ · página https://app.notion.com/p/4227be59807c81709669ce5d3c622bed · base `4227be59807c81d99c8ecab318971257` · data source `collection://4227be59-807c-81a2-a065-000bce46393c`.
   - Propiedades: Tarea, Tipo (Decisión, Tarea, Idea), Prioridad (Alta, Media, Baja), Estado (Pendiente, En curso, Hecho), Fecha, Repite (Cada miércoles, Cada jueves, Mensual día 1, 5, 7 y 25), Notas. Para sumar una opción a un select: ALTER COLUMN listando todas las existentes.
-  - Vistas: Lista `view://4227be59-807c-811c-b2eb-000cc1f002f8` · Por estado `view://4227be59-807c-81ef-ac90-000c17cd32d3` · Hoy y atrasadas `view://4237be59-807c-8143-9e93-000cbe7c3c19` · Calendario `view://4237be59-807c-81c1-9fbd-000c51028a75` · Sin fecha (Sesiones 60') `view://4237be59-807c-81cc-9a86-000cb4ef8ac4`.
-  - Repetitivas: Disponibilidad Cupos (mié); Minuta Reunión Gerencial, FUP Tareas Reunión Gerencial Pasada (jue); Comisiones Dpto Comercial, Factura VIE (día 1); Coord Reunión c/ Gustavo (día 5); Numbers (día 7); Ingresos/Egresos Newton, Facturación WL Newton (día 25).
+  - Vistas: Lista `view://4227be59-807c-811c-b2eb-000cc1f002f8` · Por estado `view://4227be59-807c-81ef-ac90-000c17cd32d3` · Hoy y atrasadas `view://4237be59-807c-8143-9e93-000cbe7c3c19` · Calendario `view://4237be59-807c-81c1-9fbd-000c51028a75` · Sin fecha `view://4237be59-807c-81cc-9a86-000cb4ef8ac4` (vista vieja de las Sesiones 60', que Agustín dejó el 02/12/2026; BACKLOG ya no lleva tareas sin fecha: van a ROADMAP).
+  - Repetitivas: Minuta Reunión Gerencial, FUP Tareas Reunión Gerencial Pasada (jue); Comisiones Dpto Comercial, Factura VIE (día 1); Coord Reunión c/ Gustavo (día 5); Numbers (día 7); Ingresos/Egresos Newton, Facturación WL Newton (día 25).
 - Vistas para agentes (leer Notion sin el límite de SQL del plan, con query_data_sources en mode "view"): BACKLOG "Agente · Pendientes" `v=4257be59807c810da030000c80314c34` y "Agente · Repetitivas" `v=4257be59807c813c85b0000c3d5c43f3`; FUPS "Agente · Abiertos" `v=4257be59807c81e79126000c15abded7`; ROADMAP "Agente · Abiertas" `v=4257be59807c81188be7000c97d51055`. SQL solo para consultas puntuales.
 - **ROADMAP** 🧭 · página https://app.notion.com/p/4227be59807c8134a8c1eed0a4d3b7a4 · base `4227be59807c8178a9dde2dc7f553a36` · data source `collection://4227be59-807c-814b-b5c7-000b935bbdca`. Lo maneja Agustín.
 
