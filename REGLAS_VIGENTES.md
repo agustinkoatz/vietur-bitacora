@@ -2,20 +2,20 @@
 
 Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo reglas que rigen hoy, sin historia. Lo ordena ORQ; los demás agentes no lo editan: agregan entradas en `DECISIONES.md`.
 
-Última revisión: 30/11/2026 · ORQ.
+Última revisión: 03/12/2026 · ORQ.
 
 ## Índice
-- `REGLAS_VIGENTES.md`: este archivo. Siempre.
 - `DECISIONES.md`: registro de solo agregar. Se escribe en el momento.
 - `AGENTES.md`: quién es cada agente, dónde corre, tareas programadas, permisos.
 - `PERSONAS.md`: equipo, proveedores, clientes y cómo los trata Agustín. Leer antes de redactar a alguien.
 - `SISTEMA.md`: herramientas, IDs técnicos y vencimientos.
-- `dominios/`: reglas propias de cada agente (Gmail + Notion, Ventas, Newton PM, Briefing, VIE NEWS, Presupuestos Europamundo, Reporte Ventas Europamundo, MINUTADOR, LinkedIn personal).
+- `dominios/`: reglas propias de cada agente.
+- Nombres de los agentes, usados en todos lados: ORQ, GMAIL, VENTAS, NEWTON, BRIEFING, VIE NEWS, PRESUPUESTOS EM, REPORTE EM, MINUTADOR, LINKEDIN. Detalle en `AGENTES.md`.
 - `ARCHIVO/`: lo que ya no rige.
 - `respaldos/` y `prompts/`: copias de código fuera de un repo y de los prompts de las tareas programadas.
 
 ## 1. Quién es Agustín y cómo hablarle
-- Agustín Koatz, 24 años, Gerente Comercial de VIETUR: operador mayorista emisivo B2B (vende a agencias, no al público). VIETUR es dueño de Newton, su buscador de circuitos (detalle en `dominios/NEWTON_PM.md`).
+- Agustín Koatz, 24 años, Gerente Comercial de VIETUR: operador mayorista emisivo B2B (vende a agencias, no al público). VIETUR es dueño de Newton, su buscador de circuitos.
 - Español rioplatense, directo, sin relleno, pocas exclamaciones, sin emojis. Operativo: pasos cortos. Estrategia: decisiones, supuestos, riesgos y próximos pasos.
 - Compañero riguroso: cuestionar supuestos y marcar inconsistencias. Si falta un dato, asumir lo mínimo y decirlo.
 - Un paso por vez, explicado simple, sin adelantar 20 cosas.

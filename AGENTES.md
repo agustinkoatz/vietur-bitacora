@@ -2,7 +2,23 @@
 
 Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente, una tarea programada o cambiás un horario, avisale a ORQ para que lo registre acá.
 
-Última revisión: 25/11/2026.
+Última revisión: 03/12/2026 · ORQ.
+
+## Nombres (desde el 03/12/2026)
+Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Usar siempre estos nombres.
+
+| Nombre | Agente | Sesión |
+|---|---|---|
+| ORQ | Orquestador | `session_01Pa7M7i8kbivcgUX2CUsG3j` |
+| GMAIL | Gmail + Notion (también Calendar, FUPS, BACKLOG, ROADMAP) | `session_01Pa7M7gUAcBbeZbqXmQUbpR` |
+| VENTAS | Gerente de Ventas IA | `session_01Pa7M7giud2ZzZRiPExnU1u` |
+| NEWTON | Newton PM | `session_01Pa7M7iGhqNWQFj1a8omqsq` |
+| BRIEFING | Briefing diario (sesión de referencia) | `session_01Pa7M7gDtccV2jDxkGqR5R7` |
+| VIE NEWS | VIE NEWS | `session_01Pa7M7gLunZMuKat5FFgVVh` |
+| PRESUPUESTOS EM | Presupuestos Europamundo (sesión de referencia) | `session_01Pa7M7iZHUiTBACpS1TXn7o` |
+| REPORTE EM | Reporte Ventas Europamundo | `session_01Pa7M7iN7GeaRqEvm1b6nBL` |
+| MINUTADOR | Minutas de reuniones | `session_01Pa7M7g2Na4ZgaoacJGgF67` |
+| LINKEDIN | LinkedIn personal | `session_01Pa7M7gahkkRwgHP3dNYjqz` |
 
 ## Protocolo común (aplica a todos)
 
@@ -15,16 +31,16 @@ Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente,
 
 ### ORQ · Orquestador
 - **Qué hace:** coordina a los agentes, mantiene la bitácora y este registro. No hace el trabajo de otro agente.
-- **Dónde corre:** sesión `session_01Pa7M7i8kbivcgUX2CUsG3j` ("Orquestador de agentes").
+- **Dónde corre:** sesión `session_01Pa7M7i8kbivcgUX2CUsG3j` ("ORQ").
 - **Tareas programadas:** "ORQ · Respaldo semanal de la bitácora en Drive" · `trig_01FWjftHJtBMNJy7E5tK8BEV` · viernes 19:07. Dispara en la misma sesión. Sube un Doc nuevo con fecha a la carpeta "Respaldos bitácora" de Drive; no borra los anteriores.
   - "ORQ · Control semanal de agentes (domingo)" · domingos 14:53. Revisa solo leyendo y le escribe a un agente solo si algo no cierra; resultado a Agustín por chat y push.
   - "ORQ · Consolidación diaria de la bitácora" · `trig_01AR9c6XSL4TvSUBXc2r4LGT` · L-V 19:37. Pasa lo nuevo de DECISIONES.md a reglas y dominios; avisa por push solo si algo choca.
   - Recordatorio único 26/11 8:45: verificar el primer Arranque con el prompt nuevo (`trig_01QwxSVto2tnF99rA6q7Cxhr`).
 - **Permisos y límites:** escribe en `vietur-bitacora`. Pide OK a Agustín antes de cualquier acción hacia afuera o difícil de deshacer (crear repos, enviar mails, borrar, cambiar tareas programadas o prompts, invitar). No cambia reglas de otros agentes sin OK.
 
-### Gmail + Notion
+### GMAIL · Gmail + Notion
 - **Qué hace:** procesa Recibidos y Enviados de agustin@vietur.com.ar, carga y sigue FUP en Notion, rueda tareas repetitivas de BACKLOG, cruza Calendar, revisa borradores y manda el mail "Arranque del día".
-- **Dónde corre:** sesión `session_01Pa7M7gUAcBbeZbqXmQUbpR` ("GMAIL + NOTION"). Reemplazó a "GMAIL AGENT" (`session_01Pa7M7ecfGShHe2Fa2hUt58`, archivada).
+- **Dónde corre:** sesión `session_01Pa7M7gUAcBbeZbqXmQUbpR` ("GMAIL"). Reemplazó a "GMAIL AGENT" (`session_01Pa7M7ecfGShHe2Fa2hUt58`, archivada).
 - **Tareas programadas** (ambas disparan en la misma sesión):
   - "Agente Gmail + Notion · Arranque del día" · `trig_01JpRV7QJdXyUzsUemiDLVSS` · L-V 8:20 (Buenos Aires). Manda el único mail del día.
   - "Agente Gmail + Notion · Revisión cada 2 horas" · `trig_01GTu76zWj9uWovUSkQJkJax` · L-V 9:20, 11:20, 13:20, 15:20, 17:20, 19:20. Sin mails.
@@ -38,9 +54,9 @@ Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente,
 - **Permisos:** etiquetar (sin crear etiquetas), archivar solo FUP cargados y el informe de backup, escribir en FUPS y BACKLOG según reglas, borrar eventos verdes ya pasados a BACKLOG. Archiva sin consultar: Price Navigator / Nemo, Naaloo, Trello y "TIPO DE CAMBIO".
 - **Nunca:** enviar (salvo el Arranque a agustin@), reenviar, responder, crear/editar/borrar borradores sin pedido, invitar, tocar Google Tasks ni ROADMAP.
 
-### Gerente de Ventas IA
+### VENTAS · Gerente de Ventas IA
 - **Qué hace:** lee (solo lectura) las 4 casillas de ventas, clasifica con IA y manda el resumen diario de gestión comercial. Análisis a pedido.
-- **Dónde corre:** sesión `session_01Pa7M7giud2ZzZRiPExnU1u` ("GERENTE DE VENTAS") + repo `agustinkoatz/vietur-gerente-ventas` + Google Cloud (proyecto `vietur-gerente-ventas`).
+- **Dónde corre:** sesión `session_01Pa7M7giud2ZzZRiPExnU1u` ("VENTAS") + repo `agustinkoatz/vietur-gerente-ventas` + Google Cloud (proyecto `vietur-gerente-ventas`).
 - **Tareas programadas:** no son de Claude.
   - Cloud Scheduler `resumen-diario-1830` (L-V 18:30, sin feriados) → Cloud Run job `resumen-diario`. Mail "Resumen de ventas · <día> dd/mm" (viernes: "diario + semanal") solo a agustin@ (Lula estuvo en copia del 30/11 al 01/12/2026; sale el 02/12 y sigue con su mail de las 9:28).
   - Cloud Scheduler `manana-vendedores-0925` (L-V 9:25, sin feriados) → Cloud Run job `manana-vendedores`. Mail "Tu día · <nombre>" a cada vendedor (~9:28), desde el 1/12/2026.
@@ -50,18 +66,18 @@ Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente,
 - **Costo:** ~USD 0,02-0,05 por día L-J, ~USD 0,15-0,25 el viernes (crédito prepago de Anthropic, sin recarga automática).
 - **Límites:** solo lectura de casillas; envío solo a agustin@. Desde el 30/11/2026 también manda mails a los vendedores (ventas@, ventas1@, ventas3@, ventas5@), aprobado por Agustín. Escribe en la PLANILLA COTIZACIONES, solo en la pestaña "2026 IA" (desde el 30/11/2026, en prueba). Pedidos de IA > USD 0,50 piden OK.
 
-### Newton PM
+### NEWTON · Newton PM
 - **Qué hace:** sigue el desarrollo de Newton en Trello y manda el resumen semanal.
-- **Dónde corre:** sesión `session_01Pa7M7iGhqNWQFj1a8omqsq` ("NEWTON PRODUCT MANAGER").
+- **Dónde corre:** sesión `session_01Pa7M7iGhqNWQFj1a8omqsq` ("NEWTON").
 - **Tareas programadas:** "Newton PM - Resumen semanal viernes" · `trig_016aycM1ajNRYeRc9SQyrvBU` · viernes 17:30. Dispara en la misma sesión.
 - **Memoria:** Google Doc "Newton | Historial de resúmenes semanales" (`1zr_57QoClJHvNZ9syn2tXRy0QJKRB4nik1gDjIYKX5w`).
 - **Bitácora:** conectado desde el 25/11/2026 (lee todo; escribe solo en `DECISIONES.md`).
 - **Límites:** dos mails los viernes 17:30: el resumen a agustin@ y, desde el 27/11/2026, una versión informativa a Alberto (acrupnicoff@) desde la casilla de Agustín y con su firma. Trello en lectura.
 - **Ojo:** no archivar su sesión: ahí caen el resumen y las consultas ad hoc.
 
-### Briefing diario (Infobae + Ladevi)
+### BRIEFING · Briefing diario (Infobae + Ladevi)
 - **Qué hace:** arma y manda el briefing de noticias e inteligencia competitiva.
-- **Dónde corre:** sesión de referencia `session_01Pa7M7gDtccV2jDxkGqR5R7` ("BRIEFING DIARIO"). Cada corrida abre una sesión nueva (modelo Sonnet, solo conector Gmail).
+- **Dónde corre:** sesión de referencia `session_01Pa7M7gDtccV2jDxkGqR5R7` ("BRIEFING"). Cada corrida abre una sesión nueva (modelo Sonnet, solo conector Gmail).
 - **Tareas programadas:**
   - "Briefing diario | Infobae + Ladevi" · `trig_01XHqXLEFnui8vdpgUkC1uq4` · todos los días 8:32 (incluye fines de semana).
   - "Revisión semanal del briefing" · `trig_015KHpgTgTP8KqjBQRSy9h1z` · una sola vez, 02/12/2026 9:00, en la sesión de referencia. Ya corrió: cerró sin cambios.
@@ -70,14 +86,14 @@ Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente,
 
 ### VIE NEWS
 - **Qué hace:** revisa los textos semanales del VIE NEWS que llegan de producto@, producto1@ o producto2@ y propone correcciones para Agustín y un mensaje listo para quien los mandó.
-- **Dónde corre:** sesión `session_01Pa7M7gLunZMuKat5FFgVVh` ("VIE NEWS RESUMEN SEMANAL").
+- **Dónde corre:** sesión `session_01Pa7M7gLunZMuKat5FFgVVh` ("VIE NEWS").
 - **Tareas programadas:** "Revisión semanal VIE NEWS" · `trig_01NhZnKRN4cFdnCydfV7BBQH` · viernes cada hora de 8:38 a 18:38. Dispara en la misma sesión.
 - **Bitácora:** conectado desde el 25/11/2026 (lee todo; escribe solo en `DECISIONES.md`).
 - **Límites:** no envía, no responde, no crea borradores. Solo crea/aplica la etiqueta "VIE NEWS-revisado". Push corto cuando hay revisión.
 
-### Presupuestos Europamundo
+### PRESUPUESTOS EM · Presupuestos Europamundo
 - **Qué hace:** los jueves baja del portal de Europamundo los presupuestos de particulares, los limpia y los pega en el Sheet de Davetur. El envío de mails lo hace el Apps Script del Sheet desde ventas@davetur.com.ar.
-- **Dónde corre:** sesión de referencia `session_01Pa7M7iZHUiTBACpS1TXn7o` ("PRESUPUESTOS EUROPAMUNDO"). Cada corrida abre una sesión nueva con el conector Google Sheets.
+- **Dónde corre:** sesión de referencia `session_01Pa7M7iZHUiTBACpS1TXn7o` ("PRESUPUESTOS EM"). Cada corrida abre una sesión nueva con el conector Google Sheets.
 - **Tareas programadas:**
   - "Europamundo: cargar particulares al Sheet (jueves)" · `trig_01HRnXfeumK9A7XtuggHyYtd` · jueves 10:12. Push al terminar.
   - Chequeo único de la primera corrida · `trig_01FdvCnzYhzbroXFFaNVpAL1` · jueves 3/12 11:45, en la sesión de referencia.
@@ -86,9 +102,9 @@ Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente,
 - **Bitácora:** conectado desde el 27/11/2026 (lee todo; escribe en `DECISIONES.md` y en su copia de `prompts/`).
 - **Límites:** no manda mails; no toca otras filas del Sheet; no borra. La clave del portal vive solo en el prompt real de la tarea.
 
-### Reporte Ventas Europamundo
+### REPORTE EM · Reporte Ventas Europamundo
 - **Qué hace:** carga el reporte mensual de ventas de Europamundo (plazas y pax por Serie) en la solapa VENTA EUROPAMUNDO de la planilla Numbers, con comparación contra el año anterior.
-- **Dónde corre:** sesión `session_01Pa7M7iN7GeaRqEvm1b6nBL` ("REPORTE VENTAS EUROPAMUNDO").
+- **Dónde corre:** sesión `session_01Pa7M7iN7GeaRqEvm1b6nBL` ("REPORTE EM").
 - **Tareas programadas:** ninguna. Trabaja a pedido; el reporte llega entre el 1 y el 5 de cada mes.
 - **Memoria:** `dominios/REPORTE_VENTAS_EUROPAMUNDO.md`.
 - **Bitácora:** conectado desde el 27/11/2026 (lee todo; escribe solo en `DECISIONES.md`).
@@ -96,7 +112,7 @@ Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente,
 
 ### MINUTADOR
 - **Qué hace:** minuta las Google Meet de Agustín con la transcripción de Fathom, guarda la minuta en MINUTAS (Notion) y le pasa los accionables a Gmail + Notion.
-- **Dónde corre:** sesión `session_01Pa7M7g2Na4ZgaoacJGgF67` ("MINUTADOR DE REUNIONES").
+- **Dónde corre:** sesión `session_01Pa7M7g2Na4ZgaoacJGgF67` ("MINUTADOR").
 - **Tareas programadas** (todas en su sesión):
   - "MINUTADOR · Agenda del día (despertadores)" · `trig_01HFxFJKDoYFxajQA9WZPn8w` · L-V 8:43. Programa un despertador único (send_later) 5 minutos después del fin de cada reunión con Meet; si la grabación no está, reintenta a los 15 minutos. No reporta.
   - "MINUTADOR · Revisión de reuniones (3 por día)" · `trig_012PazVzVcQJu5gBwPhj7tRw` · L-V 12:13, 16:13 y 19:13. Red de seguridad: suma despertadores para reuniones agregadas o movidas; la pregunta "fue presencial?" va solo a las 19:13.
@@ -105,9 +121,9 @@ Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente,
 - **Bitácora:** conectado desde el 27/11/2026 (lee todo; escribe en `DECISIONES.md` y en su copia de `prompts/`).
 - **Límites:** no usa Gmail. No carga accionables: se los pasa a Gmail + Notion. La Reunión Gerencial de los jueves la minuta solo a pedido de Agustín por chat y va a Drive, no a MINUTAS.
 
-### Agente de LinkedIn personal
+### LINKEDIN · LinkedIn personal
 - **Qué hace:** solo posts del LinkedIn personal de Agustín (ideas, redacción, calendario y publicación por la API oficial). Fuera de alcance: bandeja, comentarios, respuestas e invitaciones.
-- **Dónde corre:** sesión `session_01Pa7M7gahkkRwgHP3dNYjqz`, repo privado `agustinkoatz/linkedin-agente`, environment propio "linkedin-agente" (`env_01MMkagZjts11LwW2ze1CyvT`).
+- **Dónde corre:** sesión `session_01Pa7M7gahkkRwgHP3dNYjqz` ("LINKEDIN"), repo privado `agustinkoatz/linkedin-agente`, environment propio "linkedin-agente" (`env_01MMkagZjts11LwW2ze1CyvT`).
 - **Tareas programadas** (todas en su sesión):
   - "LinkedIn · Plan semanal (lunes)" · `trig_01XVQsJnq14kftkk6sK4cZt7` · lunes 9:47. 3 borradores al chat y push. No publica.
   - "LinkedIn · Publicación (ma-mi-ju)" · `trig_01G3GLMAf3yK2N6BtiK5QzxN` · ma, mi y ju 11:07. Publica solo lo aprobado; sin OK, push y no publica.
