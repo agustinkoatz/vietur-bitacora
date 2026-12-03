@@ -40,34 +40,38 @@ function revisar() {
   if (!lock.tryLock(5000)) return;
   try {
     const p = props_();
-    // 1) Los que fallaron antes (por ejemplo Gemini saturado) se reintentan solos.
-    const viejos = JSON.parse(p.getProperty('PENDIENTES') || '[]');
-    const quedan = [];
-    viejos.forEach(x => intentar_(x.m, x.n, quedan));
-    // 2) Los nuevos.
+    const inicio = Date.now();
+    // 1) Los mensajes nuevos se anotan en la cola ANTES de procesarlos: si algo se corta, no se pierden.
+    let cola = JSON.parse(p.getProperty('PENDIENTES') || '[]');
     const last = Number(p.getProperty('LAST_UPDATE_ID') || 0);
     const res = tg_('getUpdates', { offset: last + 1, timeout: 0, allowed_updates: ['message'] });
-    (res.result || []).forEach(u => {
-      p.setProperty('LAST_UPDATE_ID', String(u.update_id)); // antes de procesar: nunca se repite
-      intentar_(u.message, 0, quedan);
-    });
-    p.setProperty('PENDIENTES', JSON.stringify(quedan));
+    (res.result || []).forEach(u => { if (u.message) cola.push({ m: u.message, n: 0 }); });
+    if (res.result && res.result.length) {
+      p.setProperty('PENDIENTES', JSON.stringify(cola));
+      p.setProperty('LAST_UPDATE_ID', String(res.result[res.result.length - 1].update_id));
+    }
+    // 2) Procesa la cola en orden, con tope de tiempo (el resto queda para el minuto siguiente).
+    while (cola.length && Date.now() - inicio < 200000) {
+      const x = cola[0];
+      try {
+        procesar_(x.m);
+        cola.shift();
+      } catch (e) {
+        x.n++;
+        cola.shift();
+        if (x.n < MAX_INTENTOS) {
+          cola.push(x);
+          if (x.n === 1) avisar_('TELEGRAM: no pude procesar tu mensaje (' + e.message + '). Lo reintento solo cada minuto, no hace falta que lo mandes de nuevo.');
+        } else {
+          avisar_('TELEGRAM: después de ' + x.n + ' intentos no pude procesar tu mensaje (' + e.message + '). Mandalo de nuevo o escribilo.');
+        }
+        p.setProperty('PENDIENTES', JSON.stringify(cola));
+        break; // si falló, no insiste en esta corrida
+      }
+      p.setProperty('PENDIENTES', JSON.stringify(cola));
+    }
   } finally {
     lock.releaseLock();
-  }
-}
-
-function intentar_(m, n, quedan) {
-  try {
-    procesar_(m);
-  } catch (e) {
-    n++;
-    if (n < MAX_INTENTOS) {
-      quedan.push({ m: m, n: n });
-      if (n === 1) avisar_('TELEGRAM: no pude procesar tu mensaje (' + e.message + '). Lo reintento solo cada minuto, no hace falta que lo mandes de nuevo.');
-    } else {
-      avisar_('TELEGRAM: después de ' + n + ' intentos no pude procesar tu mensaje (' + e.message + '). Mandalo de nuevo o escribilo.');
-    }
   }
 }
 
@@ -125,7 +129,9 @@ function transcribir_(fileId, mime) {
   };
   let ultimo = '';
   const modelos = modelos_();
+  const inicio = Date.now();
   for (let i = 0; i < modelos.length; i++) {
+    if (Date.now() - inicio > 120000) { ultimo += ', Gemini muy lento'; break; } // máx. 2 minutos por intento
     const modelo = modelos[i];
     const r = UrlFetchApp.fetch('https://generativelanguage.googleapis.com/v1beta/models/' + modelo + ':generateContent', {
       method: 'post',
