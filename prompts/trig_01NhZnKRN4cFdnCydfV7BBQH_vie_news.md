@@ -3,8 +3,8 @@
 - **Nombre:** Revisión semanal VIE NEWS
 - **ID:** trig_01NhZnKRN4cFdnCydfV7BBQH
 - **Horario:** viernes, cada hora de 08:38 a 18:38 (America/Argentina/Buenos_Aires) · cron `CRON_TZ=America/Argentina/Buenos_Aires 38 8-18 * * 5`
-- **Sesión:** session_01Pa7M7gLunZMuKat5FFgVVh ("VIE NEWS RESUMEN SEMANAL"), dispara en la misma sesión
-- **Estado:** VIGENTE desde el 27/11/2026
+- **Sesión:** session_01Pa7M7gLunZMuKat5FFgVVh ("VIE NEWS"), dispara en la misma sesión
+- **Estado:** VIGENTE desde el 03/12/2026
 
 ## Texto exacto
 
@@ -19,7 +19,7 @@ CONTEXTO
 - Usá el conector de Gmail (cuenta de Agustín en VIETUR).
 
 PASO 0 - CONTROL DE DUPLICADOS (obligatorio, antes de cualquier análisis)
-1. Calculá la fecha del jueves anterior a hoy (si hoy es viernes, es ayer). Buscá: from:(producto@vietur.com.ar OR producto1@vietur.com.ar OR producto2@vietur.com.ar) subject:(textos resumen semanal) -subject:solicitud after:AAAA/MM/DD (jueves).
+1. Calculá la fecha del jueves anterior a hoy (si hoy es viernes, es ayer). Buscá: from:(producto@vietur.com.ar OR producto1@vietur.com.ar OR producto2@vietur.com.ar) subject:((textos resumen semanal) OR (vie news)) -subject:solicitud -subject:calendario after:AAAA/MM/DD (jueves).
 2. Abrí cada hilo con get_thread (formato MINIMAL alcanza para este paso) e identificá los mensajes de esas tres casillas desde el jueves. Usá el message ID, no el thread ID.
 3. Con list_labels verificá si existe la etiqueta "VIE NEWS-revisado". Si no existe, creala.
 4. Un mensaje de esas casillas cuenta como EDICIÓN A REVISAR solo si trae los textos de las noticias (o una versión nueva/modificada de ellos). Las respuestas cortas de confirmación o coordinación ("Perfecto", "Gracias", "Listo", envío de imágenes, etc.) NO cuentan: aplicales la etiqueta "VIE NEWS-revisado" y seguí.
@@ -41,7 +41,7 @@ Correo original: [viewUrl del mensaje con los textos]
 
 **1. Análisis para Agustín** (breve, bullets): cambios y por qué; riesgos; datos pendientes de verificación (qué y dónde verificarlo); Europamundo.
 
-**2. Mensaje para quien mandó los textos** (dirigido a esa persona por su nombre; listo para copiar y enviar, humano, firme pero cordial, corto), solo cambios recomendados por noticia:
+**2. Mensaje para quien mandó los textos** (dirigido a esa persona por su nombre; listo para copiar y enviar, humano, firme pero cordial, corto), solo cambios recomendados por noticia. Redactalo con la skill agustin-koatz-voz, con el saludo que Agustín usa con esa persona según PERSONAS.md (sin apodos que él no use), sin dos puntos ni punto y coma en la prosa y con preguntas solo con signo de cierre.
 - Noticia 1 – [título]: ... (o "OK, sin cambios")
 - Noticia 2 – [título]: ...
 - Noticia 3 – [título]: ...
