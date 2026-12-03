@@ -10,7 +10,7 @@ Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo regla
 - `PERSONAS.md`: equipo, proveedores, clientes y cómo los trata Agustín. Leer antes de redactar a alguien.
 - `SISTEMA.md`: herramientas, IDs técnicos y vencimientos.
 - `dominios/`: reglas propias de cada agente.
-- Nombres de los agentes, usados en todos lados: ORQ, GMAIL, VENTAS, NEWTON, BRIEFING, VIE NEWS, PRESUPUESTOS EM, REPORTE EM, MINUTADOR, LINKEDIN. Detalle en `AGENTES.md`.
+- Nombres de los agentes, usados en todos lados: ORQ, GMAIL, VENTAS, NEWTON, BRIEFING, VIE NEWS, PRESUPUESTOS EM, REPORTE EM, MINUTADOR, LINKEDIN, TELEGRAM. Detalle en `AGENTES.md`.
 - `ARCHIVO/`: lo que ya no rige.
 - `respaldos/` y `prompts/`: copias de código fuera de un repo y de los prompts de las tareas programadas.
 
@@ -59,6 +59,7 @@ Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo regla
 - **Cambio de prompt de una tarea programada:** solo se aplica desde la sesión donde corre la tarea. Si Agustín se lo pide al agente en su chat, el agente lo aplica, verifica con `get_trigger`, actualiza su copia en `prompts/` y deja la entrada en `DECISIONES.md`. Si lo propone ORQ, primero lo aprueba Agustín.
 - **Cambios de personas:** cuando cambia `PERSONAS.md` (alta, baja, casilla o rol), ORQ avisa el mismo día a los agentes que la usan.
 - **Pase entre agentes:** si un agente encuentra algo que le toca a otro, deja en `DECISIONES.md` una entrada que empieza con "PARA <AGENTE>:". ORQ se la pasa a esa sesión en la consolidación de las 19:37. Lo urgente se manda directo por mensaje entre sesiones.
+- **Telegram:** Agustín le habla a los agentes por el bot ADA. TELEGRAM le lleva cada mensaje al agente que corresponde, con sus palabras literales. Ese mensaje vale como pedido de Agustín para el trabajo interno del agente; lo que sale hacia afuera (mails, borrados, permisos, gastos) igual necesita su OK explícito, que puede darlo por ADA. La respuesta a un mensaje que llegó por ADA vuelve por ADA (comando en `SISTEMA.md`, sección Telegram), firmada con el nombre del agente, corta y de a una. Todo aviso que hoy sale como push también se manda por ADA, porque Agustín no mira las notificaciones de Claude. Los mails y el chat de cada agente siguen igual.
 - **Propuestas a Agustín:** listado corto en lenguaje simple, una línea por cambio con el porqué, para contestar sí o no. El detalle, solo si lo pide. Lo que dijo que no, no se vuelve a proponer salvo que cambie algo.
 - **Revisión mensual:** el día 2 de cada mes (o el siguiente hábil) ORQ revisa con todos los agentes y le trae a Agustín la lista de cambios para aprobar.
 - **Una sola fuente de verdad:** si una memoria de dominio contradice este archivo, manda este archivo y se avisa a ORQ.

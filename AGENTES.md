@@ -19,6 +19,7 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 | REPORTE EM | Reporte Ventas Europamundo | `session_01Pa7M7iN7GeaRqEvm1b6nBL` |
 | MINUTADOR | Minutas de reuniones | `session_01Pa7M7g2Na4ZgaoacJGgF67` |
 | LINKEDIN | LinkedIn personal | `session_01Pa7M7gahkkRwgHP3dNYjqz` |
+| TELEGRAM | Cartero: lleva los mensajes de Agustín por el bot ADA al agente que corresponde | `session_01Pa7M7iQQgT5GEvM6Ln8SBc` |
 
 ## Protocolo común (aplica a todos)
 
@@ -134,6 +135,12 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 - **Memoria:** `dominios/LINKEDIN.md` y el repo linkedin-agente. Prompts en `prompts/`.
 - **Bitácora:** conectado desde el 29/11/2026 (lee todo; escribe en `DECISIONES.md` y en su copia de `prompts/`).
 - **Límites:** nada se publica sin OK de Agustín para ese post; solo API oficial; nada confidencial ni inventado; no envía mails. Costo estimado ~USD 6 por mes.
+
+### TELEGRAM · Cartero
+- **Qué hace:** solo lleva y trae. Recibe lo que Agustín le manda al bot ADA (texto o audio ya transcrito), elige el agente por tema o por nombre y se lo pasa con send_message, con sus palabras literales. Le confirma a Agustín por ADA "Se lo pasé a X". No hace tareas ni usa conectores.
+- **Dónde corre:** sesión `session_01Pa7M7iQQgT5GEvM6Ln8SBc` ("TELEGRAM", modelo Sonnet), suscrita al PR buzón `agustinkoatz/vietur-bitacora#1`. Detalle técnico en `SISTEMA.md`, sección Telegram.
+- **Tareas programadas:** ninguna. Lo despierta cada mensaje (1-2 minutos de demora).
+- **Límites:** no cambia ni resume el texto, no decide por los agentes; si no está claro a quién va, le pregunta a Agustín por ADA. No mergea ni cierra el PR buzón.
 
 ## Sesiones que no son agentes
 

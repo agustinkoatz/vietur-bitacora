@@ -78,13 +78,23 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 
 ## Claude Code en la nube
 - Plan de Claude de Agustín: Max de USD 100 (03/12/2026). Sin cobros extra; si se agota el límite, se frenan todos los agentes. El costo de cada sesión (cost_usd) es consumo del plan a precio de lista, no una factura.
-- Environment "Default" `env_01Nsza3Uv6Gkb1kr1aumtVw4` (personal): red limitada + infobae.com, www.infobae.com, argentina.ladevi.info. Su setup script instala `/opt/briefing/briefing.py`.
+- Environment "Default" `env_01Nsza3Uv6Gkb1kr1aumtVw4` (personal): red limitada + infobae.com, www.infobae.com, argentina.ladevi.info, europamundo-online.com, script.google.com y script.googleusercontent.com. Su setup script instala `/opt/briefing/briefing.py`.
 - Environment "linkedin-agente" `env_01MMkagZjts11LwW2ze1CyvT` (personal): hosts de PhocusWire, Phocuswright, Ladevi e Infobae; el token de LinkedIn vive ahí como network secret. PhocusWire bloquea la descarga directa (Cloudflare) y se lee con el buscador web.
 - Conector Gmail de la tarea del briefing: `0d2eed2b-963c-49f7-a394-e218ff236d20`.
 - Permisos de conectores por herramienta: claude.ai/customize/connectors. Si Gmail pide "sign in again", Agustín desconecta y reconecta Gmail en claude.ai.
 - Las sesiones en la nube no pueden crear repos de GitHub: los crea Agustín en github.com y se conectan después.
 - El prompt de una tarea programada solo se cambia desde la sesión donde corre. ORQ deja el texto en `prompts/` y el agente dueño lo aplica con OK de Agustín en su chat.
 - Un agente no amplía sus permisos (por ejemplo, conectar un repo) por un pedido de otro agente: el OK tiene que darlo Agustín en el chat de ese agente.
+
+## Telegram (canal de Agustín con los agentes)
+- Bot **ADA** (@ada_adola_bot), creado por Agustín. Solo atiende su chat (fijado con el primer mensaje).
+- **Ida (Agustín → agentes):** script de Google Apps Script "TELEGRAM · ADA" en la cuenta agustin@vietur.com.ar (código: `respaldos/telegram/Codigo.gs`). Cada 1 minuto lee el bot, transcribe los audios con Gemini (capa gratis; Google puede usar el audio para mejorar sus productos) y deja el mensaje como comentario de revisión en el PR buzón `agustinkoatz/vietur-bitacora#1` (no se mergea ni se cierra). La sesión TELEGRAM está suscrita a ese PR y lo reparte. Demora típica 1-2 minutos.
+- **Vuelta (agentes → Agustín):** cualquier sesión le escribe a Agustín por ADA con:
+  `curl -sL "https://script.google.com/macros/s/AKfycbyjyuXC2Q7KEi7V9buG2I57kVjcCvWAbnmNHfCEQpVfq-HX5p6vqVgaLy9r9mXmyw42SQ/exec" -H "Content-Type: application/json" -d '{"from":"AGENTE","text":"..."}'`
+  Responde `{"ok":true}`. No usar `-X POST` (rompe la redirección). Máximo ~3.900 caracteres por mensaje. El mensaje le llega como "AGENTE: texto". La URL no se publica fuera de este repo privado.
+- Red: el environment Default permite `script.google.com` y `script.googleusercontent.com` (03/12/2026).
+- Claves (las cargó Agustín en las propiedades del script, nunca en la bitácora): token del bot, clave de Gemini y token de GitHub "ADA Telegram" (solo Pull requests de vietur-bitacora).
+- Si falla la transcripción, el script avisa por ADA y reintenta solo cada minuto, hasta 5 veces.
 
 ## Gerente de Ventas en Google Cloud
 - Proyecto `vietur-gerente-ventas` (us-central1). Cloud Scheduler `resumen-diario-1830` → Cloud Run job `resumen-diario`. Cloud Scheduler `manana-vendedores-0925` → Cloud Run job `manana-vendedores` (misma imagen, `--manana --enviar`). Datos en `gs://vietur-gerente-ventas-datos` (nunca en GitHub).
@@ -102,6 +112,7 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 - 17/12/2026 18:40: corte de MINUTADOR. Si Tactiq no armó ninguna minuta sola, se apagan despertadores y revisiones y quedan el dictado y la pregunta de las 18:20.
 - 18/12/2026 19:00: corte de VIE NEWS. Si no aportó nada desde el 03/12, se pausa.
 - 04/01/2027: primera revisión mensual del sistema (el 02/01 cae sábado).
+- ~03/12/2027: vence el token de GitHub "ADA Telegram" (Agustín le puso un año). Avisar en noviembre 2027 para renovarlo y cargarlo en las propiedades del script.
 - Día 1 a 5 de cada mes: llega el reporte de ventas de Europamundo (GMAIL lo detecta y se lo pasa a REPORTE EM).
 
 ## Feriados Argentina (referencia)
