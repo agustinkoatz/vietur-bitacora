@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04",
+ "actualizado": "2026-12-04 19:45",
  "roles": {
   "ORQ": "presidente: cambia todo el sistema por orden de Agustín",
   "GMAIL": "CEO: trabajo diario con Agustín, todo menos cambiar el sistema",
@@ -29,12 +29,6 @@
      "24/12 07:43",
      "renovación de GMAIL"
     ]
-   ],
-   "pausadas": [
-    "trig_01FWjftHJtBMNJy7E5tK8BEV",
-    "trig_01Ufh3gpW8mnb5oeT94qUdre",
-    "trig_01JgwfqSDuFtvYPwBebA4CSW",
-    "trig_014FDFdcipqi8yx2NCYrnBcZ"
    ]
   },
   "GMAIL": {
@@ -85,10 +79,6 @@
      "17/12 18:40",
      "corte"
     ]
-   ],
-   "pausadas": [
-    "trig_01HFxFJKDoYFxajQA9WZPn8w",
-    "trig_018xMR6Gr1fgFr9rGQYhMNxF"
    ]
   },
   "NEWTON": {
@@ -114,10 +104,6 @@
      "18/12 19:00",
      "corte"
     ]
-   ],
-   "pausadas": [
-    "trig_01NhZnKRN4cFdnCydfV7BBQH",
-    "trig_01D7aRgd8pFiGZDEqNqsLRc7"
    ],
    "por_evento": "GMAIL le pasa los textos de Producto"
   },
@@ -172,14 +158,9 @@
    ]
   },
   "TELEGRAM": {
-   "sesion": "nueva por mensaje",
-   "tareas": [
-    [
-     "trig_01YBjZUReEst663gBKJuQ2Wh",
-     "por evento",
-     "cartero ADA"
-    ]
-   ]
+   "sesion": "session_01Pa7M7iQQgT5GEvM6Ln8SBc",
+   "tareas": [],
+   "por_evento": "cada mensaje de ADA llega como comentario al PR buzón vietur-bitacora#1"
   }
  },
  "flujos": [

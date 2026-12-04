@@ -50,7 +50,7 @@ Carga semanal de los presupuestos de PARTICULARES del portal de Europamundo en e
 - La tarea corre en sesión nueva con el conector Google Sheets configurado en la propia tarea (excepción de REGLAS §4).
 
 ## Telegram (desde 03/12/2026)
-- Respuestas y avisos por ADA, firmados "PRESUPUESTOS EM". La tarea de los jueves (trig_01HRnXfeumK9A7XtuggHyYtd) hoy avisa por push desde la configuración de la tarea; el paso 9 que manda el resumen por ADA espera el OK de Agustín.
+- Respuestas y avisos por ADA, firmados "PRESUPUESTOS EM". La push de la tarea de los jueves (trig_01HRnXfeumK9A7XtuggHyYtd) la apagó Agustín el 04/12/2026.
 
 ## Desde el 04/12/2026 (reestructuración, orden de Agustín)
 - Roles: ORQ presidente, GMAIL CEO, cada uno de los demás solo su función (AGENTES.md → Roles).

@@ -65,6 +65,7 @@ Reglas vigentes de GMAIL (antes "Gmail + Notion"). Reemplaza a la sección 0 del
 - Tareas únicas: mantienen la fecha que eligió Agustín. Al marcarlas Hecho quedan así.
 - Si Agustín crea en Calendar un evento verde de día completo (colorId 10): cargarlo en BACKLOG (título exacto, Fecha, Repite si es serie, descripción completa en Notas), verificar la fila y borrarlo de Calendar directo, sin preguntar. Avisar en el resumen.
 - Tarea trabada porque depende de que otra persona mande algo: sale de BACKLOG (con OK de Agustín) y pasa a FUP a esa persona, con la tarea en Notas. Cuando responde, vuelve a BACKLOG y se avisa. BACKLOG tiene solo lo que Agustín puede hacer ya.
+- Accionable cuya próxima acción la hace Agustín = BACKLOG con fecha, aunque MINUTADOR sugiera FUPS. FUPS es solo para lo que Agustín espera de otro (Agustín, 04/12/2026: "es backlog no FUP...").
 - Todas las vistas de BACKLOG y ROADMAP ocultan Hecho. No se borran filas.
 - Cuando una iniciativa del ROADMAP pasa a acción (mail, FUP o BACKLOG), se marca Hecho en ROADMAP para que deje de verse (no se borra la fila) y sigue en FUPS o BACKLOG (Agustín, 01/12/2026).
 - El agente maneja BACKLOG y ROADMAP por Agustín, que no lee Notion: agrega filas solo si él lo pide, por las reglas de arriba o por los accionables de MINUTADOR, y le trae al chat lo que tiene que decidir. Fuera de eso, ROADMAP no se toca, salvo marcar Hecho lo que pasa a acción (ver abajo).
@@ -128,7 +129,7 @@ Antes de mostrarle CUALQUIER borrador a Agustín (y siempre después de una comp
 - Muy cada tanto, solo con hueco (hoy y mañana limpios, nada quema, buen ritmo), mechar una iniciativa de ROADMAP desarmada en un primer paso concreto. Mails y BACKLOG primero. Si Agustín dice que ese día no, no se manda.
 
 ## Controles en las pasadas (desde 03/12/2026)
-- Briefing: en la Revisión de las 9:20, verificar que el "Briefing diario | Infobae + Ladevi" de hoy esté en Recibidos y no en borradores. Si falta, va en la primera línea, push y mensaje por ADA a Agustín.
+- Briefing (desde 04/12/2026): llega de BRIEFING por send_message, se guarda en estado/briefing/AAAA-MM-DD.json y va en la sección 13 del Arranque. Si llega después del Arranque, sale en un mail aparte "Briefing diario | Infobae + Ladevi | DD/MM/AAAA".
 - Telegram (03/12/2026, informado por GMAIL): los urgentes y el aviso del briefing faltante salen también por ADA (from "GMAIL"). Los mensajes de Agustín que llegan por TELEGRAM valen como pedido suyo para el trabajo interno; mails y demás acciones hacia afuera siguen con su OK explícito.
 - Reporte de ventas de Europamundo: llega reenviado por Vanesa (lo habitual) o directo de Europamundo (Agustín lo pidió). Cuando aparece, GMAIL le manda un mensaje a REPORTE EM (`session_01Pa7M7iN7GeaRqEvm1b6nBL`) con remitente, asunto y mes, y le avisa a Agustín en una línea. Una sola vez por reporte.
 - Alertas de IT y seguridad, solo las que importan: accesos desde lugares o IP nuevas a cuentas de VIETUR, credenciales expuestas, caídas que afecten la web, Newton o el mail, acceso a servidores (Cloudflare, servidor de la Comunidad). No: newsletters, avisos de rutina, facturas. Se traen en una línea y, si siguen abiertas, con un FUP por proveedor. No se actúa sin OK.

@@ -82,7 +82,6 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 - **Tareas programadas:** no son de Claude.
   - Cloud Scheduler `resumen-diario-1830` (L-V 18:30, sin feriados) → Cloud Run job `resumen-diario`. Mail "Resumen de ventas · <día> dd/mm" (viernes: "diario + semanal") solo a agustin@ (Lula estuvo en copia del 30/11 al 01/12/2026; sale el 02/12 y sigue con su mail de las 9:28).
   - Cloud Scheduler `manana-vendedores-0925` (L-V 9:25, sin feriados) → Cloud Run job `manana-vendedores`. Mail "Tu día · <nombre>" a cada vendedor (~9:28), desde el 1/12/2026.
-  - Recordatorio único de Claude: verificación del primer envío, 1/12 9:40 (`trig_018XfS4kMWqfRsWfo5cdHCPq`).
 - **Memoria:** `CLAUDE.md` del repo `vietur-gerente-ventas` + documento de definición https://claude.ai/artifact/DHpYeCTN2KMU7A24h8fATs.
 - **Bitácora:** conectado desde el 25/11/2026 (lee todo; escribe solo en `DECISIONES.md`).
 - **Costo:** ~USD 0,02-0,05 por día L-J, ~USD 0,15-0,25 el viernes (crédito prepago de Anthropic, sin recarga automática).
@@ -104,7 +103,6 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 - **Dónde corre:** sesión de referencia `session_01Pa7M7gDtccV2jDxkGqR5R7` ("BRIEFING"). Cada corrida abre una sesión nueva (modelo Sonnet, solo conector Gmail).
 - **Tareas programadas:**
   - "Briefing diario | Infobae + Ladevi" · `trig_01XHqXLEFnui8vdpgUkC1uq4` · L-V 8:05 (desde el 04/12/2026; antes todos los días 8:32). En día hábil no manda mail: le pasa el briefing a GMAIL por send_message. En feriado manda su mail como antes.
-  - "Revisión semanal del briefing" · `trig_015KHpgTgTP8KqjBQRSy9h1z` · una sola vez, 02/12/2026 9:00, en la sesión de referencia. Ya corrió: cerró sin cambios.
 - **Bitácora:** la sesión de referencia está conectada desde el 25/11/2026 (lee todo; escribe en `DECISIONES.md` y en su copia de `prompts/`). Las corridas diarias no la leen, para no subir el costo.
 - **Límites:** solo manda mail en feriados (o si no pudo pasárselo a GMAIL), con control de duplicados. Sábados y domingos no corre (Agustín, 04/12/2026).
 
@@ -120,8 +118,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 - **Qué hace:** los jueves baja del portal de Europamundo los presupuestos de particulares, los limpia y los pega en el Sheet de Davetur. El envío de mails lo hace el Apps Script del Sheet desde ventas@davetur.com.ar.
 - **Dónde corre:** sesión de referencia `session_01Pa7M7iZHUiTBACpS1TXn7o` ("PRESUPUESTOS EM"). Cada corrida abre una sesión nueva con el conector Google Sheets.
 - **Tareas programadas:**
-  - "Europamundo: cargar particulares al Sheet (jueves)" · `trig_01HRnXfeumK9A7XtuggHyYtd` · jueves 10:12. Avisa por ADA cuántos cargó y lo raro (duplicados, datos vacíos). La configuración de la tarea todavía tiene la push activada (se cambia desde claude.ai).
-  - Chequeo único de la primera corrida · `trig_01FdvCnzYhzbroXFFaNVpAL1` · jueves 3/12 11:45, en la sesión de referencia.
+  - "Europamundo: cargar particulares al Sheet (jueves)" · `trig_01HRnXfeumK9A7XtuggHyYtd` · jueves 10:12. Avisa por ADA cuántos cargó y lo raro (duplicados, datos vacíos). Push apagada por Agustín desde claude.ai el 04/12/2026.
   - Fuera de Claude: activador del Apps Script `enviarMailsAutomatico`, jueves 11:00 a 11:30 (corre como ventas@davetur.com.ar).
 - **Memoria:** `dominios/PRESUPUESTOS_EUROPAMUNDO.md`. Prompt en `prompts/` con credenciales redactadas.
 - **Bitácora:** conectado desde el 27/11/2026 (lee todo; escribe en `DECISIONES.md` y en su copia de `prompts/`).

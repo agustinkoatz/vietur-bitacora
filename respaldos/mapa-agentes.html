@@ -129,11 +129,11 @@ footer{color:var(--soft);font-size:14px}
 <p class="sub">La bitácora es el repositorio privado vietur-bitacora en GitHub. Es la única fuente de verdad: si algo choca con lo que recuerda un agente, manda la bitácora.</p>
 <div class="route">
 <div class="stop"><b>1. Decidís</b><span>Le marcás un criterio a cualquier agente, en su chat o por ADA</span></div>
-<div class="stop"><b>2. Se anota</b><span>El agente lo agrega en el momento al final de DECISIONES</span></div>
+<div class="stop"><b>2. Se anota</b><span>El agente lo anota en el momento como un archivo nuevo en decisiones/</span></div>
 <div class="stop"><b>3. ORQ ordena</b><span>L-V 19:37 lo pasa a REGLAS o al manual del agente</span></div>
 <div class="stop"><b>4. Todos leen</b><span>Cada agente lee REGLAS al arrancar y su manual cuando la tarea lo pide</span></div>
 </div>
-<p class="back">Y vuelve a empezar con tu próxima decisión. Los viernes 19:07 ORQ guarda una copia en Drive.</p>
+<p class="back">Y vuelve a empezar con tu próxima decisión. Los viernes, después de consolidar, ORQ guarda una copia en Drive.</p>
 <div class="scroll">
 <table class="stack">
 <thead><tr><th>Archivo</th><th>Qué tiene</th><th>Quién lo escribe</th></tr></thead>
@@ -179,7 +179,7 @@ footer{color:var(--soft);font-size:14px}
 <ul class="flows">
 <li><span class="pair">Chat del agente</span><span>Cada uno tiene su sesión en Claude con su nombre. Es donde trabajás con GMAIL el ping-pong del día.</span></li>
 <li><span class="pair">Bot ADA</span><span>Le escribís o le mandás un audio por Telegram. TELEGRAM se lo lleva al agente que corresponde con tus palabras, y la respuesta vuelve por ADA.</span></li>
-<li><span class="pair">Mails</span><span>Arranque del día 8:20, Briefing 8:32, Resumen de ventas 18:30 y Newton los viernes 17:30.</span></li>
+<li><span class="pair">Mails</span><span>Arranque del día 8:20 con el briefing adentro, Resumen de ventas 18:30 y Newton los viernes 17:30.</span></li>
 </ul>
 </div>
 </div>
@@ -191,16 +191,16 @@ footer{color:var(--soft);font-size:14px}
 {
 const L={cmd:{n:'Comando',c:'var(--black)',d:'Coordina el sistema y lleva tus mensajes'},dia:{n:'Día a día',c:'var(--blue)',d:'Tu correo, agenda, reuniones y noticias'},com:{n:'Comercial',c:'var(--red)',d:'Ventas, Europamundo y Davetur'},pro:{n:'Producto y marca',c:'var(--green)',d:'Newton, VIE NEWS y LinkedIn'}};
 const A=[
-{id:'orq',n:'ORQ',l:'cmd',s:'Orquestador',q:'Coordina a los agentes y mantiene la bitácora. No hace el trabajo de otro agente.',w:['L-V 19:37 consolida la bitácora','Viernes 19:07 respaldo en Drive','Domingo 14:53 control semanal','Día 2 de cada mes, revisión con lista sí/no','Cada 20 días renueva la sesión de GMAIL'],h:'Bitácora (GitHub), Drive, ADA',o:'Avisos y listas para aprobar, en su chat y por ADA',x:'Pide tu OK para todo lo que sale hacia afuera'},
-{id:'telegram',n:'TELEGRAM',l:'cmd',s:'Lleva tus mensajes de ADA',q:'Recibe lo que le mandás al bot ADA, texto o audio, y se lo pasa al agente que corresponde con tus palabras literales.',w:['Cada vez que le escribís (1 a 2 minutos de demora)'],h:'Bot ADA, Apps Script, Gemini para los audios',o:'"Se lo pasé a X" por ADA',x:'No hace tareas, no resume ni cambia tu texto'},
-{id:'gmail',n:'GMAIL',l:'dia',s:'Tu asistente diario',q:'Procesa Recibidos y Enviados, sigue los FUP, rueda el BACKLOG, cruza la agenda y revisa borradores.',w:['L-V 8:20 Arranque del día','9:20 a 19:20, cada 2 horas, pasada liviana','18:25 pregunta si puntúa el día'],h:'Gmail, Calendar, Notion (FUPS, BACKLOG, ROADMAP)',o:'Mail "Arranque del día" y el ping-pong en su chat',x:'No envía ni responde por vos sin pedido. ORQ renueva su sesión cada 20 días'},
-{id:'minutador',n:'MINUTADOR',l:'dia',s:'Minutas de reuniones',q:'Minuta tus Meet con la transcripción de Tactiq, guarda la minuta en MINUTAS y le pasa los accionables a GMAIL.',w:['L-V 8:43 programa un despertador por reunión','12:13 y 16:13 red de seguridad','18:20 te pregunta qué reuniones dictar'],h:'Calendar, Drive (Tactiq), Notion MINUTAS',o:'Resumen por ADA y la pregunta de las 18:20',x:'No usa Gmail. Corte el 17/12 si Tactiq no arma minutas solo'},
-{id:'briefing',n:'BRIEFING',l:'dia',s:'Briefing de noticias',q:'Arma el briefing del día con Infobae y la inteligencia competitiva de Ladevi.',w:['Todos los días 8:32, fines de semana incluidos'],h:'Gmail, Infobae, Ladevi',o:'Mail "Briefing diario"',x:'Un mail por día. Cada corrida es una sesión nueva'},
+{id:'orq',n:'ORQ',l:'cmd',s:'Orquestador',q:'Coordina a los agentes y mantiene la bitácora. No hace el trabajo de otro agente.',w:['L-V 19:37 controla los latidos y consolida la bitácora','Viernes 19:37 además respaldo en Drive','Domingo 14:53 control semanal','Día 2 de cada mes, revisión con lista sí/no','Cada 20 días renueva la sesión de GMAIL'],h:'Bitácora (GitHub), Drive, ADA',o:'Avisos y listas para aprobar, en su chat y por ADA',x:'Pide tu OK para todo lo que sale hacia afuera'},
+{id:'telegram',n:'TELEGRAM',l:'cmd',s:'Lleva tus mensajes de ADA',q:'Recibe lo que le mandás al bot ADA, texto o audio, y se lo pasa al agente que corresponde con tus palabras literales.',w:['Cada vez que le escribís (1 a 2 minutos de demora)'],h:'Bot ADA, Apps Script que deja cada mensaje en el buzón de GitHub, Gemini para los audios',o:'"Se lo pasé a X" por ADA',x:'No hace tareas, no resume ni cambia tu texto'},
+{id:'gmail',n:'GMAIL',l:'dia',s:'Tu asistente diario',q:'Procesa Recibidos y Enviados, sigue los FUP, rueda el BACKLOG, cruza la agenda y revisa borradores.',w:['L-V 8:20 Arranque del día, con el briefing adentro','11:20, 14:20 y 17:20 pasada sin mails','18:25 Cierre: reuniones sin minuta y si puntúa el día'],h:'Gmail, Calendar, Notion (FUPS, BACKLOG, ROADMAP)',o:'Mail "Arranque del día", el Cierre por ADA y el ping-pong en su chat',x:'No envía ni responde por vos sin pedido. ORQ renueva su sesión cada 20 días'},
+{id:'minutador',n:'MINUTADOR',l:'dia',s:'Minutas de reuniones',q:'Minuta tus Meet con la transcripción de Tactiq, guarda la minuta en MINUTAS y le pasa los accionables a GMAIL.',w:['L-V 12:13 y 16:13 minuta las reuniones terminadas','18:10 última pasada y lista de reuniones sin minuta para el Cierre de GMAIL','A pedido por ADA: "minutá la de recién"'],h:'Calendar, Drive (Tactiq), Notion MINUTAS',o:'Resumen por ADA',x:'No usa Gmail. Corte el 17/12 si los accionables no llegan solos a Notion'},
+{id:'briefing',n:'BRIEFING',l:'dia',s:'Briefing de noticias',q:'Arma el briefing del día con Infobae y la inteligencia competitiva de Ladevi y se lo pasa a GMAIL.',w:['L-V 8:05, sin fines de semana'],h:'Gmail, Infobae, Ladevi',o:'Sección "Briefing del día" dentro del Arranque. En feriado, mail aparte',x:'Cada corrida es una sesión nueva'},
 {id:'ventas',n:'VENTAS',l:'com',s:'Gerente de Ventas IA',q:'Lee las 4 casillas de ventas en solo lectura, clasifica con IA y mide la gestión de cada vendedor.',w:['L-V 9:25 mail "Tu día" a cada vendedor','L-V 18:30 Resumen de ventas (viernes con semanal)'],h:'Google Cloud, API de Anthropic con crédito prepago, Planilla Cotizaciones',o:'Mail "Resumen de ventas" 18:30',x:'Corre en Google Cloud, no en Claude. Pedidos de IA de más de USD 0,50 piden OK'},
-{id:'presupuestos-em',n:'PRESUPUESTOS EM',l:'com',s:'Presupuestos Europamundo',q:'Los jueves baja del portal de Europamundo los presupuestos de particulares y los carga en el Sheet de Davetur.',w:['Jueves 10:12 carga','Jueves 11:00 el Sheet manda los mails desde Davetur'],h:'Portal de Europamundo, Google Sheets',o:'Push al terminar',x:'No manda mails ni borra filas'},
+{id:'presupuestos-em',n:'PRESUPUESTOS EM',l:'com',s:'Presupuestos Europamundo',q:'Los jueves baja del portal de Europamundo los presupuestos de particulares y los carga en el Sheet de Davetur.',w:['Jueves 10:12 carga','Jueves 11:00 el Sheet manda los mails desde Davetur'],h:'Portal de Europamundo, Google Sheets',o:'Aviso por ADA al terminar',x:'No manda mails ni borra filas'},
 {id:'reporte-em',n:'REPORTE EM',l:'com',s:'Reporte Ventas Europamundo',q:'Carga el reporte mensual de Europamundo en la solapa VENTA EUROPAMUNDO de Numbers, contra el año anterior.',w:['A pedido. El reporte llega del 1 al 5 de cada mes y se lo pasa GMAIL'],h:'Gmail en lectura, planilla Numbers',o:'La solapa actualizada',x:'Solo toca esa solapa'},
-{id:'newton',n:'NEWTON',l:'pro',s:'PM de Newton',q:'Sigue el desarrollo de Newton en Trello y arma el resumen semanal.',w:['Viernes 17:30 resumen a vos y versión informativa a Alberto'],h:'Trello, Gmail, Doc de historial',o:'Mail "Newton | Resumen semanal"',x:'Trello en solo lectura'},
-{id:'vie-news',n:'VIE NEWS',l:'pro',s:'Revisión del newsletter',q:'Revisa los textos semanales que manda Producto y propone correcciones y un mensaje listo para quien los mandó.',w:['Viernes cada hora, de 8:38 a 18:38'],h:'Gmail (etiqueta VIE NEWS-revisado)',o:'Push cuando hay revisión',x:'No envía. Corte el 18/12 si no aporta'},
+{id:'newton',n:'NEWTON',l:'pro',s:'PM de Newton',q:'Sigue el desarrollo de Newton en Trello y arma el resumen semanal.',w:['Viernes 17:30 resumen a vos y borrador para Alberto','Viernes 18:30 sale a Alberto, salvo que digas "no a Alberto"'],h:'Trello, Gmail, Doc de historial',o:'Mail "Newton | Resumen semanal"',x:'Trello en solo lectura'},
+{id:'vie-news',n:'VIE NEWS',l:'pro',s:'Revisión del newsletter',q:'Revisa los textos semanales que manda Producto y propone correcciones y un mensaje listo para quien los mandó.',w:['Cuando GMAIL detecta los textos de Producto y se los pasa'],h:'Gmail (etiqueta VIE NEWS-revisado)',o:'Aviso por ADA cuando hay revisión',x:'No envía. Corte el 18/12 si no aporta'},
 {id:'linkedin',n:'LINKEDIN',l:'pro',s:'Tu LinkedIn personal',q:'Ideas, redacción, calendario y publicación de tus posts.',w:['Lunes 9:47 plan semanal con 3 borradores','Ma, mi y ju 11:07 publica lo aprobado'],h:'API oficial de LinkedIn, repo propio',o:'Borradores en su chat',x:'Nada se publica sin tu OK para ese post'}
 ];
 const by=Object.fromEntries(A.map(a=>[a.id,a]));
@@ -237,24 +237,23 @@ document.getElementById('cards').innerHTML=A.map(a=>`<article class="card" id="$
 
 const row=(t,id,txt,sm,mail)=>`<li><span class="t">${t}</span><span class="w" style="--c:${col(id)}"><span class="dot"></span><span><b>${by[id].n}</b>${mail?`<span class="tag" style="--c:${col(id)}">mail</span>`:''} ${txt}${sm?`<small>${sm}</small>`:''}</span></span></li>`;
 document.getElementById('day').innerHTML=[
-['8:20','gmail','Arranque del día','El único mail de GMAIL: urgentes, tareas, FUP, borradores y agenda',1],
-['8:32','briefing','Briefing diario','Infobae y Ladevi, todos los días',1],
-['8:43','minutador','Programa los despertadores','Uno por cada reunión con Meet, 5 minutos después del fin'],
-['9:20 a 19:20','gmail','Pasada cada 2 horas','Ordena lo nuevo, sin mandarte mails'],
+['8:05','briefing','Briefing de noticias','Se lo pasa a GMAIL para el Arranque'],
+['8:20','gmail','Arranque del día','El único mail de GMAIL: urgentes, tareas, FUP, borradores, agenda y briefing',1],
+['11:20 · 14:20 · 17:20','gmail','Pasadas','Ordena lo nuevo, sin mandarte mails'],
 ['9:25','ventas','"Tu día" a cada vendedor','Sale por Google Cloud, llega ~9:28'],
-['12:13 · 16:13','minutador','Red de seguridad','Suma reuniones agregadas o movidas'],
-['18:20','minutador','Pregunta qué reuniones dictar','Solo si hubo reuniones sin minuta'],
-['18:25','gmail','Pregunta si puntúa el día','Si decís que sí, arma el análisis de cierre'],
+['12:13 · 16:13','minutador','Minuta las reuniones','Las terminadas que tengan transcripción'],
+['18:10','minutador','Última pasada','Deja la lista de reuniones sin minuta para el Cierre'],
+['18:25','gmail','Cierre del día','Por ADA: reuniones sin minuta y si puntúa el día'],
 ['18:30','ventas','Resumen de ventas','Viernes con el bloque semanal',1],
-['19:37','orq','Consolida la bitácora','Pasa tus decisiones del día a reglas y manuales']
+['19:37','orq','Consolida la bitácora','Controla que cada tarea haya corrido y pasa tus decisiones del día a reglas y manuales']
 ].map(r=>row(...r)).join('');
 document.getElementById('week').innerHTML=[
 ['Lun 9:47','linkedin','Plan semanal','3 borradores en su chat'],
 ['Ma mi ju 11:07','linkedin','Publica','Solo los posts que aprobaste'],
 ['Jue 10:12','presupuestos-em','Carga particulares','El Sheet de Davetur manda los mails a las 11:00'],
-['Vie 8:38 a 18:38','vie-news','Revisión del VIE NEWS','Cada hora, push si hay revisión'],
-['Vie 17:30','newton','Resumen semanal','A vos y una versión informativa a Alberto',1],
-['Vie 19:07','orq','Respaldo en Drive','Una copia con fecha de la bitácora'],
+['Vie 17:30','newton','Resumen semanal','A vos, con el borrador para Alberto',1],
+['Vie 18:30','newton','Envío a Alberto','Sale salvo que digas "no a Alberto"'],
+['Vie 19:37','orq','Respaldo en Drive','Una copia con fecha de la bitácora'],
 ['Dom 14:53','orq','Control semanal','Revisa leyendo y solo escribe si algo no cierra'],
 ['Día 1 a 5','reporte-em','Reporte de Europamundo','GMAIL lo detecta y se lo pasa'],
 ['Día 2','orq','Revisión mensual','Lista de cambios para que digas sí o no'],
@@ -263,13 +262,14 @@ document.getElementById('week').innerHTML=[
 
 document.getElementById('files').innerHTML=[
 ['REGLAS_VIGENTES','Las reglas que rigen hoy para todos','ORQ'],
-['DECISIONES','Todo lo que decidís, anotado en el momento. Solo se agrega al final','Todos los agentes'],
+['decisiones/','Todo lo que decidís, un archivo por decisión, anotado en el momento','Todos los agentes'],
+['DECISIONES','Histórico hasta el 04/12/2026, ya no se escribe','Nadie'],
 ['AGENTES','Quién es cada agente, dónde corre y sus tareas programadas','ORQ'],
 ['PERSONAS','Equipo, proveedores y clientes, y cómo les escribís','ORQ'],
 ['SISTEMA','Herramientas, mapa del día y vencimientos','ORQ'],
 ['dominios/','El manual propio de cada agente','ORQ'],
 ['prompts/','Copia de las instrucciones de cada tarea programada','Cada agente la suya'],
-['estado/','Traspasos cuando se renueva una sesión','La sesión que se va'],
+['estado/','Latidos de cada tarea, briefing del día, lista de MINUTADOR, vetos de NEWTON y traspasos','Cada agente lo suyo'],
 ['revisiones/','Lo que cada agente aporta en la revisión mensual','Todos los agentes'],
 ['respaldos/','Copias de la skill de tu voz y del código de ADA','ORQ'],
 ['ARCHIVO/','Lo que ya no rige','ORQ']
@@ -278,14 +278,16 @@ document.getElementById('files').innerHTML=[
 document.getElementById('flows').innerHTML=[
 ['TELEGRAM','cualquier agente','Tus mensajes y audios de ADA, palabra por palabra'],
 ['MINUTADOR','GMAIL','Los accionables de cada reunión, para FUPS, BACKLOG o ROADMAP'],
+['BRIEFING','GMAIL','El briefing del día para el Arranque'],
+['GMAIL','VIE NEWS','Los textos de Producto para revisar'],
 ['GMAIL','REPORTE EM','El reporte mensual de ventas de Europamundo cuando llega'],
-['Cualquier agente','ORQ','Lo que le toca a otro, como entrada "PARA AGENTE" en DECISIONES'],
+['Cualquier agente','el que corresponda','Lo que le toca a otro, por mensaje directo'],
 ['ORQ','todos','Las reglas nuevas cada noche, los cambios de personas, la revisión mensual y el aviso cuando cambia la sesión de GMAIL'],
-['Todos','vos','Los avisos importantes por ADA, además del chat']
+['Todos','vos','Todos los avisos por ADA, sin push']
 ].map(([a,b,t])=>`<li><span class="pair">${a}<em>→</em>${b}</span><span>${t}</span></li>`).join('');
 
 document.getElementById('due').innerHTML=[
-['17/12','Corte de MINUTADOR si Tactiq no armó minutas solo. ORQ te pregunta si apagamos las push donde ya avisa ADA'],
+['17/12','Corte de MINUTADOR: si los accionables no llegaron solos a Notion, te pregunta si apaga sus pasadas'],
 ['18/12','Corte de VIE NEWS si no aportó nada desde el 03/12'],
 ['24/12','Primera renovación automática de GMAIL'],
 ['04/01','Primera revisión mensual del sistema'],
