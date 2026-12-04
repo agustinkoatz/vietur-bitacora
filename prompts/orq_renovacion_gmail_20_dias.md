@@ -20,3 +20,6 @@
 8. AGENTES: mandale a TODOS los agentes activos de la tabla de AGENTES.md (menos GMAIL) un send_message "ORQ → <AGENTE>" con el id nuevo y el viejo. A MINUTADOR pedile además que cambie el id de GMAIL en el paso d. de sus tareas trig_012PazVzVcQJu5gBwPhj7tRw y trig_018xMR6Gr1fgFr9rGQYhMNxF, verifique con get_trigger y actualice prompts/. Revisá con grep que no quede el id viejo en prompts/ ni en dominios/.
 9. Avisale a Agustín en una línea, en este chat y por ADA (comando de SISTEMA.md, sección Telegram, from "ORQ"): que GMAIL se renovó, que el chat se llama "GMAIL" y que si quiere la separe al nivel superior de la barra (ORQ no puede hacerlo).
 10. Programá la próxima renovación con send_later para dentro de 20 días a las 07:43 (hora Argentina), con este mismo texto, y anotá la fecha en AGENTES.md.
+
+
+Actualizado 04/12/2026 14:18 (ORQ): paso 5 borra las tareas viejas en vez de pausarlas; paso 8 manda la tabla nueva a la sesión TELEGRAM. Verificado con get_trigger.

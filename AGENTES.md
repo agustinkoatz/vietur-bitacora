@@ -57,11 +57,9 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 - **Tareas programadas** (todas en su sesión):
   - "ORQ · Consolidación diaria de la bitácora" · `trig_01AR9c6XSL4TvSUBXc2r4LGT` · L-V 19:37. Primero controla los latidos del día (avisa por ADA solo lo que falte o falló), después pasa las decisiones/ nuevas a reglas y dominios. Los viernes termina con el respaldo en Drive.
   - "ORQ · Control semanal de agentes (domingo)" · `trig_01HL5aAEiyJuVvLcQLPRUCNJ` · domingos 14:53. Compara las tareas reales contra este archivo y revisa latidos de la semana; resultado por chat y ADA.
-  - "ORQ · Respaldo semanal de la bitácora en Drive" · `trig_01FWjftHJtBMNJy7E5tK8BEV` · PAUSADA desde el 04/12/2026 (el respaldo lo hace la consolidación de los viernes).
   - "ORQ · Renovación de GMAIL (cada 20 días)" · una sola vez, se reprograma sola · próxima jueves 24/12/2026 07:43 (`trig_01299fivC5bD8k1LcQxuvnb9`).
   - "ORQ · Revisión mensual del sistema de agentes" · `trig_01QDy6ib9X47Hpm12DCGTGNu` · primer día hábil desde el 2 de cada mes, 10:13 (la tarea dispara el 2 y, si no es hábil, se reprograma al siguiente hábil). Consulta a los agentes y le trae a Agustín la lista de cambios para aprobar sí/no. Primera: 04/01/2027.
   - Seguimiento de la reestructuración (una sola vez): 04/12 20:05 control del viernes (`trig_01TWFAgkpkX2GZ5LZ8JTcTg9`); 07/12 8:40, 12:30 y 19:50 (`trig_016z6TphyAZo5Qo7DXqE4H5i`, `trig_01WgmySkqCsvq8xLD1vxGuwD`, `trig_018xHzy5LbUcAifBeJVmT6mk`); 09/12 9:00 feriado (`trig_01JoP6Bz6eL9AZQY1xfNCqry`); 11/12 20:15 viernes (`trig_0181ee18LTusFYV4JaLiLVge`).
-  - Pausadas: pregunta de las push del 17/12 (`trig_01Ufh3gpW8mnb5oeT94qUdre`, se resolvió el 04/12), verificación del Arranque del 07/12 9:13 (`trig_01JgwfqSDuFtvYPwBebA4CSW`, la reemplaza la de las 8:40), recordatorio del domingo 06/12 (`trig_014FDFdcipqi8yx2NCYrnBcZ`).
 - **Permisos y límites:** presidente del sistema (ver Roles). Escribe en `vietur-bitacora` y cambia horarios, estado y texto de las tareas de todos. Las instrucciones de una tarea atada a otra sesión se las manda al agente para que las aplique desde su sesión.
 
 ### GMAIL
@@ -114,7 +112,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 - **Qué hace:** revisa los textos semanales del VIE NEWS que llegan de producto@, producto1@ o producto2@ y propone correcciones para Agustín y un mensaje listo para quien los mandó.
 - **Dónde corre:** sesión `session_01Pa7M7gLunZMuKat5FFgVVh` ("VIE NEWS").
 - **Corre por evento** desde el 04/12/2026: GMAIL detecta los textos de Producto y se los pasa por send_message. Procedimiento en `estado/fase2-textos/VIE_NEWS_por_evento.md`.
-- **Tareas programadas:** "Revisión semanal VIE NEWS" · `trig_01NhZnKRN4cFdnCydfV7BBQH` · PAUSADA (también su reactivador `trig_01D7aRgd8pFiGZDEqNqsLRc7`). Control de corte única `trig_01XR3ywVRJyag9YSEX5xYfa9` · 18/12/2026 19:00: cuenta las correcciones que Producto aceptó.
+- **Tareas programadas:** ninguna fija: corre por evento, cuando GMAIL le pasa los textos de Producto (ver `estado/fase2-textos/VIE_NEWS_por_evento.md`). Control de corte única `trig_01XR3ywVRJyag9YSEX5xYfa9` · 18/12/2026 19:00: cuenta las correcciones que Producto aceptó.
 - **Bitácora:** conectado desde el 25/11/2026 (lee todo; escribe solo en `DECISIONES.md`).
 - **Límites:** no envía, no responde, no crea borradores. Solo crea/aplica la etiqueta "VIE NEWS-revisado". Avisa por ADA cuando hay revisión.
 
@@ -143,7 +141,6 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 - **Tareas programadas** (todas en su sesión):
   - "MINUTADOR · Revisión de reuniones (12:13 y 16:13)" · `trig_012PazVzVcQJu5gBwPhj7tRw` · L-V 12:13 y 16:13. Pasadas principales desde el 04/12/2026: minutan todas las reuniones terminadas sin minuta.
   - "MINUTADOR · Pasada 18:10 y lista para el Cierre" · `trig_01FDHm4n5zbCxA429dmonsiJ` · L-V 18:10. Minuta lo que falte y deja en `estado/minutador/AAAA-MM-DD.md` las reuniones sin transcripción para el Cierre de GMAIL.
-  - PAUSADAS desde el 04/12/2026: despertadores 8:43 (`trig_01HFxFJKDoYFxajQA9WZPn8w`) y pregunta de las 18:20 (`trig_018xMR6Gr1fgFr9rGQYhMNxF`, la pregunta pasó al Cierre de GMAIL).
   - Corte única · `trig_01TYoP1igoZ8u18MyoSJpvHP` · 17/12/2026 18:40. Criterio: si los accionables de las reuniones llegaron a FUPS, BACKLOG o ROADMAP sin que Agustín los cargue.
   - A pedido por ADA: "minutá la de recién".
 - **Estado:** en producción desde el 27/11/2026. La única minuta de grabación (MINUTA-2, 30/11) se hizo a pedido por chat, no sola: el circuito automático con Tactiq todavía no armó ninguna minuta sola (al 03/12). Corte el 17/12/2026.
@@ -164,7 +161,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 
 ### TELEGRAM · Cartero
 - **Qué hace:** solo lleva y trae. Recibe lo que Agustín le manda al bot ADA (texto o audio ya transcrito), elige el agente por tema o por nombre y se lo pasa con send_message, con sus palabras literales. Le confirma a Agustín por ADA "Se lo pasé a X". No hace tareas ni usa conectores.
-- **Dónde corre:** sesión TELEGRAM `session_01Pa7M7iQQgT5GEvM6Ln8SBc` (Sonnet), suscrita al PR buzón vietur-bitacora#1, donde el script de Google deja cada mensaje de ADA. Tabla de reparto vigente en `estado/fase2-textos/TELEGRAM.txt` (se la pasó ORQ por mensaje el 04/12/2026). La tarea "TELEGRAM · Cartero" (`trig_01YBjZUReEst663gBKJuQ2Wh`) NO se usa: no tiene horario y nunca corre; Agustín no tiene que tocarla. Detalle técnico en `SISTEMA.md`, sección Telegram.
+- **Dónde corre:** sesión TELEGRAM `session_01Pa7M7iQQgT5GEvM6Ln8SBc` (Sonnet), suscrita al PR buzón vietur-bitacora#1, donde el script de Google deja cada mensaje de ADA. Tabla de reparto vigente en `estado/fase2-textos/TELEGRAM.txt` (se la pasó ORQ por mensaje el 04/12/2026). La tarea "TELEGRAM · Cartero" (`trig_01YBjZUReEst663gBKJuQ2Wh`) no se usa y nunca corre (no tiene horario). Se creó por API, así que ningún agente la puede borrar, solo Agustín desde https://claude.ai/code/routines/trig_01YBjZUReEst663gBKJuQ2Wh. Detalle técnico en `SISTEMA.md`, sección Telegram.
 - **Tareas programadas:** ninguna. Lo despierta cada mensaje (1-2 minutos de demora).
 - **Límites:** no cambia ni resume el texto, no decide por los agentes; si no está claro a quién va, le pregunta a Agustín por ADA. No mergea ni cierra el PR buzón.
 
@@ -178,3 +175,6 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 1. Nombre, qué hace, sesión, tareas programadas (ID y horario), memoria propia, permisos y límites.
 2. ORQ le manda el protocolo de arranque y cierre.
 3. Entrada en `DECISIONES.md`: fecha, "alta de agente", quién lo pidió.
+
+
+Limpieza 04/12/2026 (orden de Agustín, "BORRA TODO LO QUE NO SE USE"): ORQ borró las 46 tareas pausadas o ya disparadas de todos los agentes. Regla desde ahora: lo que se reemplaza o deja de usarse se borra, no se pausa. Las instrucciones de las tareas borradas quedan en `estado/foto-2026-12-04/tareas/` y en `prompts/`.

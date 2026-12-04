@@ -77,6 +77,7 @@ Lo que no figura acá pide OK de Agustín (Agustín, 04/12/2026).
 - **Telegram:** Agustín le habla a los agentes por el bot ADA. TELEGRAM le lleva cada mensaje al agente que corresponde, con sus palabras literales. Ese mensaje vale como pedido de Agustín para el trabajo interno del agente; lo que sale hacia afuera (mails, borrados, permisos, gastos) igual necesita su OK explícito, que puede darlo por ADA. La respuesta a un mensaje que llegó por ADA vuelve por ADA (comando en `SISTEMA.md`, sección Telegram), firmada con el nombre del agente, corta y de a una. Ningún agente usa push: todo aviso va por ADA, porque Agustín no mira las notificaciones de Claude. Los mails y el chat de cada agente siguen igual.
 - **Propuestas a Agustín:** listado corto en lenguaje simple, una línea por cambio con el porqué, para contestar sí o no. El detalle, solo si lo pide. Lo que dijo que no, no se vuelve a proponer salvo que cambie algo.
 - **Revisión mensual:** el primer día hábil a partir del 2 de cada mes ORQ revisa con todos los agentes y le trae a Agustín la lista de cambios para aprobar.
+- **Nada en desuso (Agustín, 04/12/2026):** lo que se reemplaza o deja de usarse (tareas programadas, recordatorios ya disparados, sesiones) se borra, no se pausa. Antes de borrar, el texto queda guardado en `prompts/` o en `estado/`.
 - **Una sola fuente de verdad:** si una memoria de dominio contradice este archivo, manda este archivo y se avisa a ORQ.
 
 ## 6. Formato de las decisiones (archivos de `decisiones/`)
