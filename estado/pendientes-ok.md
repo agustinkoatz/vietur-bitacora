@@ -34,4 +34,4 @@ Preparado por ORQ, sin aplicar. Ordenado por urgencia. Nada de esto se toca sin 
 
 ## Lo que necesita a Agustín (1 minuto cada uno)
 - ~~TELEGRAM: pegar el texto~~ ANULADO (04/12/2026): la tarea trig_01YBjZUReEst663gBKJuQ2Wh no se usa. El cartero real es la sesión TELEGRAM, y ORQ le pasó la tabla nueva por mensaje. Agustín no tiene que hacer nada.
-- PRESUPUESTOS EM: apagar la notificación push en la configuración de la tarea "Europamundo: cargar particulares al Sheet (jueves)". Su texto ya avisa solo por ADA.
+- ~~PRESUPUESTOS EM: apagar la notificación push~~ HECHO (Agustín, 04/12/2026 14:14, verificado por ORQ con get_trigger: push false, horario y texto intactos).
