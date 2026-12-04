@@ -4,7 +4,7 @@
 - **ID:** trig_01NhZnKRN4cFdnCydfV7BBQH
 - **Horario:** viernes, cada hora de 08:38 a 18:38 (America/Argentina/Buenos_Aires) · cron `CRON_TZ=America/Argentina/Buenos_Aires 38 8-18 * * 5`
 - **Sesión:** session_01Pa7M7gLunZMuKat5FFgVVh ("VIE NEWS"), dispara en la misma sesión
-- **Estado:** VIGENTE desde el 04/12/2026 (uno por viernes)
+- **Estado:** pausada, VIE NEWS corre por evento desde el 04/12 (procedimiento en estado/fase2-textos/VIE_NEWS_por_evento.md). Reactivador trig_01D7aRgd8pFiGZDEqNqsLRc7 también pausado.
 
 ## Texto exacto
 
