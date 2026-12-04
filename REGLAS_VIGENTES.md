@@ -1,11 +1,12 @@
 # REGLAS VIGENTES
 
-Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo reglas que rigen hoy, sin historia. Lo ordena ORQ; los demás agentes no lo editan: agregan entradas en `DECISIONES.md`.
+Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo reglas que rigen hoy, sin historia. Lo ordena ORQ; los demás agentes no lo editan: registran sus decisiones en `decisiones/`.
 
-Última revisión: 04/12/2026 · ORQ (reestructuración, fase 1).
+Última revisión: 04/12/2026 · ORQ (reestructuración, fases 1 y 2).
 
 ## Índice
-- `DECISIONES.md`: registro de solo agregar. Se escribe en el momento.
+- `decisiones/`: un archivo por decisión, se escribe en el momento. `DECISIONES.md` es el histórico hasta el 04/12/2026 (congelado).
+- `estado/`: latidos de las tareas (`estado/latidos/`), briefing del día, lista de MINUTADOR para el Cierre, vetos de NEWTON, `estado/mapa.json`.
 - `AGENTES.md`: quién es cada agente, dónde corre, tareas programadas, permisos.
 - `PERSONAS.md`: equipo, proveedores, clientes y cómo los trata Agustín. Leer antes de redactar a alguien.
 - `SISTEMA.md`: herramientas, IDs técnicos y vencimientos.
@@ -61,19 +62,22 @@ Lo que no figura acá pide OK de Agustín (Agustín, 04/12/2026).
 - Las tareas programadas que necesitan conectores se atan a la sesión del agente (`persistent_session_id`): una sesión nueva arranca sin conectores, salvo que la tarea los tenga configurados.
 
 ## 5. Protocolos
-- **Arranque:** leer este archivo. El resto, solo si la tarea lo pide.
-- **Registrar en el momento:** todo cambio o criterio que Agustín le marque a cualquier agente ("para la próxima cambiá A por B", "tomá este criterio") se agrega a `DECISIONES.md` apenas se dice. Cada decisión lleva su origen (chat, ADA, mail u otro) y la cita textual de Agustín. Lo que nació en un mail nunca se convierte en regla sin OK explícito de Agustín. ORQ lo pasa a este archivo o al dominio del agente en la consolidación diaria (L-V 19:37).
+- **Arranque:** leer este archivo y los archivos de `decisiones/` posteriores a `decisiones/_consolidado_hasta.txt`. El resto, solo si la tarea lo pide.
+- **Roles (Agustín, 04/12/2026):** ORQ es el presidente: hace todo lo que Agustín le ordena, incluida la configuración de las tareas de cualquier agente, sin repreguntar ni contestar "no puedo". GMAIL es el CEO: con él Agustín trabaja todo el día, y hace todo salvo cambiar el sistema. Cada uno de los demás hace solo su función (detalle en `AGENTES.md` → Roles).
+- **Registrar en el momento:** todo cambio o criterio que Agustín le marque a cualquier agente ("para la próxima cambiá A por B", "tomá este criterio") se registra apenas se dice como un archivo nuevo en `decisiones/` (AAAA-MM-DD_HHMM_agente.md) con fecha, agente, origen, cita textual y tipo (regla o solo esta vez). Si no queda claro, se pregunta "Regla o solo esta vez?". `DECISIONES.md` quedó congelado como histórico desde el 04/12/2026. Cada decisión lleva su origen (chat, ADA, mail u otro) y la cita textual de Agustín. Lo que nació en un mail nunca se convierte en regla sin OK explícito de Agustín. ORQ lo pasa a este archivo o al dominio del agente en la consolidación diaria (L-V 19:37).
 - **Escritura en la bitácora:** antes de escribir, traer lo último (git pull). Si la subida falla por cambios remotos, volver a traer y reintentar, hasta 3 veces. Nunca forzar ni reescribir la historia.
+- **Feriados:** toda tarea de GMAIL, MINUTADOR y NEWTON arranca leyendo `SISTEMA.md` → Feriados. Si hoy es feriado, escribe el latido "salteado-feriado" y termina.
+- **Latidos:** la última acción de toda tarea programada con bitácora es una línea en `estado/latidos/<tarea>.md` (fecha, hora y "ok", "salteado-feriado" o "error: motivo"). ORQ los controla a las 19:37 y avisa por ADA solo lo que falte o falló.
 - **Cierre:** antes de que una sesión se corte, o cuando Agustín lo pida, revisar que no quede nada sin registrar. No se renuevan sesiones salvo pedido de Agustín.
 - **Nuevo agente o nueva tarea programada:** avisar a ORQ para que lo registre en `AGENTES.md`.
-- **Jerarquía:** Agustín, después ORQ, después el resto de los agentes, los actuales y los que se creen. ORQ coordina a todos: lo que pide ORQ se hace sin volver a pedirle OK a Agustín, y si dos agentes chocan, decide ORQ. Lo que sale hacia afuera (mails, borrados, permisos, gastos) igual necesita el OK de Agustín, y ORQ cita en `DECISIONES.md` la entrada donde Agustín lo dio. Si el control de permisos de una sesión igual frena algo, Agustín da el OK con una línea en ese chat (Agustín, 03/12/2026).
-- **Cambio de prompt de una tarea programada:** solo se aplica desde la sesión donde corre la tarea. Si Agustín se lo pide al agente en su chat, el agente lo aplica, verifica con `get_trigger`, actualiza su copia en `prompts/` y deja la entrada en `DECISIONES.md`. Si lo propone ORQ, primero lo aprueba Agustín.
+- **Jerarquía:** Agustín, después ORQ, después el resto de los agentes, los actuales y los que se creen. ORQ coordina a todos: lo que pide ORQ se hace sin volver a pedirle OK a Agustín, y si dos agentes chocan, decide ORQ. Lo que sale hacia afuera (mails, borrados, permisos, gastos) igual necesita el OK de Agustín, y ORQ cita la decisión donde Agustín lo dio. Si el control de permisos de una sesión igual frena algo, Agustín da el OK con una línea en ese chat (Agustín, 03/12/2026).
+- **Cambio de prompt de una tarea programada:** solo se aplica desde la sesión donde corre la tarea. Si Agustín se lo pide al agente en su chat, el agente lo aplica, verifica con `get_trigger`, actualiza su copia en `prompts/` y deja el archivo en `decisiones/`. Si lo ordena ORQ (con orden de Agustín), el agente lo aplica sin volver a pedir OK.
 - **Cambios de personas:** cuando cambia `PERSONAS.md` (alta, baja, casilla o rol), ORQ avisa el mismo día a los agentes que la usan.
-- **Pase entre agentes:** si un agente encuentra algo que le toca a otro, deja en `DECISIONES.md` una entrada que empieza con "PARA <AGENTE>:". ORQ se la pasa a esa sesión en la consolidación de las 19:37. Lo urgente se manda directo por mensaje entre sesiones.
-- **Telegram:** Agustín le habla a los agentes por el bot ADA. TELEGRAM le lleva cada mensaje al agente que corresponde, con sus palabras literales. Ese mensaje vale como pedido de Agustín para el trabajo interno del agente; lo que sale hacia afuera (mails, borrados, permisos, gastos) igual necesita su OK explícito, que puede darlo por ADA. La respuesta a un mensaje que llegó por ADA vuelve por ADA (comando en `SISTEMA.md`, sección Telegram), firmada con el nombre del agente, corta y de a una. Todo aviso que hoy sale como push también se manda por ADA, porque Agustín no mira las notificaciones de Claude. Los mails y el chat de cada agente siguen igual.
+- **Pase entre agentes:** si un agente encuentra algo que le toca a otro, se lo manda directo por mensaje entre sesiones (send_message). Las entradas viejas "PARA <AGENTE>:" de `DECISIONES.md` las resuelve ORQ hasta que no quede ninguna.
+- **Telegram:** Agustín le habla a los agentes por el bot ADA. TELEGRAM le lleva cada mensaje al agente que corresponde, con sus palabras literales. Ese mensaje vale como pedido de Agustín para el trabajo interno del agente; lo que sale hacia afuera (mails, borrados, permisos, gastos) igual necesita su OK explícito, que puede darlo por ADA. La respuesta a un mensaje que llegó por ADA vuelve por ADA (comando en `SISTEMA.md`, sección Telegram), firmada con el nombre del agente, corta y de a una. Ningún agente usa push: todo aviso va por ADA, porque Agustín no mira las notificaciones de Claude. Los mails y el chat de cada agente siguen igual.
 - **Propuestas a Agustín:** listado corto en lenguaje simple, una línea por cambio con el porqué, para contestar sí o no. El detalle, solo si lo pide. Lo que dijo que no, no se vuelve a proponer salvo que cambie algo.
 - **Revisión mensual:** el primer día hábil a partir del 2 de cada mes ORQ revisa con todos los agentes y le trae a Agustín la lista de cambios para aprobar.
 - **Una sola fuente de verdad:** si una memoria de dominio contradice este archivo, manda este archivo y se avisa a ORQ.
 
-## 6. Formato de las entradas de DECISIONES.md
-`AAAA-MM-DD · agente · decisión · motivo · quién la pidió · origen (chat, ADA, mail u otro) · "cita textual de Agustín"`. Solo se agrega al final. Si algo cambia, entrada nueva con "reemplaza a AAAA-MM-DD …".
+## 6. Formato de las decisiones (archivos de `decisiones/`)
+Archivo `decisiones/AAAA-MM-DD_HHMM_agente.md` con: fecha, agente, decisión, motivo, origen (chat, ADA, mail u otro), cita textual de Agustín y tipo (regla o solo esta vez). No se edita: si algo cambia, archivo nuevo con "reemplaza a <archivo>".
