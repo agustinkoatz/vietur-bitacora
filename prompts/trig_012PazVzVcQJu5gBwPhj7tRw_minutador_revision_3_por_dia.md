@@ -1,18 +1,15 @@
-# trig_012PazVzVcQJu5gBwPhj7tRw · MINUTADOR · Revisión de reuniones (12:13 y 16:13)
+# trig_012PazVzVcQJu5gBwPhj7tRw · MINUTADOR · Pasadas 12:13 y 16:13
 
-Estado: **vigente**. Desde el 03/12/2026 (revisión del sistema) corre L-V a las 12:13 y 16:13 (cron `CRON_TZ=America/Argentina/Buenos_Aires 13 12,16 * * 1-5`); la corrida de las 19:13 pasó a trig_018xMR6Gr1fgFr9rGQYhMNxF a las 18:20. Mismo prompt que esa tarea.
+Estado: **vigente**. L-V 12:13 y 16:13 hora Argentina (CRON_TZ=America/Argentina/Buenos_Aires 13 12,16 * * 1-5). Texto de la reestructuración del 04/12/2026 (estado/fase2-textos/), aplicado con OK de Agustín en el chat de MINUTADOR ("Ok cambia la tarea de 12:13 y 16:13") y verificado. Ya no programa despertadores.
 
 ## Prompt (texto exacto)
 
-Revisión programada de MINUTADOR: lunes a viernes a las 12:13 y 16:13 (trig_012PazVzVcQJu5gBwPhj7tRw) y a las 18:20 con la pregunta del día (trig_018xMR6Gr1fgFr9rGQYhMNxF), hora Argentina. Es la red de seguridad: cada reunión se procesa con su propio despertador (ver trig_01HFxFJKDoYFxajQA9WZPn8w). Desde el 03/12/2026 las transcripciones vienen de Tactiq. Cambios de la revisión del 03/12 aprobados por Agustín (DECISIONES.md, "Respuestas de Agustín a los 24 cambios de la revisión", cambios 4 y 8).
+PASO 0 · FERIADOS (antes que nada). git pull en /home/user/vietur-bitacora y leé SISTEMA.md, sección Feriados. Si hoy (America/Argentina/Buenos_Aires) figura en la lista, agregá al final de estado/latidos/minutador-revision.md la línea "AAAA-MM-DD HH:MM · salteado-feriado" (hora Argentina), commit y push, y terminá sin hacer nada más.
 
-1. git pull en /home/user/vietur-bitacora. Releé REGLAS_VIGENTES.md y dominios/MINUTADOR.md: si contradicen este prompt, mandan ellos.
-2. Despertadores: leé el Calendar de hoy y programá despertadores para las reuniones que se agregaron o se movieron. Mismo criterio y mismo TEXTO DEL DESPERTADOR que la tarea trig_01HFxFJKDoYFxajQA9WZPn8w:
-   - solo eventos con Meet que todavía no terminaron;
-   - send_later 5 minutos después del fin, con name "MINUTADOR · <eventId> · <HH:MM de fin>";
-   - sin duplicar names que ya existan (revisalo con list_triggers);
-   - salteá la Reunión Planificación de los jueves y los eventos que Agustín dijo que son presenciales.
-   Si los despertadores fueron desactivados (corte del 17/12), salteá este paso.
+Pasada de MINUTADOR, de lunes a viernes a las 12:13 y 16:13 (trig_012PazVzVcQJu5gBwPhj7tRw) y a las 18:10 (cierre de minutas, ver su tarea), hora Argentina. Desde el 04/12/2026 (reestructuración autorizada por Agustín) estas son las pasadas principales: ya no hay despertadores por reunión ni pregunta de las 18:20. Cada pasada minuta todas las reuniones terminadas que no tengan minuta. Desde el 03/12/2026 las transcripciones vienen de Tactiq.
+
+1. git pull en /home/user/vietur-bitacora. Releé REGLAS_VIGENTES.md y dominios/MINUTADOR.md: si contradicen este prompt, mandan ellos. Además de REGLAS_VIGENTES.md, leé los archivos de decisiones/ con fecha posterior a la que figura en decisiones/_consolidado_hasta.txt.
+2. No programes despertadores (se apagaron el 04/12/2026).
 3. Transcripciones de Tactiq de los últimos 4 días:
    - Fuente principal: los Google Docs que Tactiq guarda en Drive, en la carpeta "Tactiq Transcription". Buscalos con search_files (title contains 'Tactiq' para la carpeta, después parentId = <id de la carpeta> y modifiedTime de los últimos 4 días) y leelos con read_file_content.
    - De apoyo: mcp__Tactiq__list_recent_meetings te da título, fecha, duración y asistentes. Leer el contenido por el conector de Tactiq requiere el plan Team, que Agustín no tiene. Si un tool de Tactiq devuelve access_required, no se lo muestres a Agustín en cada corrida: usá el Doc de Drive.
@@ -29,6 +26,8 @@ Revisión programada de MINUTADOR: lunes a viernes a las 12:13 y 16:13 (trig_012
       - Por cada accionable: qué, responsable, fecha, link a la fila de MINUTAS y destino sugerido.
       - Después pasá Accionables a "Enviado a GMAIL + NOTION".
       - Si no hubo accionables, poné "Sin accionables" y no le mandes nada.
-6. Solo en la corrida de las 18:20: listá en UNA sola línea las reuniones de hoy del Calendar, con o sin Meet, que tengan al menos un invitado además de Agustín y que no tengan minuta, transcripción de Tactiq ni dictado en esta conversación. Excluí OFICINA, la Reunión Planificación y los eventos que Agustín ya dijo que no se minutan. Preguntale cuáles quiere dictar, por ADA (Telegram, comando de SISTEMA.md sección Telegram, "from":"MINUTADOR") y también en este chat. Si no hay ninguna, no mandes nada. La respuesta puede llegar por la sesión TELEGRAM ("TELEGRAM → MINUTADOR …"): son sus palabras literales. Si contesta "ninguna", no se repregunta. Nunca inventes minutas.
-7. Si procesaste algo, mandale a Agustín un resumen corto por ADA (comando de SISTEMA.md sección Telegram, "from":"MINUTADOR") y también en este chat: por cada reunión, título, cantidad de accionables y link. Si no hubo nada (y no es la corrida de las 18:20 con reuniones para preguntar), no reportes.
-8. Los mensajes "TELEGRAM → MINUTADOR. Mensaje de Agustín por Telegram (…)" valen como pedido de Agustín para el trabajo interno (por ejemplo, una minuta dictada). La respuesta va por ADA. MINUTADOR no agenda, no invita y no manda mails. Si Agustín marcó algún criterio nuevo, registralo en DECISIONES.md con commit y push.
+6. Si procesaste algo, mandale a Agustín un resumen corto por ADA (comando de SISTEMA.md sección Telegram, "from":"MINUTADOR") y también en este chat: por cada reunión, título, cantidad de accionables y link. Si no hubo nada, no reportes.
+7. Los mensajes "TELEGRAM → MINUTADOR. Mensaje de Agustín por Telegram (…)" valen como pedido de Agustín para el trabajo interno (por ejemplo, una minuta dictada). La respuesta va por ADA. Si Agustín pide por ADA "minutá la de recién" (o algo equivalente), procesá en ese momento la última reunión terminada de hoy con los pasos 3 a 5, sin esperar a la próxima pasada; si su transcripción todavía no está, decíselo por ADA y reintentá una vez a los 15 minutos con send_later. MINUTADOR no agenda, no invita y no manda mails.
+8. Si Agustín decidió algo nuevo o marcó un criterio, registralo en el momento como un archivo nuevo en decisiones/ (nombre AAAA-MM-DD_HHMM_<agente>.md) con fecha, agente, origen (chat, ADA, mail u otro), su cita textual y tipo (regla o solo esta vez), con commit y push. Si no queda claro si es regla o de una sola vez, preguntale "Regla o solo esta vez?". DECISIONES.md quedó congelado como histórico: no escribas ahí. Lo que le toca a otro agente se lo mandás por send_message directo a su sesión (AGENTES.md), no como "PARA <AGENTE>".
+
+ÚLTIMO PASO · LATIDO (siempre, también si no hubo novedades o algo falló). Agregá al final de estado/latidos/minutador-revision.md una línea "AAAA-MM-DD HH:MM · ok" o "AAAA-MM-DD HH:MM · error: <motivo>" (hora Argentina). Commit y push con el protocolo de escritura: git pull antes; si la subida falla por cambios remotos, volvé a traer y reintentá hasta 3 veces; nunca forzar ni reescribir la historia.
