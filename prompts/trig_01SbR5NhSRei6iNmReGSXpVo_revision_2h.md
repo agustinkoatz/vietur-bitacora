@@ -1,7 +1,8 @@
 # GMAIL · Revisión cada 2 horas
 
-- ID: `trig_01GTu76zWj9uWovUSkQJkJax` · L-V 9:20, 11:20, 13:20, 15:20, 17:20, 19:20 (Buenos Aires) · sesión `session_01Pa7M7gUAcBbeZbqXmQUbpR`
+- ID: `trig_01SbR5NhSRei6iNmReGSXpVo` · L-V 9:20, 11:20, 13:20, 15:20, 17:20, 19:20 (Buenos Aires) · sesión `session_01Pa7M7h6GVyJzXSH4xeCxoC`
 - Estado: VIGENTE. Aprobado por Agustín el 25/11/2026 ("OK prompt 1"), aplicado por el agente Gmail + Notion y verificado por ORQ el mismo día.
+- 04/12/2026: movida a la sesión GMAIL nueva con el mismo nombre, horario y prompt (antes `trig_01GTu76zWj9uWovUSkQJkJax`, apagada). Renovación de sesión aprobada por Agustín.
 - Cambios contra la versión anterior: paso 1 lee la bitácora en vez del Doc; paso 11 nuevo registra en DECISIONES.md (el viejo 11 pasa a 12); "de la memoria" pasa a "de la bitácora" en el paso 4.
 - 3/12/2026: limpieza de nombre ("GMAIL" en vez de "GMAIL + NOTION AGENT" / "Agente Gmail + Notion"), chequeo del briefing en la corrida de las 9:20 con push si falta, aviso a REPORTE EM del reporte de Europamundo y alertas de IT y seguridad que importan. Aprobado por Agustín en la revisión del sistema (DECISIONES 2026-12-03 · ORQ · Respuestas de Agustín a los 24 cambios, cambios 8, 9, 11 y 13), aplicado por GMAIL y verificado con get_trigger el mismo día.
 - 3/12/2026 (Telegram): el aviso del briefing faltante y los urgentes también salen por ADA (comando de SISTEMA.md, sección Telegram, from "GMAIL"), según REGLAS §5 (commit 932e0ad, pedido de Agustín). Aplicado por GMAIL y verificado con get_trigger.

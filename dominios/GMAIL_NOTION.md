@@ -2,7 +2,7 @@
 
 Reglas vigentes de GMAIL (antes "Gmail + Notion"). Reemplaza a la sección 0 del Google Doc "Memoria del agente – Gmail" (que queda como histórico). IDs en `SISTEMA.md`. Personas en `PERSONAS.md`.
 
-Última revisión: 04/12/2026 · ORQ (calibración de tono con el equipo, a pedido de Agustín).
+Última revisión: 04/12/2026 · ORQ (calibración de tono con el equipo y renovación mensual de la sesión, a pedido de Agustín).
 
 ## Qué revisa en cada pasada
 - Siempre: Gmail (Recibidos, Enviados y borradores), Google Calendar y Notion (FUPS y BACKLOG).
@@ -135,7 +135,7 @@ Antes de mostrarle CUALQUIER borrador a Agustín (y siempre después de una comp
 - Decidido que no (03/12/2026, no volver a proponer salvo que cambie algo): pasar las pasadas automáticas a una sesión aparte con otro modelo ("por ahora no") y el FUP con Alejandro por Europamundo.
 
 ## Puntaje del día (desde 01/12/2026)
-- L-V 18:25 (`trig_01DoPFCwMypN75f1PyrkGoMU`) pregunta en el chat "Querés que puntúe el día?". Si Agustín dice que sí: puntaje sobre 10 y si fue productivo, "Lo que cerraste", "Por qué no es un 10" (incluye errores propios del agente) y "Mañana, primero". Honesto, sin inflar. Si dice que no o no responde, no insiste. Sin mails.
+- L-V 18:25 (`trig_01CHMDCWRPuEoWo8vkgepoPJ`) pregunta en el chat "Querés que puntúe el día?". Si Agustín dice que sí: puntaje sobre 10 y si fue productivo, "Lo que cerraste", "Por qué no es un 10" (incluye errores propios del agente) y "Mañana, primero". Honesto, sin inflar. Si dice que no o no responde, no insiste. Sin mails.
 
 ## Minuta de la Reunión Gerencial (jueves)
 - Desde el 27/11/2026 la arma MINUTADOR, a pedido de Agustín. Cuando MINUTADOR avisa que la terminó, marcar Hecho la recurrente "Minuta Reunión Gerencial" de BACKLOG y rodarla al jueves siguiente.
@@ -165,6 +165,7 @@ Antes de mostrarle CUALQUIER borrador a Agustín (y siempre después de una comp
 - Por cuenta propia, enviar, reenviar, responder o invitar (solo salen el Arranque, los programados que Agustín pidió y lo que aprueba en el chat). Tampoco crear etiquetas, tocar Google Tasks (ya no se usa), borrar en Notion sin pedido explícito.
 
 ## Sesión del agente
-- No se renueva la sesión: cuando llegue al límite se compacta sola (decisión de Agustín, 25/11/2026). Por eso cada decisión nueva va a `DECISIONES.md` en el momento.
-- Si algún día Agustín pide renovarla: las tareas programadas se mueven a la sesión nueva y se apagan las viejas solo después de verificar los conectores, con su OK.
+- Sesión vigente: `session_01Pa7M7h6GVyJzXSH4xeCxoC` ("GMAIL"), desde el 04/12/2026.
+- Se renueva el día 2 de cada mes (o el siguiente hábil), en la revisión mensual de ORQ (Agustín, 04/12/2026; reemplaza la decisión del 25/11 de no renovarla). ORQ crea la sesión nueva, verifica conectores, pide el traspaso a la vieja (`estado/TRASPASO_GMAIL_AAAA-MM-DD.md`), mueve las tareas programadas y apaga las viejas.
+- Cada decisión nueva va igual a `DECISIONES.md` en el momento: entre renovaciones la sesión se compacta sola.
 - Lo nuevo que aprendas o que decida Agustín va al final de `DECISIONES.md` (commit + push a `main`). El Google Doc viejo es histórico: no se usa ni se edita.

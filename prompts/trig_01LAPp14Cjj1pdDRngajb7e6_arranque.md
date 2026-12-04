@@ -1,7 +1,8 @@
 # GMAIL · Arranque del día
 
-- ID: `trig_01JpRV7QJdXyUzsUemiDLVSS` · L-V 8:20 (Buenos Aires) · sesión `session_01Pa7M7gUAcBbeZbqXmQUbpR`
+- ID: `trig_01LAPp14Cjj1pdDRngajb7e6` · L-V 8:20 (Buenos Aires) · sesión `session_01Pa7M7h6GVyJzXSH4xeCxoC`
 - Estado: VIGENTE. Aprobado por Agustín el 25/11/2026 ("OK prompt 1"), aplicado por el agente Gmail + Notion y verificado por ORQ el mismo día. 26/11/2026: se agrega la sección 0) Infaltables de hoy, pedido de Agustín en el chat del agente. 1/12/2026: se agrega la sección 12) ROADMAP en cola, solo los miércoles, pedido de Agustín en el chat del agente.
+- 04/12/2026: movida a la sesión GMAIL nueva con el mismo nombre, horario y prompt (antes `trig_01JpRV7QJdXyUzsUemiDLVSS`, apagada). Renovación de sesión aprobada por Agustín.
 - Cambios contra la versión anterior: paso 1 lee la bitácora en vez del Doc; paso 10 registra en DECISIONES.md; "de la memoria" pasa a "de la bitácora" en los pasos 4 y 7.
 - 3/12/2026: limpieza de nombre ("GMAIL" en vez de "GMAIL + NOTION AGENT" / "Agente Gmail + Notion"), aviso a REPORTE EM del reporte de Europamundo y alertas de IT y seguridad que importan (sección 1). Aprobado por Agustín en la revisión del sistema (DECISIONES 2026-12-03 · ORQ · Respuestas de Agustín a los 24 cambios, cambios 8, 11 y 13), aplicado por GMAIL y verificado con get_trigger el mismo día.
 

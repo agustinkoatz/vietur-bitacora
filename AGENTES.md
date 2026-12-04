@@ -2,7 +2,7 @@
 
 Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente, una tarea programada o cambiás un horario, avisale a ORQ para que lo registre acá.
 
-Última revisión: 03/12/2026 · ORQ.
+Última revisión: 04/12/2026 · ORQ.
 
 ## Nombres (desde el 03/12/2026)
 Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Usar siempre estos nombres. Agustín también dice "Daily Work" o "CEO" (GMAIL), "PM de Newton" (NEWTON) y "Gerente de Ventas" (VENTAS). Los nombres quedan como están (Agustín, 03/12/2026).
@@ -10,7 +10,7 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 | Nombre | Agente | Sesión |
 |---|---|---|
 | ORQ | Orquestador | `session_01Pa7M7i8kbivcgUX2CUsG3j` |
-| GMAIL | Asistente diario: Gmail, Calendar y Notion (FUPS, BACKLOG, ROADMAP) | `session_01Pa7M7gUAcBbeZbqXmQUbpR` |
+| GMAIL | Asistente diario: Gmail, Calendar y Notion (FUPS, BACKLOG, ROADMAP) | `session_01Pa7M7h6GVyJzXSH4xeCxoC` |
 | VENTAS | Gerente de Ventas IA | `session_01Pa7M7giud2ZzZRiPExnU1u` |
 | NEWTON | Newton PM | `session_01Pa7M7iGhqNWQFj1a8omqsq` |
 | BRIEFING | Briefing diario (sesión de referencia) | `session_01Pa7M7gDtccV2jDxkGqR5R7` |
@@ -42,15 +42,13 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 
 ### GMAIL
 - **Qué hace:** procesa Recibidos y Enviados de agustin@vietur.com.ar, carga y sigue FUP en Notion, rueda tareas repetitivas de BACKLOG, cruza Calendar, revisa borradores y manda el mail "Arranque del día".
-- **Dónde corre:** sesión `session_01Pa7M7gUAcBbeZbqXmQUbpR` ("GMAIL"). Reemplazó a "GMAIL AGENT" (`session_01Pa7M7ecfGShHe2Fa2hUt58`, archivada).
-- **Tareas programadas** (ambas disparan en la misma sesión):
-  - "GMAIL · Arranque del día" · `trig_01JpRV7QJdXyUzsUemiDLVSS` · L-V 8:20 (Buenos Aires). Manda el único mail del día.
-  - "GMAIL · Revisión cada 2 horas" · `trig_01GTu76zWj9uWovUSkQJkJax` · L-V 9:20, 11:20, 13:20, 15:20, 17:20, 19:20. Sin mails.
-  - "GMAIL · Puntaje del día (pregunta 18:25)" · `trig_01DoPFCwMypN75f1PyrkGoMU` · L-V 18:25. Pregunta en el chat "Querés que puntúe el día?" y, si Agustín dice que sí, arma el análisis de cierre (puntaje, lo que cerró, por qué no es un 10, mañana primero). Sin mails. Pedida por Agustín el 01/12.
-  - "Seguimiento condicional a Vitor (Abreu)" · `trig_01Ni6VKG7yJKU7PyGJT6Xdnf` · una sola vez, viernes 04/12/2026 9:46. Si Vitor no respondió, manda el borrador de seguimiento de Newton Mayoristas; si respondió, lo cancela y avisa. Pedido por Agustín el 01/12.
-  - Envíos de una sola vez del miércoles 02/12/2026, aprobados por Agustín el 01/12 (cada uno manda un borrador ya aprobado y avisa): `trig_015Z1grMTqVPhmv2gu3JPfP2` 7:36, cartera de agencias a Victoria Luciani · `trig_01NwDwfqe5bHeM2ti1dqbXu3` 10:14, "Starlings y NDC" a Joaquín Navasal (no sale si Joaquín escribió algo que cambie el contexto) · `trig_01BLi5X9YrrhcuDVzpSYDEXz` 11:08, a Vanesa para firmar la transferencia de "Factura AK - Noviembre 26" (no sale si ya avisaron que salió).
-  - `trig_013FCJ8eU6Xuo2VHLAansR4M` · una sola vez, viernes 04/12/2026 9:52: "Integración Juliá Travel x Newton" a Rodrigo Gragera (Rosiane Rockenbach en copia). No sale si escribieron sobre la integración desde el 01/12. Aprobado por Agustín el 01/12.
-  - `trig_018tNqVmRmtoLepXTkGGPMG5` · una sola vez, viernes 04/12/2026 8:46: borrador "Outlet de Viajes" a Cele (Naty y Lula en copia); si el borrador ya no está, no hace nada y avisa. Aprobado por Agustín el 03/12.
+- **Dónde corre:** sesión `session_01Pa7M7h6GVyJzXSH4xeCxoC` ("GMAIL", desde el 04/12/2026). Reemplazó a `session_01Pa7M7gUAcBbeZbqXmQUbpR` ("GMAIL (vieja, no usar)", tareas apagadas; se archiva cuando el Arranque del lunes 07/12 corra bien en la nueva). Traspaso en `estado/TRASPASO_GMAIL_2026-12-04.md`.
+- **Renovación:** la sesión se renueva el día 2 de cada mes (o el siguiente hábil), en la revisión mensual de ORQ. Aprobado por Agustín el 04/12/2026.
+- **Tareas programadas** (todas disparan en la misma sesión):
+  - "GMAIL · Arranque del día" · `trig_01LAPp14Cjj1pdDRngajb7e6` · L-V 8:20 (Buenos Aires). Manda el único mail del día.
+  - "GMAIL · Revisión cada 2 horas" · `trig_01SbR5NhSRei6iNmReGSXpVo` · L-V 9:20, 11:20, 13:20, 15:20, 17:20, 19:20. Sin mails.
+  - "GMAIL · Puntaje del día (pregunta 18:25)" · `trig_01CHMDCWRPuEoWo8vkgepoPJ` · L-V 18:25. Pregunta en el chat "Querés que puntúe el día?" y, si Agustín dice que sí, arma el análisis de cierre (puntaje, lo que cerró, por qué no es un 10, mañana primero). Sin mails. Pedida por Agustín el 01/12.
+  - Los envíos de una sola vez del 02/12 y 04/12 (Victoria, Joaquín, Vanesa, Juliá, Outlet) ya corrieron. El de Vitor se borró y el mail salió a mano el 03/12.
 - **Memoria:** `dominios/GMAIL_NOTION.md` de esta bitácora (desde el 25/11/2026). El Google Doc "Memoria del agente – Gmail" es histórico y está bloqueado contra edición. Prompts vigentes en `prompts/`.
 - **Repo:** conectado a `vietur-bitacora` (lee todo; escribe solo en `DECISIONES.md`).
 - **Permisos:** etiquetar (sin crear etiquetas), archivar solo FUP cargados y el informe de backup, escribir en FUPS y BACKLOG según reglas, borrar eventos verdes ya pasados a BACKLOG. Archiva sin consultar: Price Navigator / Nemo, Naaloo, Trello y "TIPO DE CAMBIO".

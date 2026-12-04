@@ -1,6 +1,9 @@
 # ORQ · Revisión mensual del sistema de agentes
 
 **ID:** trig_01QDy6ib9X47Hpm12DCGTGNu · **Cuándo:** día 2 de cada mes 10:13 (Buenos Aires); si no es hábil, se reprograma al siguiente hábil · **Sesión:** ORQ (session_01Pa7M7i8kbivcgUX2CUsG3j)
-**Última actualización:** 03/12/2026 (sin tope de cantidad en la lista, pedido de Agustín).
+**Última actualización:** 04/12/2026 (paso 7 nuevo: renovación mensual de la sesión GMAIL, aprobada por Agustín). Antes: 03/12/2026 (sin tope de cantidad en la lista).
 
 Lo que hace: consulta a cada agente (máximo 15 líneas cada uno, con evidencia), cruza con la bitácora, suma la autoevaluación de ORQ y el consumo, revisa el estado de los cambios del mes anterior y le entrega a Agustín en el chat de ORQ una lista numerada para contestar sí o no, sin tope de cantidad (solo lo que sirve y tiene evidencia), sin repetir lo que ya rechazó. Push "Revisión mensual lista para aprobar". No aplica nada hasta que Agustín responde. El texto completo está en la tarea (get_trigger).
+
+Paso 7 agregado el 04/12/2026 (texto literal en la tarea):
+> 7. RENOVACIÓN DE LA SESIÓN GMAIL (aprobada por Agustín el 04/12/2026, no se vuelve a preguntar): después de que GMAIL entregue su revisión, renová su sesión con el procedimiento de dominios/GMAIL_NOTION.md, sección "Sesión del agente". Si GMAIL está en medio de un ping-pong con Agustín, esperá a que termine. Pasos: create_session nueva con el repo vietur-bitacora y verificá que tenga los conectores de Gmail, Calendar y Notion; pedile a la sesión vieja el traspaso en estado/TRASPASO_GMAIL_AAAA-MM-DD.md; pasáselo a la nueva; creá las 3 tareas programadas de GMAIL atadas a la nueva con el mismo nombre, horario y prompt (copiados con get_trigger) y verificalas; recién ahí apagá las viejas. Títulos: la nueva "GMAIL", la vieja "GMAIL (vieja, no usar)". Actualizá AGENTES.md, prompts/ y el dominio; avisale a MINUTADOR y TELEGRAM el id nuevo. Archivá la sesión vieja cuando el primer Arranque de la nueva haya corrido bien. Avisale a Agustín en una línea, en este chat y por ADA.
