@@ -4,7 +4,7 @@ Preparado por ORQ, sin aplicar. Ordenado por urgencia. Nada de esto se toca sin 
 
 ## 1. VENTAS y los feriados (urgente, antes del lunes 07/12)
 - Lo que se encontró en la fase 0: VENTAS ya saltea feriados. El código (vietur/config.py, librería holidays 0.109 con el calendario oficial de Argentina) no manda "Tu día" ni el "Resumen de ventas" en feriados. La librería toma como feriado el 08/12, y también el 07/12/2026 (feriado con fines turísticos) y el Jueves Santo 25/03/2027. El 08/12 no hace falta pausarlo.
-- Lo que sí hace falta decidir: si VIETUR trabaja el 07/12 (o el 25/03), VENTAS igual no va a mandar nada ese día. Para que mande hay que agregar la fecha a `NO_FERIADOS` en vietur/config.py, hacer push a main y disparar el workflow publicar-imagen. Es un cambio de una línea; ORQ lo deja listo si Agustín dice que se trabaja.
+- Agustín confirmó que el 07/12 se trabaja (ADA, 04/12 13:27). VENTAS igual no va a mandar nada ese día si no se cambia el código. Lo mismo el 25/03 si se trabaja. Para que mande hay que agregar la fecha a `NO_FERIADOS` en vietur/config.py, hacer push a main y disparar el workflow publicar-imagen. Es un cambio de una línea; ORQ lo deja listo si Agustín dice que se trabaja.
 - "Tu día" no usa la voz de Agustín. Lo escribe "el gerente de ventas IA de Vietur" con un prompt propio (vietur/ia.py, SISTEMA_VENDEDOR): rioplatense, de vos, tono de compañero, sin dos puntos ni punto y coma. No carga la skill agustin-koatz-voz ni sale firmado por Agustín. Si quiere que suene a él, hay que cambiar ese prompt (VENTAS, con OK).
 
 ## 2. Candado del Sheet de Davetur (antes del jueves 10/12)
@@ -36,4 +36,3 @@ Preparado por ORQ, sin aplicar. Ordenado por urgencia. Nada de esto se toca sin 
 - TELEGRAM (tarea por evento) sigue mandando lo de GMAIL a la sesión vieja y ORQ no la puede editar. Hay que cambiar su texto desde claude.ai o recrearla.
 - PRESUPUESTOS EM tiene la push activada en la configuración de la tarea. Sacarla es un cambio de configuración (regla 1 de la reestructuración). Su texto ya avisa por ADA.
 - PRESUPUESTOS EM y BRIEFING corren en sesiones nuevas sin la bitácora: no pueden leer los feriados ni escribir latidos. Para eso habría que darles acceso al repo (un permiso nuevo).
-- Pregunta abierta: la cuenta del portal de Europamundo que usa PRESUPUESTOS EM, es de Davetur o de VIETUR? El manual no lo dice.

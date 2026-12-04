@@ -142,9 +142,10 @@ Días en que VIETUR no trabaja (Agustín, 04/12/2026). Las tareas de días hábi
 - 2027-03-26
 - 2027-04-02
 
-Pendientes de respuesta de Agustín:
-- 2026-12-07 (día no laborable, decide el empleador). Si no contesta antes del domingo 06/12 a las 20:00, se trata como día hábil.
+Se trabaja: 2026-12-07 (Agustín por ADA, 04/12/2026 13:27: "Si trabajamos el 7/12").
+
+Pendiente de respuesta de Agustín:
 - 2027-03-25 (Jueves Santo).
 
 En enero 2027 hay que confirmar la lista de 2027 contra argentina.gob.ar/interior/feriados.
-Ojo: VENTAS (Google Cloud) usa su propio calendario (librería holidays de Argentina más ajustes en vietur/config.py) y hoy toma como feriados también el 07/12/2026 y el 25/03/2027.
+Ojo: VENTAS (Google Cloud) usa su propio calendario (librería holidays de Argentina más ajustes en vietur/config.py) y hoy toma como feriados también el 07/12/2026 y el 25/03/2027. Para que VENTAS trabaje el 07/12 hay que agregarlo a NO_FERIADOS (pendiente de OK, ver estado/pendientes-ok.md).
