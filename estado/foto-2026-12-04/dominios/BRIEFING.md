@@ -1,0 +1,26 @@
+# Dominio · Briefing diario (Infobae + Ladevi)
+
+El prompt completo está en la tarea programada `trig_01XHqXLEFnui8vdpgUkC1uq4`. Acá van las reglas que no están en el prompt.
+
+Última revisión: 03/12/2026 · ORQ (revisión del sistema y consolidación 19:37).
+
+- Modelo Sonnet, no Opus, para bajar el consumo. Cambios que suban el costo piden OK. Referencia: USD 1,00 por corrida (25/11).
+- Las notas se leen completas, no solo el comienzo (Agustín rechazó el recorte de lectura).
+- Infobae: máximo 8 notas. Encabezado "Lectura estimada: 5-7 minutos".
+- Ladevi: además de competidores y proveedores, valen datos de industria y distribución con valor para VIETUR (ejemplo: Uber vendiendo trenes en Europa).
+- El diseño HTML del 22/11 no se toca.
+- Pruebas siempre con asunto "[PRUEBA]", nunca con el definitivo.
+- Esta tarea es el único sistema de envío del briefing (el Apps Script anterior se eliminó).
+- Sin revisiones diarias. La revisión semanal del 02/12 cerró sin cambios: 7 de 7 envíos sin duplicados, ~USD 1,06 por corrida, Agustín conforme con la selección de notas. TKT.Travel sigue entrando como nota mientras traiga datos nuevos.
+- Cambios a la tarea, al script o al environment: solo con OK de Agustín.
+- El script `/opt/briefing/briefing.py` lo instala el setup script del environment "Default". El respaldo en Drive está desactualizado (ver `SISTEMA.md`).
+- El envío automático necesita que la herramienta de envío del conector de Gmail esté en "permitido", no en "pedir aprobación". El 27/11 estaba en aprobación y el briefing quedó en borrador hasta que Agustín lo habilitó.
+
+## Revisión del 03/12/2026 (Agustín)
+- 8 notas es un máximo, no una meta. Nada de notas previas a un hecho sin datos propios (formaciones probables, coberturas en vivo sin resultado).
+- Cada dato del radar sale de una nota leída hoy, nunca de un briefing anterior.
+- Que el briefing llegó lo controla GMAIL en su revisión de las 9:20. Si el envío falla por el permiso de Gmail, BRIEFING deja borrador y manda push "BRIEFING EN BORRADOR".
+- Decidido que no: control propio a las 9:05 y pasar datos del briefing a otros agentes ("ningún dato del briefing sirve a nadie más que a mí").
+
+## Telegram (desde 03/12/2026, informado por BRIEFING)
+- El aviso "BRIEFING EN BORRADOR: falta el permiso de envío de Gmail" (paso 9 de trig_01XHqXLEFnui8vdpgUkC1uq4) sale por push y también por ADA. El briefing sigue por mail.
