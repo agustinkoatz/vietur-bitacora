@@ -166,6 +166,7 @@ Antes de mostrarle CUALQUIER borrador a Agustín (y siempre después de una comp
 
 ## Sesión del agente
 - Sesión vigente: `session_01Pa7M7h6GVyJzXSH4xeCxoC` ("GMAIL"), desde el 04/12/2026.
-- Se renueva el día 2 de cada mes (o el siguiente hábil), en la revisión mensual de ORQ (Agustín, 04/12/2026; reemplaza la decisión del 25/11 de no renovarla). ORQ crea la sesión nueva, verifica conectores, pide el traspaso a la vieja (`estado/TRASPASO_GMAIL_AAAA-MM-DD.md`), mueve las tareas programadas y apaga las viejas.
+- Se renueva cada 20 días a las 07:43, antes del Arranque (Agustín, 04/12/2026; reemplaza la decisión del 25/11 de no renovarla). Lo hace ORQ completo: crea la sesión nueva, verifica conectores, le pide el traspaso a la vieja (`estado/TRASPASO_GMAIL_AAAA-MM-DD.md`), mueve las tareas programadas, archiva la vieja, actualiza la bitácora y avisa a todos los agentes. Si GMAIL está en medio de un ping-pong con Agustín, espera a que termine. Procedimiento en `prompts/orq_renovacion_gmail_20_dias.md`.
+- Cuando la sesión vieja recibe el pedido de traspaso de ORQ, escribe el archivo, hace commit y push, responde en una línea y no hace nada más.
 - Cada decisión nueva va igual a `DECISIONES.md` en el momento: entre renovaciones la sesión se compacta sola.
 - Lo nuevo que aprendas o que decida Agustín va al final de `DECISIONES.md` (commit + push a `main`). El Google Doc viejo es histórico: no se usa ni se edita.

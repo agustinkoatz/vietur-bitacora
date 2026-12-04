@@ -36,6 +36,7 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 - **Tareas programadas:** "ORQ · Respaldo semanal de la bitácora en Drive" · `trig_01FWjftHJtBMNJy7E5tK8BEV` · viernes 19:07. Dispara en la misma sesión. Sube un Doc nuevo con fecha a la carpeta "Respaldos bitácora" de Drive; no borra los anteriores.
   - "ORQ · Control semanal de agentes (domingo)" · domingos 14:53. Revisa solo leyendo y le escribe a un agente solo si algo no cierra; resultado a Agustín por chat y push.
   - "ORQ · Consolidación diaria de la bitácora" · `trig_01AR9c6XSL4TvSUBXc2r4LGT` · L-V 19:37. Pasa lo nuevo de DECISIONES.md a reglas y dominios, pasa las entradas "PARA <AGENTE>:" y los cambios de personas a los agentes; avisa por push solo si algo choca.
+  - "ORQ · Renovación de GMAIL (cada 20 días)" · una sola vez, se reprograma sola · próxima jueves 24/12/2026 07:43 (`trig_01299fivC5bD8k1LcQxuvnb9`).
   - "ORQ · Revisión mensual del sistema de agentes" · `trig_01QDy6ib9X47Hpm12DCGTGNu` · día 2 de cada mes 10:13 (si no es hábil, se reprograma al siguiente hábil). Consulta a los agentes y le trae a Agustín la lista de cambios para aprobar sí/no. Primera: 04/01/2027.
   - Recordatorio único 26/11 8:45: verificar el primer Arranque con el prompt nuevo (`trig_01QwxSVto2tnF99rA6q7Cxhr`).
 - **Permisos y límites:** escribe en `vietur-bitacora`. Pide OK a Agustín antes de cualquier acción hacia afuera o difícil de deshacer (crear repos, enviar mails, borrar, cambiar tareas programadas o prompts, invitar). No cambia reglas de otros agentes sin OK.
@@ -43,7 +44,7 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 ### GMAIL
 - **Qué hace:** procesa Recibidos y Enviados de agustin@vietur.com.ar, carga y sigue FUP en Notion, rueda tareas repetitivas de BACKLOG, cruza Calendar, revisa borradores y manda el mail "Arranque del día".
 - **Dónde corre:** sesión `session_01Pa7M7h6GVyJzXSH4xeCxoC` ("GMAIL", desde el 04/12/2026). Reemplazó a `session_01Pa7M7gUAcBbeZbqXmQUbpR` ("GMAIL (vieja, no usar)", tareas apagadas, archivada el 04/12 a pedido de Agustín). Traspaso en `estado/TRASPASO_GMAIL_2026-12-04.md`.
-- **Renovación:** la sesión se renueva el día 2 de cada mes (o el siguiente hábil), en la revisión mensual de ORQ. Aprobado por Agustín el 04/12/2026.
+- **Renovación:** cada 20 días, a las 07:43, la hace ORQ completa (sesión nueva, traspaso, tareas, bitácora y aviso a todos los agentes). Próxima: jueves 24/12/2026 (`trig_01299fivC5bD8k1LcQxuvnb9`). Procedimiento en `prompts/orq_renovacion_gmail_20_dias.md`. Pedido de Agustín el 04/12/2026.
 - **Tareas programadas** (todas disparan en la misma sesión):
   - "GMAIL · Arranque del día" · `trig_01LAPp14Cjj1pdDRngajb7e6` · L-V 8:20 (Buenos Aires). Manda el único mail del día.
   - "GMAIL · Revisión cada 2 horas" · `trig_01SbR5NhSRei6iNmReGSXpVo` · L-V 9:20, 11:20, 13:20, 15:20, 17:20, 19:20. Sin mails.
