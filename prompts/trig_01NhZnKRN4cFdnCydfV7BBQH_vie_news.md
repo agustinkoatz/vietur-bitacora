@@ -4,7 +4,7 @@
 - **ID:** trig_01NhZnKRN4cFdnCydfV7BBQH
 - **Horario:** viernes, cada hora de 08:38 a 18:38 (America/Argentina/Buenos_Aires) · cron `CRON_TZ=America/Argentina/Buenos_Aires 38 8-18 * * 5`
 - **Sesión:** session_01Pa7M7gLunZMuKat5FFgVVh ("VIE NEWS"), dispara en la misma sesión
-- **Estado:** VIGENTE desde el 03/12/2026
+- **Estado:** VIGENTE desde el 04/12/2026 (uno por viernes)
 
 ## Texto exacto
 
@@ -21,10 +21,10 @@ CONTEXTO
 PASO 0 - CONTROL DE DUPLICADOS (obligatorio, antes de cualquier análisis)
 1. Calculá la fecha del jueves anterior a hoy (si hoy es viernes, es ayer). Buscá: from:(producto@vietur.com.ar OR producto1@vietur.com.ar OR producto2@vietur.com.ar) subject:((textos resumen semanal) OR (vie news)) -subject:solicitud -subject:calendario after:AAAA/MM/DD (jueves).
 2. Abrí cada hilo con get_thread (formato MINIMAL alcanza para este paso) e identificá los mensajes de esas tres casillas desde el jueves. Usá el message ID, no el thread ID.
+UNO POR VIERNES (criterio de Agustín, 04/12/2026). Si en esos hilos ya hay un mensaje con los textos que tiene la etiqueta "VIE NEWS-revisado", o Agustín (agustin@vietur.com.ar) ya respondió en el hilo, la edición de la semana está cerrada. Respondé solo "VIE NEWS de esta semana ya revisado." y nada más. No analices, no notifiques y no vuelvas a revisar hasta el viernes siguiente, aunque llegue otra versión.
 3. Con list_labels verificá si existe la etiqueta "VIE NEWS-revisado". Si no existe, creala.
-4. Un mensaje de esas casillas cuenta como EDICIÓN A REVISAR solo si trae los textos de las noticias (o una versión nueva/modificada de ellos). Las respuestas cortas de confirmación o coordinación ("Perfecto", "Gracias", "Listo", envío de imágenes, etc.) NO cuentan: aplicales la etiqueta "VIE NEWS-revisado" y seguí.
+4. Un mensaje de esas casillas cuenta como EDICIÓN A REVISAR solo si trae los textos de las noticias. Las respuestas cortas de confirmación o coordinación ("Perfecto", "Gracias", "Listo", envío de imágenes, etc.) NO cuentan: aplicales la etiqueta "VIE NEWS-revisado" y seguí.
 5. Si no hay ninguna edición a revisar sin la etiqueta: respondé solo "Sin novedades VIE NEWS (sin correo nuevo o ya revisado)." y nada más. No hagas análisis ni notifiques.
-6. Si mandaron una versión nueva de los textos esa misma semana (mensaje sin etiqueta que trae textos modificados), procesala enfocándote en lo que cambió respecto de la versión ya revisada.
 
 PASO 1 - ANÁLISIS (solo si hay una edición a revisar sin etiqueta)
 1. Leé el correo completo y las cuatro noticias (incluí adjuntos de texto si vienen ahí). Leé también las respuestas del hilo (ej. cambios ya aprobados por Cinthia) para no proponer algo ya resuelto.
