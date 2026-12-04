@@ -148,4 +148,4 @@ Pendiente de respuesta de Agustín:
 - 2027-03-25 (Jueves Santo).
 
 En enero 2027 hay que confirmar la lista de 2027 contra argentina.gob.ar/interior/feriados.
-Ojo: VENTAS (Google Cloud) usa su propio calendario (librería holidays de Argentina más ajustes en vietur/config.py) y hoy toma como feriados también el 07/12/2026 y el 25/03/2027. Para que VENTAS trabaje el 07/12 hay que agregarlo a NO_FERIADOS (pendiente de OK, ver estado/pendientes-ok.md).
+Ojo: VENTAS (Google Cloud) usa su propio calendario (librería holidays de Argentina más ajustes en vietur/config.py) y hoy toma como feriados también el 07/12/2026 y el 25/03/2027. El 07/12 ya está en NO_FERIADOS (OK de Agustín por ADA, 04/12: "OK VENTAS 7/12"), así que VENTAS ese día trabaja.

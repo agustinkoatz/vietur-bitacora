@@ -4,7 +4,7 @@ Preparado por ORQ, sin aplicar. Ordenado por urgencia. Nada de esto se toca sin 
 
 ## 1. VENTAS y los feriados (urgente, antes del lunes 07/12)
 - Lo que se encontró en la fase 0: VENTAS ya saltea feriados. El código (vietur/config.py, librería holidays 0.109 con el calendario oficial de Argentina) no manda "Tu día" ni el "Resumen de ventas" en feriados. La librería toma como feriado el 08/12, y también el 07/12/2026 (feriado con fines turísticos) y el Jueves Santo 25/03/2027. El 08/12 no hace falta pausarlo.
-- Agustín confirmó que el 07/12 se trabaja (ADA, 04/12 13:27). VENTAS igual no va a mandar nada ese día si no se cambia el código. Lo mismo el 25/03 si se trabaja. Para que mande hay que agregar la fecha a `NO_FERIADOS` en vietur/config.py, hacer push a main y disparar el workflow publicar-imagen. Es un cambio de una línea; ORQ lo deja listo si Agustín dice que se trabaja.
+- Agustín confirmó que el 07/12 se trabaja (ADA, 04/12 13:27). VENTAS igual no va a mandar nada ese día si no se cambia el código. Lo mismo el 25/03 si se trabaja. HECHO el 04/12: Agustín dio el OK ("OK VENTAS 7/12"), ORQ agregó 2026-12-07 a `NO_FERIADOS` (commit b7ca8e4 de vietur-gerente-ventas) y publicó la imagen (corrida 47379290714, success). Si el 25/03 se trabaja, se hace igual.
 - "Tu día" no usa la voz de Agustín. Lo escribe "el gerente de ventas IA de Vietur" con un prompt propio (vietur/ia.py, SISTEMA_VENDEDOR): rioplatense, de vos, tono de compañero, sin dos puntos ni punto y coma. No carga la skill agustin-koatz-voz ni sale firmado por Agustín. Si quiere que suene a él, hay que cambiar ese prompt (VENTAS, con OK).
 
 ## 2. Candado del Sheet de Davetur (antes del jueves 10/12)
