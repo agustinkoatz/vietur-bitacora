@@ -4,6 +4,9 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 
 Última revisión: 03/12/2026 · ORQ (consolidación 19:37).
 
+## Mapa visual para Agustín
+- Wiki "Mapa de tus agentes": https://claude.ai/artifact/JbPz9dWW1EKr3bfQKkVagS (privada). La mantiene ORQ: cuando cambia un agente, un horario o un vencimiento, se actualiza en la consolidación de las 19:37. Fuente en `respaldos/mapa-agentes.html`.
+
 ## Mapa del día (hora de Buenos Aires)
 | Hora | Qué | Quién |
 |---|---|---|
