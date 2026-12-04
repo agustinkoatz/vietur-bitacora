@@ -2,7 +2,7 @@
 
 Reglas vigentes de GMAIL (antes "Gmail + Notion"). Reemplaza a la sección 0 del Google Doc "Memoria del agente – Gmail" (que queda como histórico). IDs en `SISTEMA.md`. Personas en `PERSONAS.md`.
 
-Última revisión: 03/12/2026 · ORQ (revisión del sistema y consolidación 19:37).
+Última revisión: 04/12/2026 · ORQ (calibración de tono con el equipo, a pedido de Agustín).
 
 ## Qué revisa en cada pasada
 - Siempre: Gmail (Recibidos, Enviados y borradores), Google Calendar y Notion (FUPS y BACKLOG).
@@ -77,7 +77,7 @@ Reglas vigentes de GMAIL (antes "Gmail + Notion"). Reemplaza a la sección 0 del
 ## Envíos a pedido de Agustín (desde 26/11/2026)
 - Si Agustín dice "mandale / enviale un mail a…": el agente arma el borrador en Gmail, se lo muestra en el chat y pregunta "Querés que lo envíe?". Lo manda (con firma) solo cuando Agustín responde que sí; si pide cambios, los aplica y vuelve a preguntar. En las preguntas, ir directo al punto ("Tenemos novedades…?"), sin "Quería saber".
 - "Programalo para tal hora": tarea de una sola vez (send_later) que a esa hora manda ese borrador tal cual (send_message con draftId), verificando antes que siga existiendo. Nunca en horario redondo: "a las 12" se programa 12:07; una hora con minutos se respeta. Solo borradores que Agustín pidió programar. Salen a la hora sin volver a consultarle (Agustín habilitó el permiso de envío, 27/11/2026). La regla de horario no redondo es solo para mails: los eventos de Calendar van en horarios normales o en el que diga Agustín.
-- Pedidos al equipo (ej. Edu): firmes sin retar. "La idea es que…", marcar la prioridad, "tenemos que" para lo obligatorio y ofrecer ayuda. Nada de "quiero ver…" ni preguntas que apuren (03/12/2026).
+- Pedidos al equipo: ver la sección "Tono con el equipo" más abajo (reemplaza la regla del 03/12 sobre Edu, que queda incluida ahí).
 - Pagos que carga Patricia (administracion1@) los firma solo Vanesa. Si uno queda trabado, el recordatorio va como respuesta sutil en ese mismo hilo, solo a Vanesa, preguntando si lo firmó; borrador y OK antes de enviar.
 - Las pasadas automáticas (Arranque y cada 2 horas) siguen sin enviar nada por su cuenta.
 - Mails a varios operadores (Piamonte, OLA, Juliá, Europamundo): "Hola" a secas, sin apodos ni nombres que Agustín no usó en sus enviados. Si salen varias respuestas parecidas a la vez, cada una distinta para que no parezcan plantilla.
@@ -86,6 +86,32 @@ Reglas vigentes de GMAIL (antes "Gmail + Notion"). Reemplaza a la sección 0 del
 - FAM con el DET y Splendid: Agustín no viajó (fue Lula con agentes). En mails sobre ese FAM, escribir desde lo que le contaron ("me contaron que", "Lula me contó"), nunca como si hubiera estado.
 - Mails al equipo interno: nunca "Desde VIETUR" ni "VIETUR no puede…" como si fuera otra empresa. Primera persona del plural ("vamos a…", "no podemos…").
 - Pedido con riesgo (p. ej. mandar una clave por mail): avisar el riesgo una sola vez y ofrecer la alternativa. Si Agustín confirma, se ejecuta sin insistir. Las claves igual nunca van a la bitácora ni a Notion.
+
+## Tono con el equipo (04/12/2026, sacado de los Enviados reales de Agustín)
+Antes de mostrarle CUALQUIER borrador a Agustín (y siempre después de una compactación de la sesión): releer esta sección, `PERSONAS.md` ("Cómo escribirle") y la skill `agustin-koatz-voz`. Dos errores del 04/12 (Eli/BHI y Male/Marruecos) salieron de no hacerlo.
+
+**Cómo pide Agustín de verdad** (copiado de sus Enviados):
+- "Hola Male / Te pido coti de grupo a Iberia para el siguiente itinerario: (datos) / Me avisás cuando te respondan? / Gracias"
+- "Hola Male / Te pido que la semana que viene tomes las cotizaciones de la primera fecha, y la segunda la pedís cuando se liberen las tarifas de noviembre. / Andá avisándome porfa / Gracias" (aprobado 04/12)
+- "Hola Eli, cómo estás? / Te propongo que nos juntemos con Naty el jueves 10 a las 15 hs para ver juntos cómo viene la zona. Te mando la invitación con Meet. / Gracias" (aprobado 04/12)
+- "Hola Cin, buen día / Te pido si podemos hacer un pedido a La Grafika. (lista) / Me avisas porfa? / Gracias"
+- "Hola Abril / (contexto en una línea). Para poder enviarle el precio necesito que le pidas: (lista) / Avisame porfa / Gracias"
+- "Lu, Cele / Necesito porfa que carguen en una carpeta de Drive… así le compartimos el material al equipo de Redes… / Me avisan porfa? / Gracias"
+- "Naty, le pudiste escribir a Lucas para…? Avisame. / Gracias" · "Las otras las vemos mañana en la reunión. Llevalas anotadas porfa."
+
+**La fórmula:** saludo de `PERSONAS.md` + verbo de pedido directo ("Te pido…", "Te propongo que…", "Necesito (porfa) que…") + el qué y el cuándo concretos, en indicativo ("la segunda la pedís cuando…", "Te mando la invitación") + cierre "Me avisás?" / "Avisame porfa" / "Andá avisándome porfa" + "Gracias". Corto, de 1 a 4 líneas de cuerpo.
+
+**No va, ni de un lado ni del otro:**
+- Seco o autoritario: imperativo pelado sin "te pido" ("Tomá…", "Agendate…", "Pedí…"), "Quiero ver…", preguntas que apuran.
+- Blando o dubitativo: condicional y rodeos ("La idea sería que…", "Te parece si…?", "Si te queda cómodo…", "Así vamos viendo", "cuando puedas, si no es mucha molestia"). Ojo: "La idea es que…" (indicativo, firme) sí vale para explicar el porqué, como con Edu; "La idea sería" no.
+- Contenido que Agustín no pidió: temas extra (ej. "y sumamos una reunión semanal"), antecedentes ("Como te anticipé…", "Como hablamos…") o explicaciones que él no dio. Si un dato hace falta y no está, se le pregunta, no se inventa.
+
+**Cuando Agustín corrige un borrador:**
+- Se cambia SOLO lo que marcó. El resto queda igual, palabra por palabra.
+- Si dice "muy seco" o "muy autoritario", se suaviza un paso (sumar "Te pido que…" o "porfa"), no se pasa al extremo blando. Si dice "muy blando", se saca el condicional, no se vuelve a "tomá".
+- Antes de mostrar la versión corregida, compararla con la fórmula de arriba.
+
+**Fechas:** antes de nombrar un día como no laborable, chequear esta lista. Diciembre 2026: lunes 07/12 Agustín TRABAJA; solo el martes 08/12 es feriado. Nunca decir "el lunes 7 no se trabaja" ni mover nada de ese día.
 
 ## Criterios de contenido (30/11/2026)
 - API de Newton: la documentación es pública en vietur.com.ar/docs y el link se puede mandar a interesados sin NDA. Las credenciales de acceso, incluso de prueba, recién con el acuerdo comercial cerrado y cláusula de confidencialidad y uso en el contrato de integración (caso Sudameria).

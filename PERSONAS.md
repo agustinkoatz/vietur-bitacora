@@ -2,7 +2,7 @@
 
 Quién es quién y cómo los trata Agustín. Antes de redactar a alguien, copiar cómo lo saluda Agustín en sus enviados reales a esa persona. Para escribir en su nombre: skill `agustin-koatz-voz`.
 
-Última revisión: 03/12/2026 · ORQ (revisión del sistema, con datos de GMAIL).
+Última revisión: 04/12/2026 · ORQ (Male, Eli BHI y Abril en "Cómo escribirle").
 
 ## Agustín
 - Agustín Koatz, 24 años, Gerente Comercial de VIETUR. Casilla de trabajo: agustin@vietur.com.ar. Administra el Google Workspace vietur.com.ar.
@@ -23,6 +23,7 @@ Quién es quién y cómo los trata Agustín. Antes de redactar a alguien, copiar
 | Adriana Sarno | administracion@ | Administración, cobranzas de facturas Newton (TKT, TIJE) | |
 | Natalia Godino | desarrollo@ | Gerente de Desarrollo Estratégico. Recibe altas de agencias (sin FUP) | Naty |
 | Cinthia Sznaider | producto@ | Gerente de Producto. Aprueba el VIE NEWS y, por ahora, también manda sus textos; los viernes manda el "Calendario de difusiones" para aprobar | Cin |
+| Malena Zinni | pasajes2@ | Departamento de Aéreos (cotizaciones y bloqueos de grupo) | Male |
 | Lara Fernández Ayoroa | producto1@ | Producto. Por ahora manda los textos del VIE NEWS junto con Cinthia. No es Lara Crupnicoff | |
 | Lucila Hazaña | ventas@ | Gerente de ventas (se la mide como una vendedora más) | Lula |
 | Maribel | ventas1@ | Ventas | |
@@ -31,6 +32,7 @@ Quién es quién y cómo los trata Agustín. Antes de redactar a alguien, copiar
 | Sheila | operaciones@ | Operaciones | Shei |
 | Celeste Buglione | comercial1@ | Comercial | Cele |
 | Victoria Luciani | comercial2@ | Comercial, ingresa el 01/12/2026 | |
+| Abril Riccori | comercial4@ | Comercial (rol a confirmar) | |
 | Elisabet Schachenmayr | comercialbhi@ | Comercial de Bahía Blanca. No es la Eli de UA: ante "Eli" sin contexto, preguntar cuál | Eli |
 | Uri Rajsfus | grupos@ | Grupos y Turismo Religioso. Viaja el 30/11 | Uri |
 
@@ -66,6 +68,9 @@ Antes de redactar, mirar esta lista. Si la persona no está, copiar el saludo de
 - **Lula:** "Hola Lu". Una línea ("Cotizamos nosotros").
 - **Naty:** "Naty," o "Naty" sin "Hola", directo. Pide con "porfa".
 - **Cele:** "Hola Cele" (*).
+- **Male (Malena Zinni, pasajes2@):** "Hola Male" o "Hola Male, buen día". Pide con "Te pido…" y cierra "Me avisás…?" o "Andá avisándome porfa" + "Gracias". En respuestas cortas, "Dale…" y "Gracias Male!".
+- **Elisabet Schachenmayr (comercialbhi@):** "Hola Eli" o "Hola Eli, cómo estás?". Cierra "Saludos" o "Gracias". Para convocar: "Te propongo que nos juntemos…" (aprobado 04/12).
+- **Abril Riccori (comercial4@):** "Hola Abril", pide con "necesito que…" y cierra "Avisame porfa / Gracias".
 - **Victoria Luciani:** "Hola Victoria, buen día" (es nueva, más formal). En respuestas, "Listo".
 - **Patricia:** "Hola" a secas. Las facturas van sin texto, solo el adjunto.
 - **Adriana:** "Gracias Adri".
