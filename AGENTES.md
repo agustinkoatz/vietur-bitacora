@@ -42,7 +42,7 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 
 ### GMAIL
 - **Qué hace:** procesa Recibidos y Enviados de agustin@vietur.com.ar, carga y sigue FUP en Notion, rueda tareas repetitivas de BACKLOG, cruza Calendar, revisa borradores y manda el mail "Arranque del día".
-- **Dónde corre:** sesión `session_01Pa7M7h6GVyJzXSH4xeCxoC` ("GMAIL", desde el 04/12/2026). Reemplazó a `session_01Pa7M7gUAcBbeZbqXmQUbpR` ("GMAIL (vieja, no usar)", tareas apagadas; se archiva cuando el Arranque del lunes 07/12 corra bien en la nueva). Traspaso en `estado/TRASPASO_GMAIL_2026-12-04.md`.
+- **Dónde corre:** sesión `session_01Pa7M7h6GVyJzXSH4xeCxoC` ("GMAIL", desde el 04/12/2026). Reemplazó a `session_01Pa7M7gUAcBbeZbqXmQUbpR` ("GMAIL (vieja, no usar)", tareas apagadas, archivada el 04/12 a pedido de Agustín). Traspaso en `estado/TRASPASO_GMAIL_2026-12-04.md`.
 - **Renovación:** la sesión se renueva el día 2 de cada mes (o el siguiente hábil), en la revisión mensual de ORQ. Aprobado por Agustín el 04/12/2026.
 - **Tareas programadas** (todas disparan en la misma sesión):
   - "GMAIL · Arranque del día" · `trig_01LAPp14Cjj1pdDRngajb7e6` · L-V 8:20 (Buenos Aires). Manda el único mail del día.
