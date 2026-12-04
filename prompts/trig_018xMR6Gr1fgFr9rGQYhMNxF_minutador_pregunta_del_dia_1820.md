@@ -24,7 +24,7 @@ Revisión programada de MINUTADOR: lunes a viernes a las 12:13 y 16:13 (trig_012
       - Propiedades: Reunión, Fecha, Participantes, Temática, Tipo (Equipo, Dirección o Externo), Accionables = "Pendiente de pase", Cantidad accionables, Grabación (link del Doc de Tactiq), Evento Calendar.
       - Cuerpo: Resumen (bullets cortos) y Accionables (qué, responsable, fecha si la hay y destino sugerido: FUPS, BACKLOG o ROADMAP).
       - No inventes nada que no esté en la transcripción. Si algo no se entiende, marcalo como dudoso.
-   d. Si hay accionables, mandáselos a GMAIL (session_01Pa7M7gUAcBbeZbqXmQUbpR) con send_message, firmando "MINUTADOR → GMAIL":
+   d. Si hay accionables, mandáselos a GMAIL (session_01Pa7M7h6GVyJzXSH4xeCxoC) con send_message, firmando "MINUTADOR → GMAIL":
       - Citá las entradas de DECISIONES.md "2026-11-27 · Gmail + Notion · Accionables de MINUTADOR…" y 4a7423f (ROADMAP se carga directo).
       - Por cada accionable: qué, responsable, fecha, link a la fila de MINUTAS y destino sugerido.
       - Después pasá Accionables a "Enviado a GMAIL + NOTION".
