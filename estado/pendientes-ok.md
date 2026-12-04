@@ -33,5 +33,5 @@ Preparado por ORQ, sin aplicar. Ordenado por urgencia. Nada de esto se toca sin 
 ## 10. Modo vacaciones por ADA
 
 ## Lo que necesita a Agustín (1 minuto cada uno)
-- TELEGRAM: pegar el texto de `estado/fase2-textos/TELEGRAM.txt` en https://claude.ai/code/routines/trig_01YBjZUReEst663gBKJuQ2Wh (actualiza la sesión de GMAIL y suma "minutá la de recién" y "no a Alberto"). Fue creada por API y ningún agente la puede editar.
+- ~~TELEGRAM: pegar el texto~~ ANULADO (04/12/2026): la tarea trig_01YBjZUReEst663gBKJuQ2Wh no se usa. El cartero real es la sesión TELEGRAM, y ORQ le pasó la tabla nueva por mensaje. Agustín no tiene que hacer nada.
 - PRESUPUESTOS EM: apagar la notificación push en la configuración de la tarea "Europamundo: cargar particulares al Sheet (jueves)". Su texto ya avisa solo por ADA.

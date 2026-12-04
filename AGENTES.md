@@ -164,7 +164,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 
 ### TELEGRAM · Cartero
 - **Qué hace:** solo lleva y trae. Recibe lo que Agustín le manda al bot ADA (texto o audio ya transcrito), elige el agente por tema o por nombre y se lo pasa con send_message, con sus palabras literales. Le confirma a Agustín por ADA "Se lo pasé a X". No hace tareas ni usa conectores.
-- **Dónde corre:** tarea por evento "TELEGRAM · Cartero" (`trig_01YBjZUReEst663gBKJuQ2Wh`, creada por API: sus instrucciones solo se editan desde claude.ai/code/routines). Sesión de referencia `session_01Pa7M7iQQgT5GEvM6Ln8SBc`. Detalle técnico en `SISTEMA.md`, sección Telegram. Texto actualizado para pegar en `estado/fase2-textos/TELEGRAM.txt`.
+- **Dónde corre:** sesión TELEGRAM `session_01Pa7M7iQQgT5GEvM6Ln8SBc` (Sonnet), suscrita al PR buzón vietur-bitacora#1, donde el script de Google deja cada mensaje de ADA. Tabla de reparto vigente en `estado/fase2-textos/TELEGRAM.txt` (se la pasó ORQ por mensaje el 04/12/2026). La tarea "TELEGRAM · Cartero" (`trig_01YBjZUReEst663gBKJuQ2Wh`) NO se usa: no tiene horario y nunca corre; Agustín no tiene que tocarla. Detalle técnico en `SISTEMA.md`, sección Telegram.
 - **Tareas programadas:** ninguna. Lo despierta cada mensaje (1-2 minutos de demora).
 - **Límites:** no cambia ni resume el texto, no decide por los agentes; si no está claro a quién va, le pregunta a Agustín por ADA. No mergea ni cierra el PR buzón.
 
