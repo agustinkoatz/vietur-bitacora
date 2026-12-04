@@ -21,6 +21,16 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 | LINKEDIN | LinkedIn personal | `session_01Pa7M7gahkkRwgHP3dNYjqz` |
 | TELEGRAM | Cartero: lleva los mensajes de Agustín por el bot ADA al agente que corresponde | `session_01Pa7M7iQQgT5GEvM6Ln8SBc` |
 
+## Líneas
+Agrupan a los agentes por área, igual que en el mapa visual.
+| Línea | Agentes y piezas |
+|---|---|
+| Comando | ORQ, TELEGRAM |
+| Día a día | GMAIL, BRIEFING, MINUTADOR |
+| Comercial VIETUR | VENTAS, REPORTE EM |
+| Davetur (línea propia desde el 04/12/2026) | PRESUPUESTOS EM y el Sheet de Davetur con su Apps Script |
+| Producto y marca | NEWTON, VIE NEWS, LINKEDIN |
+
 ## Protocolo común (aplica a todos)
 
 - **Arranque:** leer `REGLAS_VIGENTES.md` antes de trabajar. El resto de los archivos, solo si la tarea lo pide.
@@ -37,7 +47,7 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
   - "ORQ · Control semanal de agentes (domingo)" · domingos 14:53. Revisa solo leyendo y le escribe a un agente solo si algo no cierra; resultado a Agustín por chat y push.
   - "ORQ · Consolidación diaria de la bitácora" · `trig_01AR9c6XSL4TvSUBXc2r4LGT` · L-V 19:37. Pasa lo nuevo de DECISIONES.md a reglas y dominios, pasa las entradas "PARA <AGENTE>:" y los cambios de personas a los agentes; avisa por push solo si algo choca.
   - "ORQ · Renovación de GMAIL (cada 20 días)" · una sola vez, se reprograma sola · próxima jueves 24/12/2026 07:43 (`trig_01299fivC5bD8k1LcQxuvnb9`).
-  - "ORQ · Revisión mensual del sistema de agentes" · `trig_01QDy6ib9X47Hpm12DCGTGNu` · día 2 de cada mes 10:13 (si no es hábil, se reprograma al siguiente hábil). Consulta a los agentes y le trae a Agustín la lista de cambios para aprobar sí/no. Primera: 04/01/2027.
+  - "ORQ · Revisión mensual del sistema de agentes" · `trig_01QDy6ib9X47Hpm12DCGTGNu` · primer día hábil desde el 2 de cada mes, 10:13 (la tarea dispara el 2 y, si no es hábil, se reprograma al siguiente hábil). Consulta a los agentes y le trae a Agustín la lista de cambios para aprobar sí/no. Primera: 04/01/2027.
   - Recordatorio único 26/11 8:45: verificar el primer Arranque con el prompt nuevo (`trig_01QwxSVto2tnF99rA6q7Cxhr`).
 - **Permisos y límites:** escribe en `vietur-bitacora`. Pide OK a Agustín antes de cualquier acción hacia afuera o difícil de deshacer (crear repos, enviar mails, borrar, cambiar tareas programadas o prompts, invitar). No cambia reglas de otros agentes sin OK.
 
@@ -92,7 +102,7 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 - **Bitácora:** conectado desde el 25/11/2026 (lee todo; escribe solo en `DECISIONES.md`).
 - **Límites:** no envía, no responde, no crea borradores. Solo crea/aplica la etiqueta "VIE NEWS-revisado". Push corto cuando hay revisión.
 
-### PRESUPUESTOS EM · Presupuestos Europamundo
+### PRESUPUESTOS EM · Presupuestos Europamundo (línea Davetur)
 - **Qué hace:** los jueves baja del portal de Europamundo los presupuestos de particulares, los limpia y los pega en el Sheet de Davetur. El envío de mails lo hace el Apps Script del Sheet desde ventas@davetur.com.ar.
 - **Dónde corre:** sesión de referencia `session_01Pa7M7iZHUiTBACpS1TXn7o` ("PRESUPUESTOS EM"). Cada corrida abre una sesión nueva con el conector Google Sheets.
 - **Tareas programadas:**

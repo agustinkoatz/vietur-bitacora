@@ -2,7 +2,7 @@
 
 Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciales: las claves y los datos de facturación no van acá.
 
-Última revisión: 03/12/2026 · ORQ (consolidación 19:37).
+Última revisión: 04/12/2026 · ORQ (reestructuración, fase 1).
 
 ## Mapa visual para Agustín
 - Wiki "Mapa de tus agentes": https://claude.ai/artifact/JbPz9dWW1EKr3bfQKkVagS (privada). La mantiene ORQ: cuando cambia un agente, un horario o un vencimiento, se actualiza en la consolidación de las 19:37. Fuente en `respaldos/mapa-agentes.html`.
@@ -27,7 +27,7 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 | 19:07 vie | Respaldo de la bitácora en Drive | ORQ |
 | 14:53 dom | Control semanal de agentes (versión liviana) | ORQ |
 | 19:37 L-V | Consolidación de DECISIONES.md en reglas y dominios, y pase de entradas "PARA <AGENTE>:" | ORQ |
-| Día 2 de cada mes (o siguiente hábil), 10:13 | Revisión mensual del sistema (lista de cambios sí/no para Agustín) | ORQ |
+| Primer día hábil desde el 2 de cada mes, 10:13 | Revisión mensual del sistema (lista de cambios sí/no para Agustín) | ORQ |
 
 ## Cuentas
 - Claude: cuenta del Gmail personal de Agustín (en las 2 notebooks y el iPhone). Con la cuenta de VIETUR no se ven las sesiones.
@@ -66,6 +66,18 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 - MINUTAS (Notion): página https://app.notion.com/p/4257be59807c81fe883bc72ca211296f · base `4257be59-807c-81a7-8034-e6bdf9823829` · data source `collection://4257be59-807c-81e0-81c8-000b9fd31e10`.
   - Propiedades: Reunión (título), Fecha, Participantes, Temática, Tipo (Equipo, Dirección, Externo), Accionables (Pendiente de pase, Enviado a GMAIL + NOTION, Cargados, Sin accionables), Cantidad accionables, Grabación (URL del Doc de Tactiq; antes Fathom), Evento Calendar (URL), N° (prefijo MINUTA).
 - Tactiq (desde el 03/12/2026): extensión de Chrome sin bot; transcripciones como Google Docs en la carpeta de Drive "Tactiq Transcription". Conector "Tactiq" en Claude, solo para listar reuniones (leer el contenido pide el plan Team). En MINUTAS, Grabación guarda el link del Doc.
+
+## Dueño único por tipo de mail
+Cada tipo de mail lo procesa un solo agente. Hoy es solo documentación: los filtros y etiquetas de Gmail quedan para OK de Agustín (Agustín, 04/12/2026).
+| Tipo de mail | Dueño |
+|---|---|
+| Textos de Producto para el newsletter (producto@, producto1@, producto2@, "Textos Resumen Semanal" o "VIE NEWS") | VIE NEWS |
+| Reporte mensual de ventas de Europamundo ("Reporte de Ventas VIETUR (ARGENTINA) del … al …") | REPORTE EM |
+| Lo que hoy usa NEWTON | NEWTON |
+| Todo lo demás | GMAIL |
+
+## Davetur (línea propia, separada de Comercial VIETUR)
+VIETUR es mayorista B2B y no le vende al público. Los particulares que cotizan en el portal de Europamundo se contactan desde Davetur (ventas@davetur.com.ar), que funciona como agencia minorista. Piezas de la línea: PRESUPUESTOS EM (carga de los jueves 10:12) y el Sheet de Davetur con su Apps Script (mails de los jueves 11:00 a 11:30). IDs abajo, en "Europamundo".
 
 ## Europamundo
 - Portal: europamundo-online.com (hosts permitidos en el environment Default). Usuario dedicado; la clave vive solo en el prompt de `trig_01HRnXfeumK9A7XtuggHyYtd`.
@@ -110,14 +122,29 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 - Crédito de Anthropic de VENTAS (prepago, sin recarga automática): Agustín cargó USD 20 el 03/12/2026. VENTAS lleva el saldo estimado y le avisa en el resumen de las 18:30 cuando se está por acabar.
 - ~21/02/2027: fin de la prueba gratuita de Google Cloud. Avisar antes para "activar cuenta completa".
 - 18/01/2027: aviso del vencimiento del token de LinkedIn (vence ~28/01/2027). Agustín tiene que renovarlo con su login.
-- Marzo 2027: preguntar si VIETUR trabaja el Jueves Santo (25/03/2027).
 - 4/12/2026: fin de la semana de prueba de la PLANILLA COTIZACIONES (pestaña "2026 IA"), Agustín decide si sigue.
-- 17/12/2026 18:40: corte de MINUTADOR. Si Tactiq no armó ninguna minuta sola, se apagan despertadores y revisiones y quedan el dictado y la pregunta de las 18:20.
-- 17/12/2026: ORQ le pregunta a Agustín si se apagan las push donde ya avisa ADA (hoy van las dos, de respaldo).
-- 18/12/2026 19:00: corte de VIE NEWS. Si no aportó nada desde el 03/12, se pausa.
-- 04/01/2027: primera revisión mensual del sistema (el 02/01 cae sábado).
+- 17/12/2026 18:40: corte de MINUTADOR. Criterio (Agustín, 04/12/2026): si los accionables de las reuniones llegaron a FUPS, BACKLOG o ROADMAP sin que Agustín los cargue.
+- 18/12/2026 19:00: corte de VIE NEWS. Criterio (Agustín, 04/12/2026): cantidad de correcciones que Producto aceptó.
+- 31/01/2027: decidir la facturación de Google Cloud para VENTAS (la prueba vence ~21/02/2027).
+- Enero 2027: confirmar la lista de feriados de 2027 contra argentina.gob.ar.
+- 04/01/2027: primera revisión mensual del sistema (primer día hábil desde el 02/01).
 - ~03/12/2027: vence el token de GitHub "ADA Telegram" (Agustín le puso un año). Avisar en noviembre 2027 para renovarlo y cargarlo en las propiedades del script.
 - Día 1 a 5 de cada mes: llega el reporte de ventas de Europamundo (GMAIL lo detecta y se lo pasa a REPORTE EM).
 
-## Feriados Argentina (referencia)
-08/12, 25/12, 01/01, Carnaval 08 y 09/02/2027, 24/03, Jueves Santo 25/03/2027 (no laborable), Viernes Santo 26/03/2027, 02/04, 01/05, 25/05, 17/06 (trasladable), 20/06, 09/07, 17/08 (trasladable), 12/10 (trasladable), 20/11 (trasladable). Verificar siempre en argentina.gob.ar/interior/feriados.
+## Feriados
+Días en que VIETUR no trabaja (Agustín, 04/12/2026). Las tareas de días hábiles los leen de acá.
+- 2026-12-08
+- 2026-12-25
+- 2027-01-01
+- 2027-02-08
+- 2027-02-09
+- 2027-03-24
+- 2027-03-26
+- 2027-04-02
+
+Pendientes de respuesta de Agustín:
+- 2026-12-07 (día no laborable, decide el empleador). Si no contesta antes del domingo 06/12 a las 20:00, se trata como día hábil.
+- 2027-03-25 (Jueves Santo).
+
+En enero 2027 hay que confirmar la lista de 2027 contra argentina.gob.ar/interior/feriados.
+Ojo: VENTAS (Google Cloud) usa su propio calendario (librería holidays de Argentina más ajustes en vietur/config.py) y hoy toma como feriados también el 07/12/2026 y el 25/03/2027.
