@@ -51,3 +51,10 @@ Carga semanal de los presupuestos de PARTICULARES del portal de Europamundo en e
 
 ## Telegram (desde 03/12/2026)
 - Respuestas y avisos por ADA, firmados "PRESUPUESTOS EM". La tarea de los jueves (trig_01HRnXfeumK9A7XtuggHyYtd) hoy avisa por push desde la configuración de la tarea; el paso 9 que manda el resumen por ADA espera el OK de Agustín.
+
+## Desde el 04/12/2026 (reestructuración, orden de Agustín)
+- Roles: ORQ presidente, GMAIL CEO, cada uno de los demás solo su función (AGENTES.md → Roles).
+- Arranque: REGLAS_VIGENTES.md + archivos de decisiones/ posteriores a decisiones/_consolidado_hasta.txt.
+- Decisiones nuevas: un archivo en decisiones/ (AAAA-MM-DD_HHMM_agente.md, con origen, cita textual y tipo). DECISIONES.md quedó congelado.
+- Pases a otro agente: send_message directo. Ningún aviso por push, todo por ADA.
+- Al terminar avisa por ADA cuántos presupuestos cargó y lo raro (duplicados, datos vacíos). La cuenta del portal es de VIETUR; de Davetur es la casilla ventas@davetur.com.ar desde la que salen los mails (Agustín, 04/12/2026).

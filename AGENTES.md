@@ -95,7 +95,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 - **Dónde corre:** sesión `session_01Pa7M7iGhqNWQFj1a8omqsq` ("NEWTON").
 - **Tareas programadas** (en su sesión):
   - "Newton PM - Resumen semanal viernes" · `trig_016aycM1ajNRYeRc9SQyrvBU` · viernes 17:30. Manda el resumen a Agustín y deja la versión para Alberto como borrador en Gmail. Termina con "Sale a Alberto a las 18:30, salvo que me digas que no".
-  - "Newton PM - Envío a Alberto viernes 18:30" · tarea nueva del 04/12/2026 (id en `prompts/`) · viernes 18:30. Manda el borrador salvo que exista `estado/newton/veto-AAAA-MM-DD.md`, que NEWTON crea si Agustín le dice "no a Alberto" (chat o ADA).
+  - "Newton PM - Envío a Alberto viernes 18:30" · `trig_01QgcieEgA7bALfzSVqeLh5e` · viernes 18:30. Manda el borrador salvo que exista `estado/newton/veto-AAAA-MM-DD.md`, que NEWTON crea si Agustín le dice "no a Alberto" (chat o ADA).
 - **Memoria:** Google Doc "Newton | Historial de resúmenes semanales" (`1zr_57QoClJHvNZ9syn2tXRy0QJKRB4nik1gDjIYKX5w`).
 - **Bitácora:** conectado desde el 25/11/2026 (lee todo; escribe solo en `DECISIONES.md`).
 - **Límites:** el resumen a agustin@ (17:30) y la versión informativa a Alberto (acrupnicoff@, 18:30, con ventana de veto) desde la casilla de Agustín y con su firma. Trello en lectura.
@@ -142,7 +142,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 - **Dónde corre:** sesión `session_01Pa7M7g2Na4ZgaoacJGgF67` ("MINUTADOR").
 - **Tareas programadas** (todas en su sesión):
   - "MINUTADOR · Revisión de reuniones (12:13 y 16:13)" · `trig_012PazVzVcQJu5gBwPhj7tRw` · L-V 12:13 y 16:13. Pasadas principales desde el 04/12/2026: minutan todas las reuniones terminadas sin minuta.
-  - "MINUTADOR · Pasada 18:10 y lista para el Cierre" · tarea nueva del 04/12/2026 (id en `prompts/`) · L-V 18:10. Minuta lo que falte y deja en `estado/minutador/AAAA-MM-DD.md` las reuniones sin transcripción para el Cierre de GMAIL.
+  - "MINUTADOR · Pasada 18:10 y lista para el Cierre" · `trig_01FDHm4n5zbCxA429dmonsiJ` · L-V 18:10. Minuta lo que falte y deja en `estado/minutador/AAAA-MM-DD.md` las reuniones sin transcripción para el Cierre de GMAIL.
   - PAUSADAS desde el 04/12/2026: despertadores 8:43 (`trig_01HFxFJKDoYFxajQA9WZPn8w`) y pregunta de las 18:20 (`trig_018xMR6Gr1fgFr9rGQYhMNxF`, la pregunta pasó al Cierre de GMAIL).
   - Corte única · `trig_01TYoP1igoZ8u18MyoSJpvHP` · 17/12/2026 18:40. Criterio: si los accionables de las reuniones llegaron a FUPS, BACKLOG o ROADMAP sin que Agustín los cargue.
   - A pedido por ADA: "minutá la de recién".

@@ -63,3 +63,10 @@ Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Ta
 ## Telegram (desde 03/12/2026, informado por MINUTADOR)
 - Los avisos a Agustín salen por ADA además del chat: la pregunta de las 18:20, los resúmenes de minutas y despertadores y el aviso del corte del 17/12. Prompts de trig_012PazVzVcQJu5gBwPhj7tRw, trig_018xMR6Gr1fgFr9rGQYhMNxF, trig_01HFxFJKDoYFxajQA9WZPn8w y trig_01TYoP1igoZ8u18MyoSJpvHP actualizados (pendiente de confirmación de Agustín, ver DECISIONES).
 - Las minutas dictadas que llegan por TELEGRAM valen como pedido de Agustín.
+
+## Desde el 04/12/2026 (reestructuración, orden de Agustín)
+- Roles: ORQ presidente, GMAIL CEO, cada uno de los demás solo su función (AGENTES.md → Roles).
+- Arranque: REGLAS_VIGENTES.md + archivos de decisiones/ posteriores a decisiones/_consolidado_hasta.txt.
+- Decisiones nuevas: un archivo en decisiones/ (AAAA-MM-DD_HHMM_agente.md, con origen, cita textual y tipo). DECISIONES.md quedó congelado.
+- Pases a otro agente: send_message directo. Ningún aviso por push, todo por ADA.
+- Pasadas principales 12:13 y 16:13, más 18:10 (trig_01FDHm4n5zbCxA429dmonsiJ) que deja estado/minutador/AAAA-MM-DD.md para el Cierre de GMAIL. Pausadas: despertadores 8:43 y pregunta de las 18:20. A pedido por ADA: "minutá la de recién".

@@ -32,7 +32,6 @@ Preparado por ORQ, sin aplicar. Ordenado por urgencia. Nada de esto se toca sin 
 ## 9. Respaldo y PRESUPUESTOS EM como scripts sin IA
 ## 10. Modo vacaciones por ADA
 
-## Lo que la reestructuración no pudo aplicar y necesita a Agustín
-- TELEGRAM (tarea por evento) sigue mandando lo de GMAIL a la sesión vieja y ORQ no la puede editar. Hay que cambiar su texto desde claude.ai o recrearla.
-- PRESUPUESTOS EM tiene la push activada en la configuración de la tarea. Sacarla es un cambio de configuración (regla 1 de la reestructuración). Su texto ya avisa por ADA.
-- PRESUPUESTOS EM y BRIEFING corren en sesiones nuevas sin la bitácora: no pueden leer los feriados ni escribir latidos. Para eso habría que darles acceso al repo (un permiso nuevo).
+## Lo que necesita a Agustín (1 minuto cada uno)
+- TELEGRAM: pegar el texto de `estado/fase2-textos/TELEGRAM.txt` en https://claude.ai/code/routines/trig_01YBjZUReEst663gBKJuQ2Wh (actualiza la sesión de GMAIL y suma "minutá la de recién" y "no a Alberto"). Fue creada por API y ningún agente la puede editar.
+- PRESUPUESTOS EM: apagar la notificación push en la configuración de la tarea "Europamundo: cargar particulares al Sheet (jueves)". Su texto ya avisa solo por ADA.

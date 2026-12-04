@@ -41,3 +41,10 @@ Maneja el LinkedIn PERSONAL de Agustín para hacerlo conocido, sin fines de vent
 
 ## Telegram (03/12/2026)
 - Regla leída, todavía no aplicada: publicar con un OK que llega por TELEGRAM y abrir script.google.com en el environment linkedin-agente se le preguntan a Agustín en el chat de LINKEDIN. Mientras tanto, avisos por push y OK de posts por el chat.
+
+## Desde el 04/12/2026 (reestructuración, orden de Agustín)
+- Roles: ORQ presidente, GMAIL CEO, cada uno de los demás solo su función (AGENTES.md → Roles).
+- Arranque: REGLAS_VIGENTES.md + archivos de decisiones/ posteriores a decisiones/_consolidado_hasta.txt.
+- Decisiones nuevas: un archivo en decisiones/ (AAAA-MM-DD_HHMM_agente.md, con origen, cita textual y tipo). DECISIONES.md quedó congelado.
+- Pases a otro agente: send_message directo. Ningún aviso por push, todo por ADA.
+- Sus tareas leen decisiones/ y terminan con latido en estado/latidos/.

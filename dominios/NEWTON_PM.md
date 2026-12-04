@@ -24,3 +24,10 @@ El prompt completo está en la tarea programada `trig_016aycM1ajNRYeRc9SQyrvBU`.
 
 ## Telegram (desde 03/12/2026, informado por NEWTON)
 - NEWTON no manda push; la tarea de los viernes no cambia. Los mensajes que llegan por ADA se contestan por ADA (from "NEWTON").
+
+## Desde el 04/12/2026 (reestructuración, orden de Agustín)
+- Roles: ORQ presidente, GMAIL CEO, cada uno de los demás solo su función (AGENTES.md → Roles).
+- Arranque: REGLAS_VIGENTES.md + archivos de decisiones/ posteriores a decisiones/_consolidado_hasta.txt.
+- Decisiones nuevas: un archivo en decisiones/ (AAAA-MM-DD_HHMM_agente.md, con origen, cita textual y tipo). DECISIONES.md quedó congelado.
+- Pases a otro agente: send_message directo. Ningún aviso por push, todo por ADA.
+- Viernes 17:30: resumen a Agustín + borrador para Alberto, con la línea "Sale a Alberto a las 18:30, salvo que me digas que no". Viernes 18:30 (trig_01QgcieEgA7bALfzSVqeLh5e): manda el borrador salvo veto en estado/newton/veto-AAAA-MM-DD.md (lo crea NEWTON si Agustín dice "no a Alberto"). Si el viernes es feriado, el resumen siguiente cubre las dos semanas.

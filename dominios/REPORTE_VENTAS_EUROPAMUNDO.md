@@ -36,3 +36,9 @@ Carga mensual del reporte de ventas que Europamundo le manda a VIETUR en la sola
 - Europamundo corrige meses anteriores (diferencias de 1 a 7 plazas): se usa el cierre original.
 - Si cambia el locale de la planilla, revisar las fórmulas.
 - Sin tarea programada: la carga depende de que Agustín la pida.
+
+## Desde el 04/12/2026 (reestructuración, orden de Agustín)
+- Roles: ORQ presidente, GMAIL CEO, cada uno de los demás solo su función (AGENTES.md → Roles).
+- Arranque: REGLAS_VIGENTES.md + archivos de decisiones/ posteriores a decisiones/_consolidado_hasta.txt.
+- Decisiones nuevas: un archivo en decisiones/ (AAAA-MM-DD_HHMM_agente.md, con origen, cita textual y tipo). DECISIONES.md quedó congelado.
+- Pases a otro agente: send_message directo. Ningún aviso por push, todo por ADA.

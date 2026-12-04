@@ -22,3 +22,10 @@ El prompt completo está en la tarea programada `trig_01NhZnKRN4cFdnCydfV7BBQH`.
 
 ## Telegram (desde 03/12/2026, informado por VIE NEWS)
 - El aviso de "revisión lista" (trig_01NhZnKRN4cFdnCydfV7BBQH) y el de pausa del corte del 18/12 (trig_01XR3ywVRJyag9YSEX5xYfa9) salen por ADA; la push queda solo si ADA falla (pendiente de confirmación de Agustín, ver DECISIONES).
+
+## Desde el 04/12/2026 (reestructuración, orden de Agustín)
+- Roles: ORQ presidente, GMAIL CEO, cada uno de los demás solo su función (AGENTES.md → Roles).
+- Arranque: REGLAS_VIGENTES.md + archivos de decisiones/ posteriores a decisiones/_consolidado_hasta.txt.
+- Decisiones nuevas: un archivo en decisiones/ (AAAA-MM-DD_HHMM_agente.md, con origen, cita textual y tipo). DECISIONES.md quedó congelado.
+- Pases a otro agente: send_message directo. Ningún aviso por push, todo por ADA.
+- Corre por evento: GMAIL le pasa los textos de Producto por send_message. Tarea de los viernes pausada. Procedimiento en estado/fase2-textos/VIE_NEWS_por_evento.md. Avisa por ADA.

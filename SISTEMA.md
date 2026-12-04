@@ -7,27 +7,27 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 ## Mapa visual para Agustín
 - Wiki "Mapa de tus agentes": https://claude.ai/artifact/JbPz9dWW1EKr3bfQKkVagS (privada). La mantiene ORQ: cuando cambia un agente, un horario o un vencimiento, se actualiza en la consolidación de las 19:37. Fuente en `respaldos/mapa-agentes.html`.
 
-## Mapa del día (hora de Buenos Aires)
+## Mapa del día (hora de Buenos Aires, desde el 04/12/2026)
 | Hora | Qué | Quién |
 |---|---|---|
-| 8:20 L-V | Mail "Arranque del día" | GMAIL |
-| 8:32 todos los días | Mail "Briefing diario \| Infobae + Ladevi" | BRIEFING |
-| 9:20 a 19:20 L-V, cada 2 h | Pasada liviana, sin mails | GMAIL |
-| 9:47 lun | Plan semanal de LinkedIn (3 borradores al chat) | LINKEDIN |
+| 8:05 L-V | Arma el briefing y se lo pasa a GMAIL (en feriado, mail aparte) | BRIEFING |
+| 8:20 L-V | Mail "Arranque del día", con el briefing al final | GMAIL |
 | 9:25 L-V sin feriados | Mail "Tu día" a cada vendedor (~9:28) | VENTAS (Google Cloud) |
-| 10:12 jue | Carga de presupuestos de particulares en el Sheet de Davetur | PRESUPUESTOS EM |
+| 9:47 lun | Plan semanal de LinkedIn (3 borradores al chat) | LINKEDIN |
+| 10:12 jue | Carga de presupuestos de particulares en el Sheet de Davetur, aviso por ADA | PRESUPUESTOS EM |
 | 11:00 a 11:30 jue | Envío de mails desde ventas@davetur.com.ar (Apps Script) | Sheet de Davetur |
-| 8:38 a 18:38 vie, cada hora | Revisión VIE NEWS (sin mails, push si hay revisión) | VIE NEWS |
 | 11:07 ma, mi, ju | Publicación de LinkedIn (solo posts aprobados) | LINKEDIN |
-| 8:43 L-V | Agenda de despertadores: cada reunión con Meet se minuta 5 minutos después de terminar (Tactiq) | MINUTADOR |
-| 12:13, 16:13 y 18:20 L-V | Red de seguridad de minutas (reuniones agregadas o movidas); a las 18:20, pregunta del día con las reuniones sin minuta | MINUTADOR |
-| 17:30 vie (llega 17:35-17:40) | Mail "Newton \| Resumen semanal" a Agustín y versión informativa a Alberto | NEWTON |
-| 18:25 L-V | Pregunta en el chat si puntúa el día; si Agustín dice que sí, análisis de cierre | GMAIL |
-| 18:30 L-V sin feriados | Mail "Resumen de ventas" solo a Agustín | VENTAS (Google Cloud) |
-| 19:07 vie | Respaldo de la bitácora en Drive | ORQ |
-| 14:53 dom | Control semanal de agentes (versión liviana) | ORQ |
-| 19:37 L-V | Consolidación de DECISIONES.md en reglas y dominios, y pase de entradas "PARA <AGENTE>:" | ORQ |
-| Primer día hábil desde el 2 de cada mes, 10:13 | Revisión mensual del sistema (lista de cambios sí/no para Agustín) | ORQ |
+| 11:20, 14:20 y 17:20 L-V | Pasada liviana, sin mails; textos de Producto a VIE NEWS | GMAIL |
+| 12:13 y 16:13 L-V | Minuta todas las reuniones terminadas sin minuta | MINUTADOR |
+| 17:30 vie | Resumen de Newton a Agustín y borrador para Alberto | NEWTON |
+| 18:10 L-V | Minuta lo que falte y deja la lista de reuniones sin minuta | MINUTADOR |
+| 18:25 L-V | Cierre del día por ADA: reuniones sin minuta y "Querés que puntúe el día?" | GMAIL |
+| 18:30 vie | Sale el resumen a Alberto, salvo veto | NEWTON |
+| 18:30 L-V sin feriados | Mail "Resumen de ventas" a Agustín | VENTAS (Google Cloud) |
+| 19:37 L-V | Control de latidos y consolidación de decisiones/; los viernes, respaldo en Drive | ORQ |
+| 14:53 dom | Control semanal de agentes (tareas reales contra AGENTES.md) | ORQ |
+| Primer día hábil desde el 2 de cada mes, 10:13 | Revisión mensual del sistema (lista sí/no) | ORQ |
+| Por evento | VIE NEWS (cuando GMAIL le pasa los textos de Producto), TELEGRAM (cada mensaje de ADA), REPORTE EM (cuando GMAIL le pasa el reporte) | |
 
 ## Cuentas
 - Claude: cuenta del Gmail personal de Agustín (en las 2 notebooks y el iPhone). Con la cuenta de VIETUR no se ven las sesiones.
@@ -149,3 +149,4 @@ Pendiente de respuesta de Agustín:
 
 En enero 2027 hay que confirmar la lista de 2027 contra argentina.gob.ar/interior/feriados.
 Ojo: VENTAS (Google Cloud) usa su propio calendario (librería holidays de Argentina más ajustes en vietur/config.py) y hoy toma como feriados también el 07/12/2026 y el 25/03/2027. El 07/12 ya está en NO_FERIADOS (OK de Agustín por ADA, 04/12: "OK VENTAS 7/12"), así que VENTAS ese día trabaja.
+- BRIEFING (sesión nueva por corrida, sin bitácora) tiene esta lista copiada en el texto de su tarea (trig_01XHqXLEFnui8vdpgUkC1uq4). Si la lista cambia, ORQ actualiza también esa copia.

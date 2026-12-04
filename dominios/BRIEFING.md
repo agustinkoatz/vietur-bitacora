@@ -24,3 +24,10 @@ El prompt completo está en la tarea programada `trig_01XHqXLEFnui8vdpgUkC1uq4`.
 
 ## Telegram (desde 03/12/2026, informado por BRIEFING)
 - El aviso "BRIEFING EN BORRADOR: falta el permiso de envío de Gmail" (paso 9 de trig_01XHqXLEFnui8vdpgUkC1uq4) sale por push y también por ADA. El briefing sigue por mail.
+
+## Desde el 04/12/2026 (reestructuración, orden de Agustín)
+- Roles: ORQ presidente, GMAIL CEO, cada uno de los demás solo su función (AGENTES.md → Roles).
+- Arranque: REGLAS_VIGENTES.md + archivos de decisiones/ posteriores a decisiones/_consolidado_hasta.txt.
+- Decisiones nuevas: un archivo en decisiones/ (AAAA-MM-DD_HHMM_agente.md, con origen, cita textual y tipo). DECISIONES.md quedó congelado.
+- Pases a otro agente: send_message directo. Ningún aviso por push, todo por ADA.
+- L-V 8:05, sin sábados ni domingos. En día hábil no manda mail: le pasa el JSON del briefing a GMAIL por send_message para el Arranque. En feriado (lista copiada en su texto) manda el mail como antes.

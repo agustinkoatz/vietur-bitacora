@@ -170,3 +170,12 @@ Antes de mostrarle CUALQUIER borrador a Agustín (y siempre después de una comp
 - Cuando la sesión vieja recibe el pedido de traspaso de ORQ, escribe el archivo, hace commit y push, responde en una línea y no hace nada más.
 - Cada decisión nueva va igual a `DECISIONES.md` en el momento: entre renovaciones la sesión se compacta sola.
 - Lo nuevo que aprendas o que decida Agustín va al final de `DECISIONES.md` (commit + push a `main`). El Google Doc viejo es histórico: no se usa ni se edita.
+
+## Desde el 04/12/2026 (reestructuración, orden de Agustín)
+- Roles: ORQ presidente, GMAIL CEO, cada uno de los demás solo su función (AGENTES.md → Roles).
+- Arranque: REGLAS_VIGENTES.md + archivos de decisiones/ posteriores a decisiones/_consolidado_hasta.txt.
+- Decisiones nuevas: un archivo en decisiones/ (AAAA-MM-DD_HHMM_agente.md, con origen, cita textual y tipo). DECISIONES.md quedó congelado.
+- Pases a otro agente: send_message directo. Ningún aviso por push, todo por ADA.
+- Tareas: Arranque 8:20 (con la sección 13 Briefing del día), pasadas 11:20, 14:20 y 17:20, Cierre 18:25 (reuniones sin minuta + puntaje). Todas arrancan con el chequeo de feriados y terminan con latido.
+- BRIEFING te pasa el briefing por send_message a las ~8:05: guardalo en estado/briefing/AAAA-MM-DD.json y usalo en el Arranque. Si llega tarde, mail aparte.
+- Tabla de dueños (SISTEMA.md): lo que es de otro agente se pasa y no se procesa. Textos de Producto → VIE NEWS.
