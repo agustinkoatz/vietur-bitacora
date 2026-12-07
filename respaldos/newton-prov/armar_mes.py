@@ -138,7 +138,7 @@ def html(prov, meses13, total, lineas, novedades):
 <div style="font-family:Arial,Helvetica,sans-serif;font-size:24px;font-weight:bold;color:#ffffff;padding-top:6px;">{prov} en Newton</div>
 </td></tr>
 <tr><td style="padding:26px 30px 6px 30px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:23px;color:#333;">
-Estimados/as de {prov},<br><br>Les compartimos cómo cerró {mes_solo} la programación de {prov} en Newton y las novedades del buscador del último mes.
+Estimado equipo de {prov},<br><br>Les compartimos cómo cerró {mes_solo} la programación de {prov} en Newton y las novedades del buscador del último mes.
 </td></tr>
 <tr><td align="center" style="padding:14px 30px 4px 30px;font-family:Arial,Helvetica,sans-serif;">
 <div style="font-size:48px;font-weight:bold;color:{AZUL};line-height:52px;">{miles(total[-1])}</div>
@@ -159,21 +159,21 @@ Estimados/as de {prov},<br><br>Les compartimos cómo cerró {mes_solo} la progra
 Estamos a disposición.<br><br>Cordiales saludos,<br><b>Agustín Koatz</b><br>Responsable General de Newton
 </td></tr>
 <tr><td align="center" bgcolor="{AZUL_OSC}" style="background-color:{AZUL_OSC};padding:16px 20px;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#ffffff;">
-Newton: el buscador más inteligente de circuitos
+Newton: el buscador inteligente de circuitos
 </td></tr>
 </table></td></tr></table></body></html>"""
 
 
 def texto_plano(prov, meses13, total, novedades):
     rm, ra, raa = largo(meses13[-1]), largo(meses13[-2]), largo(meses13[0])
-    lin = [f"Estimados/as de {prov},", "",
+    lin = [f"Estimado equipo de {prov},", "",
            f"Les compartimos cómo cerró {rm.split()[0]} la programación de {prov} en Newton y las novedades del buscador del último mes.", "",
            f"{miles(total[-1])} {circ(total[-1])} publicados en {rm}",
            f"Vs. {ra}: {fmt_var(var(total[-1], total[-2]))[0]}",
            f"Vs. {raa}: {fmt_var(var(total[-1], total[0]))[0]}", "", "Novedades de Newton"]
     lin += [f"{n['titulo']}. {n['texto']}" for n in novedades]
     lin += ["", "Estamos a disposición.", "", "Cordiales saludos,", "Agustín Koatz", "Responsable General de Newton", "",
-            "Newton: el buscador más inteligente de circuitos"]
+            "Newton: el buscador inteligente de circuitos"]
     return "\n".join(lin)
 
 
