@@ -1,101 +1,18 @@
 # EDUVIE · Textos que salen a las agencias
 
-Estado: **borrador, pendiente de aprobación de Agustín**. Salen desde eduvie@vietur.com.ar, remitente "Eduvie VIETUR", firma "Equipo Eduvie | VIETUR". Ejemplo con el Eduvie N° 1078 (ONVIA, 09/12, 11:00, Carmen Ramirez). Viven en `Codigo.gs`, sección TEXTOS. Si cambia un texto, vuelve a pasar por Agustín.
+Estado: diseño y textos revisados con Agustín el 07/12/2026 en el chat de EDUVIE. La aprobación final es al cerrar la prueba. Salen desde eduvie@vietur.com.ar, remitente "Eduvie VIETUR", firma "Equipo Eduvie | VIETUR". Viven en `Codigo.gs` (funciones `mail*_` y `plantilla_`). Si cambia un texto, vuelve a pasar por Agustín.
 
-## Formulario de inscripción (descripción)
-Título: Eduvie N° 1078 · ONVIA | Una nueva forma de descubrir el mundo
-> miércoles 9 de diciembre a las 11:00 (hora de Argentina), por Zoom.
-> A cargo de Carmen Ramirez.
->
-> Completá tus datos y te llega la invitación a tu calendario con el link para conectarte.
-> Al final del Eduvie vas a recibir una encuesta corta y, al completarla, tu certificado de participación.
+Diseño común (`plantilla_`): franja con degradado azul #0B3D91 a celeste #1E9BD7, logo blanco de VIETUR, etiqueta "EDUVIE · ...", título grande. Debajo, saludo, ficha del Eduvie (tema, cuándo, a cargo de, dónde), botón principal, recuadro amarillo "Importante" y pasos numerados cuando corresponde.
 
-Campos: Nombre, Apellido, Mail, Celular, Agencia, Ciudad. Mensaje al enviar: "Listo, tu inscripción quedó confirmada. En unos minutos te llega un mail de eduvie@vietur.com.ar con los datos."
+| Mail | Asunto | Etiqueta / título | Contenido |
+|---|---|---|---|
+| Confirmación | Inscripción confirmada · Eduvie {N°} | Inscripción confirmada / Te esperamos en el Eduvie | "Tu lugar quedó reservado. Estos son los datos." Ficha. Botón "Entrar al Zoom". Aviso de invitación al calendario. Qué sigue (recordatorios, palabra clave, encuesta y certificado). "Nos vemos ahí." |
+| Recordatorio 24 h | Mañana es el Eduvie · {tema} | Recordatorio / Mañana a las {hora} te esperamos | Ficha. Botón "Entrar al Zoom". "Te sugerimos entrar unos minutos antes para chequear audio y conexión." Importante: anotar la palabra clave. |
+| Recordatorio 1 h | En una hora arrancamos · Eduvie {N°} | Empieza en una hora / En una hora arrancamos | Ficha mínima (hoy, hora, disertante). Botón "Entrar al Zoom". Importante: anotar la palabra clave. "Te esperamos." |
+| Encuesta | Tu certificado del Eduvie · completá la encuesta | Tu certificado / Gracias por sumarte | Botón "Completar encuesta". Importante: pide la palabra clave. Cómo sigue (encuesta, PDF por mail, fecha de cierre). |
+| Certificado | Tu certificado · Eduvie {N°} | Certificado de participación / Acá está tu certificado | PDF adjunto. Agradecimiento por la encuesta. "Te esperamos en el próximo." |
+| Clave incorrecta | Revisá la palabra clave · Eduvie {N°} | Revisá tu encuesta / La palabra clave no coincide | Botón "Completar de nuevo". Si participó, completar con la palabra correcta. Si no, "te esperamos en el próximo". |
 
-## 1. Confirmación (al inscribirse)
-Asunto: Inscripción confirmada · Eduvie N° 1078
-> Hola Juan,
->
-> Tu inscripción al Eduvie "ONVIA | Una nueva forma de descubrir el mundo" quedó confirmada.
->
-> Es el miércoles 9 de diciembre a las 11:00 (hora de Argentina), por Zoom, a cargo de Carmen Ramirez.
->
-> En unos minutos te llega la invitación a tu calendario. Igual te dejamos el link para conectarte.
-> https://us02web.zoom.us/j/...
->
-> Al terminar vas a recibir una encuesta corta. Completándola te mandamos el certificado de participación.
->
-> Nos vemos ahí.
->
-> Equipo Eduvie | VIETUR
+Aviso interno "Formulario listo · Eduvie {N°} · {tema}" (`mailFormularioListo_`): a Naty y Cinthia (en modo prueba, solo a Agustín). Bloques con link de inscripción para el newsletter, palabra clave destacada, encuesta, planilla de inscriptos y estado del Zoom.
 
-Si todavía no está el link de Zoom, el cuarto párrafo dice "Cuando tengamos el link de Zoom te llega la invitación a tu calendario."
-
-## 2. Invitación de Google Calendar
-La manda Calendar desde la cuenta de Naty (organizadora). Invitados ocultos entre sí. Título "Eduvie N° 1078 · ONVIA | ...", ubicación y descripción con el link de Zoom y "Consultas a eduvie@vietur.com.ar".
-
-## 3. Recordatorio 24 h antes
-Asunto: Mañana es el Eduvie · ONVIA | Una nueva forma de descubrir el mundo
-> Hola Juan,
->
-> Te recordamos que mañana a las 11:00 es el Eduvie "ONVIA | Una nueva forma de descubrir el mundo", a cargo de Carmen Ramirez.
->
-> Link para conectarte
-> https://us02web.zoom.us/j/...
->
-> Te sugerimos entrar unos minutos antes. Durante el Eduvie vamos a compartir una palabra clave que vas a necesitar para la encuesta y el certificado.
->
-> Equipo Eduvie | VIETUR
-
-## 4. Recordatorio 1 h antes
-Asunto: En una hora arrancamos · Eduvie N° 1078
-> Hola Juan,
->
-> En una hora arranca el Eduvie "ONVIA | Una nueva forma de descubrir el mundo". Te dejamos el link para entrar directo.
->
-> https://us02web.zoom.us/j/...
->
-> Te esperamos.
->
-> Equipo Eduvie | VIETUR
-
-## 5. Encuesta (al terminar)
-Asunto: Tu certificado del Eduvie · completá la encuesta
-> Hola Juan,
->
-> Gracias por sumarte al Eduvie "ONVIA | Una nueva forma de descubrir el mundo".
->
-> Para recibir tu certificado de participación completá esta encuesta corta. Son dos minutos y te va a pedir la palabra clave que compartimos durante el Eduvie.
->
-> https://forms.gle/...
->
-> La encuesta queda abierta hasta el miércoles 16 de diciembre.
->
-> Equipo Eduvie | VIETUR
-
-Preguntas de la encuesta: Nombre (como querés que figure en el certificado), Apellido, Mail, Agencia, Del 1 al 5 qué tan útil te resultó el Eduvie?, Qué fue lo más útil? (opcional), Qué tema te gustaría para el próximo Eduvie? (opcional), Palabra clave.
-
-## 6. Certificado (palabra clave correcta)
-Asunto: Tu certificado · Eduvie N° 1078
-> Hola Juan,
->
-> Te adjuntamos tu certificado de participación en el Eduvie "ONVIA | Una nueva forma de descubrir el mundo".
->
-> Gracias por tus comentarios, nos ayudan a armar los próximos Eduvies.
->
-> Equipo Eduvie | VIETUR
-
-Adjunto "Certificado Eduvie - Juan Pérez.pdf", con la plantilla de siempre (nombre, texto de la capacitación y fecha).
-
-## 7. Palabra clave incorrecta
-Asunto: Revisá la palabra clave · Eduvie N° 1078
-> Hola Juan,
->
-> Recibimos tu encuesta del Eduvie "ONVIA | Una nueva forma de descubrir el mundo", pero la palabra clave no coincide con la que compartimos durante la capacitación.
->
-> Si participaste del Eduvie, podés volver a completarla con la palabra correcta.
-> https://forms.gle/...
->
-> Si no pudiste conectarte, te esperamos en el próximo.
->
-> Equipo Eduvie | VIETUR
+Formulario de inscripción: Nombre, Apellido, Mail, Celular, Agencia, Ciudad. Encuesta: Nombre (como figura en el certificado), Apellido, Mail, Agencia, puntaje 1 a 5, qué fue lo más útil, tema para el próximo, palabra clave.
