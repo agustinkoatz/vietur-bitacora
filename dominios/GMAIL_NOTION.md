@@ -54,6 +54,7 @@ Reglas vigentes de GMAIL (antes "Gmail + Notion"). Reemplaza a la sección 0 del
 
 ## Archivar = marcar leído (Agustín, 07/12/2026)
 - Todo hilo que GMAIL archiva (después de mandar un mail, al cargar un FUP o por cualquier regla de archivo) se marca también como leído, en el mismo paso. Las etiquetas no pueden quedar con contadores de no leídos por hilos que GMAIL ya procesó ("No me gusta que me queden así las etiquetas").
+- También lo que archivan solos los filtros de Gmail (Agustín, 07/12/2026, "la 1"): en cada pasada, todo hilo `is:unread -in:inbox has:userlabels` se marca como leído. Las etiquetas quedan siempre en cero. Nunca se toca la bandeja de entrada.
 
 ## BACKLOG y tareas con fecha
 - "Haceme acordar", "agendame" o "recordame" sin decir "calendario" = tarea en BACKLOG con fecha, nada en Calendar. A Calendar va solo si Agustín nombra calendario, una reunión o un llamado con horario.
