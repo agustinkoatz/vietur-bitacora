@@ -212,11 +212,29 @@ function agregarColumnas_() {
   const ss = SpreadsheetApp.openById(CFG.SHEET_ID);
   ss.getSheets().filter(sh => sh.getName().indexOf(CFG.TAB_PREFIX) === 0).forEach(sh => {
     const anio = parseInt(sh.getName().replace(CFG.TAB_PREFIX, ''), 10);
-    if (anio < 2026) return;
-    const r = sh.getRange(1, CFG.COL.CLAVE, 1, CFG.ENCABEZADOS_NUEVOS.length);
-    const actual = r.getValues()[0];
-    if (actual.every(v => !v)) r.setValues([CFG.ENCABEZADOS_NUEVOS]).setFontWeight('bold');
+    if (anio >= 2026) prepararSolapa_(sh);
   });
+}
+
+/**
+ * Si a la solapa le faltan las columnas J a M, las agrega con el mismo formato que el resto de la Hoja
+ * (Arial Narrow 10, centrado, bordes negros, encabezado gris en negrita combinado en las filas 1 y 2).
+ * Esquema de colores aprobado: verde = completa Naty (B, C, D, E, G, I); gris = automático (F, H, J a M).
+ */
+function prepararSolapa_(sh) {
+  const r = sh.getRange(1, CFG.COL.CLAVE, 1, CFG.ENCABEZADOS_NUEVOS.length);
+  if (!r.getValues()[0].every(v => !v)) return;
+  r.setValues([CFG.ENCABEZADOS_NUEVOS]);
+  const estilo = (rg, fondo, negrita) => rg.setBackground(fondo).setFontFamily('Arial Narrow').setFontSize(10)
+    .setFontWeight(negrita ? 'bold' : 'normal').setHorizontalAlignment('center').setVerticalAlignment('middle').setWrap(true)
+    .setBorder(true, true, true, true, true, true, '#000000', SpreadsheetApp.BorderStyle.SOLID);
+  for (let c = CFG.COL.CLAVE; c <= CFG.COL.ESTADO; c++) {
+    const enc = sh.getRange(1, c, 2, 1);
+    enc.merge();
+    estilo(enc, '#cccccc', true);
+  }
+  estilo(sh.getRange(CFG.FILA_DATOS, CFG.COL.CLAVE, Math.max(sh.getMaxRows() - CFG.FILA_DATOS + 1, 1), CFG.ENCABEZADOS_NUEVOS.length), '#efefef', false);
+  [120, 220, 220, 280].forEach((w, i) => sh.setColumnWidth(CFG.COL.CLAVE + i, w));
 }
 
 /* ============================== CICLO (cada 5 minutos) ============================== */
@@ -229,7 +247,7 @@ function tick() {
     const anioActual = parseInt(Utilities.formatDate(new Date(), CFG.TZ, 'yyyy'), 10);
     [anioActual, anioActual + 1].forEach(anio => {
       const sh = ss.getSheetByName(CFG.TAB_PREFIX + anio);
-      if (sh) procesarSolapa_(sh, anio);
+      if (sh) { prepararSolapa_(sh); procesarSolapa_(sh, anio); }
     });
   } catch (e) {
     avisarError_('tick', e);
