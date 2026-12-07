@@ -38,7 +38,7 @@ const CFG = {
   // Plantilla del certificado con la medida exacta (562,2 x 357,24 pt), convertida desde "EDUVIE - plantilla certificado.pptx".
   // La API de Slides ignora el tamaño de página al crear, por eso crearPlantillaCertificado_ queda solo como respaldo.
   TPL_CERT_ID: '1AAOK1IwdmQa_LhJX3Jzgr6ip7bZubDeRh5owKU6htDg',
-  LOGO_ID: '1MhdcJY3z5CkV5hHNStzrooRgzWA5uCgF', // LOGO VIETUR HORIZONTAL TRANSPARENTE.png (opcional)
+  LOGO_ID: '1efVmw58HVde3bYZGZzr9hAIpbRrbZQ3H', // LOGO VIETUR BLANCO HORIZONTAL TRANSPARENTE.png (sobre la franja azul)
   COLOR: '#0B3D91',
   COLOR2: '#1E9BD7',
   PALABRAS: ['BRUJULA', 'PASAPORTE', 'MOCHILA', 'ITINERARIO', 'ESCALA', 'VALIJA', 'HORIZONTE', 'BITACORA', 'AURORA', 'CARAVANA',
@@ -503,16 +503,80 @@ function descripcionEvento_(ev, zoom) {
 }
 
 function mailConfirmacion_(nombre, ev, ini, zoom) {
-  const p = [
-    'Hola ' + nombre + ',',
-    'Tu inscripción al Eduvie "' + ev.tema + '" quedó confirmada.',
-    'Es el ' + fechaDia_(ini) + ' a las ' + horaTexto_(ini) + ' (hora de Argentina), por Zoom' + (ev.disertante ? ', a cargo de ' + ev.disertante : '') + '.',
-    zoom ? 'En unos minutos te llega la invitación a tu calendario. Igual te dejamos el link para conectarte.\n' + zoom
-         : 'Cuando tengamos el link de Zoom te llega la invitación a tu calendario.',
-    'Al terminar vas a recibir una encuesta corta. Completándola te mandamos el certificado de participación.',
-    'Nos vemos ahí.'
-  ];
-  return cuerpo_(p);
+  return plantilla_({
+    etiqueta: 'INSCRIPCIÓN CONFIRMADA',
+    titulo: 'Te esperamos en el Eduvie',
+    saludo: 'Hola ' + nombre + ',',
+    antes: ['Tu lugar quedó reservado. Estos son los datos.'],
+    ficha: fichaEduvie_(ev, ini),
+    boton: zoom ? { url: zoom, texto: 'Entrar al Zoom' } : null,
+    despues: [zoom ? 'En unos minutos te llega también la invitación a tu calendario con este mismo link.'
+                   : 'Cuando tengamos el link de Zoom te llega la invitación a tu calendario.'],
+    pasos: {
+      titulo: 'Qué sigue',
+      items: ['Te lo recordamos el día anterior y una hora antes.',
+              'Durante el Eduvie compartimos una palabra clave.',
+              'Al terminar completás una encuesta corta con esa palabra y te llega tu certificado de participación.']
+    },
+    cierre: 'Nos vemos ahí.'
+  });
+}
+
+function fichaEduvie_(ev, ini) {
+  return {
+    tema: ev.tema,
+    filas: [
+      ['Cuándo', capitalizar_(fechaDia_(ini)) + ' · ' + horaTexto_(ini) + ' h (Argentina)'],
+      ev.disertante ? ['A cargo de', ev.disertante] : null,
+      ['Dónde', 'Zoom']
+    ].filter(Boolean)
+  };
+}
+
+function capitalizar_(s) { return String(s).charAt(0).toUpperCase() + String(s).slice(1); }
+
+/**
+ * Plantilla común de los mails a agencias. Devuelve [texto plano, html].
+ * o = { etiqueta, titulo, saludo, antes:[], ficha:{tema, filas:[[rótulo, valor]]}, boton:{url, texto}, despues:[], pasos:{titulo, items:[]}, cierre }
+ */
+function plantilla_(o) {
+  const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const link = s => esc(s).replace(/(https?:\/\/[^\s]+)/g, '<a href="$1" style="color:' + CFG.COLOR2 + '">$1</a>').replace(/\n/g, '<br>');
+  const P = t => '<p style="margin:0 0 14px">' + link(t) + '</p>';
+
+  const plano = [o.saludo].concat(o.antes || [],
+    o.ficha ? [o.ficha.tema + '\n' + o.ficha.filas.map(f => f[0] + ' ' + f[1]).join('\n')] : [],
+    o.boton ? [o.boton.texto + '\n' + o.boton.url] : [],
+    o.despues || [],
+    o.pasos ? [o.pasos.titulo + '\n' + o.pasos.items.map((x, i) => (i + 1) + '. ' + x).join('\n')] : [],
+    o.cierre ? [o.cierre] : [], [CFG.FIRMA]).join('\n\n');
+
+  const ficha = o.ficha ?
+    '<div style="background:#f4f7fc;border-left:4px solid ' + CFG.COLOR2 + ';border-radius:6px;padding:16px 18px;margin:4px 0 20px">' +
+    '<div style="font-size:18px;font-weight:bold;color:' + CFG.COLOR + ';margin-bottom:10px">' + esc(o.ficha.tema) + '</div>' +
+    '<table role="presentation" cellspacing="0" cellpadding="0" style="font-size:14px">' +
+    o.ficha.filas.map(f => '<tr><td style="color:#6b7280;padding:3px 14px 3px 0;white-space:nowrap">' + esc(f[0]) + '</td><td style="color:#1f2937;padding:3px 0">' + esc(f[1]) + '</td></tr>').join('') +
+    '</table></div>' : '';
+  const boton = o.boton ?
+    '<div style="margin:0 0 20px"><a href="' + o.boton.url + '" style="display:inline-block;background:' + CFG.COLOR + ';color:#fff;text-decoration:none;padding:13px 26px;border-radius:6px;font-weight:bold;font-size:15px">' + esc(o.boton.texto) + '</a></div>' : '';
+  const pasos = o.pasos ?
+    '<div style="border-top:1px solid #e3e6ee;margin-top:8px;padding-top:16px">' +
+    '<div style="font-size:12px;color:#6b7280;letter-spacing:.5px;text-transform:uppercase;margin-bottom:10px">' + esc(o.pasos.titulo) + '</div>' +
+    o.pasos.items.map((x, i) => '<table role="presentation" cellspacing="0" cellpadding="0" style="margin:0 0 8px"><tr>' +
+      '<td style="vertical-align:top;padding-right:10px"><div style="width:22px;height:22px;border-radius:11px;background:' + CFG.COLOR2 + ';color:#fff;font-size:12px;font-weight:bold;text-align:center;line-height:22px">' + (i + 1) + '</div></td>' +
+      '<td style="font-size:14px;color:#374151;line-height:22px">' + esc(x) + '</td></tr></table>').join('') + '</div>' : '';
+
+  const html =
+    '<div style="font-family:Arial,Helvetica,sans-serif;max-width:600px;margin:0 auto;color:#1f2937;font-size:15px;line-height:1.55">' +
+    '<div style="background:linear-gradient(90deg,' + CFG.COLOR + ',' + CFG.COLOR2 + ');background-color:' + CFG.COLOR + ';padding:22px 28px;border-radius:8px 8px 0 0">' +
+    (logoDisponible_() ? '<img src="cid:logo" alt="VIETUR" style="height:30px;display:block;margin-bottom:16px">' : '<div style="color:#fff;font-size:20px;font-weight:bold;margin-bottom:16px">VIETUR</div>') +
+    '<div style="color:#fff;font-size:12px;letter-spacing:1.5px;opacity:.85">EDUVIE · ' + esc(o.etiqueta || '') + '</div>' +
+    '<div style="color:#fff;font-size:24px;font-weight:bold;margin-top:4px">' + esc(o.titulo || '') + '</div></div>' +
+    '<div style="border:1px solid #e3e6ee;border-top:0;padding:26px 28px;border-radius:0 0 8px 8px">' +
+    P(o.saludo) + (o.antes || []).map(P).join('') + ficha + boton + (o.despues || []).map(P).join('') + pasos +
+    (o.cierre ? '<p style="margin:18px 0 0">' + esc(o.cierre) + '</p>' : '') +
+    '<p style="margin:18px 0 0;color:' + CFG.COLOR + ';font-weight:bold">' + esc(CFG.FIRMA) + '</p></div></div>';
+  return [plano, html];
 }
 
 function recordatorio1Asunto_(ev, T) {
