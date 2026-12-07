@@ -2,7 +2,7 @@
 
 Agente creado el 07/12/2026 por orden de Agustín (chat de ORQ). Reglas propias del agente. Lo mantiene ORQ; el agente propone cambios por `decisiones/`.
 
-Última revisión: 07/12/2026 · ORQ (alta).
+Última revisión: 07/12/2026 · ORQ (alta, formato, autorización y tarea mensual).
 
 ## Qué hace
 - Todos los meses toma los datos de cada proveedor que salen de Newton (cantidad de circuitos y demás métricas) y le manda a cada proveedor su actualización mensual de Newton.
@@ -16,15 +16,23 @@ Agente creado el 07/12/2026 por orden de Agustín (chat de ORQ). Reglas propias 
 - Criterio de NEWTON para las novedades (07/12): mes completo, contadas en positivo, sin datos internos ni problemas previos.
 - Un mail por proveedor desde agustin@vietur.com.ar, en HTML con el logo de Newton en el encabezado (logos en `estado/newton-prov/logo/`). Español, trato de usted.
 - Contenido por proveedor: novedades aprobadas, cantidad de circuitos del mes, comparación con el mes anterior y con el mismo mes del año anterior, y evolución de los últimos 12 meses. Las subas van en verde. Las bajas se muestran igual, sin adjetivos, en gris neutro, sin rojo ni flecha.
-- Envío: Agustín eligió "Salen directo al aprobar las novedades", sin otra revisión. Todavía NO es autorización permanente. Pasa a "Autorizaciones permanentes" de REGLAS cuando Agustín confirme la prueba y pase la lista real de mails. Hasta entonces, todo va solo a agustin@.
-- Prueba en curso (07/12): octubre 2026 ficticio, con Agustín como dueño de Europamundo, a agustin@.
+- Prueba de octubre 2026 (ficticia, a agustin@) aprobada el 07/12.
 
-## Pendiente
-- Lista real de proveedores y mails (la pasa Agustín después de la prueba).
-- Día del mes y tarea programada (se define después de la prueba; NEWTON PROV avisa a ORQ).
+## Formato del mail (decisiones/2026-12-07_1345, _1400 y _1420_newton-prov.md)
+- Encabezado azul con letras blancas o claras bien legibles.
+- Arranca "Estimado equipo de [proveedor]," y habla en primera persona del plural ("Les compartimos…").
+- Cierre: "Estamos a disposición." / "Cordiales saludos," / "Agustín Koatz / Responsable General de Newton" / pie "Newton: el buscador inteligente de circuitos". La firma va dentro del HTML: el mail sale sin la firma de Gmail.
+- Contactos: planilla "Contactos de proveedores - VIETUR" (1Xysreeu37VljG6Q7S28KMYEc5oToCka-asjMMwbDGdo), pestaña Contactos, se lee cada mes. Mail principal en Para, el resto en CC.
+- Un proveedor con varias líneas (Abreu y Abreu USA) recibe un solo mail con el total y el detalle de cada línea.
+- Solo reciben los proveedores con circuitos en el mes. Los de 0 no reciben y se le avisa a Agustín quiénes quedaron afuera.
+
+## Envío y tarea mensual (Agustín, 07/12/2026, decisiones/2026-12-07_1440_newton-prov.md)
+- Autorización permanente (en REGLAS): con las novedades generales aprobadas por Agustín, salen directo desde agustin@ los mails a los proveedores con circuitos.
+- Casos raros: no salen solos, se le pasan a Agustín por ADA con sus números y se deciden mes a mes. Criterio provisorio de NEWTON PROV, a validar con Agustín: baja contra el mes anterior y contra el mismo mes del año anterior, con alguna de 20% o más (en octubre 2026 serían 7).
+- Tarea `trig_01ABcwqNS3XsojyaDA6srkZ5`, días 10 al 15 de cada mes, 16:17: busca el informe que sube Gustavo Cabral. Si el 15 no está, avisa por ADA. Latido en `estado/latidos/newton-prov.md`. Procedimiento en `estado/newton-prov/PROCEDIMIENTO.md`.
+- Noviembre 2026 sale cuando Gustavo suba el informe.
 
 ## Límites
-- Hasta que rija la autorización permanente, nada sale a proveedores: solo a agustin@.
-- Lo que redacta a nombre de Agustín pasa por la skill `agustin-koatz-voz` y el control de REGLAS §2. Antes de escribirle a un proveedor, mirar `PERSONAS.md`.
-- No toca Newton ni Trello. Del Drive solo lee el informe del mes.
+- Lo que redacta a nombre de Agustín pasa por la skill `agustin-koatz-voz` y el control de REGLAS §2.
+- No toca Newton ni Trello. Del Drive solo lee el informe del mes y la planilla de contactos.
 - Nada de un proveedor va a otro.

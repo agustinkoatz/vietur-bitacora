@@ -111,11 +111,12 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 - **Qué hace:** todos los meses toma los datos de cada proveedor que salen de Newton (cantidad de circuitos y demás) y le manda a cada proveedor su actualización mensual de Newton, con novedades generales de Newton. News informativo para hacer campaña con Newton.
 - **Dónde corre:** sesión `session_01Pa7M7i97fwxLBfwMHLkSJh` ("NEWTON PROV", Opus), desde el 07/12/2026.
 - **Circuito:** cada mes lee el informe de proveedores del Drive, le pasa a Agustín por ADA las novedades de NEWTON para aprobar y manda un mail HTML por proveedor desde agustin@ (detalle en `dominios/NEWTON_PROV.md`).
-- **Tareas programadas:** ninguna todavía. Se define después de la prueba de octubre (07/12/2026).
+- **Tareas programadas** (en su sesión):
+  - "NEWTON PROV · Revisión informe mensual (10 al 15)" · `trig_01ABcwqNS3XsojyaDA6srkZ5` · días 10 al 15 de cada mes, 16:17. Busca el informe que sube Gustavo Cabral; si el 15 no está, avisa por ADA. Con el informe, pide novedades a NEWTON y se las pasa a Agustín por ADA. Latido en `estado/latidos/newton-prov.md`. Prompt en `prompts/newton-prov-revision-mensual.md`.
 - **Flujo:** NEWTON le pasa por send_message las novedades generales lanzadas en el mes (nunca algo propio de un proveedor).
 - **Memoria:** `dominios/NEWTON_PROV.md`.
 - **Bitácora:** conectado desde el 07/12/2026 (lee todo; escribe en `decisiones/` y en su copia de `prompts/`).
-- **Límites:** cada envío a proveedores pide OK de Agustín (no es autorización permanente). Pruebas solo a agustin@. Redacta con la skill `agustin-koatz-voz`. Nada de un proveedor va a otro.
+- **Límites:** autorización permanente desde el 07/12/2026 (ver REGLAS): con las novedades aprobadas por Agustín, salen directo los mails a los proveedores con circuitos. Los casos raros no salen sin su OK. Redacta con la skill `agustin-koatz-voz`. Nada de un proveedor va a otro.
 
 ### VIE NEWS
 - **Qué hace:** revisa los textos semanales del VIE NEWS que llegan de producto@, producto1@ o producto2@ y propone correcciones para Agustín y un mensaje listo para quien los mandó.

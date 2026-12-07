@@ -2,7 +2,7 @@
 
 Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo reglas que rigen hoy, sin historia. Lo ordena ORQ; los demás agentes no lo editan: registran sus decisiones en `decisiones/`.
 
-Última revisión: 04/12/2026 · ORQ (reestructuración, fases 1 y 2).
+Última revisión: 07/12/2026 · ORQ (alta de NEWTON PROV).
 
 ## Índice
 - `decisiones/`: un archivo por decisión, se escribe en el momento. `DECISIONES.md` es el histórico hasta el 04/12/2026 (congelado).
@@ -56,6 +56,7 @@ Lo que no figura acá pide OK de Agustín (Agustín, 04/12/2026).
 - ORQ: renovar la sesión de GMAIL cada 20 días.
 - ORQ: cambiar tareas programadas solo con una orden de Agustín registrada.
 - LINKEDIN: publica solo con OK de Agustín por cada post.
+- NEWTON PROV: el mail mensual a cada proveedor con circuitos, desde agustin@, una vez que Agustín aprobó las novedades generales del mes. Los casos raros no salen sin su OK: se le marcan y se ven mes a mes (criterio provisorio, a validar: baja contra el mes anterior y contra el mismo mes del año anterior, con alguna de 20% o más). Agustín, 07/12/2026, decisiones/2026-12-07_1440_newton-prov.md.
 
 ## 4. Todo en la nube
 - Agustín usa dos notebooks y el iPhone: nada puede quedar solo en una computadora ni solo en una conversación.

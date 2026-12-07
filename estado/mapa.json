@@ -98,8 +98,13 @@
   },
   "NEWTON PROV": {
    "sesion": "session_01Pa7M7i97fwxLBfwMHLkSJh",
-   "tareas": [],
-   "por_evento": "mensual, a definir con Agustín; NEWTON le pasa las novedades generales"
+   "tareas": [
+    [
+     "trig_01ABcwqNS3XsojyaDA6srkZ5",
+     "días 10-15, 16:17",
+     "busca el informe; novedades a Agustín por ADA; envío a proveedores con OK de novedades"
+    ]
+   ]
   },
   "VIE NEWS": {
    "sesion": "session_01Pa7M7gLunZMuKat5FFgVVh",
