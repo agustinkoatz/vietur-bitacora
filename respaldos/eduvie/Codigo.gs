@@ -22,6 +22,7 @@ const CFG = {
   FROM_NAME: 'Eduvie VIETUR',
   FIRMA: 'Equipo Eduvie | VIETUR',
   AVISO_NATY: 'desarrollo@vietur.com.ar',
+  AVISO_EQUIPO: 'desarrollo@vietur.com.ar,producto@vietur.com.ar', // "formulario listo": Naty y Cinthia
   AVISO_ERRORES: 'agustin@vietur.com.ar',
   PRUEBA_MAILS: ['agustin@vietur.com.ar'], // casillas extra de prueba en la propiedad PRUEBA_MAILS (no en el repo)
   COMPARTIR_CON: 'agustin@vietur.com.ar', // editor de la carpeta "EDUVIE · Automatización"
@@ -300,17 +301,9 @@ function crearEduvie_(sh, ev, key) {
   const st = { fInsc: fInsc.getId(), fEnc: fEnc.getId(), ss: ssInsc.getId(), carpeta: carpeta.getId(), eventId: '', zoom: '', encuestaEnviada: false, fin: false };
   guardarEstado_(key, st);
 
-  // Aviso interno a Naty (su propia casilla).
-  const cuerpo = [
-    'Se creó el formulario del Eduvie ' + ev.edicion + ' (' + ev.tema + ').', '',
-    'Link de inscripción para el newsletter ' + linkInsc,
-    'Encuesta del final ' + linkEnc,
-    'Palabra clave para decir durante el Eduvie ' + clave,
-    'Inscriptos ' + ssInsc.getUrl(), '',
-    ev.zoom ? 'El link de Zoom ya está cargado.' : 'Falta el link de Zoom en la Hoja. Hasta que lo cargues, los inscriptos reciben la confirmación pero no la invitación al calendario.',
-    '', 'Todo quedó también en la Hoja "Calendario EDUVIES".'
-  ].join('\n');
-  enviar_(esPruebaModo_() ? CFG.AVISO_ERRORES : CFG.AVISO_NATY, 'Eduvie ' + ev.edicion + ' · formulario listo', cuerpo, null, null, true);
+  // Aviso interno a Naty y Cinthia (en modo prueba, solo a Agustín).
+  const [plano, html] = mailFormularioListo_(ev, ini, linkInsc, linkEnc, clave, ssInsc.getUrl(), /^https?:\/\//i.test(ev.zoom));
+  enviar_(esPruebaModo_() ? CFG.AVISO_ERRORES : CFG.AVISO_EQUIPO, 'Formulario listo · Eduvie ' + ev.edicion + ' · ' + ev.tema, plano, html, null, true);
   return st;
 }
 
@@ -575,6 +568,49 @@ function mailClaveIncorrecta_(nombre, ev, link) {
     'Si no pudiste conectarte, te esperamos en el próximo.'
   ];
   return cuerpo_(p);
+}
+
+/** Aviso interno "formulario listo" para Naty y Cinthia. Devuelve [texto plano, html]. */
+function mailFormularioListo_(ev, ini, linkInsc, linkEnc, clave, linkInscriptos, hayZoom) {
+  const cuando = fechaDia_(ini) + ' · ' + horaTexto_(ini) + ' h';
+  const plano = [
+    'FORMULARIO LISTO · Eduvie ' + ev.edicion, ev.tema, cuando + (ev.disertante ? ' · ' + ev.disertante : ''), '',
+    'Link de inscripción (para el newsletter)', linkInsc, '',
+    'Palabra clave (Naty la dice durante el Eduvie)', clave, '',
+    'Encuesta del final', linkEnc, '',
+    'Planilla de inscriptos', linkInscriptos, '',
+    hayZoom ? 'Link de Zoom cargado. Las invitaciones de calendario salen solas.'
+            : 'FALTA EL LINK DE ZOOM en la Hoja. Hasta que se cargue, los inscriptos reciben la confirmación pero no la invitación al calendario.',
+    '', 'Todo quedó también en la Hoja "Calendario EDUVIES".'
+  ].join('\n');
+
+  const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const boton = (url, txt) => '<a href="' + url + '" style="display:inline-block;background:' + CFG.COLOR + ';color:#fff;text-decoration:none;padding:10px 18px;border-radius:6px;font-weight:bold;font-size:14px">' + txt + '</a>';
+  const bloque = (titulo, contenido, ayuda) =>
+    '<tr><td style="padding:16px 24px;border-top:1px solid #e3e6ee">' +
+    '<div style="font-size:12px;color:#6b7280;text-transform:uppercase;letter-spacing:.5px;margin-bottom:8px">' + titulo + '</div>' +
+    contenido + (ayuda ? '<div style="font-size:12px;color:#6b7280;margin-top:6px">' + ayuda + '</div>' : '') + '</td></tr>';
+  const linkCopiable = url => '<div style="font-size:13px;margin-top:8px"><a href="' + url + '" style="color:' + CFG.COLOR2 + '">' + esc(url) + '</a></div>';
+  const zoomBox = hayZoom
+    ? '<div style="background:#ecfdf3;color:#05603a;padding:10px 14px;border-radius:6px;font-size:14px">&#10003; Link de Zoom cargado. Las invitaciones de calendario salen solas.</div>'
+    : '<div style="background:#fef3f2;color:#b42318;padding:10px 14px;border-radius:6px;font-size:14px"><b>Falta el link de Zoom</b> en la Hoja. Hasta que se cargue, los inscriptos reciben la confirmación pero no la invitación al calendario.</div>';
+
+  const html =
+    '<div style="font-family:Arial,Helvetica,sans-serif;max-width:600px;margin:0 auto;color:#1f2937">' +
+    '<table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="border:1px solid #e3e6ee;border-radius:8px;border-collapse:separate;overflow:hidden">' +
+    '<tr><td style="background:' + CFG.COLOR + ';padding:20px 24px;color:#fff">' +
+    '<div style="font-size:12px;letter-spacing:1px;opacity:.85">EDUVIE · FORMULARIO LISTO</div>' +
+    '<div style="font-size:22px;font-weight:bold;margin-top:6px">' + esc(ev.tema) + '</div>' +
+    '<div style="font-size:14px;margin-top:6px;opacity:.9">Eduvie ' + esc(ev.edicion) + ' · ' + esc(cuando) + (ev.disertante ? ' · ' + esc(ev.disertante) : '') + '</div>' +
+    '</td></tr>' +
+    bloque('Link de inscripción · para el newsletter', boton(linkInsc, 'Abrir formulario') + linkCopiable(linkInsc), 'Este es el link que va en la pieza de difusión.') +
+    bloque('Palabra clave', '<div style="display:inline-block;font-size:26px;font-weight:bold;letter-spacing:3px;color:' + CFG.COLOR + ';background:#eef4ff;padding:8px 18px;border-radius:6px">' + esc(clave) + '</div>', 'Naty la dice durante el Eduvie. Sin ella no se emite el certificado.') +
+    bloque('Encuesta del final', boton(linkEnc, 'Abrir encuesta') + linkCopiable(linkEnc), 'Sale sola por mail al terminar. Se puede pegar también en el chat del Zoom.') +
+    bloque('Planilla de inscriptos', boton(linkInscriptos, 'Ver inscriptos'), '') +
+    bloque('Zoom', zoomBox, '') +
+    '<tr><td style="padding:14px 24px;background:#f8fafc;font-size:12px;color:#6b7280;border-top:1px solid #e3e6ee">Todo quedó también en la Hoja "Calendario EDUVIES".</td></tr>' +
+    '</table></div>';
+  return [plano, html];
 }
 
 /** Devuelve [texto plano, html]. */
