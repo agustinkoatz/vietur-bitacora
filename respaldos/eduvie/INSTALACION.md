@@ -1,6 +1,6 @@
 # EDUVIE · Instalación en la cuenta de Naty
 
-Lo hace Agustín entrando a la cuenta de Naty (desarrollo@vietur.com.ar). Lleva unos 10 minutos. Mientras no se apruebe la prueba, el script queda en **modo prueba**: solo procesa filas con "PRUEBA" en la columna Edición y solo manda mails a agustin@vietur.com.ar y agustin@biotour.com.ar.
+Lo hace Agustín entrando a la cuenta de Naty (desarrollo@vietur.com.ar). Lleva unos 10 minutos. Mientras no se apruebe la prueba, el script queda en **modo prueba**: solo procesa filas con "PRUEBA" en la columna Edición y solo manda mails a agustin@vietur.com.ar y a las casillas de la propiedad PRUEBA_MAILS.
 
 1. **Alias.** En Gmail de Naty, Configuración > Ver toda la configuración > Cuentas > "Enviar como". Tiene que figurar eduvie@vietur.com.ar. Si no está, el paso 7 frena con un aviso.
 2. **Fondo y plantilla del certificado.** Ya están en la carpeta del Calendario EDUVIES (Naty los puede leer): `EDUVIE - fondo certificado.jpg` (1wBkJzgQ8D7e0wdscAfdYuMY5ffeL1fZn) y "MODELO · Certificado Eduvie (no tocar)" (1AAOK1IwdmQa_LhJX3Jzgr6ip7bZubDeRh5owKU6htDg, convertida de `EDUVIE - plantilla certificado.pptx`). Si se pierden, se vuelven a subir desde esta carpeta del repo.

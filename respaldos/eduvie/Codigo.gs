@@ -23,7 +23,8 @@ const CFG = {
   FIRMA: 'Equipo Eduvie | VIETUR',
   AVISO_NATY: 'desarrollo@vietur.com.ar',
   AVISO_ERRORES: 'agustin@vietur.com.ar',
-  PRUEBA_MAILS: ['agustin@vietur.com.ar', 'agustin@biotour.com.ar'],
+  PRUEBA_MAILS: ['agustin@vietur.com.ar'], // casillas extra de prueba en la propiedad PRUEBA_MAILS (no en el repo)
+  COMPARTIR_CON: 'agustin@vietur.com.ar', // editor de la carpeta "EDUVIE · Automatización"
   TZ: 'America/Argentina/Buenos_Aires',
   FILA_DATOS: 3,
   COL: { FECHA: 2, HORA: 3, EDICION: 4, TEMA: 5, FORM: 6, DISERTANTE: 7, INSCRIPTOS: 8, ZOOM: 9, CLAVE: 10, ENCUESTA: 11, TEXTO_CERT: 12, ESTADO: 13 },
@@ -64,6 +65,7 @@ function instalar() {
 
   const carpeta = carpetaBase_();
   props.setProperty('FOLDER_ID', carpeta.getId());
+  if (carpeta.getEditors().map(u => u.getEmail()).indexOf(CFG.COMPARTIR_CON) < 0) carpeta.addEditor(CFG.COMPARTIR_CON);
 
   if (!props.getProperty('TPL_INSC')) props.setProperty('TPL_INSC', crearModeloInscripcion_(carpeta));
   if (!props.getProperty('TPL_ENC')) props.setProperty('TPL_ENC', crearModeloEncuesta_(carpeta));
