@@ -19,10 +19,10 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 | 11:07 ma, mi, ju | Publicación de LinkedIn (solo posts aprobados) | LINKEDIN |
 | 11:20, 14:20 y 17:20 L-V | Pasada liviana, sin mails; textos de Producto a VIE NEWS | GMAIL |
 | 12:13 y 16:13 L-V | Minuta todas las reuniones terminadas sin minuta | MINUTADOR |
-| 17:30 vie | Resumen de Newton a Agustín y borrador para Alberto | NEWTON |
+| 17:30 vie | Resumen de Newton a Agustín y borrador para Alberto | NEWTON PM |
 | 18:10 L-V | Minuta lo que falte y deja la lista de reuniones sin minuta | MINUTADOR |
 | 18:25 L-V | Cierre del día por ADA: reuniones sin minuta y "Querés que puntúe el día?" | GMAIL |
-| 18:30 vie | Sale el resumen a Alberto, salvo veto | NEWTON |
+| 18:30 vie | Sale el resumen a Alberto, salvo veto | NEWTON PM |
 | 18:30 L-V sin feriados | Mail "Resumen de ventas" a Agustín | VENTAS (Google Cloud) |
 | 19:37 L-V | Control de latidos y consolidación de decisiones/; los viernes, respaldo en Drive | ORQ |
 | 14:53 dom | Control semanal de agentes (tareas reales contra AGENTES.md) | ORQ |
@@ -50,7 +50,7 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 - Link estándar a un hilo: `https://mail.google.com/mail/?authuser=agustin@vietur.com.ar#all/THREAD_ID`
 - Equivalencias dominio → etiqueta: europamundo.com → Europamundo · tije.travel → TIJE · e2etravelsolutions.com (B2) → TIJE · tauruszone.com → Taurus · abreutours.com → ABREU · nites.travel → Nites · sudameria.com.ar → Sudameria · vemsadmc.com → Vemsa · splendidtravel.info → Splendid (+ "Fam Dubai 20/11/2026") · dubaidet.ae → Of de Turismo Dubai · tucanotours.com.ar → Tucano Tours · reps-group.com → Avis · conexiontravel.com → Conexion Travel · pipeline.es → Orbis · gotravelres.com → Viajes Fama MX · tktravel → TKT Travel · Comunidad VIETUR → Comunidad Vietur · CVs → Curriculums · producto@buscadornewton.com.ar → Eduardo Denuble · pricenavigator/Nemo → Reservas Nemo · Wamos → Wamos · Report → Report · Matías Yaskowiak → su etiqueta · EDUVIE → Eduvie Academia 2026 · erkitech.com.ar → Erkitech.
 - IDs de etiquetas: se sacan con `list_labels` en cada pasada (no se copian acá para que no queden viejos).
-- Permiso de envío del conector de Gmail: queda en "permitido". Lo usan BRIEFING, NEWTON, GMAIL y los envíos programados. No se cambia sin avisar a ORQ (el 27/11 un briefing quedó en borrador por esto).
+- Permiso de envío del conector de Gmail: queda en "permitido". Lo usan BRIEFING, NEWTON PM, GMAIL y los envíos programados. No se cambia sin avisar a ORQ (el 27/11 un briefing quedó en borrador por esto).
 - Etiquetas de otros agentes: "VIE NEWS-revisado" (VIE NEWS), "GEA-procesado".
 
 ## Drive
@@ -73,7 +73,7 @@ Cada tipo de mail lo procesa un solo agente. Hoy es solo documentación: los fil
 |---|---|
 | Textos de Producto para el newsletter (producto@, producto1@, producto2@, "Textos Resumen Semanal" o "VIE NEWS") | VIE NEWS |
 | Reporte mensual de ventas de Europamundo ("Reporte de Ventas VIETUR (ARGENTINA) del … al …") | REPORTE EM |
-| Lo que hoy usa NEWTON | NEWTON |
+| Lo que hoy usa NEWTON PM | NEWTON PM |
 | Todo lo demás | GMAIL |
 
 ## Davetur (línea propia, separada de Comercial VIETUR)

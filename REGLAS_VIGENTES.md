@@ -6,12 +6,12 @@ Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo regla
 
 ## Índice
 - `decisiones/`: un archivo por decisión, se escribe en el momento. `DECISIONES.md` es el histórico hasta el 04/12/2026 (congelado).
-- `estado/`: latidos de las tareas (`estado/latidos/`), briefing del día, lista de MINUTADOR para el Cierre, vetos de NEWTON, `estado/mapa.json`.
+- `estado/`: latidos de las tareas (`estado/latidos/`), briefing del día, lista de MINUTADOR para el Cierre, vetos de NEWTON PM, `estado/mapa.json`.
 - `AGENTES.md`: quién es cada agente, dónde corre, tareas programadas, permisos.
 - `PERSONAS.md`: equipo, proveedores, clientes y cómo los trata Agustín. Leer antes de redactar a alguien.
 - `SISTEMA.md`: herramientas, IDs técnicos y vencimientos.
 - `dominios/`: reglas propias de cada agente.
-- Nombres de los agentes, usados en todos lados: ORQ, GMAIL, VENTAS, NEWTON, NEWTON PROV, BRIEFING, VIE NEWS, PRESUPUESTOS EM, REPORTE EM, MINUTADOR, LINKEDIN, TELEGRAM. Detalle en `AGENTES.md`.
+- Nombres de los agentes, usados en todos lados: ORQ, GMAIL, VENTAS, NEWTON PM, NEWTON PROV, BRIEFING, VIE NEWS, PRESUPUESTOS EM, REPORTE EM, MINUTADOR, LINKEDIN, TELEGRAM. Detalle en `AGENTES.md`.
 - `ARCHIVO/`: lo que ya no rige.
 - `respaldos/` y `prompts/`: copias de código fuera de un repo y de los prompts de las tareas programadas.
 
@@ -51,7 +51,7 @@ Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo regla
 ## Autorizaciones permanentes
 Lo que no figura acá pide OK de Agustín (Agustín, 04/12/2026).
 - VENTAS: "Tu día" a cada vendedor, de lunes a viernes hábiles, y el "Resumen de ventas" a Agustín.
-- NEWTON: la versión informativa del resumen semanal a Alberto, los viernes, con ventana de veto.
+- NEWTON PM: la versión informativa del resumen semanal a Alberto, los viernes, con ventana de veto.
 - Sheet de Davetur: los mails a clientes de los jueves a las 11:00 (el candado de validación queda pendiente).
 - ORQ: renovar la sesión de GMAIL cada 20 días.
 - ORQ: cambiar tareas programadas solo con una orden de Agustín registrada.
@@ -67,7 +67,7 @@ Lo que no figura acá pide OK de Agustín (Agustín, 04/12/2026).
 - **Roles (Agustín, 04/12/2026):** ORQ es el presidente: hace todo lo que Agustín le ordena, incluida la configuración de las tareas de cualquier agente, sin repreguntar ni contestar "no puedo". GMAIL es el CEO: con él Agustín trabaja todo el día, y hace todo salvo cambiar el sistema. Cada uno de los demás hace solo su función (detalle en `AGENTES.md` → Roles).
 - **Registrar en el momento:** todo cambio o criterio que Agustín le marque a cualquier agente ("para la próxima cambiá A por B", "tomá este criterio") se registra apenas se dice como un archivo nuevo en `decisiones/` (AAAA-MM-DD_HHMM_agente.md) con fecha, agente, origen, cita textual y tipo (regla o solo esta vez). Si no queda claro, se pregunta "Regla o solo esta vez?". `DECISIONES.md` quedó congelado como histórico desde el 04/12/2026. Cada decisión lleva su origen (chat, ADA, mail u otro) y la cita textual de Agustín. Lo que nació en un mail nunca se convierte en regla sin OK explícito de Agustín. ORQ lo pasa a este archivo o al dominio del agente en la consolidación diaria (L-V 19:37).
 - **Escritura en la bitácora:** antes de escribir, traer lo último (git pull). Si la subida falla por cambios remotos, volver a traer y reintentar, hasta 3 veces. Nunca forzar ni reescribir la historia.
-- **Feriados:** toda tarea de GMAIL, MINUTADOR y NEWTON arranca leyendo `SISTEMA.md` → Feriados. Si hoy es feriado, escribe el latido "salteado-feriado" y termina.
+- **Feriados:** toda tarea de GMAIL, MINUTADOR y NEWTON PM arranca leyendo `SISTEMA.md` → Feriados. Si hoy es feriado, escribe el latido "salteado-feriado" y termina.
 - **Latidos:** la última acción de toda tarea programada con bitácora es una línea en `estado/latidos/<tarea>.md` (fecha, hora y "ok", "salteado-feriado" o "error: motivo"). ORQ los controla a las 19:37 y avisa por ADA solo lo que falte o falló.
 - **Cierre:** antes de que una sesión se corte, o cuando Agustín lo pida, revisar que no quede nada sin registrar. No se renuevan sesiones salvo pedido de Agustín.
 - **Nuevo agente o nueva tarea programada:** avisar a ORQ para que lo registre en `AGENTES.md`.

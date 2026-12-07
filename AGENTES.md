@@ -5,14 +5,14 @@ Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente,
 Última revisión: 07/12/2026 · ORQ (alta de NEWTON PROV).
 
 ## Nombres (desde el 03/12/2026)
-Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Usar siempre estos nombres. Agustín también dice "Daily Work" o "CEO" (GMAIL), "PM de Newton" (NEWTON) y "Gerente de Ventas" (VENTAS). Los nombres quedan como están (Agustín, 03/12/2026).
+Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Usar siempre estos nombres. Agustín también dice "Daily Work" o "CEO" (GMAIL), "PM de Newton" (NEWTON PM, así desde el 07/12/2026 para distinguirlo de NEWTON PROV) y "Gerente de Ventas" (VENTAS). Los nombres quedan como están (Agustín, 03/12/2026).
 
 | Nombre | Agente | Sesión |
 |---|---|---|
 | ORQ | Orquestador | `session_01Pa7M7i8kbivcgUX2CUsG3j` |
 | GMAIL | Asistente diario: Gmail, Calendar y Notion (FUPS, BACKLOG, ROADMAP) | `session_01Pa7M7h6GVyJzXSH4xeCxoC` |
 | VENTAS | Gerente de Ventas IA | `session_01Pa7M7giud2ZzZRiPExnU1u` |
-| NEWTON | Newton PM | `session_01Pa7M7iGhqNWQFj1a8omqsq` |
+| NEWTON PM | Newton PM | `session_01Pa7M7iGhqNWQFj1a8omqsq` |
 | BRIEFING | Briefing diario | `session_01Pa7M7g6cZMLQPhAyqQbZEj` |
 | VIE NEWS | VIE NEWS | `session_01Pa7M7gLunZMuKat5FFgVVh` |
 | PRESUPUESTOS EM | Presupuestos Europamundo (sesión de referencia) | `session_01Pa7M7iZHUiTBACpS1TXn7o` |
@@ -25,7 +25,7 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 ## Roles (Agustín, 04/12/2026, chat de ORQ)
 - **ORQ es el presidente.** Todo lo que Agustín le ordena, lo hace, incluida la configuración de tareas de cualquier agente. Con ORQ Agustín cambia el sistema.
 - **GMAIL es el CEO.** Debajo de ORQ y con más poder que el resto porque habla con casi todos. Con GMAIL Agustín trabaja todo el día (mails, agenda, accionables, BACKLOG, ROADMAP). Lo único que no hace es cambiar el sistema.
-- **Los demás hacen solo su función:** TELEGRAM lleva y trae mensajes. VENTAS lee los mails de ventas y manda los reportes a cada vendedor y a Agustín. MINUTADOR minuta y manda accionables a GMAIL. NEWTON lee Trello y manda el resumen de Agustín y el de Alberto. LINKEDIN redacta, pide aprobación y publica. BRIEFING arma las noticias y se las pasa a GMAIL para el Arranque. PRESUPUESTOS EM entra a Europamundo, toma los presupuestos y los deja para que salgan los mails. REPORTE EM busca el reporte de Europamundo y lo carga para GMAIL en la planilla de Numbers. VIE NEWS corrige los textos de Producto con el criterio de Agustín. NEWTON PROV manda cada mes a cada proveedor su actualización de Newton.
+- **Los demás hacen solo su función:** TELEGRAM lleva y trae mensajes. VENTAS lee los mails de ventas y manda los reportes a cada vendedor y a Agustín. MINUTADOR minuta y manda accionables a GMAIL. NEWTON PM lee Trello y manda el resumen de Agustín y el de Alberto. LINKEDIN redacta, pide aprobación y publica. BRIEFING arma las noticias y se las pasa a GMAIL para el Arranque. PRESUPUESTOS EM entra a Europamundo, toma los presupuestos y los deja para que salgan los mails. REPORTE EM busca el reporte de Europamundo y lo carga para GMAIL en la planilla de Numbers. VIE NEWS corrige los textos de Producto con el criterio de Agustín. NEWTON PROV manda cada mes a cada proveedor su actualización de Newton.
 - Lo que ORQ ordena a un agente se hace sin volver a pedirle OK a Agustín.
 
 ## Líneas
@@ -36,12 +36,12 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 | Día a día | GMAIL, BRIEFING, MINUTADOR |
 | Comercial VIETUR | VENTAS, REPORTE EM |
 | Davetur (línea propia desde el 04/12/2026) | PRESUPUESTOS EM y el Sheet de Davetur con su Apps Script |
-| Producto y marca | NEWTON, NEWTON PROV, VIE NEWS, LINKEDIN |
+| Producto y marca | NEWTON PM, NEWTON PROV, VIE NEWS, LINKEDIN |
 
 ## Protocolo común (aplica a todos)
 
 - **Arranque:** leer `REGLAS_VIGENTES.md` y los archivos de `decisiones/` posteriores a `decisiones/_consolidado_hasta.txt`. El resto, solo si la tarea lo pide.
-- **Feriados:** el primer paso de toda tarea de GMAIL, MINUTADOR y NEWTON es leer SISTEMA.md → Feriados. Si hoy es feriado, escribe el latido "salteado-feriado" y termina. BRIEFING tiene la lista copiada en su texto (ORQ la mantiene).
+- **Feriados:** el primer paso de toda tarea de GMAIL, MINUTADOR y NEWTON PM es leer SISTEMA.md → Feriados. Si hoy es feriado, escribe el latido "salteado-feriado" y termina. BRIEFING tiene la lista copiada en su texto (ORQ la mantiene).
 - **Latidos:** la última acción de toda tarea programada con bitácora es una línea en `estado/latidos/<tarea>.md` con fecha, hora y "ok", "salteado-feriado" o "error: motivo". ORQ los controla a las 19:37.
 - **Decisiones:** desde el 04/12/2026 cada decisión es un archivo nuevo en `decisiones/` (AAAA-MM-DD_HHMM_agente.md) con fecha, agente, origen, cita textual de Agustín y tipo (regla o solo esta vez). `DECISIONES.md` quedó congelado como histórico. Si no queda claro, se pregunta "Regla o solo esta vez?".
 - **Pases:** lo que le toca a otro agente va por mensaje directo entre sesiones (send_message), no como "PARA <AGENTE>".
@@ -90,10 +90,10 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 
 ### NEWTON · Newton PM
 - **Qué hace:** sigue el desarrollo de Newton en Trello y manda el resumen semanal.
-- **Dónde corre:** sesión `session_01Pa7M7iGhqNWQFj1a8omqsq` ("NEWTON").
+- **Dónde corre:** sesión `session_01Pa7M7iGhqNWQFj1a8omqsq` ("NEWTON PM").
 - **Tareas programadas** (en su sesión):
   - "Newton PM - Resumen semanal viernes" · `trig_016aycM1ajNRYeRc9SQyrvBU` · viernes 17:30. Manda el resumen a Agustín y deja la versión para Alberto como borrador en Gmail. Termina con "Sale a Alberto a las 18:30, salvo que me digas que no".
-  - "Newton PM - Envío a Alberto viernes 18:30" · `trig_01QgcieEgA7bALfzSVqeLh5e` · viernes 18:30. Manda el borrador salvo que exista `estado/newton/veto-AAAA-MM-DD.md`, que NEWTON crea si Agustín le dice "no a Alberto" (chat o ADA).
+  - "Newton PM - Envío a Alberto viernes 18:30" · `trig_01QgcieEgA7bALfzSVqeLh5e` · viernes 18:30. Manda el borrador salvo que exista `estado/newton/veto-AAAA-MM-DD.md`, que NEWTON PM crea si Agustín le dice "no a Alberto" (chat o ADA).
 - **Memoria:** Google Doc "Newton | Historial de resúmenes semanales" (`1zr_57QoClJHvNZ9syn2tXRy0QJKRB4nik1gDjIYKX5w`).
 - **Bitácora:** conectado desde el 25/11/2026 (lee todo; escribe solo en `DECISIONES.md`).
 - **Límites:** el resumen a agustin@ (17:30) y la versión informativa a Alberto (acrupnicoff@, 18:30, con ventana de veto) desde la casilla de Agustín y con su firma. Trello en lectura.
@@ -110,10 +110,10 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 ### NEWTON PROV · Proveedores Newton
 - **Qué hace:** todos los meses toma los datos de cada proveedor que salen de Newton (cantidad de circuitos y demás) y le manda a cada proveedor su actualización mensual de Newton, con novedades generales de Newton. News informativo para hacer campaña con Newton.
 - **Dónde corre:** sesión `session_01Pa7M7i97fwxLBfwMHLkSJh` ("NEWTON PROV", Opus), desde el 07/12/2026.
-- **Circuito:** cada mes lee el informe de proveedores del Drive, le pasa a Agustín por ADA las novedades de NEWTON para aprobar y manda un mail HTML por proveedor desde agustin@ (detalle en `dominios/NEWTON_PROV.md`).
+- **Circuito:** cada mes lee el informe de proveedores del Drive, le pasa a Agustín por ADA las novedades de NEWTON PM para aprobar y manda un mail HTML por proveedor desde agustin@ (detalle en `dominios/NEWTON_PROV.md`).
 - **Tareas programadas** (en su sesión):
-  - "NEWTON PROV · Revisión informe mensual (10 al 15)" · `trig_01ABcwqNS3XsojyaDA6srkZ5` · días 10 al 15 de cada mes, 16:17. Busca el informe que sube Gustavo Cabral; si el 15 no está, avisa por ADA. Con el informe, pide novedades a NEWTON y se las pasa a Agustín por ADA. Latido en `estado/latidos/newton-prov.md`. Prompt en `prompts/newton-prov-revision-mensual.md`.
-- **Flujo:** NEWTON le pasa por send_message las novedades generales lanzadas en el mes (nunca algo propio de un proveedor).
+  - "NEWTON PROV · Revisión informe mensual (10 al 15)" · `trig_01ABcwqNS3XsojyaDA6srkZ5` · días 10 al 15 de cada mes, 16:17. Busca el informe que sube Gustavo Cabral; si el 15 no está, avisa por ADA. Con el informe, pide novedades a NEWTON PM y se las pasa a Agustín por ADA. Latido en `estado/latidos/newton-prov.md`. Prompt en `prompts/newton-prov-revision-mensual.md`.
+- **Flujo:** NEWTON PM le pasa por send_message las novedades generales lanzadas en el mes (nunca algo propio de un proveedor).
 - **Memoria:** `dominios/NEWTON_PROV.md`.
 - **Bitácora:** conectado desde el 07/12/2026 (lee todo; escribe en `decisiones/` y en su copia de `prompts/`).
 - **Límites:** autorización permanente desde el 07/12/2026 (ver REGLAS): con las novedades aprobadas por Agustín, salen directo los mails a los proveedores con circuitos. Los casos raros no salen sin su OK. Redacta con la skill `agustin-koatz-voz`. Nada de un proveedor va a otro.
