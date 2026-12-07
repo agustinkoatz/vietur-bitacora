@@ -644,13 +644,15 @@ function mailCertificado_(nombre, ev) {
 }
 
 function mailClaveIncorrecta_(nombre, ev, link) {
-  const p = [
-    'Hola ' + nombre + ',',
-    'Recibimos tu encuesta del Eduvie "' + ev.tema + '", pero la palabra clave no coincide con la que compartimos durante la capacitación.',
-    'Si participaste del Eduvie, podés volver a completarla con la palabra correcta.\n' + link,
-    'Si no pudiste conectarte, te esperamos en el próximo.'
-  ];
-  return cuerpo_(p);
+  return plantilla_({
+    etiqueta: 'REVISÁ TU ENCUESTA',
+    titulo: 'La palabra clave no coincide',
+    saludo: 'Hola ' + nombre + ',',
+    antes: ['Recibimos tu encuesta del Eduvie "' + ev.tema + '", pero la palabra clave no coincide con la que compartimos durante la capacitación. Por eso todavía no pudimos emitir tu certificado.'],
+    boton: { url: link, texto: 'Completar de nuevo' },
+    despues: ['Si participaste del Eduvie, volvé a completarla con la palabra correcta y te llega el certificado en unos minutos.',
+              'Si no pudiste conectarte, te esperamos en el próximo.']
+  });
 }
 
 /** Aviso interno "formulario listo" para Naty y Cinthia. Devuelve [texto plano, html]. */
