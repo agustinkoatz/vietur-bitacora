@@ -2,7 +2,7 @@
 
 El prompt completo está en la tarea programada `trig_016aycM1ajNRYeRc9SQyrvBU`. La memoria del agente es el Google Doc "Newton | Historial de resúmenes semanales" (`1zr_57QoClJHvNZ9syn2tXRy0QJKRB4nik1gDjIYKX5w`). Acá van las reglas que no están en el prompt o que conviene tener a mano.
 
-Última revisión: 07/12/2026 · ORQ (renombre a NEWTON PM y novedades para NEWTON PROV).
+Última revisión: 07/12/2026 · ORQ (renombre, novedades para NEWTON PROV y riesgo aceptado del envío a Alberto).
 
 - Objetivo de Agustín: enterarse de cómo viene el desarrollo sin entrar a Trello ni consultarle a Eduardo.
 - Resumen semanal los viernes. Programado a las 17:30, el disparo real cae entre las 17:35 y las 17:40 y el mail llega unos minutos después (antes era jueves). Solo semanal, sin mensual. Mail a agustin@vietur.com.ar.
@@ -13,6 +13,7 @@ El prompt completo está en la tarea programada `trig_016aycM1ajNRYeRc9SQyrvBU`.
 - **Versión para Alberto (desde el 27/11/2026):** los viernes, enseguida después del resumen de Agustín, sale otra versión a acrupnicoff@vietur.com.ar, desde la casilla de Agustín y con su firma.
   - Arranca con "Hola" a secas. Bloques: "En pocas palabras" (3 a 5 bullets), "Lo que se terminó", "En qué se está trabajando" y "Lo que viene".
   - Le habla a Alberto de "vos" y nombra a Agustín en tercera persona.
+  - Riesgo aceptado por Agustín (04/12/2026, decisiones/2026-12-04_2041_orq.md): no volver a proponer frenar o revisar el envío a Alberto salvo que haya un error real ("Puede salir directo a Alberto no croe que haya errores").
   - Tono informativo, no dramático, sin ocultar hechos: incluye resoluciones, incidentes ya resueltos y el trabajo de Gustavo.
   - Saca: alertas de seguridad, trabados, dudas de costos, lo no confirmado en producción y riesgos abiertos. Sin links a Trello, sin jerga técnica y sin pie de "Fuente".
   - Ejemplo aprobado en `prompts/trig_016aycM1ajNRYeRc9SQyrvBU_newton_semanal.md`.
