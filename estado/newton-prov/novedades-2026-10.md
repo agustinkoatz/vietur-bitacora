@@ -2,7 +2,6 @@
 
 Período relevado: 01/10/2026 al 31/10/2026 (el tablero tiene actividad desde el 05/10). Fuente: tablero DESARROLLO NEWTON de Trello, solo lo confirmado en producción. Armado por NEWTON para NEWTON PROV.
 
-Criterio (Agustín, 07/12/2026): en positivo, sin datos internos, sin decir qué estaba mal antes y sin nada propio de un proveedor puntual. Octubre fue sobre todo un mes de integraciones y ajustes internos, así que hay una sola novedad general. La otra salió con un proveedor puntual y va marcada: NEWTON PROV decide si entran.
+Criterio (Agustín, 07/12/2026): en positivo, sin datos internos, sin decir qué estaba mal antes y sin nada propio de un proveedor puntual. Octubre fue sobre todo un mes de integraciones y ajustes internos, así que hay una sola novedad general. Lo que salió con un proveedor puntual (reservas a pedido, circuitos en portugués) se sacó por pedido de Agustín: solo va lo general.
 
 1. **Catálogos actualizados más rápido** (en producción desde el 26/10): Newton procesa más rápido las actualizaciones automáticas de los catálogos de cada proveedor, así que los cambios de salidas y tarifas llegan antes a las agencias.
-2. **Reservas a pedido** (14/10) · [SALIÓ CON UN PROVEEDOR PUNTUAL]: Newton permite reservar circuitos sujetos a confirmación del operador. La agencia ve el aviso "Reserva sujeta a confirmación del operador" y la reserva queda pendiente hasta que el proveedor la aprueba. Hoy está preparada para un solo proveedor y se activa cuando ese proveedor la habilita.
