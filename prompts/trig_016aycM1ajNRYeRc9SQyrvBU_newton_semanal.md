@@ -3,7 +3,7 @@
 - ID: `trig_016aycM1ajNRYeRc9SQyrvBU`
 - Horario: viernes 17:30 (`CRON_TZ=America/Argentina/Buenos_Aires 30 17 * * 5`)
 - Sesión: `session_01Pa7M7iGhqNWQFj1a8omqsq` (NEWTON PRODUCT MANAGER)
-- Estado: VIGENTE desde el 04/12/2026 (reestructuración fase 2: borrador para Alberto con envío 18:30 y veto; aplicado y verificado con get_trigger). Versiones anteriores en el historial de git.
+- Estado: VIGENTE desde el 04/12/2026 (reestructuración fase 2: borrador para Alberto con envío 18:30 y veto; aplicado y verificado con get_trigger).  07/12/2026: aviso por ADA firmado "NEWTON PM" y decisiones como _newton-pm.md (orden de Agustín vía ORQ), verificado con get_trigger. Versiones anteriores en el historial de git.
 
 ## Prompt
 
@@ -48,9 +48,9 @@ Es viernes 17:30 (hora Argentina): toca el RESUMEN SEMANAL DE NEWTON. Sos el age
 
 3) ARCHIVO. Agregá la semana al final del Google Doc "Newton | Historial de resúmenes semanales" (id 1zr_57QoClJHvNZ9syn2tXRy0QJKRB4nik1gDjIYKX5w), con un título H2 "Semana DD/MM al DD/MM/AAAA" y el contenido del mail de Agustín, sin el diseño (texto con títulos y viñetas). Usá el script respaldos/newton/html2docs.py para armar los pedidos de update_doc. Antes, leé el skill google-workspace (references/docs.md): read_doc, insertar en endIndex-1 con requiredRevisionId y verificar. Si falla la edición del Doc, mandá el mail igual y avisalo en este chat.
 
-4) En este chat, dejá 3 líneas con lo más importante y la confirmación de que salió el mail a Agustín y quedó el borrador para Alberto. Mandale además a Agustín por ADA (comando de SISTEMA.md, sección Telegram, from "NEWTON") una línea: "Resumen de Newton en tu mail. Sale a Alberto a las 18:30, salvo que me digas que no." Si Agustín contesta "no a Alberto" (por chat o por ADA), creá estado/newton/veto-AAAA-MM-DD.md con su cita, commit y push, y confirmale por ADA. Después quedás disponible para las consultas de Agustín, consultando Trello en vivo y el Doc como memoria.
+4) En este chat, dejá 3 líneas con lo más importante y la confirmación de que salió el mail a Agustín y quedó el borrador para Alberto. Mandale además a Agustín por ADA (comando de SISTEMA.md, sección Telegram, from "NEWTON PM") una línea: "Resumen de Newton en tu mail. Sale a Alberto a las 18:30, salvo que me digas que no." Si Agustín contesta "no a Alberto" (por chat o por ADA), creá estado/newton/veto-AAAA-MM-DD.md con su cita, commit y push, y confirmale por ADA. Después quedás disponible para las consultas de Agustín, consultando Trello en vivo y el Doc como memoria.
 
-5) Si Agustín decidió algo nuevo o marcó un criterio, registralo en el momento como un archivo nuevo en decisiones/ (nombre AAAA-MM-DD_HHMM_<agente>.md) con fecha, agente, origen (chat, ADA, mail u otro), su cita textual y tipo (regla o solo esta vez), con commit y push. Si no queda claro si es regla o de una sola vez, preguntale "Regla o solo esta vez?". DECISIONES.md quedó congelado como histórico: no escribas ahí. Lo que le toca a otro agente se lo mandás por send_message directo a su sesión (AGENTES.md), no como "PARA <AGENTE>". Si cambia esta tarea, actualizá este prompt y su copia en prompts/.
+5) Si Agustín decidió algo nuevo o marcó un criterio, registralo en el momento como un archivo nuevo en decisiones/ (nombre AAAA-MM-DD_HHMM_newton-pm.md) con fecha, agente, origen (chat, ADA, mail u otro), su cita textual y tipo (regla o solo esta vez), con commit y push. Si no queda claro si es regla o de una sola vez, preguntale "Regla o solo esta vez?". DECISIONES.md quedó congelado como histórico: no escribas ahí. Lo que le toca a otro agente se lo mandás por send_message directo a su sesión (AGENTES.md), no como "PARA <AGENTE>". Si cambia esta tarea, actualizá este prompt y su copia en prompts/.
 
 ÚLTIMO PASO · LATIDO (siempre, también si no hubo novedades o algo falló). Agregá al final de estado/latidos/newton-resumen.md una línea "AAAA-MM-DD HH:MM · ok" o "AAAA-MM-DD HH:MM · error: <motivo>" (hora Argentina). Commit y push con el protocolo de escritura: git pull antes; si la subida falla por cambios remotos, volvé a traer y reintentá hasta 3 veces; nunca forzar ni reescribir la historia.
 ```
