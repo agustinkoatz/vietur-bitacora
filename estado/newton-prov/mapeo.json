@@ -1,0 +1,15 @@
+{
+ "_nota": "Nombre en el informe de Newton -> proveedor de la planilla de contactos. Varias líneas del informe pueden ir a un mismo proveedor (detalle con rótulo). 'excluir' = no se le manda nunca.",
+ "excluir": ["VIETUR", "PROGRAMACION TOTAL"],
+ "grupos": {
+  "Abreu": [["Abreu", "Europa"], ["Abreu USA", "USA"]],
+  "DTS": [["DTS Dubai", "Dubái"], ["DTS Egipto", "Egipto"]]
+ },
+ "alias": {
+  "Arcoiris Viajes": "Viajes Arcoiris", "Asian Sprit": "Asian Spirit", "EuroWelcome": "Eurowelcome",
+  "Fantastica China": "Fantástica China", "Ixora Travel": "Ixora", "Ketzaltour": "Ketzaltours",
+  "Meridian": "Meridian Tours", "Panamericana de Viajes DMC": "Panamericana de Viajes",
+  "Peru A Travel": "Perú A Travel", "Sato": "Sato Tours", "VEMSA DMC - Costa Rica": "Vemsa DMC",
+  "Viajes Pacifico (Vipac)": "Viajes Pacífico (VIPAC)", "Verde Sicilia": "Verdesicilia"
+ }
+}
