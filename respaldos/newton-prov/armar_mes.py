@@ -16,6 +16,7 @@ import json, os, re, sys, unicodedata
 
 MESES = {"ENE": "enero", "FEB": "febrero", "MAR": "marzo", "ABR": "abril", "MAY": "mayo", "JUN": "junio",
          "JUL": "julio", "AGO": "agosto", "SEP": "septiembre", "OCT": "octubre", "NOV": "noviembre", "DIC": "diciembre"}
+UMBRAL = 20  # caso raro: baja contra el mes anterior Y contra el año anterior, con alguna de 20% o más
 AZUL = "#0b4f86"; AZUL_OSC = "#08365c"; VERDE = "#1a8f4c"; GRIS = "#6e6e6e"
 
 
@@ -214,14 +215,20 @@ def main(hoja, contactos, mapeo, novedades, out):
         f = slug(prov) + ".html"
         open(os.path.join(out, f), "w", encoding="utf-8").write(html(prov, meses13, total, lineas, nov))
         para, cc = cont[prov]
-        envios.append({"proveedor": prov, "para": [para], "cc": cc,
+        vm, va = var(total[-1], total[-2]), var(total[-1], total[0])
+        revisar = vm is not None and va is not None and vm < 0 and va < 0 and min(vm, va) <= -UMBRAL
+        envios.append({"proveedor": prov, "para": [para], "cc": cc, "revisar": revisar,
                        "asunto": f"Newton | Actualización de {largo(meses13[-1])} · {prov}",
                        "html": f, "texto": texto_plano(prov, meses13, total, nov), "circuitos": total[-1]})
     json.dump(envios, open(os.path.join(out, "envios.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     sin_datos = sorted(c for c in cont if c not in provs)
-    rep = [f"# Envío {largo(meses13[-1])}", "", f"Mails a enviar: {len(envios)}", ""]
+    directos = [e for e in envios if not e["revisar"]]
+    raros = [e for e in envios if e["revisar"]]
+    rep = [f"# Envío {largo(meses13[-1])}", "", f"Salen directo: {len(directos)} · Casos raros para Agustín: {len(raros)}", ""]
     rep += [f"- {e['proveedor']}: {miles(e['circuitos'])} {circ(e['circuitos'])} · para {e['para'][0]}"
-            + (f" · cc {len(e['cc'])}" if e["cc"] else "") for e in envios]
+            + (f" · cc {len(e['cc'])}" if e["cc"] else "") for e in directos]
+    rep += ["", f"Casos raros (bajan contra el mes anterior y contra el año anterior, alguna {UMBRAL}% o más; no salen sin OK de Agustín):"]
+    rep += [f"- {e['proveedor']}: {miles(e['circuitos'])} {circ(e['circuitos'])}" for e in raros] or ["- ninguno"]
     rep += ["", "Sin circuitos este mes (no se les manda): " + (", ".join(sin_circ) or "ninguno"),
             "En el informe sin contacto en la planilla: " + (", ".join(sin_contacto) or "ninguno"),
             "En la planilla sin datos en el informe: " + (", ".join(sin_datos) or "ninguno")]
