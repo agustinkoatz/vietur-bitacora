@@ -698,22 +698,6 @@ function mailFormularioListo_(ev, ini, linkInsc, linkEnc, clave, linkInscriptos,
   return [plano, html];
 }
 
-/** Devuelve [texto plano, html]. */
-function cuerpo_(parrafos) {
-  const plano = parrafos.join('\n\n') + '\n\n' + CFG.FIRMA;
-  const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-  const link = s => esc(s).replace(/(https?:\/\/[^\s]+)/g, '<a href="$1" style="color:' + CFG.COLOR2 + '">$1</a>').replace(/\n/g, '<br>');
-  const html =
-    '<div style="font-family:Arial,Helvetica,sans-serif;max-width:560px;margin:0 auto;color:#222;font-size:15px;line-height:1.5">' +
-    '<div style="background:' + CFG.COLOR + ';padding:18px 24px;border-radius:8px 8px 0 0">' +
-    (logoDisponible_() ? '<img src="cid:logo" alt="VIETUR" style="height:34px">' : '<span style="color:#fff;font-size:20px;font-weight:bold">VIETUR</span>') +
-    '<span style="color:#fff;font-size:14px;float:right;margin-top:8px">EDUVIE</span></div>' +
-    '<div style="border:1px solid #e3e6ee;border-top:0;padding:24px;border-radius:0 0 8px 8px">' +
-    parrafos.map(p => '<p style="margin:0 0 14px">' + link(p) + '</p>').join('') +
-    '<p style="margin:22px 0 0;color:' + CFG.COLOR + ';font-weight:bold">' + esc(CFG.FIRMA) + '</p></div></div>';
-  return [plano, html];
-}
-
 /* ============================== ENVÍO ============================== */
 
 function esPruebaModo_() {
