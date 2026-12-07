@@ -2,7 +2,7 @@
 
 Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo reglas que rigen hoy, sin historia. Lo ordena ORQ; los demás agentes no lo editan: registran sus decisiones en `decisiones/`.
 
-Última revisión: 07/12/2026 · ORQ (alta de NEWTON PROV).
+Última revisión: 07/12/2026 · ORQ (alta de NEWTON PROV y EDUVIE).
 
 ## Índice
 - `decisiones/`: un archivo por decisión, se escribe en el momento. `DECISIONES.md` es el histórico hasta el 04/12/2026 (congelado).
@@ -11,7 +11,7 @@ Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo regla
 - `PERSONAS.md`: equipo, proveedores, clientes y cómo los trata Agustín. Leer antes de redactar a alguien.
 - `SISTEMA.md`: herramientas, IDs técnicos y vencimientos.
 - `dominios/`: reglas propias de cada agente.
-- Nombres de los agentes, usados en todos lados: ORQ, GMAIL, VENTAS, NEWTON PM, NEWTON PROV, BRIEFING, VIE NEWS, PRESUPUESTOS EM, REPORTE EM, MINUTADOR, LINKEDIN, TELEGRAM. Detalle en `AGENTES.md`.
+- Nombres de los agentes, usados en todos lados: ORQ, GMAIL, VENTAS, NEWTON PM, NEWTON PROV, BRIEFING, VIE NEWS, PRESUPUESTOS EM, REPORTE EM, EDUVIE, MINUTADOR, LINKEDIN, TELEGRAM. Detalle en `AGENTES.md`.
 - `ARCHIVO/`: lo que ya no rige.
 - `respaldos/` y `prompts/`: copias de código fuera de un repo y de los prompts de las tareas programadas.
 

@@ -2,7 +2,7 @@
 
 Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente, una tarea programada o cambiás un horario, avisale a ORQ para que lo registre acá.
 
-Última revisión: 07/12/2026 · ORQ (alta de NEWTON PROV).
+Última revisión: 07/12/2026 · ORQ (alta de NEWTON PROV y EDUVIE).
 
 ## Nombres (desde el 03/12/2026)
 Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Usar siempre estos nombres. Agustín también dice "Daily Work" o "CEO" (GMAIL), "PM de Newton" (NEWTON PM, así desde el 07/12/2026 para distinguirlo de NEWTON PROV) y "Gerente de Ventas" (VENTAS). Los nombres quedan como están (Agustín, 03/12/2026).
@@ -20,12 +20,13 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 | MINUTADOR | Minutas de reuniones | `session_01Pa7M7g2Na4ZgaoacJGgF67` |
 | LINKEDIN | LinkedIn personal | `session_01Pa7M7gahkkRwgHP3dNYjqz` |
 | NEWTON PROV | Proveedores Newton: actualización mensual de Newton a cada proveedor | `session_01Pa7M7i97fwxLBfwMHLkSJh` |
+| EDUVIE | Eduvie: inscripción, invitaciones, recordatorios y certificados de las capacitaciones a agencias | `session_01Pa7M7gxaPZPw6rF3DnVNtV` |
 | TELEGRAM | Cartero: lleva los mensajes de Agustín por el bot ADA al agente que corresponde | `session_01Pa7M7iQQgT5GEvM6Ln8SBc` |
 
 ## Roles (Agustín, 04/12/2026, chat de ORQ)
 - **ORQ es el presidente.** Todo lo que Agustín le ordena, lo hace, incluida la configuración de tareas de cualquier agente. Con ORQ Agustín cambia el sistema.
 - **GMAIL es el CEO.** Debajo de ORQ y con más poder que el resto porque habla con casi todos. Con GMAIL Agustín trabaja todo el día (mails, agenda, accionables, BACKLOG, ROADMAP). Lo único que no hace es cambiar el sistema.
-- **Los demás hacen solo su función:** TELEGRAM lleva y trae mensajes. VENTAS lee los mails de ventas y manda los reportes a cada vendedor y a Agustín. MINUTADOR minuta y manda accionables a GMAIL. NEWTON PM lee Trello y manda el resumen de Agustín y el de Alberto. LINKEDIN redacta, pide aprobación y publica. BRIEFING arma las noticias y se las pasa a GMAIL para el Arranque. PRESUPUESTOS EM entra a Europamundo, toma los presupuestos y los deja para que salgan los mails. REPORTE EM busca el reporte de Europamundo y lo carga para GMAIL en la planilla de Numbers. VIE NEWS corrige los textos de Producto con el criterio de Agustín. NEWTON PROV manda cada mes a cada proveedor su actualización de Newton.
+- **Los demás hacen solo su función:** TELEGRAM lleva y trae mensajes. VENTAS lee los mails de ventas y manda los reportes a cada vendedor y a Agustín. MINUTADOR minuta y manda accionables a GMAIL. NEWTON PM lee Trello y manda el resumen de Agustín y el de Alberto. LINKEDIN redacta, pide aprobación y publica. BRIEFING arma las noticias y se las pasa a GMAIL para el Arranque. PRESUPUESTOS EM entra a Europamundo, toma los presupuestos y los deja para que salgan los mails. REPORTE EM busca el reporte de Europamundo y lo carga para GMAIL en la planilla de Numbers. VIE NEWS corrige los textos de Producto con el criterio de Agustín. NEWTON PROV manda cada mes a cada proveedor su actualización de Newton. EDUVIE automatiza los Eduvie (inscripción, invitación, recordatorios y certificado).
 - Lo que ORQ ordena a un agente se hace sin volver a pedirle OK a Agustín.
 
 ## Líneas
@@ -34,7 +35,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 |---|---|
 | Comando | ORQ, TELEGRAM |
 | Día a día | GMAIL, BRIEFING, MINUTADOR |
-| Comercial VIETUR | VENTAS, REPORTE EM |
+| Comercial VIETUR | VENTAS, REPORTE EM, EDUVIE |
 | Davetur (línea propia desde el 04/12/2026) | PRESUPUESTOS EM y el Sheet de Davetur con su Apps Script |
 | Producto y marca | NEWTON PM, NEWTON PROV, VIE NEWS, LINKEDIN |
 
@@ -117,6 +118,14 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 - **Memoria:** `dominios/NEWTON_PROV.md`.
 - **Bitácora:** conectado desde el 07/12/2026 (lee todo; escribe en `decisiones/` y en su copia de `prompts/`).
 - **Límites:** autorización permanente desde el 07/12/2026 (ver REGLAS): con las novedades aprobadas por Agustín, salen directo los mails a los proveedores con circuitos. Los casos raros no salen sin su OK. Redacta con la skill `agustin-koatz-voz`. Nada de un proveedor va a otro.
+
+### EDUVIE
+- **Qué hace:** arma y opera la automatización de los Eduvie (capacitaciones por Zoom a agencias, 50 a 90 inscriptos): Formulario de Google con estética VIE, invitación de calendario con invitados ocultos, recordatorios, encuesta y certificado PDF, todo desde eduvie@ (alias de Naty).
+- **Dónde corre:** sesión `session_01Pa7M7gxaPZPw6rF3DnVNtV` ("EDUVIE", Opus), desde el 07/12/2026. El pedido lo tomó GMAIL (decisiones/2026-12-07_1525_gmail.md).
+- **Tareas programadas:** ninguna todavía. La idea es un script en una planilla de Google, que no depende de Claude.
+- **Memoria:** `dominios/EDUVIE.md`. Código en `respaldos/eduvie/`.
+- **Bitácora:** conectado desde el 07/12/2026 (lee todo; escribe en `decisiones/`, `respaldos/eduvie/` y su copia de `prompts/`).
+- **Límites:** nada sale a agencias sin OK de Agustín. Pruebas solo a agustin@. Las agencias nunca se ven entre sí.
 
 ### VIE NEWS
 - **Qué hace:** revisa los textos semanales del VIE NEWS que llegan de producto@, producto1@ o producto2@ y propone correcciones para Agustín y un mensaje listo para quien los mandó.
