@@ -110,7 +110,8 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 ### NEWTON PROV · Proveedores Newton
 - **Qué hace:** todos los meses toma los datos de cada proveedor que salen de Newton (cantidad de circuitos y demás) y le manda a cada proveedor su actualización mensual de Newton, con novedades generales de Newton. News informativo para hacer campaña con Newton.
 - **Dónde corre:** sesión `session_01Pa7M7i97fwxLBfwMHLkSJh` ("NEWTON PROV", Opus), desde el 07/12/2026.
-- **Tareas programadas:** ninguna todavía. Día de envío, fuente de datos, formato y casilla los define Agustín en el chat del agente.
+- **Circuito:** cada mes lee el informe de proveedores del Drive, le pasa a Agustín por ADA las novedades de NEWTON para aprobar y manda un mail HTML por proveedor desde agustin@ (detalle en `dominios/NEWTON_PROV.md`).
+- **Tareas programadas:** ninguna todavía. Se define después de la prueba de octubre (07/12/2026).
 - **Flujo:** NEWTON le pasa por send_message las novedades generales lanzadas en el mes (nunca algo propio de un proveedor).
 - **Memoria:** `dominios/NEWTON_PROV.md`.
 - **Bitácora:** conectado desde el 07/12/2026 (lee todo; escribe en `decisiones/` y en su copia de `prompts/`).
