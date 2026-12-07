@@ -379,7 +379,7 @@ function procesarEduvie_(sh, ev, key, st) {
     }
     if (now >= t2 && now < ini.getTime()) {
       activos.filter(x => !x.r[11] && new Date(x.r[1]).getTime() < t2 + 5 * 60000).forEach(x => {
-        x.r[11] = enviar_(x.r[4], 'En ' + textoMinutos_(T.REC2) + ' arrancamos · Eduvie ' + ev.edicion, ...mailRecordatorio2_(x.r[2], ev, zoom, T));
+        x.r[11] = enviar_(x.r[4], 'En ' + textoMinutos_(T.REC2) + ' arrancamos · Eduvie ' + ev.edicion, ...mailRecordatorio2_(x.r[2], ev, zoom, T, ini));
       });
     }
 
@@ -602,14 +602,17 @@ function mailRecordatorio1_(nombre, ev, ini, zoom, T) {
   });
 }
 
-function mailRecordatorio2_(nombre, ev, zoom, T) {
-  const p = [
-    'Hola ' + nombre + ',',
-    'En ' + textoMinutos_(T.REC2) + ' arranca el Eduvie "' + ev.tema + '". Te dejamos el link para entrar directo.',
-    zoom || 'El link está en la invitación de tu calendario.',
-    'Te esperamos.'
-  ];
-  return cuerpo_(p);
+function mailRecordatorio2_(nombre, ev, zoom, T, ini) {
+  return plantilla_({
+    etiqueta: 'EMPIEZA EN ' + textoMinutos_(T.REC2).toUpperCase(),
+    titulo: 'En ' + textoMinutos_(T.REC2) + ' arrancamos',
+    saludo: 'Hola ' + nombre + ',',
+    antes: [zoom ? 'Te dejamos el link para entrar directo.' : 'El link para entrar está en la invitación de tu calendario.'],
+    ficha: { tema: ev.tema, filas: [['Hoy', horaTexto_(ini) + ' h (Argentina)']].concat(ev.disertante ? [['A cargo de', ev.disertante]] : []) },
+    boton: zoom ? { url: zoom, texto: 'Entrar al Zoom' } : null,
+    nota: 'Acordate de anotar la palabra clave que compartimos durante el Eduvie.',
+    cierre: 'Te esperamos.'
+  });
 }
 
 function mailEncuesta_(nombre, ev, link, cierre) {
