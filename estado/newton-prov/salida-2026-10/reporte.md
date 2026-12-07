@@ -47,5 +47,5 @@ Casos raros (bajan contra el mes anterior y contra el año anterior, alguna 20% 
 - Verdesicilia: 31 circuitos
 
 Sin circuitos este mes (no se les manda): DTS, Giratur, Kompas, Perú A Travel
-En el informe sin contacto en la planilla: Dorak, Gray Line Ecuador, Honest Travel, Trabax
+En el informe sin contacto en la planilla: ninguno
 En la planilla sin datos en el informe: Esencial Tours, Iberojapan, Onvia, Producto Propio, TA Travel, TUI
