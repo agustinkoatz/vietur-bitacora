@@ -2,7 +2,7 @@
 
 Agente creado el 07/12/2026 por orden de Agustín (chat de ORQ). Reglas propias del agente. Lo mantiene ORQ; el agente propone cambios por `decisiones/`.
 
-Última revisión: 07/12/2026 · ORQ (alta, formato, autorización y tarea mensual).
+Última revisión: 07/12/2026 · ORQ (circuito completo informado por NEWTON PROV y NEWTON PM).
 
 ## Qué hace
 - Todos los meses toma los datos de cada proveedor que salen de Newton (cantidad de circuitos y demás métricas) y le manda a cada proveedor su actualización mensual de Newton.
@@ -32,6 +32,21 @@ Agente creado el 07/12/2026 por orden de Agustín (chat de ORQ). Reglas propias 
 - Tarea `trig_01ABcwqNS3XsojyaDA6srkZ5`, días 10 al 15 de cada mes, 16:17: busca el informe que sube Gustavo Cabral. Si el 15 no está, avisa por ADA. Latido en `estado/latidos/newton-prov.md`. Procedimiento en `estado/newton-prov/PROCEDIMIENTO.md`.
 - Horario (decisiones/2026-12-07_1450_newton-prov.md): los mails salen solo de mañana, hora de Buenos Aires, porque la mayoría de los proveedores tiene más de 5 horas de diferencia. Si el OK de las novedades llega antes de las 10:00 de un día hábil, salen en el momento. Si no, a las 8:00 del día hábil siguiente, programados con send_later.
 - Noviembre 2026 sale cuando Gustavo suba el informe.
+
+## Archivos del circuito (en esta bitácora, nada vive solo en la sesión)
+- `estado/newton-prov/PROCEDIMIENTO.md`: los 8 pasos de cada mes.
+- `respaldos/newton-prov/armar_mes.py`: arma un HTML por proveedor, `envios.json` (campo "revisar" = caso raro) y `reporte.md`.
+- `estado/newton-prov/estado-mes.json`: mes en curso y estado ("esperando-informe", "esperando-novedades", "enviado").
+- `estado/newton-prov/mapeo.json`: alias entre el informe y la planilla, grupos (Abreu, DTS) y exclusiones (VIETUR, PROGRAMACION TOTAL).
+- `estado/newton-prov/datos/`: hoja 1 del mes, contactos y novedades en json. `estado/newton-prov/salida-AAAA-MM/`: mails armados.
+- `estado/newton-prov/logo/`: logo del mail (`newton-logo-mail.png`, va inline).
+- `estado/newton-prov/novedades-AAAA-MM.md`: novedades de NEWTON PM, AAAA-MM = mes relevado (el mail de diciembre lleva las de noviembre).
+
+## Estado al 07/12/2026 (informado por NEWTON PROV)
+- Prueba de octubre: 2 versiones a agustin@, formato aprobado.
+- Noviembre: espera que Gustavo suba el informe. Las 4 novedades de noviembre están listas para aprobar por ADA.
+- Con los datos de octubre: 34 saldrían directo, 7 casos raros (Abreu, Asian Spirit, Athens Express, City Tours, Meridian Tours, Miller Incoming, Verdesicilia), 4 con 0 circuitos (DTS, Giratur, Kompas, Perú A Travel), 4 en el informe sin contacto en la planilla (Dorak, Gray Line Ecuador, Honest Travel, Trabax) y 6 en la planilla sin datos en el informe (Esencial Tours, Iberojapan, Onvia, Producto Propio, TA Travel, TUI).
+- A validar en el primer envío real: que el logo inline se vea en la casilla de un tercero.
 
 ## Límites
 - Lo que redacta a nombre de Agustín pasa por la skill `agustin-koatz-voz` y el control de REGLAS §2.

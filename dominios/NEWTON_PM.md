@@ -2,7 +2,7 @@
 
 El prompt completo está en la tarea programada `trig_016aycM1ajNRYeRc9SQyrvBU`. La memoria del agente es el Google Doc "Newton | Historial de resúmenes semanales" (`1zr_57QoClJHvNZ9syn2tXRy0QJKRB4nik1gDjIYKX5w`). Acá van las reglas que no están en el prompt o que conviene tener a mano.
 
-Última revisión: 03/12/2026 · ORQ (revisión del sistema y consolidación 19:37).
+Última revisión: 07/12/2026 · ORQ (renombre a NEWTON PM y novedades para NEWTON PROV).
 
 - Objetivo de Agustín: enterarse de cómo viene el desarrollo sin entrar a Trello ni consultarle a Eduardo.
 - Resumen semanal los viernes. Programado a las 17:30, el disparo real cae entre las 17:35 y las 17:40 y el mail llega unos minutos después (antes era jueves). Solo semanal, sin mensual. Mail a agustin@vietur.com.ar.
@@ -31,3 +31,13 @@ El prompt completo está en la tarea programada `trig_016aycM1ajNRYeRc9SQyrvBU`.
 - Decisiones nuevas: un archivo en decisiones/ (AAAA-MM-DD_HHMM_agente.md, con origen, cita textual y tipo). DECISIONES.md quedó congelado.
 - Pases a otro agente: send_message directo. Ningún aviso por push, todo por ADA.
 - Viernes 17:30: resumen a Agustín + borrador para Alberto, con la línea "Sale a Alberto a las 18:30, salvo que me digas que no". Viernes 18:30 (trig_01QgcieEgA7bALfzSVqeLh5e): manda el borrador salvo veto en estado/newton/veto-AAAA-MM-DD.md (lo crea NEWTON PM si Agustín dice "no a Alberto"). Si el viernes es feriado, el resumen siguiente cubre las dos semanas.
+
+## Novedades para NEWTON PROV (Agustín, 07/12/2026)
+- Una vez por mes, cuando NEWTON PROV lo pide por send_message, NEWTON PM releva en Trello el mes calendario anterior completo y deja las novedades en `estado/newton-prov/novedades-AAAA-MM.md` (AAAA-MM = mes relevado), con aviso por send_message.
+- Criterio comercial: los proveedores son clientes de Newton. Solo en positivo, sin datos internos y sin decir qué andaba mal antes ("NO PODES DECIR QUE ESTABA LENTO, esto es una accion puramente comercial"). decisiones/2026-12-07_1248_newton.md.
+- Solo lo general: afuera lo de un proveedor o cliente puntual y las categorías de hotel ("sacalas también, solo lo general"). Los circuitos en portugués no van, fue un desarrollo a pedido de un cliente. decisiones/2026-12-07_1301 y _1302_newton.md.
+- La aprobación final de las novedades la da Agustín por ADA, en el circuito de NEWTON PROV.
+
+## Pendiente de respuesta de Agustín (07/12/2026)
+- Volver a mostrar horas en los cuadros del resumen de los viernes (Eduardo ahora carga horas en los títulos, "[2.5h]"). Rige "sin horas" (30/11).
+- ONVIA como "nuevo proveedor" en las novedades: quedó afuera por el criterio de solo lo general.

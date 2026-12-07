@@ -2,7 +2,7 @@
 
 Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciales: las claves y los datos de facturación no van acá.
 
-Última revisión: 04/12/2026 · ORQ (reestructuración, fase 1).
+Última revisión: 07/12/2026 · ORQ (NEWTON PROV y renombre a NEWTON PM).
 
 ## Mapa visual para Agustín
 - Wiki "Mapa de tus agentes": https://claude.ai/artifact/JbPz9dWW1EKr3bfQKkVagS (privada). La mantiene ORQ: cuando cambia un agente, un horario o un vencimiento, se actualiza en la consolidación de las 19:37. Fuente en `respaldos/mapa-agentes.html`.
@@ -24,6 +24,7 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 | 18:25 L-V | Cierre del día por ADA: reuniones sin minuta y "Querés que puntúe el día?" | GMAIL |
 | 18:30 vie | Sale el resumen a Alberto, salvo veto | NEWTON PM |
 | 18:30 L-V sin feriados | Mail "Resumen de ventas" a Agustín | VENTAS (Google Cloud) |
+| 16:17, días 10 al 15 de cada mes | Busca el informe de proveedores en Drive; con el informe, novedades a Agustín por ADA y, con su OK, mails a proveedores a la mañana | NEWTON PROV |
 | 19:37 L-V | Control de latidos y consolidación de decisiones/; los viernes, respaldo en Drive | ORQ |
 | 14:53 dom | Control semanal de agentes (tareas reales contra AGENTES.md) | ORQ |
 | Primer día hábil desde el 2 de cada mes, 10:13 | Revisión mensual del sistema (lista sí/no) | ORQ |
@@ -57,6 +58,8 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 - Carpeta de minutas de la Reunión Gerencial: `1dsW2gnjW48E0Pso2fg49q1iMsXdBfqJS`.
 - Mi unidad: 1. Comercial `1ksyK3S_9Y7sEMWqIHDOEYB7ZpP54X1xe` · 2. Newton `1d7JAnbkJgWjFhR-1vJL6ggP5WjM1dXiD` · 3. Eventos `1niMottCYcfASfvttBYQ72nuv0yRlkKoR` · 4. Proyecto B2 `17hJn4-GRMzdyI42TBJZG46c0mdXp58pq` · 5. Agentes IA `1qLskR2HbznE4-k3vg-AB5QXSUGxDa58C`.
 - La carpeta "Agencias" es de la oficina: no se toca nunca.
+- Informe mensual de proveedores de Newton (lo sube Gustavo Cabral entre el 10 y el 15): carpeta `1tfoouG7HyfnYK2rFFaUOsqxTokEJ1r--` → DATOS 2026 `1GCIgkeSkNfg0eSGtrkrFOVAfUsin1jtZ` → carpeta del mes → "01 - Informe de Proveedores Newton - MMM AAAA.xlsx" (solo la hoja 1). En 2027, buscar DATOS 2027 por nombre. Lo lee NEWTON PROV.
+- Planilla "Contactos de proveedores - VIETUR" `1Xysreeu37VljG6Q7S28KMYEc5oToCka-asjMMwbDGdo`, pestaña Contactos. La lee NEWTON PROV cada mes.
 - Docs de agentes (en 5. Agentes IA): "Memoria del agente – Gmail" `1eJrexoM6_PfZcD_k-jIhbwG3_HsJNdgAfF3jGde6lH8` (histórico cuando se apruebe la bitácora) · "Newton | Historial de resúmenes semanales" `1zr_57QoClJHvNZ9syn2tXRy0QJKRB4nik1gDjIYKX5w` · respaldo "briefing.py" `1QUbGAHiyQSjkrmbUbfKIb2XGQ21WNInA` (desactualizado, versión del 23/11).
 - Respaldo semanal de esta bitácora: carpeta "Respaldos bitácora" `1Gx0qqXyMI5CCXYqDcNx2-P6GqjRFRXLN` (dentro de 5. Agentes IA). ORQ sube los viernes un Doc nuevo "BITÁCORA – respaldo DD/MM/AAAA". La versión que manda es la de GitHub.
 - Respaldo del script del briefing: `respaldos/briefing/` de este repo (el de Drive está desactualizado).

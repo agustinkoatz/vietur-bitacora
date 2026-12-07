@@ -43,7 +43,7 @@ Quién es quién y cómo los trata Agustín. Antes de redactar a alguien, copiar
 ## Newton (desarrollo)
 - **Eduardo Denuble "Edu"** (producto@buscadornewton.com.ar): PM / referente de producto de Newton. Cuenta como equipo para FUP.
 - **Nicolás Rosso** y **Fraan Sanchez**: devs.
-- **Gustavo Cabral "Gus"** (gustavo@buscadornewton.com.ar): carga de contenidos de Newton (requisitos, condiciones); prueba y valida del lado de VIETUR. Rol tomado de mails y del tablero, sin confirmar por Agustín. "Hola Gus".
+- **Gustavo Cabral "Gus"** (gustavo@buscadornewton.com.ar): carga de contenidos de Newton (requisitos, condiciones); prueba y valida del lado de VIETUR. Rol tomado de mails y del tablero, sin confirmar por Agustín. Sube cada mes, entre el 10 y el 15, el "Informe de Proveedores Newton" al Drive que lee NEWTON PROV (Agustín, 07/12/2026). "Hola Gus".
 - **Gustavo Hamui**: otro Gustavo. "Reunión Gustavo Hamui" (invitación de Naty, 10/12) no tiene nada que ver con la tarea mensual "Coord Reunión c/ Gustavo". No cruzarlas.
 - **Gabriela Faingold**: de TEX (proveedor integrado por API en Newton); aparece en el tablero de Trello hablando del CMS de TEX. Confirmado por Agustín (27/11/2026).
 - **Lara Crupnicoff**: miembro del tablero de Trello de Newton, sin actividad y rol desconocido. No es la Lara de Producto (esa es Lara Fernández Ayoroa).

@@ -89,7 +89,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 - **Límites:** solo lectura de casillas; envío solo a agustin@. Desde el 30/11/2026 también manda mails a los vendedores (ventas@, ventas1@, ventas3@, ventas5@), aprobado por Agustín. Escribe en la PLANILLA COTIZACIONES, solo en la pestaña "2026 IA" (desde el 30/11/2026, en prueba). Pedidos de IA > USD 0,50 piden OK.
 
 ### NEWTON · Newton PM
-- **Qué hace:** sigue el desarrollo de Newton en Trello y manda el resumen semanal.
+- **Qué hace:** sigue el desarrollo de Newton en Trello y manda el resumen semanal. Una vez por mes, cuando NEWTON PROV se lo pide, releva el mes anterior completo y le pasa las novedades generales para proveedores (`estado/newton-prov/novedades-AAAA-MM.md`, AAAA-MM = mes relevado).
 - **Dónde corre:** sesión `session_01Pa7M7iGhqNWQFj1a8omqsq` ("NEWTON PM").
 - **Tareas programadas** (en su sesión):
   - "Newton PM - Resumen semanal viernes" · `trig_016aycM1ajNRYeRc9SQyrvBU` · viernes 17:30. Manda el resumen a Agustín y deja la versión para Alberto como borrador en Gmail. Termina con "Sale a Alberto a las 18:30, salvo que me digas que no".
