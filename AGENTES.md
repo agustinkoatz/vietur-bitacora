@@ -13,7 +13,7 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 | GMAIL | Asistente diario: Gmail, Calendar y Notion (FUPS, BACKLOG, ROADMAP) | `session_01Pa7M7h6GVyJzXSH4xeCxoC` |
 | VENTAS | Gerente de Ventas IA | `session_01Pa7M7giud2ZzZRiPExnU1u` |
 | NEWTON | Newton PM | `session_01Pa7M7iGhqNWQFj1a8omqsq` |
-| BRIEFING | Briefing diario (sesión de referencia) | `session_01Pa7M7gDtccV2jDxkGqR5R7` |
+| BRIEFING | Briefing diario | `session_01Pa7M7g6cZMLQPhAyqQbZEj` |
 | VIE NEWS | VIE NEWS | `session_01Pa7M7gLunZMuKat5FFgVVh` |
 | PRESUPUESTOS EM | Presupuestos Europamundo (sesión de referencia) | `session_01Pa7M7iZHUiTBACpS1TXn7o` |
 | REPORTE EM | Reporte Ventas Europamundo | `session_01Pa7M7iN7GeaRqEvm1b6nBL` |
@@ -100,10 +100,10 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 
 ### BRIEFING · Briefing diario (Infobae + Ladevi)
 - **Qué hace:** arma el briefing de noticias e inteligencia competitiva y se lo pasa a GMAIL para el Arranque.
-- **Dónde corre:** sesión de referencia `session_01Pa7M7gDtccV2jDxkGqR5R7` ("BRIEFING"). Cada corrida abre una sesión nueva (modelo Sonnet, solo conector Gmail).
+- **Dónde corre:** sesión fija `session_01Pa7M7g6cZMLQPhAyqQbZEj` ("BRIEFING", Sonnet), desde el 07/12/2026. Antes cada corrida abría una sesión nueva, que no tenía permiso para mandarle mensajes a GMAIL. La sesión vieja `session_01Pa7M7gDtccV2jDxkGqR5R7` (Opus) se archiva cuando ORQ confirme el 09/12 que el pase a GMAIL funciona.
 - **Tareas programadas:**
-  - "Briefing diario | Infobae + Ladevi" · `trig_01XHqXLEFnui8vdpgUkC1uq4` · L-V 8:05 (desde el 04/12/2026; antes todos los días 8:32). En día hábil no manda mail: le pasa el briefing a GMAIL por send_message. En feriado manda su mail como antes.
-- **Bitácora:** la sesión de referencia está conectada desde el 25/11/2026 (lee todo; escribe en `DECISIONES.md` y en su copia de `prompts/`). Las corridas diarias no la leen, para no subir el costo.
+  - "Briefing diario | Infobae + Ladevi" · `trig_01BdeB1BBNDq74y9gjv2sA9V` · L-V 8:05 (desde el 04/12/2026; antes todos los días 8:32; en la sesión fija desde el 07/12/2026). En día hábil no manda mail: le pasa el briefing a GMAIL por send_message. En feriado manda su mail como antes.
+- **Bitácora:** la sesión tiene el repo, pero las corridas diarias no lo leen, para no subir el costo. Su prompt lo mantiene ORQ (copia en `prompts/`).
 - **Límites:** solo manda mail en feriados (o si no pudo pasárselo a GMAIL), con control de duplicados. Sábados y domingos no corre (Agustín, 04/12/2026).
 
 ### VIE NEWS

@@ -149,4 +149,4 @@ Pendiente de respuesta de Agustín:
 
 En enero 2027 hay que confirmar la lista de 2027 contra argentina.gob.ar/interior/feriados.
 Ojo: VENTAS (Google Cloud) usa su propio calendario (librería holidays de Argentina más ajustes en vietur/config.py) y hoy toma como feriados también el 07/12/2026 y el 25/03/2027. El 07/12 ya está en NO_FERIADOS (OK de Agustín por ADA, 04/12: "OK VENTAS 7/12"), así que VENTAS ese día trabaja.
-- BRIEFING (sesión nueva por corrida, sin bitácora) tiene esta lista copiada en el texto de su tarea (trig_01XHqXLEFnui8vdpgUkC1uq4). Si la lista cambia, ORQ actualiza también esa copia.
+- BRIEFING (no lee la bitácora en sus corridas) tiene esta lista copiada en el texto de su tarea (trig_01BdeB1BBNDq74y9gjv2sA9V). Si la lista cambia, ORQ actualiza también esa copia.

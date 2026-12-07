@@ -1,8 +1,8 @@
 # Dominio · Briefing diario (Infobae + Ladevi)
 
-El prompt completo está en la tarea programada `trig_01XHqXLEFnui8vdpgUkC1uq4`. Acá van las reglas que no están en el prompt.
+El prompt completo está en la tarea programada `trig_01BdeB1BBNDq74y9gjv2sA9V` (sesión fija BRIEFING desde el 07/12/2026). Acá van las reglas que no están en el prompt.
 
-Última revisión: 04/12/2026 · ORQ (consolidación 19:37).
+Última revisión: 07/12/2026 · ORQ (pase a sesión fija).
 
 - Modelo Sonnet, no Opus, para bajar el consumo. Cambios que suban el costo piden OK. Referencia: USD 1,00 por corrida (25/11).
 - Las notas se leen completas, no solo el comienzo (Agustín rechazó el recorte de lectura).
