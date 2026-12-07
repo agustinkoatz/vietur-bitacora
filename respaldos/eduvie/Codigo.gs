@@ -93,6 +93,24 @@ function volverAPrueba() {
   PropertiesService.getScriptProperties().setProperty('MODO', 'PRUEBA');
 }
 
+/** Borra todo lo generado por filas de prueba (Edición con "PRUEBA"): carpetas, eventos de calendario (sin avisar) y estado. */
+function limpiarPrueba() {
+  const props = PropertiesService.getScriptProperties();
+  const todas = props.getProperties();
+  Object.keys(todas).filter(k => k.indexOf('EDU|') === 0 && /PRUEBA/i.test(k)).forEach(k => {
+    const st = JSON.parse(todas[k]);
+    try { if (st.eventId) Calendar.Events.remove('primary', st.eventId, { sendUpdates: 'none' }); } catch (e) { Logger.log('Evento ' + e); }
+    try { DriveApp.getFolderById(st.carpeta).setTrashed(true); } catch (e) { Logger.log('Carpeta ' + e); }
+    props.deleteProperty(k);
+    Logger.log('Limpio ' + k);
+  });
+  const it = carpetaBase_().getFolders(); // también las carpetas de intentos fallidos, que no tienen estado
+  while (it.hasNext()) {
+    const f = it.next();
+    if (/PRUEBA/i.test(f.getName())) { f.setTrashed(true); Logger.log('Carpeta a la papelera ' + f.getName()); }
+  }
+}
+
 /** Genera un certificado de muestra y lo manda a CFG.AVISO_ERRORES, para revisar el diseño. */
 function probarCertificado() {
   const pdf = generarCertificado_('Natalia Godino', '"Novedades del destino Dubai"', fechaLarga_(new Date()));
@@ -814,5 +832,5 @@ function resumen_(ss) {
   const seg = ss.getSheetByName('Seguimiento'), cer = ss.getSheetByName('Certificados');
   const insc = Math.max(seg.getLastRow() - 1, 0);
   const certs = cer.getLastRow() > 1 ? cer.getRange(2, 7, cer.getLastRow() - 1, 1).getValues().filter(r => /^Enviado/.test(r[0])).length : 0;
-  return insc + ' inscriptos · ' + certs + ' certificados';
+  return insc + (insc === 1 ? ' inscripto · ' : ' inscriptos · ') + certs + (certs === 1 ? ' certificado' : ' certificados');
 }
