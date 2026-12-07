@@ -616,14 +616,20 @@ function mailRecordatorio2_(nombre, ev, zoom, T, ini) {
 }
 
 function mailEncuesta_(nombre, ev, link, cierre) {
-  const p = [
-    'Hola ' + nombre + ',',
-    'Gracias por sumarte al Eduvie "' + ev.tema + '".',
-    'Para recibir tu certificado de participación completá esta encuesta corta. Son dos minutos y te va a pedir la palabra clave que compartimos durante el Eduvie.',
-    link,
-    'La encuesta queda abierta hasta el ' + fechaDia_(cierre) + '.'
-  ];
-  return cuerpo_(p);
+  return plantilla_({
+    etiqueta: 'TU CERTIFICADO',
+    titulo: 'Gracias por sumarte',
+    saludo: 'Hola ' + nombre + ',',
+    antes: ['Gracias por participar del Eduvie "' + ev.tema + '". Para recibir tu certificado de participación completá esta encuesta corta. Son dos minutos.'],
+    boton: { url: link, texto: 'Completar encuesta' },
+    nota: 'La encuesta te pide la palabra clave que compartimos durante el Eduvie. Sin ella no podemos emitir el certificado.',
+    pasos: {
+      titulo: 'Cómo sigue',
+      items: ['Completás la encuesta con la palabra clave.',
+              'En unos minutos te llega el certificado en PDF a este mail.',
+              'La encuesta queda abierta hasta el ' + fechaDia_(cierre) + '.']
+    }
+  });
 }
 
 function mailCertificado_(nombre, ev) {
