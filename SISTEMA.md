@@ -25,6 +25,7 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 | 18:30 vie | Sale el resumen a Alberto, salvo veto | NEWTON PM |
 | 18:30 L-V sin feriados | Mail "Resumen de ventas" a Agustín | VENTAS (Google Cloud) |
 | 16:17, días 10 al 15 de cada mes | Busca el informe de proveedores en Drive; con el informe, novedades a Agustín por ADA y, con su OK, mails a proveedores a la mañana | NEWTON PROV |
+| Cada 5 min | Automatización de los Eduvie (Apps Script en la cuenta de Naty, desarrollo@; no es de Claude) | EDUVIE |
 | 19:37 L-V | Control de latidos y consolidación de decisiones/; los viernes, respaldo en Drive | ORQ |
 | 14:53 dom | Control semanal de agentes (tareas reales contra AGENTES.md) | ORQ |
 | Primer día hábil desde el 2 de cada mes, 10:13 | Revisión mensual del sistema (lista sí/no) | ORQ |
@@ -78,6 +79,14 @@ Cada tipo de mail lo procesa un solo agente. Hoy es solo documentación: los fil
 | Reporte mensual de ventas de Europamundo ("Reporte de Ventas VIETUR (ARGENTINA) del … al …") | REPORTE EM |
 | Lo que hoy usa NEWTON PM | NEWTON PM |
 | Todo lo demás | GMAIL |
+
+## Eduvie (desde el 07/12/2026)
+- Apps Script independiente "EDUVIE · Automatización" en la cuenta de Naty (desarrollo@), disparador `tick()` cada 5 min. Mails desde el alias eduvie@ ("Enviar como" de Naty). Código y guía de restauración en `respaldos/eduvie/` (INSTALACION.md). Para editar el script, script.google.com en incógnito con solo la cuenta de Naty.
+- Hoja "Calendario EDUVIES" `1Aet3MRQf_wvTWcdIqx91IBRE--K1clwwps6VlAQxU2w` (dueño agustin@, Naty editora). Solapas "Calendario EDUVIE <año>", datos desde la fila 3. Columnas J a M: palabra clave, link encuesta, texto certificado, estado automatización.
+- Carpeta base "EDUVIE · Automatización" `1GCAlDZ76H9p7j6iIJ5_h3uuqSRySnsPP` (Drive de Naty, agustin@ editor; una subcarpeta por Eduvie).
+- Modelo de inscripción `1CBFMLwzPEt0t9E4V9EhIz2uzlmroHrQ8fIqaGBg6Clw` · modelo de encuesta `1dpSA69Q5qDJ7_we2NS0pKbaixN0vjJtYLQEGrRW1m0c`.
+- Plantilla del certificado (Slides) `1AAOK1IwdmQa_LhJX3Jzgr6ip7bZubDeRh5owKU6htDg` y fondo `1wBkJzgQ8D7e0wdscAfdYuMY5ffeL1fZn`, en la carpeta del Calendario EDUVIES. Logo de los mails `1efVmw58HVde3bYZGZzr9hAIpbRrbZQ3H`.
+- Excel viejo `1hZXsUreCRK35rtGGy_rVtkDWzob0rmrg` (dueña producto@), renombrado "Descartar - Calendario EDUVIES.xlsx". Lo borra Cin cuando vuelva de viaje.
 
 ## Davetur (línea propia, separada de Comercial VIETUR)
 VIETUR es mayorista B2B y no le vende al público. Los particulares que cotizan en el portal de Europamundo se contactan desde Davetur (ventas@davetur.com.ar), que funciona como agencia minorista. Piezas de la línea: PRESUPUESTOS EM (carga de los jueves 10:12) y el Sheet de Davetur con su Apps Script (mails de los jueves 11:00 a 11:30). IDs abajo, en "Europamundo".

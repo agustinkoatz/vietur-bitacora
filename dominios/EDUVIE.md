@@ -2,7 +2,7 @@
 
 Agente creado el 07/12/2026 por orden de Agustín (chat de ORQ). Reglas propias del agente. Lo mantiene ORQ; el agente registra sus decisiones en `decisiones/`.
 
-Última revisión: 07/12/2026 · ORQ (alta).
+Última revisión: 07/12/2026 · ORQ (en producción, informado por EDUVIE).
 
 ## Qué hace
 - Arma y opera la automatización de los Eduvie: las capacitaciones por Zoom a agencias, desde la cuenta de info@, numeradas (van por la N° 1078), con 50 a 90 inscriptos cada una.
@@ -14,13 +14,20 @@ Agente creado el 07/12/2026 por orden de Agustín (chat de ORQ). Reglas propias 
 - Plantilla del certificado: PDF con campos "Nombre", "Texto capacitacion" y "Fecha" (562x357 pt), adjunto "Certificado de participación Eduvie.pdf" del mail de Agustín a Naty del 10/08/2026 (messageId 19fec22abaee71c6). El texto fijo dice "De participacion" sin tilde.
 - Recomendación de GMAIL, aceptada por Agustín en lo de Forms: script en una planilla de Google, como el de Davetur. Gratis y no depende de Claude.
 
-## Pendiente de definir con Agustín (en el chat de este agente)
-- Desde qué cuenta corre el script (la de Naty, la de Agustín o eduvie@ como grupo) y qué tiene que autorizar Naty.
-- Encuesta (preguntas y qué es "aprobarla"), recordatorios (cuándo) y texto de los mails.
-- Si lo que sale a las agencias pasa a autorización permanente.
+## Cómo quedó (en producción desde el 07/12/2026; decisiones/2026-12-07_1754 a _1935_eduvie.md)
+- Corre en la cuenta de Naty (desarrollo@) como Apps Script con disparador `tick()` cada 5 min. No depende de Claude. Mails desde eduvie@.
+- Fuente: Hoja "Calendario EDUVIES" (IDs en SISTEMA.md → Eduvie). Un formulario por Eduvie, creado solo cuando Naty carga la fila. Aviso "Formulario listo" a Naty y Cinthia.
+- Formulario: nombre, apellido, mail, celular, agencia, ciudad.
+- Confirmación con invitación de calendario (invitados ocultos). Recordatorios 24 h y 1 h antes.
+- Al terminar (60 min): encuesta con palabra clave, abierta 7 días. Clave correcta = certificado PDF por mail. Clave incorrecta = aviso para reintentar. El formulario de inscripción se cierra al terminar.
+- Errores: mail a agustin@ (sin repetir el mismo en 6 h) y estado en la columna M.
+- Textos aprobados en `respaldos/eduvie/TEXTOS.md`. Autorización permanente en REGLAS. Un texto nuevo vuelve a Agustín.
+- datoscorpo@gmail.com es una cuenta genérica de VIETUR (decisión 1830).
+- El Eduvie N° 1078 del 09/12 (ONVIA) sigue con el registro de Zoom. El primero automático es la próxima fila que cargue Naty. Agustín le explica a Naty cómo usarlo.
+- El script no escribe latidos en la bitácora: el control es la columna M y los mails de error a agustin@.
 
 ## Límites
-- Nada sale a agencias sin OK de Agustín (REGLAS §3) hasta que haya una autorización permanente. Las pruebas van solo a agustin@.
 - Las agencias no se ven entre sí en ningún mail ni invitación.
 - Lo que escribe en nombre de Agustín o de VIE pasa por la skill `agustin-koatz-voz` y el control de REGLAS §2. Antes de escribirle a Naty, mirar `PERSONAS.md`.
 - No toca la cuenta de Zoom ni la casilla de Naty sin que Agustín lo pida.
+- Aprendizajes técnicos (script.google.com con varias cuentas, Slides y Forms) en `respaldos/eduvie/INSTALACION.md`.

@@ -14,3 +14,8 @@ Copias de código y configuración que hoy viven solo fuera de un repo. Sirven p
 - Requiere el servicio avanzado Gmail API (Servicios → Gmail API) y correr como ventas@davetur.com.ar.
 - Para restaurar: pegar en el editor de Apps Script del Sheet y correr una vez `instalarEnvioAutomatico` logueado como ventas@davetur.com.ar (crea el activador de los jueves 11:00-11:30).
 - Copia tomada el 27/11/2026. Sin claves ni tokens. Si cambia el script en el Sheet, ORQ actualiza esta copia.
+
+## eduvie/
+- `Codigo.gs` y `appsscript.json`: Apps Script "EDUVIE · Automatización" (cuenta de Naty, desarrollo@). `TEXTOS.md`: textos aprobados de los mails. Plantilla y fondo del certificado.
+- Para restaurar: seguir `INSTALACION.md`, en una ventana de incógnito con solo la cuenta de Naty abierta.
+- Copia del 07/12/2026, la mantiene EDUVIE. Sin claves ni tokens.

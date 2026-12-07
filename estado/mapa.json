@@ -154,8 +154,13 @@
   },
   "EDUVIE": {
    "sesion": "session_01Pa7M7gxaPZPw6rF3DnVNtV",
-   "tareas": [],
-   "por_evento": "a definir con Agustín (script en planilla de Google)"
+   "tareas": [
+    [
+     "Apps Script (cuenta de Naty)",
+     "cada 5 min",
+     "tick(): formularios, invitaciones, recordatorios, encuesta y certificados"
+    ]
+   ]
   },
   "VENTAS": {
    "sesion": "session_01Pa7M7giud2ZzZRiPExnU1u",

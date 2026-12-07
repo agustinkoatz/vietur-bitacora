@@ -122,10 +122,12 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 ### EDUVIE
 - **Qué hace:** arma y opera la automatización de los Eduvie (capacitaciones por Zoom a agencias, 50 a 90 inscriptos): Formulario de Google con estética VIE, invitación de calendario con invitados ocultos, recordatorios, encuesta y certificado PDF, todo desde eduvie@ (alias de Naty).
 - **Dónde corre:** sesión `session_01Pa7M7gxaPZPw6rF3DnVNtV` ("EDUVIE", Opus), desde el 07/12/2026. El pedido lo tomó GMAIL (decisiones/2026-12-07_1525_gmail.md).
-- **Tareas programadas:** ninguna todavía. La idea es un script en una planilla de Google, que no depende de Claude.
+- **En producción desde el 07/12/2026 (~16:40):** proyecto de Apps Script "EDUVIE · Automatización" en la cuenta de Naty (desarrollo@), con disparador propio `tick()` cada 5 minutos. No es una tarea de Claude: no usa el plan, ni sesión, ni conectores. Mails desde eduvie@ ("Enviar como" de Naty); las invitaciones las organiza Naty.
+- **Cómo se usa:** Naty carga una fila en la Hoja "Calendario EDUVIES" (fecha, hora, edición, temática, disertante, link de Zoom). En hasta 5 minutos el script crea formulario, encuesta, planilla de inscriptos y palabra clave, y avisa "Formulario listo" a Naty y a Cinthia. Después: confirmación con invitación (invitados ocultos), recordatorios 24 h y 1 h, encuesta al terminar (abierta 7 días) y certificado PDF si la clave coincide. Errores por mail a agustin@ y estado en la columna M de la Hoja. Detalle en `dominios/EDUVIE.md` y `respaldos/eduvie/INSTALACION.md`.
+- **Tareas programadas de Claude:** ninguna.
 - **Memoria:** `dominios/EDUVIE.md`. Código en `respaldos/eduvie/`.
 - **Bitácora:** conectado desde el 07/12/2026 (lee todo; escribe en `decisiones/`, `respaldos/eduvie/` y su copia de `prompts/`).
-- **Límites:** nada sale a agencias sin OK de Agustín. Pruebas solo a agustin@. Las agencias nunca se ven entre sí.
+- **Límites:** autorización permanente desde el 07/12/2026 (ver REGLAS) para los mails automáticos con los textos aprobados. Un texto nuevo vuelve a Agustín. Las agencias nunca se ven entre sí.
 
 ### VIE NEWS
 - **Qué hace:** revisa los textos semanales del VIE NEWS que llegan de producto@, producto1@ o producto2@ y propone correcciones para Agustín y un mensaje listo para quien los mandó.
