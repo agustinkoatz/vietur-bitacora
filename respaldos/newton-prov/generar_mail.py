@@ -9,7 +9,7 @@ datos.json:
   "valores": [2911, ..., 3224],              # 13 valores (mismo mes del año anterior primero)
   "novedades": [{"titulo": "...", "texto": "..."}]
 }
-Salida: mail.html (img src cid:att0 = logo, cid:att1 = gráfico), grafico.png.
+Salida: mail.html (img src cid:att0 = logo; el gráfico va en HTML puro).
 """
 import json, sys, os
 from PIL import Image, ImageDraw, ImageFont
@@ -47,6 +47,21 @@ def grafico(meses, valores, path):
         d.text(((x0 + bw / 2) * S - mw / 2, (H - bot + 8) * S), m, font=fnt, fill=AZUL if ultimo else GRIS)
     d.line([left * S, (H - bot) * S, (W - right) * S, (H - bot) * S], fill=(220, 220, 220), width=S)
     im.save(path, optimize=True)
+
+def grafico_html(meses, valores, alto=150):
+    vmax = max(valores) or 1
+    celdas = ""
+    for i, (m, v) in enumerate(zip(meses, valores)):
+        ult = i == len(valores) - 1
+        color = "#065f9b" if ult else "#abd3ee"
+        txt = "#065f9b" if ult else "#6e6e6e"
+        peso = "bold" if ult else "normal"
+        h = max(2, round(alto * v / vmax))
+        celdas += (f'<td valign="bottom" align="center" style="padding:0 1px;font-family:Arial,Helvetica,sans-serif;">'
+                   f'<div style="font-size:9px;letter-spacing:-0.3px;color:{txt};font-weight:{peso};padding-bottom:3px;white-space:nowrap;">{miles(v)}</div>'
+                   f'<div style="height:{h}px;line-height:{h}px;font-size:1px;background:{color};border-radius:3px 3px 0 0;">&nbsp;</div>'
+                   f'<div style="font-size:10px;color:{txt};font-weight:{peso};padding-top:5px;line-height:12px;">{m.replace(' ', '<br>')}</div></td>')
+    return f'<table width="100%" cellpadding="0" cellspacing="0" style="table-layout:fixed;"><tr>{celdas}</tr></table>'
 
 def tile(rotulo, valor_ant, var):
     if var is None:
@@ -89,7 +104,7 @@ def html(dat):
 </tr></table></td></tr>
 <tr><td style="padding:22px 30px 0 30px;font-family:Arial,Helvetica,sans-serif;">
 <div style="font-size:13px;color:#5b6b78;text-transform:uppercase;letter-spacing:.5px;padding-bottom:8px;">Evolución de los últimos 12 meses</div>
-<img src="cid:att1" width="540" alt="Circuitos publicados por mes" style="display:block;border:0;width:100%;max-width:540px;height:auto;">
+{grafico_html(m[1:], v[1:])}
 </td></tr>
 <tr><td style="padding:26px 30px 6px 30px;"><div style="border-top:1px solid #e3e8ec;"></div></td></tr>
 <tr><td style="padding:10px 30px 4px 30px;font-family:Arial,Helvetica,sans-serif;font-size:18px;font-weight:bold;color:#065f9b;">Novedades de Newton</td></tr>
@@ -104,6 +119,5 @@ Newton · el buscador de circuitos de VIETUR para agencias de viajes
 
 if __name__ == "__main__":
     dat = json.load(open(sys.argv[1])); out = sys.argv[2]; os.makedirs(out, exist_ok=True)
-    grafico(dat["meses"][1:], dat["valores"][1:], os.path.join(out, "grafico.png"))
     open(os.path.join(out, "mail.html"), "w").write(html(dat))
     print("ok")
