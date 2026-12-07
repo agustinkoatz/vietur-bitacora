@@ -48,3 +48,5 @@ Maneja el LinkedIn PERSONAL de Agustín para hacerlo conocido, sin fines de vent
 - Decisiones nuevas: un archivo en decisiones/ (AAAA-MM-DD_HHMM_agente.md, con origen, cita textual y tipo). DECISIONES.md quedó congelado.
 - Pases a otro agente: send_message directo. Ningún aviso por push, todo por ADA.
 - Sus tareas leen decisiones/ y terminan con latido en estado/latidos/.
+
+- Publica también en feriados: la tarea de publicación no lleva control de feriados (Agustín, 07/12/2026: "linkedin que si publique en feriados").
