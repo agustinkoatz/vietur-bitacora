@@ -52,6 +52,9 @@ Reglas vigentes de GMAIL (antes "Gmail + Notion"). Reemplaza a la sección 0 del
 - No existen etiquetas de estado (1 URG, 2 RESP, 3 FUP, 4 FYI): no se crean de nuevo.
 - No tocar etiquetas de otros procesos: "VIE NEWS-revisado" (la aplica el agente VIE NEWS) y "GEA-procesado" (figura en la memoria vieja del 23/11).
 
+## Archivar = marcar leído (Agustín, 07/12/2026)
+- Todo hilo que GMAIL archiva (después de mandar un mail, al cargar un FUP o por cualquier regla de archivo) se marca también como leído, en el mismo paso. Las etiquetas no pueden quedar con contadores de no leídos por hilos que GMAIL ya procesó ("No me gusta que me queden así las etiquetas").
+
 ## BACKLOG y tareas con fecha
 - "Haceme acordar", "agendame" o "recordame" sin decir "calendario" = tarea en BACKLOG con fecha, nada en Calendar. A Calendar va solo si Agustín nombra calendario, una reunión o un llamado con horario.
 - "Presupuestos Europamundo" ya no es tarea de BACKLOG: lo hace el agente Presupuestos Europamundo (27/11/2026).
