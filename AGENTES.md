@@ -100,7 +100,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 
 ### BRIEFING · Briefing diario (Infobae + Ladevi)
 - **Qué hace:** arma el briefing de noticias e inteligencia competitiva y se lo pasa a GMAIL para el Arranque.
-- **Dónde corre:** sesión fija `session_01Pa7M7g6cZMLQPhAyqQbZEj` ("BRIEFING", Sonnet), desde el 07/12/2026. Antes cada corrida abría una sesión nueva, que no tenía permiso para mandarle mensajes a GMAIL. La sesión vieja `session_01Pa7M7gDtccV2jDxkGqR5R7` (Opus) se archiva cuando ORQ confirme el 09/12 que el pase a GMAIL funciona.
+- **Dónde corre:** sesión fija `session_01Pa7M7g6cZMLQPhAyqQbZEj` ("BRIEFING", Sonnet), desde el 07/12/2026. Antes cada corrida abría una sesión nueva, que no tenía permiso para mandarle mensajes a GMAIL. La sesión BRIEFING vieja `session_01Pa7M7gDtccV2jDxkGqR5R7` (Opus) quedó archivada el 07/12/2026 a pedido de Agustín ("no quiero sesiones duplicadas").
 - **Tareas programadas:**
   - "Briefing diario | Infobae + Ladevi" · `trig_01BdeB1BBNDq74y9gjv2sA9V` · L-V 8:05 (desde el 04/12/2026; antes todos los días 8:32; en la sesión fija desde el 07/12/2026). En día hábil no manda mail: le pasa el briefing a GMAIL por send_message. En feriado manda su mail como antes.
 - **Bitácora:** la sesión tiene el repo, pero las corridas diarias no lo leen, para no subir el costo. Su prompt lo mantiene ORQ (copia en `prompts/`).
