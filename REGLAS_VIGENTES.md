@@ -56,7 +56,7 @@ Lo que no figura acá pide OK de Agustín (Agustín, 04/12/2026).
 - ORQ: renovar la sesión de GMAIL cada 20 días.
 - ORQ: cambiar tareas programadas solo con una orden de Agustín registrada.
 - LINKEDIN: publica solo con OK de Agustín por cada post.
-- NEWTON PROV: el mail mensual a cada proveedor con circuitos, desde agustin@, una vez que Agustín aprobó las novedades generales del mes. Los casos raros no salen sin su OK: se le marcan y se ven mes a mes (criterio provisorio, a validar: baja contra el mes anterior y contra el mismo mes del año anterior, con alguna de 20% o más). Agustín, 07/12/2026, decisiones/2026-12-07_1440_newton-prov.md.
+- NEWTON PROV: el mail mensual a cada proveedor con circuitos, desde agustin@, una vez que Agustín aprobó las novedades generales del mes. Los casos raros no salen sin su OK: se le marcan y se ven mes a mes (criterio validado por Agustín el 07/12/2026: baja contra el mes anterior y contra el mismo mes del año anterior, con alguna de 20% o más). Los mails salen solo de mañana: antes de las 10:00 de un día hábil en el momento, si no a las 8:00 del día hábil siguiente. Agustín, 07/12/2026, decisiones/2026-12-07_1440 y _1450_newton-prov.md.
 
 ## 4. Todo en la nube
 - Agustín usa dos notebooks y el iPhone: nada puede quedar solo en una computadora ni solo en una conversación.

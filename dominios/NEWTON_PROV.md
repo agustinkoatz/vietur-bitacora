@@ -28,8 +28,9 @@ Agente creado el 07/12/2026 por orden de Agustín (chat de ORQ). Reglas propias 
 
 ## Envío y tarea mensual (Agustín, 07/12/2026, decisiones/2026-12-07_1440_newton-prov.md)
 - Autorización permanente (en REGLAS): con las novedades generales aprobadas por Agustín, salen directo desde agustin@ los mails a los proveedores con circuitos.
-- Casos raros: no salen solos, se le pasan a Agustín por ADA con sus números y se deciden mes a mes. Criterio provisorio de NEWTON PROV, a validar con Agustín: baja contra el mes anterior y contra el mismo mes del año anterior, con alguna de 20% o más (en octubre 2026 serían 7).
+- Casos raros: no salen solos, se le pasan a Agustín por ADA con sus números y se deciden mes a mes. Criterio validado por Agustín (07/12/2026, "ok, el criterio de casos raros está bien así"): baja contra el mes anterior y contra el mismo mes del año anterior, con alguna de 20% o más (en octubre 2026 serían 7).
 - Tarea `trig_01ABcwqNS3XsojyaDA6srkZ5`, días 10 al 15 de cada mes, 16:17: busca el informe que sube Gustavo Cabral. Si el 15 no está, avisa por ADA. Latido en `estado/latidos/newton-prov.md`. Procedimiento en `estado/newton-prov/PROCEDIMIENTO.md`.
+- Horario (decisiones/2026-12-07_1450_newton-prov.md): los mails salen solo de mañana, hora de Buenos Aires, porque la mayoría de los proveedores tiene más de 5 horas de diferencia. Si el OK de las novedades llega antes de las 10:00 de un día hábil, salen en el momento. Si no, a las 8:00 del día hábil siguiente, programados con send_later.
 - Noviembre 2026 sale cuando Gustavo suba el informe.
 
 ## Límites
