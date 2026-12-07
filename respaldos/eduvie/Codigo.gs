@@ -633,12 +633,14 @@ function mailEncuesta_(nombre, ev, link, cierre) {
 }
 
 function mailCertificado_(nombre, ev) {
-  const p = [
-    'Hola ' + nombre + ',',
-    'Te adjuntamos tu certificado de participación en el Eduvie "' + ev.tema + '".',
-    'Gracias por tus comentarios, nos ayudan a armar los próximos Eduvies.'
-  ];
-  return cuerpo_(p);
+  return plantilla_({
+    etiqueta: 'CERTIFICADO DE PARTICIPACIÓN',
+    titulo: 'Acá está tu certificado',
+    saludo: 'Hola ' + nombre + ',',
+    antes: ['Te adjuntamos en PDF tu certificado de participación en el Eduvie "' + ev.tema + '". Lo podés descargar, imprimir o compartir.'],
+    despues: ['Gracias por tus comentarios en la encuesta, nos ayudan a armar los próximos Eduvies.'],
+    cierre: 'Te esperamos en el próximo.'
+  });
 }
 
 function mailClaveIncorrecta_(nombre, ev, link) {
