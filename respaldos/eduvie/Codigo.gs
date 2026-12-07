@@ -548,6 +548,7 @@ function plantilla_(o) {
     o.ficha ? [o.ficha.tema + '\n' + o.ficha.filas.map(f => f[0] + ' ' + f[1]).join('\n')] : [],
     o.boton ? [o.boton.texto + '\n' + o.boton.url] : [],
     o.despues || [],
+    o.nota ? ['Importante. ' + o.nota] : [],
     o.pasos ? [o.pasos.titulo + '\n' + o.pasos.items.map((x, i) => (i + 1) + '. ' + x).join('\n')] : [],
     o.cierre ? [o.cierre] : [], [CFG.FIRMA]).join('\n\n');
 
@@ -559,6 +560,9 @@ function plantilla_(o) {
     '</table></div>' : '';
   const boton = o.boton ?
     '<div style="margin:0 0 20px"><a href="' + o.boton.url + '" style="display:inline-block;background:' + CFG.COLOR + ';color:#fff;text-decoration:none;padding:13px 26px;border-radius:6px;font-weight:bold;font-size:15px">' + esc(o.boton.texto) + '</a></div>' : '';
+  const nota = o.nota ?
+    '<div style="background:#fff8e6;border:1px solid #f3d38a;border-radius:6px;padding:12px 16px;margin:4px 0 16px;font-size:14px;color:#7a5200">' +
+    '<b>Importante.</b> ' + esc(o.nota) + '</div>' : '';
   const pasos = o.pasos ?
     '<div style="border-top:1px solid #e3e6ee;margin-top:8px;padding-top:16px">' +
     '<div style="font-size:12px;color:#6b7280;letter-spacing:.5px;text-transform:uppercase;margin-bottom:10px">' + esc(o.pasos.titulo) + '</div>' +
@@ -573,7 +577,7 @@ function plantilla_(o) {
     '<div style="color:#fff;font-size:12px;letter-spacing:1.5px;opacity:.85">EDUVIE · ' + esc(o.etiqueta || '') + '</div>' +
     '<div style="color:#fff;font-size:24px;font-weight:bold;margin-top:4px">' + esc(o.titulo || '') + '</div></div>' +
     '<div style="border:1px solid #e3e6ee;border-top:0;padding:26px 28px;border-radius:0 0 8px 8px">' +
-    P(o.saludo) + (o.antes || []).map(P).join('') + ficha + boton + (o.despues || []).map(P).join('') + pasos +
+    P(o.saludo) + (o.antes || []).map(P).join('') + ficha + boton + (o.despues || []).map(P).join('') + nota + pasos +
     (o.cierre ? '<p style="margin:18px 0 0">' + esc(o.cierre) + '</p>' : '') +
     '<p style="margin:18px 0 0;color:' + CFG.COLOR + ';font-weight:bold">' + esc(CFG.FIRMA) + '</p></div></div>';
   return [plano, html];
@@ -584,14 +588,18 @@ function recordatorio1Asunto_(ev, T) {
 }
 
 function mailRecordatorio1_(nombre, ev, ini, zoom, T) {
-  const cuando = T.REC1 >= 1440 ? 'mañana a las ' : 'hoy a las ';
-  const p = [
-    'Hola ' + nombre + ',',
-    'Te recordamos que ' + cuando + horaTexto_(ini) + ' es el Eduvie "' + ev.tema + '"' + (ev.disertante ? ', a cargo de ' + ev.disertante : '') + '.',
-    zoom ? 'Link para conectarte\n' + zoom : 'El link para conectarte te llega en la invitación del calendario.',
-    'Te sugerimos entrar unos minutos antes. Durante el Eduvie vamos a compartir una palabra clave que vas a necesitar para la encuesta y el certificado.'
-  ];
-  return cuerpo_(p);
+  const manana = T.REC1 >= 1440;
+  return plantilla_({
+    etiqueta: 'RECORDATORIO',
+    titulo: (manana ? 'Mañana' : 'Hoy') + ' a las ' + horaTexto_(ini) + ' te esperamos',
+    saludo: 'Hola ' + nombre + ',',
+    antes: ['Te recordamos que ' + (manana ? 'mañana' : 'hoy') + ' es el Eduvie al que te inscribiste.'],
+    ficha: fichaEduvie_(ev, ini),
+    boton: zoom ? { url: zoom, texto: 'Entrar al Zoom' } : null,
+    despues: [zoom ? 'Te sugerimos entrar unos minutos antes para chequear audio y conexión.'
+                   : 'El link para conectarte está en la invitación de tu calendario.'],
+    nota: 'Durante el Eduvie compartimos una palabra clave. Anotala, la vas a necesitar para la encuesta y el certificado.'
+  });
 }
 
 function mailRecordatorio2_(nombre, ev, zoom, T) {
