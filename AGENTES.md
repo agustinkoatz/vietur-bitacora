@@ -59,7 +59,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
   - "ORQ · Control semanal de agentes (domingo)" · `trig_01HL5aAEiyJuVvLcQLPRUCNJ` · domingos 14:53. Compara las tareas reales contra este archivo y revisa latidos de la semana; resultado por chat y ADA.
   - "ORQ · Renovación de GMAIL (cada 20 días)" · una sola vez, se reprograma sola · próxima jueves 24/12/2026 07:43 (`trig_01299fivC5bD8k1LcQxuvnb9`).
   - "ORQ · Revisión mensual del sistema de agentes" · `trig_01QDy6ib9X47Hpm12DCGTGNu` · primer día hábil desde el 2 de cada mes, 10:13 (la tarea dispara el 2 y, si no es hábil, se reprograma al siguiente hábil). Consulta a los agentes y le trae a Agustín la lista de cambios para aprobar sí/no. Primera: 04/01/2027.
-  - Seguimiento de la reestructuración (una sola vez): 07/12 8:40, 12:30 y 19:50 (`trig_016z6TphyAZo5Qo7DXqE4H5i`, `trig_01WgmySkqCsvq8xLD1vxGuwD`, `trig_018xHzy5LbUcAifBeJVmT6mk`); 09/12 9:00 feriado (`trig_01JoP6Bz6eL9AZQY1xfNCqry`); 11/12 20:15 viernes (`trig_0181ee18LTusFYV4JaLiLVge`).
+  - Seguimiento de la reestructuración (una sola vez): 07/12 19:50 (`trig_018xHzy5LbUcAifBeJVmT6mk`); 09/12 9:00 feriado (`trig_01JoP6Bz6eL9AZQY1xfNCqry`); 11/12 20:15 viernes (`trig_0181ee18LTusFYV4JaLiLVge`).
 - **Permisos y límites:** presidente del sistema (ver Roles). Escribe en `vietur-bitacora` y cambia horarios, estado y texto de las tareas de todos. Las instrucciones de una tarea atada a otra sesión se las manda al agente para que las aplique desde su sesión.
 
 ### GMAIL
