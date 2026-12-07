@@ -1,0 +1,707 @@
+/**
+ * EDUVIE · Automatización de los Eduvie de VIETUR
+ * Corre en la cuenta de Naty (desarrollo@vietur.com.ar). Los mails salen desde el alias eduvie@vietur.com.ar.
+ * Fuente: Hoja "Calendario EDUVIES" (solapas "Calendario EDUVIE <año>").
+ * Mantiene: agente EDUVIE (bitácora vietur-bitacora, respaldos/eduvie/). Decisiones: decisiones/2026-12-07_*_eduvie.md
+ *
+ * Flujo por cada fila nueva (Fecha, Hora, Edición y Temática cargadas, sin link de formulario):
+ *  1. Crea el formulario de inscripción (copia del modelo con estética VIE) y deja el link en la Hoja.
+ *  2. Crea la encuesta del final, la palabra clave y la planilla de inscriptos.
+ *  3. Cada inscripción: mail de confirmación + invitación de Google Calendar (invitados ocultos) cuando hay link de Zoom.
+ *  4. Recordatorios por mail 24 h y 1 h antes.
+ *  5. Al terminar: mail con la encuesta. Si la palabra clave coincide, mail con el certificado PDF.
+ *
+ * MODO PRUEBA (por defecto): solo procesa filas con "PRUEBA" en Edición y solo manda a CFG.PRUEBA_MAILS
+ * (más los mails de la propiedad PRUEBA_MAILS). Para pasar a producción: pasarAProduccion().
+ */
+
+const CFG = {
+  SHEET_ID: '1Aet3MRQf_wvTWcdIqx91IBRE--K1clwwps6VlAQxU2w',
+  TAB_PREFIX: 'Calendario EDUVIE ',
+  FROM: 'eduvie@vietur.com.ar',
+  FROM_NAME: 'Eduvie VIETUR',
+  FIRMA: 'Equipo Eduvie | VIETUR',
+  AVISO_NATY: 'desarrollo@vietur.com.ar',
+  AVISO_ERRORES: 'agustin@vietur.com.ar',
+  PRUEBA_MAILS: ['agustin@vietur.com.ar', 'agustin@biotour.com.ar'],
+  TZ: 'America/Argentina/Buenos_Aires',
+  FILA_DATOS: 3,
+  COL: { FECHA: 2, HORA: 3, EDICION: 4, TEMA: 5, FORM: 6, DISERTANTE: 7, INSCRIPTOS: 8, ZOOM: 9, CLAVE: 10, ENCUESTA: 11, TEXTO_CERT: 12, ESTADO: 13 },
+  ENCABEZADOS_NUEVOS: ['Palabra clave', 'Link encuesta', 'Texto certificado', 'Estado automatización'],
+  // Tiempos en minutos. Producción y prueba (la prueba comprime todo en una mañana).
+  TIEMPOS: { DURACION: 60, REC1: 24 * 60, REC2: 60, ENCUESTA_DIAS: 7 },
+  TIEMPOS_PRUEBA: { DURACION: 15, REC1: 30, REC2: 10, ENCUESTA_DIAS: 1 },
+  CARPETA: 'EDUVIE · Automatización',
+  FONDO_CERT: 'EDUVIE - fondo certificado.jpg',
+  LOGO_ID: '1MhdcJY3z5CkV5hHNStzrooRgzWA5uCgF', // LOGO VIETUR HORIZONTAL TRANSPARENTE.png (opcional)
+  COLOR: '#0B3D91',
+  COLOR2: '#1E9BD7',
+  PALABRAS: ['BRUJULA', 'PASAPORTE', 'MOCHILA', 'ITINERARIO', 'ESCALA', 'VALIJA', 'HORIZONTE', 'BITACORA', 'AURORA', 'CARAVANA',
+    'MERIDIANO', 'TRAVESIA', 'FARO', 'ATLAS', 'GLOBO', 'BOARDING', 'SAFARI', 'OASIS', 'CIRCUITO', 'EXPEDICION',
+    'PUERTO', 'CUMBRE', 'ARCHIPIELAGO', 'LATITUD', 'MAPAMUNDI', 'SENDERO', 'VELERO', 'TROTAMUNDOS', 'EQUIPAJE', 'POSTAL']
+};
+
+const P_INSC = { NOMBRE: 'Nombre', APELLIDO: 'Apellido', MAIL: 'Mail', CEL: 'Celular', AGENCIA: 'Agencia', CIUDAD: 'Ciudad' };
+const P_ENC = { NOMBRE: 'Nombre (como querés que figure en el certificado)', APELLIDO: 'Apellido', MAIL: 'Mail',
+  AGENCIA: 'Agencia', PUNTAJE: 'Del 1 al 5, qué tan útil te resultó el Eduvie?', UTIL: 'Qué fue lo más útil?',
+  PROXIMO: 'Qué tema te gustaría para el próximo Eduvie?', CLAVE: 'Palabra clave' };
+const SEG_HEAD = ['ID respuesta', 'Inscripción', 'Nombre', 'Apellido', 'Mail', 'Celular', 'Agencia', 'Ciudad',
+  'Confirmación', 'Invitación', 'Recordatorio 24 h', 'Recordatorio 1 h', 'Encuesta enviada'];
+const CERT_HEAD = ['ID respuesta', 'Fecha', 'Nombre', 'Apellido', 'Mail', 'Clave OK', 'Resultado'];
+const MESES = ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre'];
+const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
+
+/* ============================== INSTALACIÓN ============================== */
+
+/** Se corre una sola vez, en la cuenta de Naty. Crea carpeta, modelos, plantilla del certificado, columnas y el disparador. */
+function instalar() {
+  const props = PropertiesService.getScriptProperties();
+  const alias = GmailApp.getAliases();
+  if (alias.indexOf(CFG.FROM) < 0) throw new Error('La cuenta no tiene ' + CFG.FROM + ' como alias de envío. Configurarlo en Gmail > Configuración > Cuentas > Enviar como.');
+
+  const carpeta = carpetaBase_();
+  props.setProperty('FOLDER_ID', carpeta.getId());
+
+  if (!props.getProperty('TPL_INSC')) props.setProperty('TPL_INSC', crearModeloInscripcion_(carpeta));
+  if (!props.getProperty('TPL_ENC')) props.setProperty('TPL_ENC', crearModeloEncuesta_(carpeta));
+  if (!props.getProperty('TPL_CERT')) props.setProperty('TPL_CERT', crearPlantillaCertificado_(carpeta));
+  if (!props.getProperty('MODO')) props.setProperty('MODO', 'PRUEBA');
+
+  agregarColumnas_();
+
+  ScriptApp.getProjectTriggers().forEach(t => { if (t.getHandlerFunction() === 'tick') ScriptApp.deleteTrigger(t); });
+  ScriptApp.newTrigger('tick').timeBased().everyMinutes(5).create();
+
+  Logger.log('Instalado. Modo ' + props.getProperty('MODO') + '. Carpeta ' + carpeta.getUrl());
+  Logger.log('Modelo inscripción (ponerle logo y color) ' + FormApp.openById(props.getProperty('TPL_INSC')).getEditUrl());
+  Logger.log('Modelo encuesta (ponerle logo y color) ' + FormApp.openById(props.getProperty('TPL_ENC')).getEditUrl());
+  Logger.log('Plantilla certificado ' + DriveApp.getFileById(props.getProperty('TPL_CERT')).getUrl());
+}
+
+function pasarAProduccion() {
+  PropertiesService.getScriptProperties().setProperty('MODO', 'PRODUCCION');
+  Logger.log('Modo PRODUCCION: se procesan todas las filas nuevas y los mails salen a las agencias.');
+}
+
+function volverAPrueba() {
+  PropertiesService.getScriptProperties().setProperty('MODO', 'PRUEBA');
+}
+
+/** Genera un certificado de muestra y lo manda a CFG.AVISO_ERRORES, para revisar el diseño. */
+function probarCertificado() {
+  const pdf = generarCertificado_('Natalia Godino', '"Novedades del destino Dubai"', fechaLarga_(new Date()));
+  GmailApp.sendEmail(CFG.AVISO_ERRORES, 'Eduvie · certificado de muestra', 'Adjunto el certificado de muestra.',
+    { from: CFG.FROM, name: CFG.FROM_NAME, attachments: [pdf] });
+}
+
+function carpetaBase_() {
+  const id = PropertiesService.getScriptProperties().getProperty('FOLDER_ID');
+  if (id) return DriveApp.getFolderById(id);
+  const it = DriveApp.getFoldersByName(CFG.CARPETA);
+  return it.hasNext() ? it.next() : DriveApp.createFolder(CFG.CARPETA);
+}
+
+function subcarpeta_(nombre) {
+  const base = carpetaBase_();
+  const it = base.getFoldersByName(nombre);
+  return it.hasNext() ? it.next() : base.createFolder(nombre);
+}
+
+function abrirAlPublico_(form) {
+  form.setRequireLogin(false);
+  form.setAcceptingResponses(true);
+  form.setShowLinkToRespondAgain(false);
+  if (typeof form.setPublished === 'function') form.setPublished(true);
+}
+
+function crearModeloInscripcion_(carpeta) {
+  const f = FormApp.create('MODELO · Inscripción Eduvie (no usar)');
+  f.setDescription('Modelo. El script lo copia para cada Eduvie.');
+  f.setConfirmationMessage('Listo, tu inscripción quedó confirmada. En unos minutos te llega un mail de eduvie@vietur.com.ar con los datos.');
+  f.addTextItem().setTitle(P_INSC.NOMBRE).setRequired(true);
+  f.addTextItem().setTitle(P_INSC.APELLIDO).setRequired(true);
+  f.addTextItem().setTitle(P_INSC.MAIL).setRequired(true)
+    .setValidation(FormApp.createTextValidation().requireTextIsEmail().setHelpText('Revisá el mail').build());
+  f.addTextItem().setTitle(P_INSC.CEL).setRequired(true);
+  f.addTextItem().setTitle(P_INSC.AGENCIA).setRequired(true);
+  f.addTextItem().setTitle(P_INSC.CIUDAD).setRequired(true);
+  abrirAlPublico_(f);
+  DriveApp.getFileById(f.getId()).moveTo(carpeta);
+  return f.getId();
+}
+
+function crearModeloEncuesta_(carpeta) {
+  const f = FormApp.create('MODELO · Encuesta Eduvie (no usar)');
+  f.setDescription('Modelo. El script lo copia para cada Eduvie.');
+  f.setConfirmationMessage('Gracias. Si la palabra clave es correcta, en unos minutos te llega el certificado por mail.');
+  f.addTextItem().setTitle(P_ENC.NOMBRE).setRequired(true);
+  f.addTextItem().setTitle(P_ENC.APELLIDO).setRequired(true);
+  f.addTextItem().setTitle(P_ENC.MAIL).setRequired(true)
+    .setValidation(FormApp.createTextValidation().requireTextIsEmail().setHelpText('Revisá el mail').build());
+  f.addTextItem().setTitle(P_ENC.AGENCIA).setRequired(true);
+  f.addScaleItem().setTitle(P_ENC.PUNTAJE).setBounds(1, 5).setLabels('Poco', 'Mucho').setRequired(true);
+  f.addParagraphTextItem().setTitle(P_ENC.UTIL);
+  f.addParagraphTextItem().setTitle(P_ENC.PROXIMO);
+  f.addTextItem().setTitle(P_ENC.CLAVE).setHelpText('La compartimos durante el Eduvie. Sin ella no podemos emitir el certificado.').setRequired(true);
+  abrirAlPublico_(f);
+  DriveApp.getFileById(f.getId()).moveTo(carpeta);
+  return f.getId();
+}
+
+/** Plantilla de Slides con el tamaño del certificado original (562,2 x 357,24 pt), el fondo y tres marcadores. */
+function crearPlantillaCertificado_(carpeta) {
+  const fondoIt = DriveApp.getFilesByName(CFG.FONDO_CERT);
+  if (!fondoIt.hasNext()) throw new Error('Falta subir "' + CFG.FONDO_CERT + '" al Drive de esta cuenta.');
+  const fondo = fondoIt.next();
+
+  const W = 562.2, H = 357.24;
+  const pres = Slides.Presentations.create({
+    title: 'MODELO · Certificado Eduvie (no tocar)',
+    pageSize: { width: { magnitude: W, unit: 'PT' }, height: { magnitude: H, unit: 'PT' } }
+  });
+  const p = SlidesApp.openById(pres.presentationId);
+  const s = p.getSlides()[0];
+  s.getPageElements().forEach(e => e.remove());
+  const img = s.insertImage(fondo.getBlob());
+  img.setLeft(0).setTop(0).setWidth(W).setHeight(H);
+
+  // Posiciones tomadas de los campos del PDF original (y medida desde arriba = H - y superior del PDF).
+  caja_(s, '{{NOMBRE}}', 30, H - 204, 322, 40, 'Great Vibes', 28, '#0000B6', SlidesApp.ParagraphAlignment.CENTER);
+  caja_(s, '{{TEXTO}}', 30, H - 145, 322, 22, 'Arial', 12, '#000000', SlidesApp.ParagraphAlignment.CENTER);
+  caja_(s, '{{FECHA}}', 150, H - 127, 180, 20, 'Arial', 12, '#000000', SlidesApp.ParagraphAlignment.START);
+  p.saveAndClose();
+  DriveApp.getFileById(pres.presentationId).moveTo(carpeta);
+  return pres.presentationId;
+}
+
+function caja_(slide, texto, x, y, w, h, fuente, tam, color, alin) {
+  const sh = slide.insertTextBox(texto, x, y, w, h);
+  const t = sh.getText();
+  t.getTextStyle().setFontFamily(fuente).setFontSize(tam).setForegroundColor(color);
+  t.getParagraphStyle().setParagraphAlignment(alin);
+  sh.setContentAlignment(SlidesApp.ContentAlignment.MIDDLE);
+  return sh;
+}
+
+function agregarColumnas_() {
+  const ss = SpreadsheetApp.openById(CFG.SHEET_ID);
+  ss.getSheets().filter(sh => sh.getName().indexOf(CFG.TAB_PREFIX) === 0).forEach(sh => {
+    const anio = parseInt(sh.getName().replace(CFG.TAB_PREFIX, ''), 10);
+    if (anio < 2026) return;
+    const r = sh.getRange(1, CFG.COL.CLAVE, 1, CFG.ENCABEZADOS_NUEVOS.length);
+    const actual = r.getValues()[0];
+    if (actual.every(v => !v)) r.setValues([CFG.ENCABEZADOS_NUEVOS]).setFontWeight('bold');
+  });
+}
+
+/* ============================== CICLO (cada 5 minutos) ============================== */
+
+function tick() {
+  const lock = LockService.getScriptLock();
+  if (!lock.tryLock(30000)) return;
+  try {
+    const ss = SpreadsheetApp.openById(CFG.SHEET_ID);
+    const anioActual = parseInt(Utilities.formatDate(new Date(), CFG.TZ, 'yyyy'), 10);
+    [anioActual, anioActual + 1].forEach(anio => {
+      const sh = ss.getSheetByName(CFG.TAB_PREFIX + anio);
+      if (sh) procesarSolapa_(sh, anio);
+    });
+  } catch (e) {
+    avisarError_('tick', e);
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+function procesarSolapa_(sh, anio) {
+  const ultima = sh.getLastRow();
+  if (ultima < CFG.FILA_DATOS) return;
+  const datos = sh.getRange(CFG.FILA_DATOS, 1, ultima - CFG.FILA_DATOS + 1, CFG.COL.ESTADO).getDisplayValues();
+  for (let i = 0; i < datos.length; i++) {
+    const f = datos[i];
+    const c = k => String(f[CFG.COL[k] - 1] || '').trim();
+    if (!c('FECHA') && !c('HORA') && !c('EDICION') && !c('TEMA')) break; // fin de la tabla principal
+    const fila = CFG.FILA_DATOS + i;
+    const ev = {
+      fila: fila, anio: anio, fecha: c('FECHA'), hora: c('HORA'), edicion: c('EDICION'), tema: c('TEMA'),
+      form: c('FORM'), disertante: c('DISERTANTE'), zoom: c('ZOOM'), clave: c('CLAVE'), textoCert: c('TEXTO_CERT')
+    };
+    try {
+      const key = claveEvento_(sh.getName(), ev);
+      let st = leerEstado_(key);
+      if (!st) {
+        if (!esNuevo_(ev)) continue;
+        st = crearEduvie_(sh, ev, key);
+      }
+      if (st && !st.fin) procesarEduvie_(sh, ev, key, st);
+    } catch (e) {
+      avisarError_(sh.getName() + ' fila ' + fila + ' (' + ev.edicion + ')', e);
+      escribir_(sh, fila, 'ESTADO', 'Error ' + ahora_() + ' · ' + String(e.message || e).slice(0, 200));
+    }
+  }
+}
+
+function esNuevo_(ev) {
+  if (ev.form || !ev.fecha || !ev.hora || !ev.edicion || !ev.tema) return false;
+  if (esPruebaModo_() && !esPrueba_(ev)) return false; // en modo prueba solo filas de prueba
+  const ini = inicio_(ev);
+  return ini && ini.getTime() > Date.now();
+}
+
+/* ------------------------------ Alta de un Eduvie ------------------------------ */
+
+function crearEduvie_(sh, ev, key) {
+  const props = PropertiesService.getScriptProperties();
+  const ini = inicio_(ev);
+  if (!ini) throw new Error('No pude leer la fecha u hora ("' + ev.fecha + '" "' + ev.hora + '")');
+  const carpeta = subcarpeta_(ev.anio + ' · ' + nombreCorto_(ev));
+  const titulo = 'Eduvie ' + ev.edicion + ' · ' + ev.tema;
+
+  const ssInsc = SpreadsheetApp.create('Inscriptos · ' + titulo);
+  DriveApp.getFileById(ssInsc.getId()).moveTo(carpeta);
+
+  const fInsc = FormApp.openById(DriveApp.getFileById(props.getProperty('TPL_INSC')).makeCopy('Inscripción · ' + titulo, carpeta).getId());
+  fInsc.setTitle(titulo);
+  fInsc.setDescription(descripcionInscripcion_(ev, ini));
+  fInsc.setDestination(FormApp.DestinationType.SPREADSHEET, ssInsc.getId());
+  abrirAlPublico_(fInsc);
+
+  const fEnc = FormApp.openById(DriveApp.getFileById(props.getProperty('TPL_ENC')).makeCopy('Encuesta · ' + titulo, carpeta).getId());
+  fEnc.setTitle('Encuesta · ' + titulo);
+  fEnc.setDescription('Gracias por participar. Completá la encuesta con la palabra clave que compartimos durante el Eduvie y te mandamos el certificado de participación por mail.');
+  fEnc.setDestination(FormApp.DestinationType.SPREADSHEET, ssInsc.getId());
+  abrirAlPublico_(fEnc);
+
+  const seg = ssInsc.insertSheet('Seguimiento');
+  seg.getRange(1, 1, 1, SEG_HEAD.length).setValues([SEG_HEAD]).setFontWeight('bold');
+  const cer = ssInsc.insertSheet('Certificados');
+  cer.getRange(1, 1, 1, CERT_HEAD.length).setValues([CERT_HEAD]).setFontWeight('bold');
+  const hoja1 = ssInsc.getSheetByName('Hoja 1') || ssInsc.getSheetByName('Sheet1');
+  if (hoja1 && ssInsc.getSheets().length > 1) ssInsc.deleteSheet(hoja1);
+
+  const linkInsc = acortar_(fInsc, fInsc.getPublishedUrl());
+  const linkEnc = acortar_(fEnc, fEnc.getPublishedUrl());
+  const clave = ev.clave || CFG.PALABRAS[Math.floor(Math.random() * CFG.PALABRAS.length)];
+  const textoCert = ev.textoCert || textoCertificadoPorDefecto_(ev.tema);
+
+  escribir_(sh, ev.fila, 'FORM', linkInsc);
+  escribir_(sh, ev.fila, 'INSCRIPTOS', ssInsc.getUrl());
+  escribir_(sh, ev.fila, 'CLAVE', clave);
+  escribir_(sh, ev.fila, 'ENCUESTA', linkEnc);
+  escribir_(sh, ev.fila, 'TEXTO_CERT', textoCert);
+  escribir_(sh, ev.fila, 'ESTADO', 'Formulario creado ' + ahora_() + (esPrueba_(ev) ? ' · PRUEBA' : ''));
+
+  const st = { fInsc: fInsc.getId(), fEnc: fEnc.getId(), ss: ssInsc.getId(), carpeta: carpeta.getId(), eventId: '', zoom: '', encuestaEnviada: false, fin: false };
+  guardarEstado_(key, st);
+
+  // Aviso interno a Naty (su propia casilla).
+  const cuerpo = [
+    'Se creó el formulario del Eduvie ' + ev.edicion + ' (' + ev.tema + ').', '',
+    'Link de inscripción para el newsletter ' + linkInsc,
+    'Encuesta del final ' + linkEnc,
+    'Palabra clave para decir durante el Eduvie ' + clave,
+    'Inscriptos ' + ssInsc.getUrl(), '',
+    ev.zoom ? 'El link de Zoom ya está cargado.' : 'Falta el link de Zoom en la Hoja. Hasta que lo cargues, los inscriptos reciben la confirmación pero no la invitación al calendario.',
+    '', 'Todo quedó también en la Hoja "Calendario EDUVIES".'
+  ].join('\n');
+  enviar_(esPruebaModo_() ? CFG.AVISO_ERRORES : CFG.AVISO_NATY, 'Eduvie ' + ev.edicion + ' · formulario listo', cuerpo, null, null, true);
+  return st;
+}
+
+/* ------------------------------ Seguimiento de un Eduvie ------------------------------ */
+
+function procesarEduvie_(sh, ev, key, st) {
+  const ini = inicio_(ev);
+  const T = tiempos_(ev);
+  const fin = new Date(ini.getTime() + T.DURACION * 60000);
+  const cierreEnc = new Date(fin.getTime() + T.ENCUESTA_DIAS * 86400000);
+  const now = Date.now();
+  const ss = SpreadsheetApp.openById(st.ss);
+  const seg = ss.getSheetByName('Seguimiento');
+  const zoom = /^https?:\/\//i.test(ev.zoom) ? ev.zoom : '';
+
+  // 1. Evento de calendario (cuando hay link de Zoom) o actualización si cambió el link.
+  if (zoom && now < fin.getTime()) {
+    if (!st.eventId) {
+      st.eventId = crearEvento_(ev, ini, fin, zoom);
+      st.zoom = zoom;
+      guardarEstado_(key, st);
+    } else if (st.zoom !== zoom) {
+      Calendar.Events.patch({ location: zoom, description: descripcionEvento_(ev, zoom) }, 'primary', st.eventId, { sendUpdates: 'all' });
+      st.zoom = zoom;
+      guardarEstado_(key, st);
+    }
+  }
+
+  // 2. Inscripciones nuevas: alta en Seguimiento + mail de confirmación.
+  const filas = seg.getLastRow() > 1 ? seg.getRange(2, 1, seg.getLastRow() - 1, SEG_HEAD.length).getValues() : [];
+  const ids = new Set(filas.map(r => r[0]));
+  const mails = new Set(filas.map(r => String(r[4]).toLowerCase()));
+  if (now < fin.getTime()) {
+    FormApp.openById(st.fInsc).getResponses().forEach(resp => {
+      if (ids.has(resp.getId())) return;
+      const d = respuestas_(resp);
+      const mail = String(d[P_INSC.MAIL] || '').trim().toLowerCase();
+      const fila = [resp.getId(), resp.getTimestamp(), nombrePropio_(d[P_INSC.NOMBRE]), nombrePropio_(d[P_INSC.APELLIDO]), mail,
+        d[P_INSC.CEL] || '', d[P_INSC.AGENCIA] || '', d[P_INSC.CIUDAD] || '', '', '', '', '', ''];
+      if (mails.has(mail)) fila[8] = 'Duplicado';
+      else fila[8] = enviar_(mail, 'Inscripción confirmada · Eduvie ' + ev.edicion, ...mailConfirmacion_(fila[2], ev, ini, zoom));
+      seg.appendRow(fila);
+      mails.add(mail);
+    });
+  }
+
+  // Releer y trabajar sobre la tabla.
+  const n = seg.getLastRow() - 1;
+  if (n > 0) {
+    const tabla = seg.getRange(2, 1, n, SEG_HEAD.length).getValues();
+    const activos = tabla.map((r, i) => ({ r: r, i: i })).filter(x => x.r[8] !== 'Duplicado' && x.r[4]);
+
+    // 3. Invitaciones de calendario pendientes (en un solo cambio del evento).
+    if (st.eventId && now < fin.getTime()) {
+      const pend = activos.filter(x => !x.r[9]);
+      const permitidos = pend.filter(x => puedeEnviar_(x.r[4]));
+      if (permitidos.length) {
+        const evento = Calendar.Events.get('primary', st.eventId);
+        const lista = (evento.attendees || []).map(a => ({ email: a.email }));
+        const ya = new Set(lista.map(a => a.email.toLowerCase()));
+        permitidos.forEach(x => { if (!ya.has(x.r[4])) lista.push({ email: x.r[4] }); });
+        Calendar.Events.patch({ attendees: lista }, 'primary', st.eventId, { sendUpdates: 'all' });
+      }
+      pend.forEach(x => { x.r[9] = puedeEnviar_(x.r[4]) ? 'Enviada ' + ahora_() : 'Bloqueada (modo prueba)'; });
+    }
+
+    // 4. Recordatorios.
+    const t1 = ini.getTime() - T.REC1 * 60000, t2 = ini.getTime() - T.REC2 * 60000;
+    if (now >= t1 && now < t2) {
+      activos.filter(x => !x.r[10] && new Date(x.r[1]).getTime() < t1 + 15 * 60000).forEach(x => {
+        x.r[10] = enviar_(x.r[4], recordatorio1Asunto_(ev, T), ...mailRecordatorio1_(x.r[2], ev, ini, zoom, T));
+      });
+    }
+    if (now >= t2 && now < ini.getTime()) {
+      activos.filter(x => !x.r[11] && new Date(x.r[1]).getTime() < t2 + 5 * 60000).forEach(x => {
+        x.r[11] = enviar_(x.r[4], 'En ' + textoMinutos_(T.REC2) + ' arrancamos · Eduvie ' + ev.edicion, ...mailRecordatorio2_(x.r[2], ev, zoom, T));
+      });
+    }
+
+    // 5. Encuesta al terminar.
+    if (now >= fin.getTime() && now < cierreEnc.getTime()) {
+      const linkEnc = acortar_(FormApp.openById(st.fEnc), FormApp.openById(st.fEnc).getPublishedUrl());
+      activos.filter(x => !x.r[12]).forEach(x => {
+        x.r[12] = enviar_(x.r[4], 'Tu certificado del Eduvie · completá la encuesta', ...mailEncuesta_(x.r[2], ev, linkEnc, cierreEnc));
+      });
+    }
+
+    // Guardar columnas de estado (I a M).
+    seg.getRange(2, 9, n, 5).setValues(tabla.map(r => r.slice(8, 13)));
+  }
+
+  // 6. Encuestas recibidas: validar palabra clave y mandar certificado.
+  if (now >= ini.getTime()) procesarEncuestas_(st, ev, ss);
+
+  // 7. Cierres.
+  const fInsc = FormApp.openById(st.fInsc);
+  if (now >= fin.getTime() && fInsc.isAcceptingResponses()) fInsc.setAcceptingResponses(false);
+  if (now >= cierreEnc.getTime()) {
+    procesarEncuestas_(st, ev, ss);
+    FormApp.openById(st.fEnc).setAcceptingResponses(false);
+    st.fin = true;
+    guardarEstado_(key, st);
+    escribir_(sh, ev.fila, 'ESTADO', 'Terminado ' + ahora_() + ' · ' + resumen_(ss));
+  } else {
+    escribir_(sh, ev.fila, 'ESTADO', 'Activo ' + ahora_() + ' · ' + resumen_(ss) + (esPrueba_(ev) ? ' · PRUEBA' : ''));
+  }
+}
+
+function procesarEncuestas_(st, ev, ss) {
+  const cer = ss.getSheetByName('Certificados');
+  const previas = cer.getLastRow() > 1 ? cer.getRange(2, 1, cer.getLastRow() - 1, CERT_HEAD.length).getValues() : [];
+  const ids = new Set(previas.map(r => r[0]));
+  const yaCertificados = new Set(previas.filter(r => /^Enviado/.test(r[6])).map(r => String(r[4]).toLowerCase()));
+  const fEnc = FormApp.openById(st.fEnc);
+  const clave = normalizar_(ev.clave);
+  const linkEnc = acortar_(fEnc, fEnc.getPublishedUrl());
+  const textoCert = ev.textoCert || textoCertificadoPorDefecto_(ev.tema);
+  const fechaCert = fechaLarga_(inicio_(ev));
+
+  fEnc.getResponses().forEach(resp => {
+    if (ids.has(resp.getId())) return;
+    const d = respuestas_(resp);
+    const nombre = nombrePropio_(d[P_ENC.NOMBRE]), apellido = nombrePropio_(d[P_ENC.APELLIDO]);
+    const mail = String(d[P_ENC.MAIL] || '').trim().toLowerCase();
+    const ok = !!clave && normalizar_(d[P_ENC.CLAVE]) === clave;
+    let res;
+    if (!ok) {
+      res = 'Clave incorrecta · ' + enviar_(mail, 'Revisá la palabra clave · Eduvie ' + ev.edicion, ...mailClaveIncorrecta_(nombre, ev, linkEnc));
+    } else if (yaCertificados.has(mail)) {
+      res = 'Ya tenía certificado';
+    } else if (!puedeEnviar_(mail)) {
+      res = 'Bloqueado (modo prueba)';
+    } else {
+      const pdf = generarCertificado_(nombre + ' ' + apellido, textoCert, fechaCert);
+      res = enviar_(mail, 'Tu certificado · Eduvie ' + ev.edicion, ...mailCertificado_(nombre, ev), [pdf]);
+      yaCertificados.add(mail);
+    }
+    cer.appendRow([resp.getId(), resp.getTimestamp(), nombre, apellido, mail, ok ? 'Sí' : 'No', res]);
+  });
+}
+
+function crearEvento_(ev, ini, fin, zoom) {
+  const f = d => Utilities.formatDate(d, CFG.TZ, "yyyy-MM-dd'T'HH:mm:ssXXX");
+  const r = Calendar.Events.insert({
+    summary: 'Eduvie ' + ev.edicion + ' · ' + ev.tema,
+    description: descripcionEvento_(ev, zoom),
+    location: zoom,
+    start: { dateTime: f(ini), timeZone: CFG.TZ },
+    end: { dateTime: f(fin), timeZone: CFG.TZ },
+    guestsCanSeeOtherGuests: false,
+    guestsCanInviteOthers: false,
+    guestsCanModify: false,
+    reminders: { useDefault: false, overrides: [{ method: 'popup', minutes: 15 }] }
+  }, 'primary', { sendUpdates: 'none' });
+  return r.id;
+}
+
+/* ============================== CERTIFICADO ============================== */
+
+function generarCertificado_(nombreCompleto, texto, fecha) {
+  const props = PropertiesService.getScriptProperties();
+  const tmp = DriveApp.getFileById(props.getProperty('TPL_CERT')).makeCopy('tmp certificado ' + nombreCompleto, subcarpeta_('tmp'));
+  try {
+    const p = SlidesApp.openById(tmp.getId());
+    const s = p.getSlides()[0];
+    s.replaceAllText('{{NOMBRE}}', nombreCompleto);
+    s.replaceAllText('{{TEXTO}}', texto);
+    s.replaceAllText('{{FECHA}}', fecha);
+    // Achicar letra si el texto es largo, para que no pise la fecha.
+    s.getShapes().forEach(sh => {
+      const t = sh.getText().asString().trim();
+      if (t === texto && texto.length > 50) sh.getText().getTextStyle().setFontSize(texto.length > 70 ? 9 : 10.5);
+      if (t === nombreCompleto && nombreCompleto.length > 26) sh.getText().getTextStyle().setFontSize(22);
+    });
+    p.saveAndClose();
+    return tmp.getAs('application/pdf').setName('Certificado Eduvie - ' + nombreCompleto + '.pdf');
+  } finally {
+    tmp.setTrashed(true);
+  }
+}
+
+/* ============================== TEXTOS (aprobados por Agustín, ver TEXTOS.md) ============================== */
+
+function descripcionInscripcion_(ev, ini) {
+  return [
+    fechaDia_(ini) + ' a las ' + horaTexto_(ini) + ' (hora de Argentina), por Zoom.',
+    ev.disertante ? 'A cargo de ' + ev.disertante + '.' : '',
+    '',
+    'Completá tus datos y te llega la invitación a tu calendario con el link para conectarte.',
+    'Al final del Eduvie vas a recibir una encuesta corta y, al completarla, tu certificado de participación.'
+  ].filter((l, i, a) => l !== '' || a[i - 1] !== '').join('\n');
+}
+
+function descripcionEvento_(ev, zoom) {
+  return 'Eduvie ' + ev.edicion + ' · ' + ev.tema + (ev.disertante ? '\nA cargo de ' + ev.disertante : '') +
+    '\n\nLink de Zoom\n' + zoom + '\n\nConsultas a ' + CFG.FROM;
+}
+
+function mailConfirmacion_(nombre, ev, ini, zoom) {
+  const p = [
+    'Hola ' + nombre + ',',
+    'Tu inscripción al Eduvie "' + ev.tema + '" quedó confirmada.',
+    'Es el ' + fechaDia_(ini) + ' a las ' + horaTexto_(ini) + ' (hora de Argentina), por Zoom' + (ev.disertante ? ', a cargo de ' + ev.disertante : '') + '.',
+    zoom ? 'En unos minutos te llega la invitación a tu calendario. Igual te dejamos el link para conectarte.\n' + zoom
+         : 'Cuando tengamos el link de Zoom te llega la invitación a tu calendario.',
+    'Al terminar vas a recibir una encuesta corta. Completándola te mandamos el certificado de participación.',
+    'Nos vemos ahí.'
+  ];
+  return cuerpo_(p);
+}
+
+function recordatorio1Asunto_(ev, T) {
+  return (T.REC1 >= 1440 ? 'Mañana es el Eduvie' : 'Hoy es el Eduvie') + ' · ' + ev.tema;
+}
+
+function mailRecordatorio1_(nombre, ev, ini, zoom, T) {
+  const cuando = T.REC1 >= 1440 ? 'mañana a las ' : 'hoy a las ';
+  const p = [
+    'Hola ' + nombre + ',',
+    'Te recordamos que ' + cuando + horaTexto_(ini) + ' es el Eduvie "' + ev.tema + '"' + (ev.disertante ? ', a cargo de ' + ev.disertante : '') + '.',
+    zoom ? 'Link para conectarte\n' + zoom : 'El link para conectarte te llega en la invitación del calendario.',
+    'Te sugerimos entrar unos minutos antes. Durante el Eduvie vamos a compartir una palabra clave que vas a necesitar para la encuesta y el certificado.'
+  ];
+  return cuerpo_(p);
+}
+
+function mailRecordatorio2_(nombre, ev, zoom, T) {
+  const p = [
+    'Hola ' + nombre + ',',
+    'En ' + textoMinutos_(T.REC2) + ' arranca el Eduvie "' + ev.tema + '". Te dejamos el link para entrar directo.',
+    zoom || 'El link está en la invitación de tu calendario.',
+    'Te esperamos.'
+  ];
+  return cuerpo_(p);
+}
+
+function mailEncuesta_(nombre, ev, link, cierre) {
+  const p = [
+    'Hola ' + nombre + ',',
+    'Gracias por sumarte al Eduvie "' + ev.tema + '".',
+    'Para recibir tu certificado de participación completá esta encuesta corta. Son dos minutos y te va a pedir la palabra clave que compartimos durante el Eduvie.',
+    link,
+    'La encuesta queda abierta hasta el ' + fechaDia_(cierre) + '.'
+  ];
+  return cuerpo_(p);
+}
+
+function mailCertificado_(nombre, ev) {
+  const p = [
+    'Hola ' + nombre + ',',
+    'Te adjuntamos tu certificado de participación en el Eduvie "' + ev.tema + '".',
+    'Gracias por tus comentarios, nos ayudan a armar los próximos Eduvies.'
+  ];
+  return cuerpo_(p);
+}
+
+function mailClaveIncorrecta_(nombre, ev, link) {
+  const p = [
+    'Hola ' + nombre + ',',
+    'Recibimos tu encuesta del Eduvie "' + ev.tema + '", pero la palabra clave no coincide con la que compartimos durante la capacitación.',
+    'Si participaste del Eduvie, podés volver a completarla con la palabra correcta.\n' + link,
+    'Si no pudiste conectarte, te esperamos en el próximo.'
+  ];
+  return cuerpo_(p);
+}
+
+/** Devuelve [texto plano, html]. */
+function cuerpo_(parrafos) {
+  const plano = parrafos.join('\n\n') + '\n\n' + CFG.FIRMA;
+  const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const link = s => esc(s).replace(/(https?:\/\/[^\s]+)/g, '<a href="$1" style="color:' + CFG.COLOR2 + '">$1</a>').replace(/\n/g, '<br>');
+  const html =
+    '<div style="font-family:Arial,Helvetica,sans-serif;max-width:560px;margin:0 auto;color:#222;font-size:15px;line-height:1.5">' +
+    '<div style="background:' + CFG.COLOR + ';padding:18px 24px;border-radius:8px 8px 0 0">' +
+    (logoDisponible_() ? '<img src="cid:logo" alt="VIETUR" style="height:34px">' : '<span style="color:#fff;font-size:20px;font-weight:bold">VIETUR</span>') +
+    '<span style="color:#fff;font-size:14px;float:right;margin-top:8px">EDUVIE</span></div>' +
+    '<div style="border:1px solid #e3e6ee;border-top:0;padding:24px;border-radius:0 0 8px 8px">' +
+    parrafos.map(p => '<p style="margin:0 0 14px">' + link(p) + '</p>').join('') +
+    '<p style="margin:22px 0 0;color:' + CFG.COLOR + ';font-weight:bold">' + esc(CFG.FIRMA) + '</p></div></div>';
+  return [plano, html];
+}
+
+/* ============================== ENVÍO ============================== */
+
+function esPruebaModo_() {
+  return PropertiesService.getScriptProperties().getProperty('MODO') !== 'PRODUCCION';
+}
+
+function esPrueba_(ev) {
+  return /PRUEBA/i.test(ev.edicion);
+}
+
+function mailsPrueba_() {
+  const extra = (PropertiesService.getScriptProperties().getProperty('PRUEBA_MAILS') || '').split(',');
+  return CFG.PRUEBA_MAILS.concat(extra).map(m => m.trim().toLowerCase()).filter(String);
+}
+
+function puedeEnviar_(mail) {
+  return !esPruebaModo_() || mailsPrueba_().indexOf(String(mail).toLowerCase()) >= 0;
+}
+
+/** Manda un mail desde eduvie@. Devuelve el texto de estado para la planilla. interno=true saltea el control de modo prueba. */
+function enviar_(to, asunto, plano, html, adjuntos, interno) {
+  if (!to) return 'Sin mail';
+  if (!interno && !puedeEnviar_(to)) return 'Bloqueado (modo prueba)';
+  const opt = { from: CFG.FROM, name: CFG.FROM_NAME, replyTo: CFG.FROM };
+  if (html) {
+    opt.htmlBody = html;
+    const logo = logoBlob_();
+    if (logo) opt.inlineImages = { logo: logo };
+  }
+  if (adjuntos) opt.attachments = adjuntos;
+  GmailApp.sendEmail(to, asunto, plano, opt);
+  return 'Enviado ' + ahora_();
+}
+
+let LOGO_CACHE;
+function logoBlob_() {
+  if (LOGO_CACHE !== undefined) return LOGO_CACHE;
+  try { LOGO_CACHE = DriveApp.getFileById(CFG.LOGO_ID).getBlob(); } catch (e) { LOGO_CACHE = null; }
+  return LOGO_CACHE;
+}
+function logoDisponible_() { return !!logoBlob_(); }
+
+function avisarError_(donde, e) {
+  console.error(donde, e);
+  const cache = CacheService.getScriptCache();
+  const k = 'err' + Utilities.base64Encode(Utilities.computeDigest(Utilities.DigestAlgorithm.MD5, donde + String(e && e.message || e)));
+  if (cache.get(k)) return; // mismo error ya avisado en las últimas 6 h
+  cache.put(k, '1', 21600);
+  try {
+    GmailApp.sendEmail(CFG.AVISO_ERRORES, 'EDUVIE · error en ' + donde, String(e && e.stack || e), { from: CFG.FROM, name: CFG.FROM_NAME });
+  } catch (x) { console.error(x); }
+}
+
+/* ============================== UTILIDADES ============================== */
+
+function tiempos_(ev) { return esPrueba_(ev) ? CFG.TIEMPOS_PRUEBA : CFG.TIEMPOS; }
+
+function inicio_(ev) {
+  const f = ev.fecha.match(/(\d{1,2})\s*\/\s*(\d{1,2})/);
+  const h = ev.hora.match(/(\d{1,2})\s*[:.hH]\s*(\d{2})?/);
+  if (!f || !h) return null;
+  return new Date(ev.anio, parseInt(f[2], 10) - 1, parseInt(f[1], 10), parseInt(h[1], 10), parseInt(h[2] || '0', 10), 0);
+}
+
+function claveEvento_(tab, ev) { return 'EDU|' + tab + '|' + ev.edicion + '|' + ev.fecha; }
+function leerEstado_(k) { const v = PropertiesService.getScriptProperties().getProperty(k); return v ? JSON.parse(v) : null; }
+function guardarEstado_(k, st) { PropertiesService.getScriptProperties().setProperty(k, JSON.stringify(st)); }
+
+function escribir_(sh, fila, col, valor) { sh.getRange(fila, CFG.COL[col]).setValue(valor); }
+
+function respuestas_(resp) {
+  const d = {};
+  resp.getItemResponses().forEach(ir => { d[ir.getItem().getTitle()] = ir.getResponse(); });
+  return d;
+}
+
+function acortar_(form, url) {
+  try { return form.shortenFormUrl(url); } catch (e) { return url; }
+}
+
+function nombrePropio_(s) {
+  return String(s || '').trim().toLowerCase().replace(/\s+/g, ' ')
+    .replace(/(^|[\s'-])([a-záéíóúñü])/g, (m, a, b) => a + b.toUpperCase());
+}
+
+function normalizar_(s) {
+  return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-zA-Z0-9]/g, '').toUpperCase();
+}
+
+function textoCertificadoPorDefecto_(tema) {
+  // "PROVEEDOR - Tema - DISERTANTE" queda como "Tema". Naty lo puede corregir en la columna "Texto certificado".
+  let partes = String(tema).replace(/\s+/g, ' ').replace(/\s*-\s*$/, '').trim().split(' - ').map(x => x.trim()).filter(String);
+  if (partes.length > 1 && partes[0].length < 40) partes = partes.slice(1);
+  if (partes.length > 1 && partes[partes.length - 1] === partes[partes.length - 1].toUpperCase()) partes = partes.slice(0, -1);
+  return '"' + partes.join(' - ').replace(/^["“]+|["”]+$/g, '').trim() + '"';
+}
+
+function nombreCorto_(ev) { return (ev.edicion + ' ' + ev.tema).replace(/[\\/:*?"<>|]/g, '').slice(0, 80); }
+
+function fechaLarga_(d) {
+  return Utilities.formatDate(d, CFG.TZ, 'd') + ' de ' + MESES[parseInt(Utilities.formatDate(d, CFG.TZ, 'M'), 10) - 1] + ' del ' + Utilities.formatDate(d, CFG.TZ, 'yyyy');
+}
+
+function fechaDia_(d) {
+  const dia = DIAS[parseInt(Utilities.formatDate(d, CFG.TZ, 'u'), 10) % 7];
+  return dia + ' ' + Utilities.formatDate(d, CFG.TZ, 'd') + ' de ' + MESES[parseInt(Utilities.formatDate(d, CFG.TZ, 'M'), 10) - 1].toLowerCase();
+}
+
+function horaTexto_(d) { return Utilities.formatDate(d, CFG.TZ, 'HH:mm'); }
+function ahora_() { return Utilities.formatDate(new Date(), CFG.TZ, 'dd/MM HH:mm'); }
+function textoMinutos_(m) { return m >= 60 ? (m === 60 ? 'una hora' : (m / 60) + ' horas') : m + ' minutos'; }
+
+function resumen_(ss) {
+  const seg = ss.getSheetByName('Seguimiento'), cer = ss.getSheetByName('Certificados');
+  const insc = Math.max(seg.getLastRow() - 1, 0);
+  const certs = cer.getLastRow() > 1 ? cer.getRange(2, 7, cer.getLastRow() - 1, 1).getValues().filter(r => /^Enviado/.test(r[0])).length : 0;
+  return insc + ' inscriptos · ' + certs + ' certificados';
+}
