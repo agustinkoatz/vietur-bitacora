@@ -111,10 +111,11 @@ function subcarpeta_(nombre) {
 }
 
 function abrirAlPublico_(form) {
+  // Las copias nacen sin publicar y Forms no deja tocar nada hasta publicarlas: primero publicar.
+  if (typeof form.setPublished === 'function') form.setPublished(true);
   form.setRequireLogin(false);
   form.setAcceptingResponses(true);
   form.setShowLinkToRespondAgain(false);
-  if (typeof form.setPublished === 'function') form.setPublished(true);
 }
 
 function crearModeloInscripcion_(carpeta) {
