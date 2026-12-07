@@ -21,7 +21,7 @@ Quién es quién y cómo los trata Agustín. Antes de redactar a alguien, copiar
 | Gabriela Curto | gabicurto@, administracion2@ | Jefa de Administración y RRHH | Gabi |
 | Patricia Robson | administracion1@ | Administración | Pato, Patri |
 | Adriana Sarno | administracion@ | Administración, cobranzas de facturas Newton (TKT, TIJE) | |
-| Natalia Godino | desarrollo@ | Gerente de Desarrollo Estratégico. Recibe altas de agencias (sin FUP) | Naty |
+| Natalia Godino | desarrollo@ (alias eduvie@vietur.com.ar, desde donde salen los Eduvie) | Gerente de Desarrollo Estratégico. Recibe altas de agencias (sin FUP) | Naty |
 | Cinthia Sznaider | producto@ | Gerente de Producto. Aprueba el VIE NEWS y, por ahora, también manda sus textos; los viernes manda el "Calendario de difusiones" para aprobar | Cin |
 | Malena Zinni | pasajes2@ | Departamento de Aéreos (cotizaciones y bloqueos de grupo) | Male |
 | Lara Fernández Ayoroa | producto1@ | Producto. Por ahora manda los textos del VIE NEWS junto con Cinthia. No es Lara Crupnicoff | |
