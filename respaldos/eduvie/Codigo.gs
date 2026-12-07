@@ -33,6 +33,9 @@ const CFG = {
   TIEMPOS_PRUEBA: { DURACION: 15, REC1: 30, REC2: 10, ENCUESTA_DIAS: 1 },
   CARPETA: 'EDUVIE · Automatización',
   FONDO_CERT: 'EDUVIE - fondo certificado.jpg',
+  // Plantilla del certificado con la medida exacta (562,2 x 357,24 pt), convertida desde "EDUVIE - plantilla certificado.pptx".
+  // La API de Slides ignora el tamaño de página al crear, por eso crearPlantillaCertificado_ queda solo como respaldo.
+  TPL_CERT_ID: '1AAOK1IwdmQa_LhJX3Jzgr6ip7bZubDeRh5owKU6htDg',
   LOGO_ID: '1MhdcJY3z5CkV5hHNStzrooRgzWA5uCgF', // LOGO VIETUR HORIZONTAL TRANSPARENTE.png (opcional)
   COLOR: '#0B3D91',
   COLOR2: '#1E9BD7',
@@ -64,7 +67,7 @@ function instalar() {
 
   if (!props.getProperty('TPL_INSC')) props.setProperty('TPL_INSC', crearModeloInscripcion_(carpeta));
   if (!props.getProperty('TPL_ENC')) props.setProperty('TPL_ENC', crearModeloEncuesta_(carpeta));
-  if (!props.getProperty('TPL_CERT')) props.setProperty('TPL_CERT', crearPlantillaCertificado_(carpeta));
+  if (!props.getProperty('TPL_CERT')) props.setProperty('TPL_CERT', CFG.TPL_CERT_ID || crearPlantillaCertificado_(carpeta));
   if (!props.getProperty('MODO')) props.setProperty('MODO', 'PRUEBA');
 
   agregarColumnas_();

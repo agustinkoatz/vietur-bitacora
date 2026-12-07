@@ -3,7 +3,8 @@
 Lo hace Agustín entrando a la cuenta de Naty (desarrollo@vietur.com.ar). Lleva unos 10 minutos. Mientras no se apruebe la prueba, el script queda en **modo prueba**: solo procesa filas con "PRUEBA" en la columna Edición y solo manda mails a agustin@vietur.com.ar y agustin@biotour.com.ar.
 
 1. **Alias.** En Gmail de Naty, Configuración > Ver toda la configuración > Cuentas > "Enviar como". Tiene que figurar eduvie@vietur.com.ar. Si no está, el paso 7 frena con un aviso.
-2. **Fondo del certificado.** Subí a "Mi unidad" de Naty el archivo `EDUVIE - fondo certificado.jpg` (está en esta carpeta del repo y te lo mandé por el chat). No le cambies el nombre.
+2. **Fondo y plantilla del certificado.** Ya están en la carpeta del Calendario EDUVIES (Naty los puede leer): `EDUVIE - fondo certificado.jpg` (1wBkJzgQ8D7e0wdscAfdYuMY5ffeL1fZn) y "MODELO · Certificado Eduvie (no tocar)" (1AAOK1IwdmQa_LhJX3Jzgr6ip7bZubDeRh5owKU6htDg, convertida de `EDUVIE - plantilla certificado.pptx`). Si se pierden, se vuelven a subir desde esta carpeta del repo.
+   Ojo: script.google.com falla con varias cuentas abiertas. Hacer todo en una ventana de incógnito con solo la cuenta de Naty.
 3. **Proyecto nuevo.** Entrá a https://script.google.com > Nuevo proyecto. Ponele de nombre "EDUVIE · Automatización".
 4. **Manifiesto.** Configuración del proyecto (engranaje) > tildar "Mostrar el archivo de manifiesto appsscript.json en el editor". Volvé al Editor, abrí `appsscript.json` y reemplazá todo por el contenido de `appsscript.json` de esta carpeta.
 5. **Código.** Abrí `Código.gs`, borrá lo que tenga y pegá todo `Codigo.gs`. Guardá (Ctrl+S).
