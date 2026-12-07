@@ -9,4 +9,4 @@ Criterio: solo mejoras generales que le sirven a cualquier proveedor. Quedan afu
 3. **Requisitos migratorios con leyenda única** (25/11): en lugar del bloque de requisitos por país, cada circuito muestra una leyenda fija que le pide a la agencia y al pasajero que consulten los requisitos según su nacionalidad y pasaporte. Vale para Newton y para todas las marcas blancas.
 4. **Edad del pasajero automática al reservar** (30/11): la edad se calcula sola a partir de la fecha de nacimiento y la fecha de salida del circuito. Hay menos errores de carga en las reservas que le llegan al proveedor.
 5. **Fechas de salida en español** (01/12): los meses de salida que se ven en los circuitos del pie de página ya aparecen en español y no en inglés.
-6. **Ficha del circuito más ágil** (02/12): al elegir una de las opciones del costado de la ficha (por ejemplo itinerario o tarifas), la página va directo a esa sección y la abre, sin tener que buscarla.
+6. **Ficha del circuito más ágil** (02/12): al elegir una de las opciones del costado de la ficha, la página va directo a esa sección y la abre, sin tener que buscarla.
