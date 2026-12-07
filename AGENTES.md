@@ -2,7 +2,7 @@
 
 Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente, una tarea programada o cambiás un horario, avisale a ORQ para que lo registre acá.
 
-Última revisión: 04/12/2026 · ORQ (reestructuración, fase 2 aplicada).
+Última revisión: 07/12/2026 · ORQ (alta de NEWTON PROV).
 
 ## Nombres (desde el 03/12/2026)
 Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Usar siempre estos nombres. Agustín también dice "Daily Work" o "CEO" (GMAIL), "PM de Newton" (NEWTON) y "Gerente de Ventas" (VENTAS). Los nombres quedan como están (Agustín, 03/12/2026).
@@ -19,12 +19,13 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 | REPORTE EM | Reporte Ventas Europamundo | `session_01Pa7M7iN7GeaRqEvm1b6nBL` |
 | MINUTADOR | Minutas de reuniones | `session_01Pa7M7g2Na4ZgaoacJGgF67` |
 | LINKEDIN | LinkedIn personal | `session_01Pa7M7gahkkRwgHP3dNYjqz` |
+| NEWTON PROV | Proveedores Newton: actualización mensual de Newton a cada proveedor | `session_01Pa7M7i97fwxLBfwMHLkSJh` |
 | TELEGRAM | Cartero: lleva los mensajes de Agustín por el bot ADA al agente que corresponde | `session_01Pa7M7iQQgT5GEvM6Ln8SBc` |
 
 ## Roles (Agustín, 04/12/2026, chat de ORQ)
 - **ORQ es el presidente.** Todo lo que Agustín le ordena, lo hace, incluida la configuración de tareas de cualquier agente. Con ORQ Agustín cambia el sistema.
 - **GMAIL es el CEO.** Debajo de ORQ y con más poder que el resto porque habla con casi todos. Con GMAIL Agustín trabaja todo el día (mails, agenda, accionables, BACKLOG, ROADMAP). Lo único que no hace es cambiar el sistema.
-- **Los demás hacen solo su función:** TELEGRAM lleva y trae mensajes. VENTAS lee los mails de ventas y manda los reportes a cada vendedor y a Agustín. MINUTADOR minuta y manda accionables a GMAIL. NEWTON lee Trello y manda el resumen de Agustín y el de Alberto. LINKEDIN redacta, pide aprobación y publica. BRIEFING arma las noticias y se las pasa a GMAIL para el Arranque. PRESUPUESTOS EM entra a Europamundo, toma los presupuestos y los deja para que salgan los mails. REPORTE EM busca el reporte de Europamundo y lo carga para GMAIL en la planilla de Numbers. VIE NEWS corrige los textos de Producto con el criterio de Agustín.
+- **Los demás hacen solo su función:** TELEGRAM lleva y trae mensajes. VENTAS lee los mails de ventas y manda los reportes a cada vendedor y a Agustín. MINUTADOR minuta y manda accionables a GMAIL. NEWTON lee Trello y manda el resumen de Agustín y el de Alberto. LINKEDIN redacta, pide aprobación y publica. BRIEFING arma las noticias y se las pasa a GMAIL para el Arranque. PRESUPUESTOS EM entra a Europamundo, toma los presupuestos y los deja para que salgan los mails. REPORTE EM busca el reporte de Europamundo y lo carga para GMAIL en la planilla de Numbers. VIE NEWS corrige los textos de Producto con el criterio de Agustín. NEWTON PROV manda cada mes a cada proveedor su actualización de Newton.
 - Lo que ORQ ordena a un agente se hace sin volver a pedirle OK a Agustín.
 
 ## Líneas
@@ -35,7 +36,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 | Día a día | GMAIL, BRIEFING, MINUTADOR |
 | Comercial VIETUR | VENTAS, REPORTE EM |
 | Davetur (línea propia desde el 04/12/2026) | PRESUPUESTOS EM y el Sheet de Davetur con su Apps Script |
-| Producto y marca | NEWTON, VIE NEWS, LINKEDIN |
+| Producto y marca | NEWTON, NEWTON PROV, VIE NEWS, LINKEDIN |
 
 ## Protocolo común (aplica a todos)
 
@@ -105,6 +106,15 @@ Agrupan a los agentes por área, igual que en el mapa visual.
   - "Briefing diario | Infobae + Ladevi" · `trig_01BdeB1BBNDq74y9gjv2sA9V` · L-V 8:05 (desde el 04/12/2026; antes todos los días 8:32; en la sesión fija desde el 07/12/2026). En día hábil no manda mail: le pasa el briefing a GMAIL por send_message. En feriado manda su mail como antes.
 - **Bitácora:** la sesión tiene el repo, pero las corridas diarias no lo leen, para no subir el costo. Su prompt lo mantiene ORQ (copia en `prompts/`).
 - **Límites:** solo manda mail en feriados (o si no pudo pasárselo a GMAIL), con control de duplicados. Sábados y domingos no corre (Agustín, 04/12/2026).
+
+### NEWTON PROV · Proveedores Newton
+- **Qué hace:** todos los meses toma los datos de cada proveedor que salen de Newton (cantidad de circuitos y demás) y le manda a cada proveedor su actualización mensual de Newton, con novedades generales de Newton. News informativo para hacer campaña con Newton.
+- **Dónde corre:** sesión `session_01Pa7M7i97fwxLBfwMHLkSJh` ("NEWTON PROV", Opus), desde el 07/12/2026.
+- **Tareas programadas:** ninguna todavía. Día de envío, fuente de datos, formato y casilla los define Agustín en el chat del agente.
+- **Flujo:** NEWTON le pasa por send_message las novedades generales lanzadas en el mes (nunca algo propio de un proveedor).
+- **Memoria:** `dominios/NEWTON_PROV.md`.
+- **Bitácora:** conectado desde el 07/12/2026 (lee todo; escribe en `decisiones/` y en su copia de `prompts/`).
+- **Límites:** cada envío a proveedores pide OK de Agustín (no es autorización permanente). Pruebas solo a agustin@. Redacta con la skill `agustin-koatz-voz`. Nada de un proveedor va a otro.
 
 ### VIE NEWS
 - **Qué hace:** revisa los textos semanales del VIE NEWS que llegan de producto@, producto1@ o producto2@ y propone correcciones para Agustín y un mensaje listo para quien los mandó.

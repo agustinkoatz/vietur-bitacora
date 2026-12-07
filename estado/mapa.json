@@ -96,6 +96,11 @@
     ]
    ]
   },
+  "NEWTON PROV": {
+   "sesion": "session_01Pa7M7i97fwxLBfwMHLkSJh",
+   "tareas": [],
+   "por_evento": "mensual, a definir con Agustín; NEWTON le pasa las novedades generales"
+  },
   "VIE NEWS": {
    "sesion": "session_01Pa7M7gLunZMuKat5FFgVVh",
    "tareas": [
@@ -168,12 +173,13 @@
   "MINUTADOR → GMAIL (accionables; lista 18:10 para el Cierre)",
   "GMAIL → VIE NEWS (textos de Producto)",
   "GMAIL → REPORTE EM (reporte de Europamundo)",
+  "NEWTON → NEWTON PROV (novedades generales del mes)",
   "TELEGRAM → todos (mensajes de Agustín)",
   "todos → Agustín por ADA (sin push)",
   "todos → estado/latidos/ → ORQ 19:37"
  ],
  "canales": {
-  "mail": "Arranque (GMAIL), Resumen de ventas y Tu día (VENTAS), Newton (NEWTON), briefing solo en feriado",
+  "mail": "Arranque (GMAIL), Resumen de ventas y Tu día (VENTAS), Newton (NEWTON), actualización mensual a proveedores (NEWTON PROV, con OK), briefing solo en feriado",
   "ADA": "todos los avisos",
   "chat": "ORQ para el sistema, GMAIL para el día a día"
  },

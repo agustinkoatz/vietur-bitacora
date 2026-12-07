@@ -11,7 +11,7 @@ Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo regla
 - `PERSONAS.md`: equipo, proveedores, clientes y cómo los trata Agustín. Leer antes de redactar a alguien.
 - `SISTEMA.md`: herramientas, IDs técnicos y vencimientos.
 - `dominios/`: reglas propias de cada agente.
-- Nombres de los agentes, usados en todos lados: ORQ, GMAIL, VENTAS, NEWTON, BRIEFING, VIE NEWS, PRESUPUESTOS EM, REPORTE EM, MINUTADOR, LINKEDIN, TELEGRAM. Detalle en `AGENTES.md`.
+- Nombres de los agentes, usados en todos lados: ORQ, GMAIL, VENTAS, NEWTON, NEWTON PROV, BRIEFING, VIE NEWS, PRESUPUESTOS EM, REPORTE EM, MINUTADOR, LINKEDIN, TELEGRAM. Detalle en `AGENTES.md`.
 - `ARCHIVO/`: lo que ya no rige.
 - `respaldos/` y `prompts/`: copias de código fuera de un repo y de los prompts de las tareas programadas.
 
