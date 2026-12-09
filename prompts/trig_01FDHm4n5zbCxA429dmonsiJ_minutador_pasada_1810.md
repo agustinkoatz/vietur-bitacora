@@ -4,6 +4,8 @@ Estado: **vigente** desde el 04/12/2026 (reestructuración, fase 2). L-V 18:10 h
 
 Cambio 09/12/2026 14:37: se borró el Cierre de GMAIL de las 18:25 (decisiones/2026-12-09_1435_orq.md). El paso 6 ahora deja la lista para el Arranque del día hábil siguiente y la tarea se renombró. Verificado con get_trigger.
 
+Cambio 09/12/2026 15:07: Notion reemplazado por Google (decisiones/2026-12-09_1500_orq.md). Solo cambió el lugar: minuta como Doc en la carpeta Minutas + fila en la pestaña MINUTAS del Tablero; estado "Enviado a GMAIL". Verificado con get_trigger, sin "Notion" ni "collection://".
+
 ## Prompt (texto exacto)
 
 PASO 0 · FERIADOS (antes que nada). git pull en /home/user/vietur-bitacora y leé SISTEMA.md, sección Feriados. Si hoy (America/Argentina/Buenos_Aires) figura en la lista, agregá al final de estado/latidos/minutador-cierre.md la línea "AAAA-MM-DD HH:MM · salteado-feriado" (hora Argentina), commit y push, y terminá sin hacer nada más.
@@ -15,18 +17,19 @@ Pasada de las 18:10 de MINUTADOR (cierre de minutas), de lunes a viernes, hora A
 3. Transcripciones de Tactiq de los últimos 4 días:
    - Fuente principal: los Google Docs que Tactiq guarda en Drive, en la carpeta "Tactiq Transcription". Buscalos con search_files (title contains 'Tactiq' para la carpeta, después parentId = <id de la carpeta> y modifiedTime de los últimos 4 días) y leelos con read_file_content.
    - De apoyo: mcp__Tactiq__list_recent_meetings te da título, fecha, duración y asistentes. Leer el contenido por el conector de Tactiq requiere el plan Team, que Agustín no tiene. Si un tool de Tactiq devuelve access_required, no se lo muestres a Agustín en cada corrida: usá el Doc de Drive.
-4. Salteá las reuniones que ya tienen fila en MINUTAS: buscá el link del Doc de Tactiq en la propiedad Grabación del data source collection://4257be59-807c-81e0-81c8-000b9fd31e10. Salteá también la "Reunión Planificación" de los jueves: esa minuta va a Drive y solo a pedido de Agustín por chat.
+4. Salteá las reuniones que ya tienen minuta: buscá el link del Doc de Tactiq en la columna Grabación (K) de la pestaña MINUTAS de la planilla "VIETUR · Tablero" (spreadsheetId 1C8EsyIp3HrdflWiY5vHdkH8gDXvmMe7eVyZcAchEhN4, get_values MINUTAS!A1:M). Salteá también la "Reunión Planificación" de los jueves: esa minuta va a Drive y solo a pedido de Agustín por chat.
 5. Por cada reunión nueva:
    a. Leé la transcripción completa del Doc.
    b. Cruzala con el evento de Google Calendar: título, participantes e invitados. Usá PERSONAS.md para nombres y roles.
-   c. Creá la fila en MINUTAS:
-      - Propiedades: Reunión, Fecha, Participantes, Temática, Tipo (Equipo, Dirección o Externo), Accionables = "Pendiente de pase", Cantidad accionables, Grabación (link del Doc de Tactiq), Evento Calendar.
-      - Cuerpo: Resumen (bullets cortos) y Accionables (qué, responsable, fecha si la hay y destino sugerido: FUPS, BACKLOG o ROADMAP).
+   c. Creá la minuta (formato en SISTEMA.md, secciones "Tablero" y "MINUTAS y transcripciones"):
+      - ID: MINUTA-N, con N = el número de MINUTA más alto de la columna A de la pestaña MINUTAS + 1.
+      - Doc: create_file con parentId 1ONnQILhP544c4sTUTqM-zo2nGQLeFBqH (carpeta "Minutas"), contentMimeType text/markdown, título "AAAA-MM-DD · <Reunión> (MINUTA-N)". Contenido: "# <Reunión>", línea "**MINUTA-N** · dd/mm/aaaa HH:MM hs · <Tipo: Equipo, Dirección o Externo>", Participantes, Temática, links a Grabación (Doc de Tactiq) y Evento de Calendar, "---", origen (transcripción de Tactiq, dictado o sin grabación), "## Resumen" (bullets cortos) y "## Accionables" (qué, responsable, fecha si la hay y destino sugerido: FUPS, BACKLOG o ROADMAP).
+      - Fila: append_values en MINUTAS!A1 con ID, Fecha (AAAA-MM-DD), Hora (HH:MM), Reunión, Tipo, Participantes, Temática, Accionables = "Pendiente de pase", Cant. (cantidad de accionables), link del Doc de la minuta, Grabación (link del Doc de Tactiq), Evento Calendar y vacío en la última columna.
       - No inventes nada que no esté en la transcripción. Si algo no se entiende, marcalo como dudoso.
    d. Si hay accionables, mandáselos a GMAIL (session_01Pa7M7h6GVyJzXSH4xeCxoC) con send_message, firmando "MINUTADOR → GMAIL":
-      - Citá las entradas de DECISIONES.md "2026-11-27 · Gmail + Notion · Accionables de MINUTADOR…" y 4a7423f (ROADMAP se carga directo).
-      - Por cada accionable: qué, responsable, fecha, link a la fila de MINUTAS y destino sugerido.
-      - Después pasá Accionables a "Enviado a GMAIL + NOTION".
+      - Citá la entrada de DECISIONES.md del 2026-11-27 sobre los accionables de MINUTADOR y 4a7423f (ROADMAP se carga directo).
+      - Por cada accionable: qué, responsable, fecha, link al Doc de la minuta y destino sugerido.
+      - Después pasá Accionables (columna H de su fila en la pestaña MINUTAS; releé la pestaña y ubicá la fila por ID antes de escribir con update_values) a "Enviado a GMAIL".
       - Si no hubo accionables, poné "Sin accionables" y no le mandes nada.
 6. CIERRE DE MINUTAS (solo en esta pasada de las 18:10). Escribí estado/minutador/AAAA-MM-DD.md (fecha de hoy) con la lista de las reuniones de hoy del Calendar, con o sin Meet, que tengan al menos un invitado además de Agustín y que no tengan minuta, transcripción de Tactiq ni dictado en esta conversación. Excluí OFICINA, la Reunión Planificación y los eventos que Agustín ya dijo que no se minutan. Una línea por reunión (hora, título). Si no hay ninguna, escribí "Sin reuniones pendientes de minuta". Commit y push en esta misma pasada: lo lee GMAIL en el Arranque de las 8:20 del día hábil siguiente (el lunes cubre el viernes) y es GMAIL quien le pregunta a Agustín. Vos no le preguntás. (Cambio del 09/12/2026, decisiones/2026-12-09_1435_orq.md: se borró el Cierre de GMAIL de las 18:25.)
 7. Si procesaste algo, mandale a Agustín un resumen corto por ADA (comando de SISTEMA.md sección Telegram, "from":"MINUTADOR") y también en este chat: por cada reunión, título, cantidad de accionables y link. Si no hubo nada, no reportes.
