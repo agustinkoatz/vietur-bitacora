@@ -63,7 +63,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
   - "ORQ · Revisión mensual del sistema de agentes" · `trig_01QDy6ib9X47Hpm12DCGTGNu` · primer día hábil desde el 2 de cada mes, 10:13 (la tarea dispara el 2 y, si no es hábil, se reprograma al siguiente hábil). Consulta a los agentes y le trae a Agustín la lista de cambios para aprobar sí/no. Primera: 04/01/2027.
   - Seguimiento de la reestructuración (una sola vez): 11/12 20:15 viernes (`trig_0181ee18LTusFYV4JaLiLVge`).
   - Lista del vigía para Agustín (una sola vez): 09/12 19:50 (`trig_0186YWw3VcwQ7hvgfoMDgveX`). Se borra después de usarse.
-  - Revisión de la pasada de GMAIL de las 14:20 (una sola vez): 16/12 (se completa el ID al crearla).
+  - Revisión de la pasada de GMAIL de las 14:20 (una sola vez): 16/12 18:41 (`trig_01PNsmg19SbRhjvZyHGoVT5X`). Propone sacar o dejar la pasada de las 14:20. Se borra después de usarse.
 - **Permisos y límites:** presidente del sistema (ver Roles). Escribe en `vietur-bitacora` y cambia horarios, estado y texto de las tareas de todos. Las instrucciones de una tarea atada a otra sesión se las manda al agente para que las aplique desde su sesión.
 
 ### GMAIL
