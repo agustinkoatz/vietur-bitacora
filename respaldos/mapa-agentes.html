@@ -179,7 +179,7 @@ footer{color:var(--soft);font-size:14px}
 <ul class="flows">
 <li><span class="pair">Chat del agente</span><span>Cada uno tiene su sesión en Claude con su nombre. Es donde trabajás con GMAIL el ping-pong del día.</span></li>
 <li><span class="pair">Bot ADA</span><span>Le escribís o le mandás un audio por Telegram. TELEGRAM se lo lleva al agente que corresponde con tus palabras, y la respuesta vuelve por ADA.</span></li>
-<li><span class="pair">Mails</span><span>Arranque del día 8:20 con el briefing adentro, Resumen de ventas 18:30 y Newton los viernes 17:30.</span></li>
+<li><span class="pair">Mails</span><span>BRIEFING + ARRANQUE DEL DÍA 8:20 (primero el briefing, todo con su formato original), Resumen de ventas 18:30 y Newton los viernes 17:30.</span></li>
 </ul>
 </div>
 </div>
@@ -240,7 +240,7 @@ document.getElementById('cards').innerHTML=A.map(a=>`<article class="card" id="$
 const row=(t,id,txt,sm,mail)=>`<li><span class="t">${t}</span><span class="w" style="--c:${col(id)}"><span class="dot"></span><span><b>${by[id].n}</b>${mail?`<span class="tag" style="--c:${col(id)}">mail</span>`:''} ${txt}${sm?`<small>${sm}</small>`:''}</span></span></li>`;
 document.getElementById('day').innerHTML=[
 ['8:05','briefing','Briefing de noticias','Se lo pasa a GMAIL para el Arranque'],
-['8:20','gmail','Arranque del día','El único mail de GMAIL: urgentes, tareas, FUP, borradores, agenda y briefing',1],
+['8:20','gmail','BRIEFING + ARRANQUE DEL DÍA','El único mail de GMAIL: primero el briefing y después urgentes, tareas, FUP, borradores y agenda',1],
 ['11:20 · 14:20 · 17:20','gmail','Pasadas','Ordena lo nuevo, sin mandarte mails'],
 ['9:25','ventas','"Tu día" a cada vendedor','Sale por Google Cloud, llega ~9:28'],
 ['12:13 · 16:13','minutador','Minuta las reuniones','Las terminadas que tengan transcripción'],

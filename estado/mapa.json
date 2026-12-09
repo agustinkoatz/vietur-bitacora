@@ -37,7 +37,7 @@
     [
      "trig_01LAPp14Cjj1pdDRngajb7e6",
      "L-V 8:20",
-     "Arranque con briefing"
+     "BRIEFING + ARRANQUE DEL DÍA (briefing primero, HTML original)"
     ],
     [
      "trig_01SbR5NhSRei6iNmReGSXpVo",
@@ -194,7 +194,7 @@
   "todos → estado/latidos/ → ORQ 19:37"
  ],
  "canales": {
-  "mail": "Arranque (GMAIL), Resumen de ventas y Tu día (VENTAS), Newton (NEWTON PM), actualización mensual a proveedores (NEWTON PROV, con OK), briefing solo en feriado",
+  "mail": "BRIEFING + ARRANQUE DEL DÍA (GMAIL), Resumen de ventas y Tu día (VENTAS), Newton (NEWTON PM), actualización mensual a proveedores (NEWTON PROV, con OK), briefing solo en feriado",
   "ADA": "todos los avisos",
   "chat": "ORQ para el sistema, GMAIL para el día a día"
  },
