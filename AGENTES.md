@@ -62,6 +62,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
   - "ORQ · Renovación de GMAIL (cada 20 días)" · una sola vez, se reprograma sola · próxima jueves 24/12/2026 07:43 (`trig_01299fivC5bD8k1LcQxuvnb9`).
   - "ORQ · Revisión mensual del sistema de agentes" · `trig_01QDy6ib9X47Hpm12DCGTGNu` · primer día hábil desde el 2 de cada mes, 10:13 (la tarea dispara el 2 y, si no es hábil, se reprograma al siguiente hábil). Consulta a los agentes y le trae a Agustín la lista de cambios para aprobar sí/no. Primera: 04/01/2027.
   - Seguimiento de la reestructuración (una sola vez): 11/12 20:15 viernes (`trig_0181ee18LTusFYV4JaLiLVge`).
+  - Lista del vigía para Agustín (una sola vez): 09/12 19:50 (`trig_0186YWw3VcwQ7hvgfoMDgveX`). Se borra después de usarse.
 - **Permisos y límites:** presidente del sistema (ver Roles). Escribe en `vietur-bitacora` y cambia horarios, estado y texto de las tareas de todos. Las instrucciones de una tarea atada a otra sesión se las manda al agente para que las aplique desde su sesión.
 
 ### GMAIL
