@@ -2,7 +2,9 @@
  * TELEGRAM · puente entre el bot ADA (@ada_adola_bot) y los agentes de Agustín, y vigía de la casilla para GMAIL.
  * Corre en Google Apps Script con la cuenta agustin@vietur.com.ar.
  *
- * Ida (Agustín -> agentes): cada 1 minuto lee los mensajes nuevos del bot. Si es audio, lo transcribe
+ * Ida (Agustín -> agentes): desde el 09/12/2026 Telegram le avisa al script al instante (webhook a doPost, con
+ * una clave en la URL). Si el aviso instantáneo se traba, el script vuelve solo a leer el bot cada 1 minuto.
+ * Por cada mensaje: si es audio, lo transcribe
  * con Gemini. Deja el mensaje como comentario de revisión en el PR buzón de GitHub (vietur-bitacora #1), que
  * despierta a la sesión TELEGRAM. A los textos les contesta "Recibido." apenas los deja en el buzón.
  * Vuelta (agentes -> Agustín): doPost recibe {"from":"AGENTE","text":"..."} y lo manda al chat de Agustín.
@@ -18,10 +20,13 @@
  *   GEMINI_KEY      clave de Gemini (aistudio.google.com)
  *   GITHUB_TOKEN    token de GitHub con permiso solo sobre vietur-bitacora
  *   VIGIA_VIP       (opcional) direcciones o dominios separados por coma que siempre despiertan a GMAIL
+ *   WEB_URL         URL de la implementación web (termina en /exec); la usa activarWebhook
  * Se completan solas:
  *   ALLOWED_CHAT_ID chat de Agustín (se fija con el primer mensaje)
  *   LAST_UPDATE_ID  último mensaje procesado
- *   PENDIENTES      mensajes que fallaron y se reintentan cada minuto (hasta 5 veces)
+ *   PENDIENTES      mensajes por procesar y los que fallaron (se reintentan cada minuto, hasta 5 veces)
+ *   WEBHOOK_KEY     clave del aviso instantáneo (si existe, Telegram avisa; si no, se lee el bot cada minuto)
+ *   U_<número>      mensaje recién llegado por el aviso instantáneo, antes de entrar a la cola
  *   VIGIA_*         estado del vigía (desde cuándo miró, mails ya vistos, avisos del día)
  */
 
@@ -33,6 +38,7 @@ const TZ = 'America/Argentina/Buenos_Aires';
 const GEMINI_RESPALDO = ['gemini-flash-latest', 'gemini-flash-lite-latest', 'gemini-pro-latest'];
 const GEMINI_TOPE_MS = 60000; // tope total por intento de transcripción
 const MAX_INTENTOS = 5; // corridas (1 por minuto) que reintenta un mensaje que falló
+const WEBHOOK_TARDE_S = 150; // si con el aviso instantáneo un mensaje llega con más atraso, se vuelve a leer cada minuto
 
 // Vigía
 const VIGIA_CADA_MIN = 2;           // mira la casilla cada 2 minutos
@@ -49,11 +55,106 @@ function props_() { return PropertiesService.getScriptProperties(); }
 function instalar() {
   ScriptApp.getProjectTriggers().forEach(t => ScriptApp.deleteTrigger(t));
   ScriptApp.newTrigger('revisar').timeBased().everyMinutes(1).create();
-  // Por si el bot tenía un webhook viejo, que no tape getUpdates.
+  // Arranca leyendo el bot cada minuto. El aviso instantáneo se prende aparte con activarWebhook.
   tg_('deleteWebhook', {});
+  props_().deleteProperty('WEBHOOK_KEY');
   // Prueba de lectura de la casilla (solo cuenta, no lee contenido).
   const n = gmailLista_('in:inbox newer_than:1d').length;
   Logger.log('Listo: revisa el bot cada 1 minuto y la casilla cada 2 en horario hábil. Mails de hoy en la bandeja: ' + n);
+}
+
+// ---------- Aviso instantáneo de Telegram (webhook) ----------
+// Correr a mano UNA vez, después de publicar la versión nueva de la implementación web.
+function activarWebhook() {
+  const p = props_();
+  const url = String(p.getProperty('WEB_URL') || '').trim();
+  if (!/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(url)) {
+    throw new Error('Falta la propiedad WEB_URL (la URL de la implementación web, termina en /exec).');
+  }
+  revisar(); // trae lo que haya quedado por el camino de cada minuto
+  const lock = LockService.getScriptLock();
+  lock.waitLock(30000);
+  try {
+    const clave = Utilities.getUuid().replace(/-/g, '');
+    p.setProperty('WEBHOOK_KEY', clave);
+    tg_('setWebhook', { url: url + '?k=' + clave, allowed_updates: ['message'], max_connections: 5 });
+  } finally {
+    lock.releaseLock();
+  }
+  Logger.log('Listo: Telegram avisa al instante. Mandá un mensaje de prueba y después corré estadoWebhook.');
+}
+
+// Para revisar a mano si el aviso instantáneo anda bien (Ejecutar > estadoWebhook, mirar el registro).
+function estadoWebhook() {
+  const r = tg_('getWebhookInfo', {}).result;
+  const error = r.last_error_message
+    ? r.last_error_message + ' (' + Utilities.formatDate(new Date(r.last_error_date * 1000), TZ, 'dd/MM HH:mm:ss') + ')'
+    : 'ninguno';
+  Logger.log('Aviso instantáneo: ' + (r.url ? 'prendido' : 'apagado') + ' · pendientes en Telegram: ' + r.pending_update_count + ' · último error: ' + error);
+}
+
+// Para volver a mano al método de cada minuto.
+function volverACadaMinuto() {
+  apagarWebhook_(props_(), 'apagaste el aviso instantáneo');
+}
+
+function apagarWebhook_(p, motivo) {
+  p.deleteProperty('WEBHOOK_KEY');
+  tg_('deleteWebhook', {}); // lo que Telegram no llegó a entregar queda para el método de cada minuto
+  avisar_('TELEGRAM: ' + motivo + '. Volví a revisar el bot cada minuto. Avisale a ORQ.');
+}
+
+// Cada 5 minutos confirma que Telegram sigue apuntando al script.
+function controlarWebhook_(p) {
+  const ahora = Date.now();
+  if (ahora - Number(p.getProperty('WEBHOOK_CONTROL') || 0) < 5 * 60000) return;
+  p.setProperty('WEBHOOK_CONTROL', String(ahora));
+  const r = tg_('getWebhookInfo', {}).result;
+  if (!r.url) apagarWebhook_(p, 'el aviso instantáneo se desactivó');
+}
+
+// Mensaje que llega por el aviso instantáneo.
+function recibirTelegram_(e, u) {
+  // HtmlService responde 200 directo; ContentService responde con una redirección que Telegram toma como error y reintenta.
+  const listo = HtmlService.createHtmlOutput('ok');
+  const p = props_();
+  const clave = p.getProperty('WEBHOOK_KEY');
+  if (!clave || !e.parameter || e.parameter.k !== clave) return listo; // sin la clave, se ignora
+  if (!u.message || u.update_id <= Number(p.getProperty('LAST_UPDATE_ID') || 0)) return listo; // repetido
+  p.setProperty('U_' + u.update_id, JSON.stringify(recortar_(u.message)));
+  const lock = LockService.getScriptLock();
+  if (lock.tryLock(2000)) { // si está ocupado, lo toma la corrida de cada minuto
+    try {
+      procesarCola_(p, juntar_(p, JSON.parse(p.getProperty('PENDIENTES') || '[]')), Date.now());
+    } finally {
+      lock.releaseLock();
+    }
+  }
+  return listo;
+}
+
+// Solo lo que hace falta del mensaje (cada propiedad del script admite hasta 9 KB).
+function recortar_(m) {
+  const a = (x) => x ? { file_id: x.file_id, mime_type: x.mime_type } : undefined;
+  return {
+    chat: { id: m.chat.id }, date: m.date, text: m.text, caption: m.caption, voice: a(m.voice), audio: a(m.audio),
+    reply_to_message: m.reply_to_message && m.reply_to_message.text ? { text: m.reply_to_message.text.slice(0, 1500) } : undefined
+  };
+}
+
+// Pasa a la cola los mensajes recién llegados (U_<número>), en orden y sin repetidos.
+function juntar_(p, cola) {
+  const todas = p.getProperties();
+  const ids = Object.keys(todas).filter(k => k.indexOf('U_') === 0).map(k => Number(k.slice(2))).sort((a, b) => a - b);
+  if (!ids.length) return cola;
+  let last = Number(todas.LAST_UPDATE_ID || 0);
+  ids.forEach(id => {
+    if (id > last) { cola.push({ m: JSON.parse(todas['U_' + id]), n: 0 }); last = id; }
+  });
+  p.setProperty('PENDIENTES', JSON.stringify(cola));
+  p.setProperty('LAST_UPDATE_ID', String(last));
+  ids.forEach(id => p.deleteProperty('U_' + id));
+  return cola;
 }
 
 // ---------- Cada minuto ----------
@@ -64,34 +165,21 @@ function revisar() {
     const p = props_();
     const inicio = Date.now();
     // 1) Los mensajes nuevos se anotan en la cola ANTES de procesarlos: si algo se corta, no se pierden.
-    let cola = JSON.parse(p.getProperty('PENDIENTES') || '[]');
-    const last = Number(p.getProperty('LAST_UPDATE_ID') || 0);
-    const res = tg_('getUpdates', { offset: last + 1, timeout: 0, allowed_updates: ['message'] });
-    (res.result || []).forEach(u => { if (u.message) cola.push({ m: u.message, n: 0 }); });
-    if (res.result && res.result.length) {
-      p.setProperty('PENDIENTES', JSON.stringify(cola));
-      p.setProperty('LAST_UPDATE_ID', String(res.result[res.result.length - 1].update_id));
+    let cola = juntar_(p, JSON.parse(p.getProperty('PENDIENTES') || '[]'));
+    if (p.getProperty('WEBHOOK_KEY')) {
+      try { controlarWebhook_(p); } catch (e) {}
     }
-    // 2) Procesa la cola en orden, con tope de tiempo (el resto queda para el minuto siguiente).
-    while (cola.length && Date.now() - inicio < 200000) {
-      const x = cola[0];
-      try {
-        procesar_(x.m);
-        cola.shift();
-      } catch (e) {
-        x.n++;
-        cola.shift();
-        if (x.n < MAX_INTENTOS) {
-          cola.push(x);
-          if (x.n === 1) avisar_('TELEGRAM: no pude procesar tu mensaje (' + e.message + '). Lo reintento solo cada minuto, no hace falta que lo mandes de nuevo.');
-        } else {
-          avisar_('TELEGRAM: después de ' + x.n + ' intentos no pude procesar tu mensaje (' + e.message + '). Mandalo de nuevo o escribilo.');
-        }
+    if (!p.getProperty('WEBHOOK_KEY')) { // método de cada minuto
+      const last = Number(p.getProperty('LAST_UPDATE_ID') || 0);
+      const res = tg_('getUpdates', { offset: last + 1, timeout: 0, allowed_updates: ['message'] });
+      (res.result || []).forEach(u => { if (u.message && u.update_id > last) cola.push({ m: u.message, n: 0 }); });
+      if (res.result && res.result.length) {
         p.setProperty('PENDIENTES', JSON.stringify(cola));
-        break; // si falló, no insiste en esta corrida
+        p.setProperty('LAST_UPDATE_ID', String(Math.max(last, res.result[res.result.length - 1].update_id)));
       }
-      p.setProperty('PENDIENTES', JSON.stringify(cola));
     }
+    // 2) Procesa la cola.
+    procesarCola_(p, cola, inicio);
     // 3) Vigía de la casilla. Si falla, no toca lo de Telegram.
     try {
       vigiar_();
@@ -103,6 +191,33 @@ function revisar() {
     }
   } finally {
     lock.releaseLock();
+  }
+}
+
+// Procesa la cola en orden, con tope de tiempo (el resto queda para el minuto siguiente).
+function procesarCola_(p, cola, inicio) {
+  while (cola.length && Date.now() - inicio < 200000) {
+    const x = cola[0];
+    // Con el aviso instantáneo, un mensaje nuevo que llega muy tarde quiere decir que Telegram se trabó.
+    if (x.n === 0 && p.getProperty('WEBHOOK_KEY') && Date.now() / 1000 - x.m.date > WEBHOOK_TARDE_S) {
+      apagarWebhook_(p, 'el aviso instantáneo trajo tu mensaje ' + Math.round(Date.now() / 1000 - x.m.date) + ' segundos tarde');
+    }
+    try {
+      procesar_(x.m);
+      cola.shift();
+    } catch (e) {
+      x.n++;
+      cola.shift();
+      if (x.n < MAX_INTENTOS) {
+        cola.push(x);
+        if (x.n === 1) avisar_('TELEGRAM: no pude procesar tu mensaje (' + e.message + '). Lo reintento solo cada minuto, no hace falta que lo mandes de nuevo.');
+      } else {
+        avisar_('TELEGRAM: después de ' + x.n + ' intentos no pude procesar tu mensaje (' + e.message + '). Mandalo de nuevo o escribilo.');
+      }
+      p.setProperty('PENDIENTES', JSON.stringify(cola));
+      break; // si falló, no insiste en esta corrida
+    }
+    p.setProperty('PENDIENTES', JSON.stringify(cola));
   }
 }
 
@@ -321,6 +436,7 @@ function vip_(de) {
 function doPost(e) {
   try {
     const d = JSON.parse(e.postData.contents);
+    if (d && d.update_id !== undefined) return recibirTelegram_(e, d); // aviso instantáneo de Telegram
     const de = String(d.from || '').toUpperCase().slice(0, 30);
     const texto = String(d.text || '').slice(0, 3900);
     if (!de || !texto) return salida_({ ok: false, error: 'faltan from o text' });
