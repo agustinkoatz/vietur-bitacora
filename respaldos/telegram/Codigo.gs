@@ -9,8 +9,9 @@
  * despierta a la sesión TELEGRAM. A los textos les contesta "Recibido." apenas los deja en el buzón.
  * Vuelta (agentes -> Agustín): doPost recibe {"from":"AGENTE","text":"..."} y lo manda al chat de Agustín.
  * Vigía (casilla -> GMAIL): de lunes a viernes de 8:20 a 19:00 mira la casilla cada 2 minutos (solo lectura).
- * Si entró un mail importante, deja los ID de los hilos (sin asunto ni contenido) en el PR buzón #2, que
- * despierta a la sesión GMAIL. Como mucho un aviso cada 5 minutos y 40 por día.
+ * Si entró un mail importante o Agustín mandó algo (desde el 10/12/2026), deja los ID de los hilos (sin asunto
+ * ni contenido) en el PR buzón #2, que despierta a la sesión GMAIL. Como mucho un aviso cada 5 minutos y 60 por día.
+ * Lista de ignorados: la descripción del PR #2, debajo de "IGNORAR:", una línea "- texto" por regla (la edita ORQ).
  *
  * Permisos (appsscript.json -> oauthScopes): script.external_request, script.scriptapp, gmail.readonly.
  * Servicio avanzado: Gmail API (identificador "Gmail"), agregado desde Editor > Servicios.
@@ -43,11 +44,12 @@ const WEBHOOK_TARDE_S = 150; // si con el aviso instantáneo un mensaje llega co
 // Vigía
 const VIGIA_CADA_MIN = 2;           // mira la casilla cada 2 minutos
 const VIGIA_ENTRE_AVISOS_MIN = 5;   // como mucho un despertar a GMAIL cada 5 minutos (junta lo que entre)
-const VIGIA_MAX_DIA = 40;           // tope de despertares por día; lo que siga queda para la pasada siguiente
+const VIGIA_MAX_DIA = 60;           // tope de despertares por día; lo que siga queda para la pasada siguiente
 const VIGIA_DESDE_HHMM = 820;       // lunes a viernes, hora de Argentina
 const VIGIA_HASTA_HHMM = 1900;
 const VIGIA_SOLAPE_MS = 600000;     // vuelve a mirar 10 minutos para atrás (Gmail indexa con atraso); los ya vistos se saltean
 const VIGIA_EXCLUIR = /no-?reply|mailer-daemon|postmaster|notificaci|notification|newsletter/i;
+const YO = 'agustin@vietur.com.ar';
 
 function props_() { return PropertiesService.getScriptProperties(); }
 
@@ -376,22 +378,29 @@ function vigiar_() {
   const vistos = JSON.parse(p.getProperty('VIGIA_VISTOS') || '[]');
   const pend = JSON.parse(p.getProperty('VIGIA_PEND') || '{"n":[],"r":[]}');
 
-  // Mails entrados que importan: marcados importantes o destacados por Gmail, o de un remitente VIP.
+  const ignorar = ignorados_();
+  // Mails entrados que importan: marcados importantes o destacados por Gmail, o de un remitente VIP; nunca los ignorados.
   gmailLista_('in:inbox -from:me -category:promotions -category:social -category:updates -category:forums' + despues).forEach(m => {
     if (vistos.indexOf(m.id) >= 0) return;
     vistos.push(m.id);
-    const meta = Gmail.Users.Messages.get('me', m.id, { format: 'metadata', metadataHeaders: ['From'] });
+    const meta = Gmail.Users.Messages.get('me', m.id, { format: 'metadata', metadataHeaders: ['From', 'Subject'] });
     const de = cabecera_(meta, 'From');
+    if (coincide_(ignorar, de + ' | ' + cabecera_(meta, 'Subject'))) return;
     const etiquetas = meta.labelIds || [];
     const vip = vip_(de);
     if (!vip && VIGIA_EXCLUIR.test(de)) return;
     if (!vip && etiquetas.indexOf('IMPORTANT') < 0 && etiquetas.indexOf('STARRED') < 0) return;
     if (pend.n.indexOf(m.threadId) < 0) pend.n.push(m.threadId);
   });
-  // Hilos que Agustín respondió (para que GMAIL los saque de pendientes). Van junto con el próximo aviso.
+  // Lo que Agustín mandó o delegó: también despierta a GMAIL (desde el 10/12/2026), salvo mails a sí mismo y los ignorados.
   gmailLista_('in:sent' + despues).forEach(m => {
     if (vistos.indexOf(m.id) >= 0) return;
     vistos.push(m.id);
+    const meta = Gmail.Users.Messages.get('me', m.id, { format: 'metadata', metadataHeaders: ['To', 'Cc', 'Subject'] });
+    const para = (cabecera_(meta, 'To') + ',' + cabecera_(meta, 'Cc')).toLowerCase();
+    const otros = para.split(',').map(x => x.trim()).filter(x => x && x.indexOf(YO) < 0);
+    if (!otros.length) return; // mail a sí mismo (por ejemplo, el Arranque)
+    if (coincide_(ignorar, para + ' | ' + cabecera_(meta, 'Subject'))) return;
     if (pend.r.indexOf(m.threadId) < 0) pend.r.push(m.threadId);
   });
   pend.n = pend.n.slice(-100);
@@ -401,13 +410,13 @@ function vigiar_() {
 
   const avisosHoy = p.getProperty('VIGIA_DIA') === hoy ? Number(p.getProperty('VIGIA_AVISOS') || 0) : 0;
   const espera = ahora - Number(p.getProperty('VIGIA_ULTIMO_AVISO') || 0) < VIGIA_ENTRE_AVISOS_MIN * 60000;
-  if (!pend.n.length || espera || avisosHoy >= VIGIA_MAX_DIA) {
+  if ((!pend.n.length && !pend.r.length) || espera || avisosHoy >= VIGIA_MAX_DIA) {
     p.setProperty('VIGIA_PEND', JSON.stringify(pend));
     return;
   }
   let cuerpo = 'ORIGEN: vigia-gmail\nFECHA: ' + Utilities.formatDate(d, TZ, 'dd/MM/yyyy HH:mm') + '\n' +
-    'NUEVOS (ID de hilos con mail importante entrado): ' + pend.n.join(', ') + '\n' +
-    'RESPONDIDOS POR AGUSTÍN (ID de hilos donde mandó algo): ' + (pend.r.join(', ') || 'ninguno');
+    'NUEVOS (ID de hilos con mail importante entrado): ' + (pend.n.join(', ') || 'ninguno') + '\n' +
+    'ENVIADOS POR AGUSTÍN (ID de hilos donde respondió o delegó): ' + (pend.r.join(', ') || 'ninguno');
   if (avisosHoy + 1 === VIGIA_MAX_DIA) cuerpo += '\nTOPE DEL DÍA: es el último aviso de hoy; lo que siga entra en la pasada siguiente.';
   revision_(PR_VIGIA, cuerpo);
   p.setProperty('VIGIA_ULTIMO_AVISO', String(ahora));
@@ -419,6 +428,34 @@ function vigiar_() {
 // Usa el servicio avanzado "Gmail" (Editor > Servicios > Gmail API), en solo lectura.
 function gmailLista_(q) {
   return Gmail.Users.Messages.list('me', { q: q, maxResults: 50 }).messages || [];
+}
+
+// Lista de ignorados: descripción del PR #2, debajo de "IGNORAR:", una línea "- texto" por regla (guardada 15 minutos).
+function ignorados_() {
+  const cache = CacheService.getScriptCache();
+  const guardado = cache.get('IGNORAR');
+  if (guardado) return JSON.parse(guardado);
+  let lista = JSON.parse(props_().getProperty('VIGIA_IGNORAR') || '[]'); // última lista buena, por si GitHub falla
+  try {
+    const r = UrlFetchApp.fetch('https://api.github.com/repos/' + REPO + '/pulls/' + PR_VIGIA, {
+      headers: { Authorization: 'Bearer ' + props_().getProperty('GITHUB_TOKEN'), Accept: 'application/vnd.github+json' },
+      muteHttpExceptions: true
+    });
+    if (r.getResponseCode() < 300) {
+      const cuerpo = String(JSON.parse(r.getContentText()).body || '');
+      const i = cuerpo.indexOf('IGNORAR:');
+      lista = i < 0 ? [] : cuerpo.slice(i + 8).split('\n').map(x => x.trim())
+        .filter(x => x.indexOf('- ') === 0).map(x => x.slice(2).trim().toLowerCase()).filter(String);
+      props_().setProperty('VIGIA_IGNORAR', JSON.stringify(lista));
+    }
+  } catch (e) {}
+  cache.put('IGNORAR', JSON.stringify(lista), 900);
+  return lista;
+}
+
+function coincide_(lista, texto) {
+  const x = String(texto).toLowerCase();
+  return lista.some(v => x.indexOf(v) >= 0);
 }
 
 function cabecera_(meta, nombre) {
