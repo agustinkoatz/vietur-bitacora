@@ -41,13 +41,8 @@
     ],
     [
      "trig_01SbR5NhSRei6iNmReGSXpVo",
-     "L-V 11:20, 14:20, 17:20",
-     "pasadas"
-    ],
-    [
-     "trig_01CHMDCWRPuEoWo8vkgepoPJ",
-     "L-V 18:25",
-     "Cierre del día"
+     "L-V 14:20",
+     "pasada de barrido"
     ]
    ]
   },
@@ -72,7 +67,7 @@
     [
      "trig_01FDHm4n5zbCxA429dmonsiJ",
      "L-V 18:10",
-     "pasada + lista para el Cierre"
+     "pasada + lista para el Arranque"
     ],
     [
      "trig_01TYoP1igoZ8u18MyoSJpvHP",
@@ -185,7 +180,7 @@
  },
  "flujos": [
   "BRIEFING → GMAIL (briefing, 8:05)",
-  "MINUTADOR → GMAIL (accionables; lista 18:10 para el Cierre)",
+  "MINUTADOR → GMAIL (accionables; lista 18:10 para el Arranque del día siguiente)",
   "GMAIL → VIE NEWS (textos de Producto)",
   "GMAIL → REPORTE EM (reporte de Europamundo)",
   "NEWTON PM → NEWTON PROV (novedades generales del mes)",

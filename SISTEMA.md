@@ -17,11 +17,11 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 | 10:12 jue | Carga de presupuestos de particulares en el Sheet de Davetur, aviso por ADA | PRESUPUESTOS EM |
 | 11:00 a 11:30 jue | Envío de mails desde ventas@davetur.com.ar (Apps Script) | Sheet de Davetur |
 | 11:07 ma, mi, ju | Publicación de LinkedIn (solo posts aprobados) | LINKEDIN |
-| 11:20, 14:20 y 17:20 L-V | Pasada liviana, sin mails; textos de Producto a VIE NEWS | GMAIL |
+| 14:20 L-V | Pasada de barrido (borradores, agenda, BACKLOG, mails no importantes desde las 8:20), sin mails; textos de Producto a VIE NEWS | GMAIL |
+| 8:20 a 19:00 L-V | Vigía de la casilla: despierta a GMAIL por mails importantes y por lo que manda Agustín | Script TELEGRAM · ADA → GMAIL |
 | 12:13 y 16:13 L-V | Minuta todas las reuniones terminadas sin minuta | MINUTADOR |
 | 17:30 vie | Resumen de Newton a Agustín y borrador para Alberto | NEWTON PM |
 | 18:10 L-V | Minuta lo que falte y deja la lista de reuniones sin minuta | MINUTADOR |
-| 18:25 L-V | Cierre del día por ADA: reuniones sin minuta y "Querés que puntúe el día?" | GMAIL |
 | 18:30 vie | Sale el resumen a Alberto, salvo veto | NEWTON PM |
 | 18:30 L-V sin feriados | Mail "Resumen de ventas" a Agustín | VENTAS (Google Cloud) |
 | 16:17, días 10 al 15 de cada mes | Busca el informe de proveedores en Drive; con el informe, novedades a Agustín por ADA y, con su OK, mails a proveedores a la mañana | NEWTON PROV |
@@ -128,7 +128,9 @@ VIETUR es mayorista B2B y no le vende al público. Los particulares que cotizan 
 ### Vigía de la casilla (desde el 09/12/2026, opción 1B que eligió Agustín)
 - Corre en el mismo script "TELEGRAM · ADA", con permiso de Gmail solo lectura (`gmail.readonly`, declarado en `appsscript.json`) y el servicio avanzado "Gmail API" (la API REST directa con UrlFetch dio 403 porque el proyecto oculto del script no la tiene habilitada). De lunes a viernes de 8:20 a 19:00 (hora Argentina) mira la casilla de agustin@ cada 2 minutos.
 - Cuenta como importante: mail en Recibidos (sin Promociones, Social, Notificaciones ni Foros, y sin no-reply ni avisos automáticos) que Gmail marcó importante o destacado, o de un remitente de la lista `VIGIA_VIP` (propiedad del script, opcional, direcciones o dominios separados por coma).
-- Si hay algo, deja un comentario de revisión en el PR buzón `agustinkoatz/vietur-bitacora#2` con "ORIGEN: vigia-gmail", los ID de los hilos nuevos y los ID de los hilos que Agustín respondió (sin asuntos ni contenido). Eso despierta a la sesión GMAIL, suscrita a ese PR. Como mucho un aviso cada 5 minutos (junta lo que entre) y 40 por día; pasado el tope, lo que siga queda para la pasada siguiente.
+- Si hay algo, deja un comentario de revisión en el PR buzón `agustinkoatz/vietur-bitacora#2` con "ORIGEN: vigia-gmail", los ID de los hilos nuevos ("NUEVOS") y los de los hilos donde Agustín respondió o delegó ("ENVIADOS POR AGUSTÍN", desde el 09/12/2026; no cuenta lo que se manda solo a sí mismo), sin asuntos ni contenido. Eso despierta a la sesión GMAIL, suscrita a ese PR. Como mucho un aviso cada 5 minutos (junta lo que entre) y 60 por día (desde el 09/12/2026); pasado el tope, lo que siga queda para la pasada siguiente.
+- Ignorados (desde el 09/12/2026): sección "IGNORAR:" de la descripción del PR #2, una línea "- texto" por regla. Si el texto aparece en "remitente | asunto" (sin distinguir mayúsculas), ese mail no despierta a GMAIL. El script la relee cada 15 minutos y guarda la última buena en la propiedad VIGIA_IGNORAR. La mantiene ORQ sin pedir OK a Agustín.
+- Lo que el vigía no ve (borradores, agenda, Notion, mails no importantes) lo barre la pasada de GMAIL de las 14:20. Su salud la controla ORQ en la consolidación de las 19:37.
 - No mira fines de semana ni de noche (lo cubre el Arranque). No sabe de feriados: ese día GMAIL ignora los avisos. Si falla 3 veces seguidas, avisa por ADA ("VIGÍA: ...").
 - Cuando GMAIL se renueva, la sesión vieja se desuscribe del PR #2 y la nueva se suscribe (paso 4 y 5 de la renovación).
 

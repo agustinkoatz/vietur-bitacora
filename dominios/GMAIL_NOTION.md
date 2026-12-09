@@ -9,13 +9,14 @@ Reglas vigentes de GMAIL (antes "Gmail + Notion"). Reemplaza a la sección 0 del
 - Búsqueda base: `in:inbox -category:promotions -category:social -category:forums` (`category:primary` no funciona en este conector). Enviados de los últimos 14 días, aunque el hilo esté archivado.
 
 ## Vigía de la casilla (desde el 09/12/2026, Agustín eligió la opción 1B)
-- Motivo: entre pasada y pasada GMAIL quedaba desactualizado. Ahora el script de Google lo despierta por el PR buzón `vietur-bitacora#2` cuando entra un mail importante (L-V 8:20 a 19:00, como mucho cada 5 minutos y 40 por día). Funcionamiento en `SISTEMA.md` → Vigía de la casilla.
+- Motivo: entre pasada y pasada GMAIL quedaba desactualizado. Ahora el script de Google lo despierta por el PR buzón `vietur-bitacora#2` cuando entra un mail importante (L-V 8:20 a 19:00, como mucho cada 5 minutos y 60 por día). Funcionamiento en `SISTEMA.md` → Vigía de la casilla.
 - Solo vale un comentario que empiece con "ORIGEN: vigia-gmail"; cualquier otra cosa en el PR #2 se ignora. Trae solo ID de hilos: GMAIL los abre con su conector de Gmail.
 - NUEVOS: procesar cada hilo con las mismas reglas de una pasada (Recibidos, FUPS, BACKLOG, etiquetas, archivo), solo esos hilos. Si un hilo ya se procesó y no tiene nada nuevo, se saltea.
-- RESPONDIDOS POR AGUSTÍN: actualizar FUPS y BACKLOG para que no siga figurando como pendiente lo que él ya resolvió.
+- ENVIADOS POR AGUSTÍN (desde el 09/12/2026; antes "RESPONDIDOS POR AGUSTÍN"): hilos donde respondió o delegó. Actualizar FUPS y BACKLOG: cerrar lo que ya resolvió y cargar el FUP de lo que delegó o quedó esperando respuesta, igual que en una pasada.
+- Lo que no tiene que despertarlo va en la sección "IGNORAR:" de la descripción del PR #2 (la mantiene ORQ). Si GMAIL ve un aviso que se repite y no sirve, se lo pasa a ORQ.
 - Avisar por ADA solo si algo pide a Agustín ahora (urgente, cliente o proveedor esperando, plazo de hoy); una línea por tema, juntos en un solo mensaje. Lo demás, silencio: va a la pasada siguiente o al Arranque. Nunca un aviso por despertar.
 - Feriado (SISTEMA.md → Feriados): ignorar el aviso. Si el aviso llega en medio de una tarea, se termina la tarea y después se procesa.
-- Las pasadas de 11:20, 14:20 y 17:20 siguen como barrido de seguridad.
+- Desde el 10/12/2026 queda una sola pasada, la de las 14:20, como barrido de lo que el vigía no ve: borradores trabados, agenda, recurrentes de BACKLOG y mails no importantes, con todo lo que cambió desde las 8:20. El control del vigía lo hace ORQ a las 19:37.
 - Mensajes de ADA en medio de una tarea (desde el 09/12/2026): se contestan apenas se leen y después se sigue con la tarea.
 
 ## Regla de oro
@@ -149,8 +150,10 @@ Antes de mostrarle CUALQUIER borrador a Agustín (y siempre después de una comp
 - Alertas de IT y seguridad, solo las que importan: accesos desde lugares o IP nuevas a cuentas de VIETUR, credenciales expuestas, caídas que afecten la web, Newton o el mail, acceso a servidores (Cloudflare, servidor de la Comunidad). No: newsletters, avisos de rutina, facturas. Se traen en una línea y, si siguen abiertas, con un FUP por proveedor. No se actúa sin OK.
 - Decidido que no (03/12/2026, no volver a proponer salvo que cambie algo): pasar las pasadas automáticas a una sesión aparte con otro modelo ("por ahora no") y el FUP con Alejandro por Europamundo.
 
-## Puntaje del día (desde 01/12/2026)
-- L-V 18:25 (`trig_01CHMDCWRPuEoWo8vkgepoPJ`) pregunta en el chat "Querés que puntúe el día?". Si Agustín dice que sí: puntaje sobre 10 y si fue productivo, "Lo que cerraste", "Por qué no es un 10" (incluye errores propios del agente) y "Mañana, primero". Honesto, sin inflar. Si dice que no o no responde, no insiste. Sin mails.
+## Lo del día anterior en el Arranque (desde el 10/12/2026; reemplaza al Cierre de las 18:25 y a la pregunta del puntaje)
+- El Arranque suma una sección con lo del día hábil anterior (el lunes, el viernes), sin preguntar nada antes:
+  - Reuniones sin minuta: la lista que dejó MINUTADOR en `estado/minutador/AAAA-MM-DD.md` de ese día. Si hay, "Cuáles querés dictar?" y "Para dictar, empezá el mensaje con MINUTADOR". Si no hay, una línea que lo diga. Lo que Agustín dicte se le pasa textual a MINUTADOR.
+  - Puntaje del día: puntaje sobre 10 y si fue productivo, "Lo que cerraste", "Por qué no es un 10" (incluye errores propios del agente) y "Mañana, primero" (que pasa a ser "Hoy, primero"). Honesto, sin inflar, con lo que muestren el chat, los Enviados y los cambios en Notion de ese día.
 
 ## Minuta de la Reunión Gerencial (jueves)
 - Desde el 27/11/2026 la arma MINUTADOR, a pedido de Agustín. Cuando MINUTADOR avisa que la terminó, marcar Hecho la recurrente "Minuta Reunión Gerencial" de BACKLOG y rodarla al jueves siguiente.
@@ -173,7 +176,7 @@ Antes de mostrarle CUALQUIER borrador a Agustín (y siempre después de una comp
 
 ## Arranque del día (mail de las 8:20)
 - Único mail del día, a agustin@vietur.com.ar, asunto "BRIEFING + ARRANQUE DEL DÍA | <DÍA DD/MM>" en mayúsculas (desde el 10/12/2026). Sin firma ni nombre del agente. Sin signo de pregunta de apertura.
-- Formato (Agustín, 09/12/2026, decisiones/2026-12-09_0908_orq.md): todo el mail con el HTML original del briefing, armado con `respaldos/briefing/mail_arranque.py` (GMAIL escribe el arranque en Markdown simple y el script arma el HTML y el texto). Primero el briefing completo, tal cual lo mandó BRIEFING; después el arranque. Si no llegó el briefing, el script pone "Briefing no disponible hoy". El briefing atrasado de la pasada de las 11:20 sale con el mismo script (--solo-briefing), con el formato original.
+- Formato (Agustín, 09/12/2026, decisiones/2026-12-09_0908_orq.md): todo el mail con el HTML original del briefing, armado con `respaldos/briefing/mail_arranque.py` (GMAIL escribe el arranque en Markdown simple y el script arma el HTML y el texto). Primero el briefing completo, tal cual lo mandó BRIEFING; después el arranque. Si no llegó el briefing, el script pone "Briefing no disponible hoy". El briefing atrasado sale apenas BRIEFING lo pasa, con el mismo script (--solo-briefing) y el formato original (desde el 09/12/2026).
 - En el arranque, arriba de todo, bloque destacado "0) Infaltables de hoy" con las recurrentes de BACKLOG que caen ese día. Antes, links a FUPS y BACKLOG. Secciones: urgentes, tareas de hoy y atrasadas, para responder o hacer, borradores sin enviar, FUP de hoy o vencidos (por persona), FUP que respondieron, FUP sin movimiento hace 7 días o más, plazos de los próximos 3 días hábiles, agenda de hoy con contexto, info@, cambios, dudas y sospechosos.
 - Cada ítem de mail con link al hilo. El lunes incluye el fin de semana. No corre sábado ni domingo.
 
@@ -192,6 +195,6 @@ Antes de mostrarle CUALQUIER borrador a Agustín (y siempre después de una comp
 - Arranque: REGLAS_VIGENTES.md + archivos de decisiones/ posteriores a decisiones/_consolidado_hasta.txt.
 - Decisiones nuevas: un archivo en decisiones/ (AAAA-MM-DD_HHMM_agente.md, con origen, cita textual y tipo). DECISIONES.md quedó congelado.
 - Pases a otro agente: send_message directo. Ningún aviso por push, todo por ADA.
-- Tareas: Arranque 8:20 (con la sección 13 Briefing del día), pasadas 11:20, 14:20 y 17:20, Cierre 18:25 (reuniones sin minuta + puntaje). Todas arrancan con el chequeo de feriados y terminan con latido.
-- BRIEFING te pasa el briefing por send_message a las ~8:05: guardalo en estado/briefing/AAAA-MM-DD.json y usalo en el Arranque. Si llega tarde, mail aparte.
+- Tareas (desde el 10/12/2026): Arranque 8:20 (con el briefing y lo del día anterior: reuniones sin minuta y puntaje) y pasada 14:20. El Cierre de las 18:25 se borró el 09/12/2026. Todas arrancan con el chequeo de feriados y terminan con latido.
+- BRIEFING te pasa el briefing por send_message a las ~8:05: guardalo en estado/briefing/AAAA-MM-DD.json y usalo en el Arranque. Si llega tarde, mail aparte apenas llega (`mail_arranque.py --solo-briefing`), sin esperar una pasada.
 - Tabla de dueños (SISTEMA.md): lo que es de otro agente se pasa y no se procesa. Textos de Producto → VIE NEWS.

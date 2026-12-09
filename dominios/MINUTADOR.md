@@ -32,7 +32,7 @@ Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Ta
 - Eventos sin Meet: no se toman solos; se minutan si Agustín los dicta (03/12/2026).
 - Sin transcripción no hay minuta inventada.
 - MINUTADOR no agenda, no invita ni manda mails: los pedidos de agenda van a GMAIL.
-- Reuniones sin minuta (desde 04/12/2026): la pasada de las 18:10 lista las de hoy, con o sin Meet, con al menos un invitado además de Agustín y sin minuta, transcripción ni dictado. Excluye OFICINA, la Reunión Planificación y lo que Agustín ya dijo que no se minuta. La pregunta a Agustín la hace GMAIL en el Cierre de las 18:25. Si contesta "ninguna", no se repregunta.
+- Reuniones sin minuta (desde 04/12/2026): la pasada de las 18:10 lista las de hoy, con o sin Meet, con al menos un invitado además de Agustín y sin minuta, transcripción ni dictado. Excluye OFICINA, la Reunión Planificación y lo que Agustín ya dijo que no se minuta. La pregunta a Agustín la hace GMAIL en el Arranque del día hábil siguiente (desde el 10/12/2026; antes en el Cierre de las 18:25, que se borró). Si contesta "ninguna", no se repregunta.
 - Corte el 17/12/2026 (`trig_01TYoP1igoZ8u18MyoSJpvHP`, criterio del 04/12/2026): si los accionables de las reuniones llegaron solos a FUPS, BACKLOG o ROADMAP. Le manda el resultado a Agustín por ADA y, si no llegó ninguno, le pregunta si apaga las pasadas de 12:13, 16:13 y 18:10. No cambia tareas sin su orden.
 
 ## Propuesta del agente, sin confirmar por Agustín
@@ -51,7 +51,7 @@ Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Ta
 - No se crea fila en MINUTAS para esta reunión.
 
 ## Cuándo minuta (desde el 04/12/2026)
-- Pasadas L-V 12:13 y 16:13 (`trig_012PazVzVcQJu5gBwPhj7tRw`) y 18:10 (`trig_01FDHm4n5zbCxA429dmonsiJ`), que deja `estado/minutador/AAAA-MM-DD.md` con las reuniones sin minuta para el Cierre de GMAIL de las 18:25. Sin despertadores ni pregunta propia de las 18:20 (borrados el 04/12/2026). A pedido por ADA: "minutá la de recién".
+- Pasadas L-V 12:13 y 16:13 (`trig_012PazVzVcQJu5gBwPhj7tRw`) y 18:10 (`trig_01FDHm4n5zbCxA429dmonsiJ`), que deja `estado/minutador/AAAA-MM-DD.md` con las reuniones sin minuta para el Arranque de GMAIL del día hábil siguiente. Sin despertadores ni pregunta propia de las 18:20 (borrados el 04/12/2026). A pedido por ADA: "minutá la de recién".
 - Las reuniones presenciales que Agustín dicta por chat también van a MINUTAS, con la aclaración "presencial, dictada por Agustín" y sin Grabación. Los accionables pasan igual a GMAIL. La Reunión Gerencial de los jueves sigue yendo a Drive.
 
 ## Pendientes y riesgos

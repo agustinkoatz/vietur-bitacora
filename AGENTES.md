@@ -57,24 +57,26 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 - **Qué hace:** coordina a los agentes, mantiene la bitácora y este registro. No hace el trabajo de otro agente.
 - **Dónde corre:** sesión `session_01Pa7M7i8kbivcgUX2CUsG3j` ("ORQ").
 - **Tareas programadas** (todas en su sesión):
-  - "ORQ · Consolidación diaria de la bitácora" · `trig_01AR9c6XSL4TvSUBXc2r4LGT` · L-V 19:37. Primero controla los latidos del día (avisa por ADA solo lo que falte o falló), después pasa las decisiones/ nuevas a reglas y dominios. Los viernes termina con el respaldo en Drive.
+  - "ORQ · Consolidación diaria de la bitácora" · `trig_01AR9c6XSL4TvSUBXc2r4LGT` · L-V 19:37. Primero controla los latidos del día (avisa por ADA solo lo que falte o falló) y la salud del vigía de la casilla (desde el 09/12/2026), después pasa las decisiones/ nuevas a reglas y dominios. Los viernes termina con el respaldo en Drive.
   - "ORQ · Control semanal de agentes (domingo)" · `trig_01HL5aAEiyJuVvLcQLPRUCNJ` · domingos 14:53. Compara las tareas reales contra este archivo y revisa latidos de la semana; resultado por chat y ADA.
-  - "ORQ · Renovación de GMAIL (cada 20 días)" · una sola vez, se reprograma sola · próxima jueves 24/12/2026 07:43 (`trig_01299fivC5bD8k1LcQxuvnb9`).
+  - "ORQ · Renovación de GMAIL (cada 20 días)" · una sola vez, se reprograma sola · próxima lunes 14/12/2026 07:43 (`trig_01299fivC5bD8k1LcQxuvnb9`).
   - "ORQ · Revisión mensual del sistema de agentes" · `trig_01QDy6ib9X47Hpm12DCGTGNu` · primer día hábil desde el 2 de cada mes, 10:13 (la tarea dispara el 2 y, si no es hábil, se reprograma al siguiente hábil). Consulta a los agentes y le trae a Agustín la lista de cambios para aprobar sí/no. Primera: 04/01/2027.
   - Seguimiento de la reestructuración (una sola vez): 11/12 20:15 viernes (`trig_0181ee18LTusFYV4JaLiLVge`).
   - Lista del vigía para Agustín (una sola vez): 09/12 19:50 (`trig_0186YWw3VcwQ7hvgfoMDgveX`). Se borra después de usarse.
+  - Revisión de la pasada de GMAIL de las 14:20 (una sola vez): 16/12 (se completa el ID al crearla).
 - **Permisos y límites:** presidente del sistema (ver Roles). Escribe en `vietur-bitacora` y cambia horarios, estado y texto de las tareas de todos. Las instrucciones de una tarea atada a otra sesión se las manda al agente para que las aplique desde su sesión.
 
 ### GMAIL
 - **Qué hace:** procesa Recibidos y Enviados de agustin@vietur.com.ar, carga y sigue FUP en Notion, rueda tareas repetitivas de BACKLOG, cruza Calendar, revisa borradores y manda el mail "Arranque del día".
 - **Dónde corre:** sesión `session_01Pa7M7h6GVyJzXSH4xeCxoC` ("GMAIL", desde el 04/12/2026). Reemplazó a `session_01Pa7M7gUAcBbeZbqXmQUbpR` ("GMAIL (vieja, no usar)", tareas apagadas, archivada el 04/12 a pedido de Agustín). Traspaso en `estado/TRASPASO_GMAIL_2026-12-04.md`.
-- **Renovación:** cada 20 días, a las 07:43, la hace ORQ completa (sesión nueva, traspaso, tareas, bitácora y aviso a todos los agentes). Próxima: jueves 24/12/2026 (`trig_01299fivC5bD8k1LcQxuvnb9`). Procedimiento en `prompts/orq_renovacion_gmail_20_dias.md`. Pedido de Agustín el 04/12/2026.
+- **Renovación:** cada 20 días, a las 07:43, la hace ORQ completa (sesión nueva, traspaso, tareas, bitácora y aviso a todos los agentes). Próxima: lunes 14/12/2026 (`trig_01299fivC5bD8k1LcQxuvnb9`; se adelantó del 24/12 a pedido de Agustín el 09/12). Procedimiento en `prompts/orq_renovacion_gmail_20_dias.md`. Pedido de Agustín el 04/12/2026.
 - **Tareas programadas** (todas disparan en la misma sesión):
   - "GMAIL · Arranque del día" · `trig_01LAPp14Cjj1pdDRngajb7e6` · L-V 8:20 (Buenos Aires). Manda el único mail del día. Desde el 10/12/2026 se llama "BRIEFING + ARRANQUE DEL DÍA": primero el briefing que le pasa BRIEFING y después el arranque, todo con el HTML original del briefing (`respaldos/briefing/mail_arranque.py`) (lo guarda en `estado/briefing/AAAA-MM-DD.json`).
-  - "GMAIL · Pasadas 11:20, 14:20 y 17:20" · `trig_01SbR5NhSRei6iNmReGSXpVo` · L-V 11:20, 14:20 y 17:20 (desde el 04/12/2026; se sacaron 9:20, 15:20 y 19:20). Sin mails, salvo el briefing atrasado. Respeta la tabla de dueños de SISTEMA.md y le pasa a VIE NEWS los textos de Producto.
-  - "GMAIL · Cierre del día 18:25" · `trig_01CHMDCWRPuEoWo8vkgepoPJ` · L-V 18:25. Por ADA y chat: reuniones sin minuta (lista que deja MINUTADOR a las 18:10) y "Querés que puntúe el día?". Sin mails.
+  - "GMAIL · Pasada 14:20" · `trig_01SbR5NhSRei6iNmReGSXpVo` · L-V 14:20 (desde el 10/12/2026; se sacaron 11:20 y 17:20 porque el vigía cubre lo importante). Barrido de lo que cambió desde las 8:20: borradores, agenda, recurrentes de BACKLOG y mails no importantes. Sin mails. El 16/12/2026 ORQ revisa con Agustín si se saca también. Respeta la tabla de dueños de SISTEMA.md y le pasa a VIE NEWS los textos de Producto.
+  - El Cierre de las 18:25 se borró el 09/12/2026: las reuniones sin minuta y el puntaje del día van en el Arranque del día hábil siguiente.
+  - Briefing atrasado: GMAIL lo manda apenas BRIEFING se lo pasa (desde el 09/12/2026).
   - Los envíos de una sola vez del 02/12 y 04/12 (Victoria, Joaquín, Vanesa, Juliá, Outlet) ya corrieron. El de Vitor se borró y el mail salió a mano el 03/12.
-- **Vigía de la casilla (desde el 09/12/2026):** además de las tareas, lo despierta el script de Google cuando entra un mail importante (L-V 8:20 a 19:00, como mucho cada 5 minutos), por el PR buzón `vietur-bitacora#2`, al que está suscrita la sesión. Detalle en `SISTEMA.md` → Vigía de la casilla.
+- **Vigía de la casilla (desde el 09/12/2026):** además de las tareas, lo despierta el script de Google cuando entra un mail importante (L-V 8:20 a 19:00, como mucho cada 5 minutos y 60 por día) y cuando Agustín manda o delega un mail, por el PR buzón `vietur-bitacora#2`, al que está suscrita la sesión. Detalle en `SISTEMA.md` → Vigía de la casilla.
 - **Memoria:** `dominios/GMAIL_NOTION.md` de esta bitácora (desde el 25/11/2026). El Google Doc "Memoria del agente – Gmail" es histórico y está bloqueado contra edición. Prompts vigentes en `prompts/`.
 - **Repo:** conectado a `vietur-bitacora` (lee todo; escribe en `decisiones/`, `estado/` y su copia de `prompts/`).
 - **Permisos:** etiquetar (sin crear etiquetas), archivar solo FUP cargados y el informe de backup, escribir en FUPS y BACKLOG según reglas, borrar eventos verdes ya pasados a BACKLOG. Archiva sin consultar: Price Navigator / Nemo, Naaloo, Trello y "TIPO DE CAMBIO".
@@ -162,7 +164,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 - **Dónde corre:** sesión `session_01Pa7M7g2Na4ZgaoacJGgF67` ("MINUTADOR").
 - **Tareas programadas** (todas en su sesión):
   - "MINUTADOR · Revisión de reuniones (12:13 y 16:13)" · `trig_012PazVzVcQJu5gBwPhj7tRw` · L-V 12:13 y 16:13. Pasadas principales desde el 04/12/2026: minutan todas las reuniones terminadas sin minuta.
-  - "MINUTADOR · Pasada 18:10 y lista para el Cierre" · `trig_01FDHm4n5zbCxA429dmonsiJ` · L-V 18:10. Minuta lo que falte y deja en `estado/minutador/AAAA-MM-DD.md` las reuniones sin transcripción para el Cierre de GMAIL.
+  - "MINUTADOR · Pasada 18:10 y lista para el Arranque" · `trig_01FDHm4n5zbCxA429dmonsiJ` · L-V 18:10. Minuta lo que falte y deja en `estado/minutador/AAAA-MM-DD.md` las reuniones sin transcripción para el Arranque de GMAIL del día hábil siguiente (desde el 10/12/2026; antes para el Cierre de las 18:25).
   - Corte única · `trig_01TYoP1igoZ8u18MyoSJpvHP` · 17/12/2026 18:40. Criterio: si los accionables de las reuniones llegaron a FUPS, BACKLOG o ROADMAP sin que Agustín los cargue.
   - A pedido por ADA: "minutá la de recién".
 - **Estado:** en producción desde el 27/11/2026. La única minuta de grabación (MINUTA-2, 30/11) se hizo a pedido por chat, no sola: el circuito automático con Tactiq todavía no armó ninguna minuta sola (al 03/12). Corte el 17/12/2026.
