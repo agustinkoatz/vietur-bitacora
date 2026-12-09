@@ -2,7 +2,7 @@
 
 Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciales: las claves y los datos de facturación no van acá.
 
-Última revisión: 09/12/2026 · ORQ (recibe de REGLAS el detalle de Telegram y el candado de Davetur).
+Última revisión: 09/12/2026 · ORQ (plantilla nueva del certificado Eduvie; Telegram y candado de Davetur desde REGLAS).
 
 ## Mapa visual para Agustín
 - Wiki "Mapa de tus agentes": https://claude.ai/artifact/JbPz9dWW1EKr3bfQKkVagS (privada). La mantiene ORQ: cuando cambia un agente, un horario o un vencimiento, se actualiza en la consolidación de las 19:37. Fuente en `respaldos/mapa-agentes.html`.
@@ -85,7 +85,7 @@ Cada tipo de mail lo procesa un solo agente. Hoy es solo documentación: los fil
 - Hoja "Calendario EDUVIES" `1Aet3MRQf_wvTWcdIqx91IBRE--K1clwwps6VlAQxU2w` (dueño agustin@, Naty editora). Solapas "Calendario EDUVIE <año>", datos desde la fila 3. Columnas J a M: palabra clave, link encuesta, texto certificado, estado automatización.
 - Carpeta base "EDUVIE · Automatización" `1GCAlDZ76H9p7j6iIJ5_h3uuqSRySnsPP` (Drive de Naty, agustin@ editor; una subcarpeta por Eduvie).
 - Modelo de inscripción `1CBFMLwzPEt0t9E4V9EhIz2uzlmroHrQ8fIqaGBg6Clw` · modelo de encuesta `1dpSA69Q5qDJ7_we2NS0pKbaixN0vjJtYLQEGrRW1m0c`.
-- Plantilla del certificado (Slides) `1AAOK1IwdmQa_LhJX3Jzgr6ip7bZubDeRh5owKU6htDg` y fondo `1wBkJzgQ8D7e0wdscAfdYuMY5ffeL1fZn`, en la carpeta del Calendario EDUVIES. Logo de los mails `1efVmw58HVde3bYZGZzr9hAIpbRrbZQ3H`.
+- Plantilla del certificado (Slides, con el N° de Eduvie, desde el 09/12/2026) `1y_-afV9K43MQ3E6-LsB0DvVCXVeqkxmf4fyb0lkvt5Y` y fondo `1wBkJzgQ8D7e0wdscAfdYuMY5ffeL1fZn`, en la carpeta del Calendario EDUVIES. Logo de los mails `1efVmw58HVde3bYZGZzr9hAIpbRrbZQ3H`.
 - Excel viejo `1hZXsUreCRK35rtGGy_rVtkDWzob0rmrg` (dueña producto@), renombrado "Descartar - Calendario EDUVIES.xlsx". Lo borra Cin cuando vuelva de viaje.
 
 ## Davetur (línea propia, separada de Comercial VIETUR)

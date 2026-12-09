@@ -2,7 +2,7 @@
 
 Agente creado el 07/12/2026 por orden de Agustín (chat de ORQ). Reglas propias del agente. Lo mantiene ORQ; el agente registra sus decisiones en `decisiones/`.
 
-Última revisión: 07/12/2026 · ORQ (en producción, formato de la Hoja y mails vía GMAIL).
+Última revisión: 09/12/2026 · ORQ (certificado con N° de Eduvie, Codigo.gs pegado; informado por EDUVIE).
 
 ## Qué hace
 - Arma y opera la automatización de los Eduvie: las capacitaciones por Zoom a agencias, desde la cuenta de info@, numeradas (van por la N° 1078), con 50 a 90 inscriptos cada una.
@@ -25,7 +25,9 @@ Agente creado el 07/12/2026 por orden de Agustín (chat de ORQ). Reglas propias 
 - datoscorpo@gmail.com es una cuenta genérica de VIETUR (decisión 1830).
 - El Eduvie N° 1078 del 09/12 (ONVIA) sigue con el registro de Zoom. El primero automático es la próxima fila que cargue Naty. Agustín le explica a Naty cómo usarlo.
 - El script no escribe latidos en la bitácora: el control es la columna M y los mails de error a agustin@.
-- Hoja (decisiones/2026-12-07_2045_eduvie.md): todas las columnas con el mismo formato (Arial Narrow 10, centrado, bordes negros, encabezado en negrita). Colores para Naty: verde = lo completa ella (Fecha, Hora, Edición, Temática, Disertante, Link de Zoom), gris = automático. Solapas 2026 y 2027. Las solapas de años nuevos las prepara el script (prepararSolapa_), una vez que Agustín vuelva a pegar Codigo.gs en la cuenta de Naty.
+- Hoja (decisiones/2026-12-07_2045_eduvie.md): todas las columnas con el mismo formato (Arial Narrow 10, centrado, bordes negros, encabezado en negrita). Colores para Naty: verde = lo completa ella (Fecha, Hora, Edición, Temática, Disertante, Link de Zoom), gris = automático. Solapas 2026 y 2027. Las solapas de años nuevos las prepara solo el script (prepararSolapa_), en producción desde el 09/12/2026.
+- Certificado con el N° de Eduvie (Agustín, 09/12/2026, decisiones/2026-12-09_1200 y _1205_eduvie.md): después de "Por su participación en el EDUVIE" va "EDUVIE N° 1079" (Arial 14 negrita), tomado de la columna Edición; si la fila no tiene número, queda vacío. Plantilla en SISTEMA.md → Eduvie. En producción, probado por Agustín con probarCertificado.
+- Descartado (Agustín, 09/12/2026): la propuesta de Alberto de cambiar la palabra clave por una frase de producto o renombrarla. No se vuelve a proponer.
 
 ## Límites
 - Las agencias no se ven entre sí en ningún mail ni invitación.
