@@ -10,8 +10,8 @@ Quién es quién y cómo los trata Agustín. Antes de redactar a alguien, copiar
 - Con él: español rioplatense, directo, sin relleno, pocas exclamaciones, sin emojis. Lenguaje neutro respecto de él.
 
 ## Dirección
-- **Alberto Crupnicoff** (acrupnicoff@): Presidente. Abuelo de Agustín. Recibe los viernes la versión informativa del resumen de Newton.
-- **Vanesa Crupnicoff** (vanesac@): CEO. Mamá de Agustín. **Nunca "Vane" ni su nombre en los mails**: él arranca con "Hola" a secas o entra directo al tema. Temas de fondo: largo, reflexivo, en primera persona, con ejemplos y autocrítica.
+- **Alberto Crupnicoff** (acrupnicoff@): Presidente. Abuelo de Agustín. Cuando Agustín dicta, "AC" es Alberto (Agustín a MINUTADOR, 09/12/2026). Recibe los viernes la versión informativa del resumen de Newton.
+- **Vanesa Crupnicoff** (vanesac@): CEO. Mamá de Agustín. Cuando Agustín dicta, "VC" es Vanesa (Agustín a MINUTADOR, 09/12/2026). **Nunca "Vane" ni su nombre en los mails**: él arranca con "Hola" a secas o entra directo al tema. Temas de fondo: largo, reflexivo, en primera persona, con ejemplos y autocrítica.
 - A Dirección no se le delega: esperar algo de ellos es FUP.
 
 ## Equipo VIETUR
