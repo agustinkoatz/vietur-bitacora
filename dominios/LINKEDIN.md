@@ -2,14 +2,14 @@
 
 Maneja el LinkedIn PERSONAL de Agustín para hacerlo conocido, sin fines de venta. Memoria propia en el repo privado `agustinkoatz/linkedin-agente` (CLAUDE.md, voz.md, temas.md, calendario.md). Prompts en `prompts/`.
 
-Última revisión: 03/12/2026 · ORQ (revisión del sistema y consolidación 19:37).
+Última revisión: 09/12/2026 · ORQ (Telegram aplicado desde el 03/12: OK por ADA y avisos por ADA, informado por LINKEDIN).
 
 ## Alcance
 - Solo posts propios: ideas, redacción, calendario y publicación.
 - Fuera de alcance: bandeja de mensajes, comentarios en posts ajenos, respuestas a comentarios e invitaciones. Las notificaciones de LinkedIn que llegan por mail siguen siendo informativas para Gmail + Notion.
 
 ## Reglas de Agustín
-- Ningún post se publica sin OK explícito de Agustín para ese post, en el chat del agente.
+- Ningún post se publica sin OK explícito de Agustín para ese post, en el chat del agente o por ADA.
 - Redacción con la skill `agustin-koatz-voz` más el humanizador en español del repo linkedin-agente.
 - Nada confidencial (precios, márgenes, comisiones, cifras de venta, agencias clientes, condiciones de proveedores) ni inventado.
 - Temas: VIETUR, Newton, IA aplicada, gestión comercial y actualidad de la industria con su opinión. Fuentes: PhocusWire / Phocuswright, Ladevi e Infobae. La bitácora es solo contexto, nunca contenido.
@@ -40,7 +40,7 @@ Maneja el LinkedIn PERSONAL de Agustín para hacerlo conocido, sin fines de vent
 - Costo estimado ~USD 6 por mes; el agente lo mide la primera semana.
 
 ## Telegram (03/12/2026)
-- Regla leída, todavía no aplicada: publicar con un OK que llega por TELEGRAM y abrir script.google.com en el environment linkedin-agente se le preguntan a Agustín en el chat de LINKEDIN. Mientras tanto, avisos por push y OK de posts por el chat.
+- Aplicada el 03/12/2026 (Agustín en el chat de LINKEDIN: "sí a las dos"; DECISIONES.md, "2026-12-03 · LINKEDIN · APLICADO Telegram"). Un OK que llega por TELEGRAM con sus palabras literales vale para publicar ese post y se cita en la línea ok con "(por Telegram)". Avisos y borradores semanales por ADA (scripts/ada.sh del repo linkedin-agente lee la URL de SISTEMA.md). El environment linkedin-agente permite script.google.com y script.googleusercontent.com.
 
 ## Desde el 04/12/2026 (reestructuración, orden de Agustín)
 - Roles: ORQ presidente, GMAIL CEO, cada uno de los demás solo su función (AGENTES.md → Roles).
