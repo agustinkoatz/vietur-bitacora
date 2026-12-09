@@ -4,7 +4,7 @@
 - Próxima: lunes 14/12/2026 07:43 (adelantada del 24/12 a pedido de Agustín el 09/12/2026) · `trig_01299fivC5bD8k1LcQxuvnb9` (cada renovación crea un id nuevo; el vigente está en AGENTES.md).
 - Pedido de Agustín el 04/12/2026 ("hagamoslo cada 20 dias. Vos haces el proceso completo y te encargas de notificar a la bitácora y a todos los agentes"). Reemplaza la renovación mensual del mismo día.
 - 09/12/2026: paso 3 pide Google Sheets y Drive (Tablero). Verificado con get_trigger.
-- 09/12/2026 17:00: dominio renombrado a dominios/GMAIL.md y Notion borrado (decisiones/2026-12-09_1700_orq.md). Verificado con get_trigger.
+- 09/12/2026: dominio renombrado a dominios/GMAIL.md y Notion borrado (decisiones/2026-12-09_1535_orq.md). Verificado con get_trigger.
 - Si se perdiera, se reprograma con este texto. La revisión mensual de ORQ (paso 7) controla que siga programada.
 
 ## Texto

@@ -37,7 +37,7 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 - GitHub: usuario `agustinkoatz`. Repos privados: `vietur-bitacora` (esta bitácora), `vietur-gerente-ventas`, `linkedin-agente`, `vietur-blog`.
 
 ## Tablero (centro de comando, desde el 09/12/2026)
-FUPS, BACKLOG, ROADMAP y MINUTAS viven en la planilla de Google Sheets **"VIETUR · Tablero"** (Drive de agustin@, carpeta 5. Agentes IA). Es la única fuente de FUPS, BACKLOG, ROADMAP y MINUTAS: Notion no se usa más y sus bases se borraron el 09/12/2026 (Agustín, `decisiones/2026-12-09_1500_orq.md` y `decisiones/2026-12-09_1700_orq.md`).
+FUPS, BACKLOG, ROADMAP y MINUTAS viven en la planilla de Google Sheets **"VIETUR · Tablero"** (Drive de agustin@, carpeta 5. Agentes IA). Es la única fuente de FUPS, BACKLOG, ROADMAP y MINUTAS: Notion no se usa más y sus bases se borraron el 09/12/2026 (Agustín, `decisiones/2026-12-09_1500_orq.md` y `decisiones/2026-12-09_1535_orq.md`).
 - spreadsheetId `1C8EsyIp3HrdflWiY5vHdkH8gDXvmMe7eVyZcAchEhN4` · link https://docs.google.com/spreadsheets/d/1C8EsyIp3HrdflWiY5vHdkH8gDXvmMe7eVyZcAchEhN4/edit
 - Pestañas (gid): FUPS `1085923807` · BACKLOG `369782112` · ROADMAP `722946455` · MINUTAS `1726976341`. Link directo a una pestaña: `https://docs.google.com/spreadsheets/d/1C8EsyIp3HrdflWiY5vHdkH8gDXvmMe7eVyZcAchEhN4/edit#gid=<gid>`.
 - Columnas (fila 1 = encabezado, congelada; el orden no se cambia):
