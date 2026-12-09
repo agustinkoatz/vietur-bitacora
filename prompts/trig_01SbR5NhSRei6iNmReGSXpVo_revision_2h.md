@@ -14,6 +14,7 @@
 - 09/12/2026: queda una sola pasada, L-V 14:20 (nombre "GMAIL · Pasada 14:20"), como barrido de lo que el vigía no ve; busca todo lo cambiado desde las 8:20; sale el chequeo del briefing de las 11:20 (el briefing atrasado lo manda GMAIL apenas llega, paso 4 del Arranque) y sale el paso 13 (el control del vigía pasa a ORQ a las 19:37); Tip Travel a Promociones en el paso 2. Orden de Agustín vía ORQ (decisiones/2026-12-09_1435_orq.md), aplicado por GMAIL con update_trigger y verificado el mismo día.
 - 09/12/2026: FUPS, BACKLOG y ROADMAP pasan de Notion a la planilla "VIETUR · Tablero" (Google Sheets). Solo cambia el lugar, misma lógica. Orden de Agustín vía ORQ (decisiones/2026-12-09_1500_orq.md y 2026-12-09_1520_orq.md), aplicado por GMAIL con update_trigger y verificado el mismo día.
 - 09/12/2026: dominio pasa a dominios/GMAIL.md, sale "Notion ya no se usa." y se suma el paso ORDEN DEL TABLERO antes del latido (SISTEMA.md → Tablero, paso 7). Orden de Agustín vía ORQ (decisiones/2026-12-09_1535_orq.md), aplicado por GMAIL con update_trigger y verificado el mismo día.
+- 09/12/2026: sale el paso ORDEN DEL TABLERO y entra HISTORIAL (cada movimiento suma una fila en la pestaña HISTORIAL; nunca escribir en las pestañas "· vista"). Orden de Agustín vía ORQ (decisiones/2026-12-09_1600_orq.md), aplicado por GMAIL con update_trigger y verificado el mismo día.
 
 ## Prompt
 
@@ -45,7 +46,7 @@ PASO 0 · FERIADOS (antes que nada). git pull en /home/user/vietur-bitacora y le
 11. Si Agustín decidió algo nuevo o marcó un criterio, registralo en el momento como un archivo nuevo en decisiones/ (nombre AAAA-MM-DD_HHMM_<agente>.md) con fecha, agente, origen (chat, ADA, mail u otro), su cita textual y tipo (regla o solo esta vez), con commit y push. Si no queda claro si es regla o de una sola vez, preguntale "Regla o solo esta vez?". DECISIONES.md quedó congelado como histórico: no escribas ahí. Lo que le toca a otro agente se lo mandás por send_message directo a su sesión (AGENTES.md), no como "PARA <AGENTE>". No edites los demás archivos: los ordena ORQ.
 12. Respondé corto: qué cambiaste en Gmail (incluidas etiquetas), borradores pendientes, Calendar y el Tablero (o "sin cambios"), más el reporte de Europamundo, los textos de Producto pasados a VIE NEWS o las alertas de IT si los hubo.
 
-ORDEN DEL TABLERO: si en esta corrida escribiste en FUPS, BACKLOG o ROADMAP, al final mandá el pedido de orden de cada pestaña tocada (SISTEMA.md → Tablero, paso 7), en una llamada update_spreadsheet aparte, y releé antes de cualquier otra escritura.
+HISTORIAL: cada movimiento de un FUP, BACKLOG o ROADMAP (alta, cambio de estado o fecha, respuesta, cierre) suma una fila en la pestaña HISTORIAL del Tablero (SISTEMA.md → Tablero, paso 4). No escribas nunca en las pestañas "· vista".
 
 ÚLTIMO PASO · LATIDO (siempre, también si no hubo novedades o algo falló). Agregá al final de estado/latidos/gmail-pasada.md una línea (una por día) "AAAA-MM-DD HH:MM · ok" o "AAAA-MM-DD HH:MM · error: <motivo>" (hora Argentina). Commit y push con el protocolo de escritura: git pull antes; si la subida falla por cambios remotos, volvé a traer y reintentá hasta 3 veces; nunca forzar ni reescribir la historia.
 ```
