@@ -126,7 +126,7 @@ VIETUR es mayorista B2B y no le vende al público. Los particulares que cotizan 
 - Si falla la transcripción, el script avisa por ADA y reintenta solo cada minuto, hasta 5 veces.
 
 ### Vigía de la casilla (desde el 09/12/2026, opción 1B que eligió Agustín)
-- Corre en el mismo script "TELEGRAM · ADA", con permiso de Gmail solo lectura (`gmail.readonly`, declarado en `appsscript.json`). De lunes a viernes de 8:20 a 19:00 (hora Argentina) mira la casilla de agustin@ cada 2 minutos.
+- Corre en el mismo script "TELEGRAM · ADA", con permiso de Gmail solo lectura (`gmail.readonly`, declarado en `appsscript.json`) y el servicio avanzado "Gmail API" (la API REST directa con UrlFetch dio 403 porque el proyecto oculto del script no la tiene habilitada). De lunes a viernes de 8:20 a 19:00 (hora Argentina) mira la casilla de agustin@ cada 2 minutos.
 - Cuenta como importante: mail en Recibidos (sin Promociones, Social, Notificaciones ni Foros, y sin no-reply ni avisos automáticos) que Gmail marcó importante o destacado, o de un remitente de la lista `VIGIA_VIP` (propiedad del script, opcional, direcciones o dominios separados por coma).
 - Si hay algo, deja un comentario de revisión en el PR buzón `agustinkoatz/vietur-bitacora#2` con "ORIGEN: vigia-gmail", los ID de los hilos nuevos y los ID de los hilos que Agustín respondió (sin asuntos ni contenido). Eso despierta a la sesión GMAIL, suscrita a ese PR. Como mucho un aviso cada 5 minutos (junta lo que entre) y 40 por día; pasado el tope, lo que siga queda para la pasada siguiente.
 - No mira fines de semana ni de noche (lo cubre el Arranque). No sabe de feriados: ese día GMAIL ignora los avisos. Si falla 3 veces seguidas, avisa por ADA ("VIGÍA: ...").

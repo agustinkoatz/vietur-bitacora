@@ -11,6 +11,7 @@
  * despierta a la sesión GMAIL. Como mucho un aviso cada 5 minutos y 40 por día.
  *
  * Permisos (appsscript.json -> oauthScopes): script.external_request, script.scriptapp, gmail.readonly.
+ * Servicio avanzado: Gmail API (identificador "Gmail"), agregado desde Editor > Servicios.
  *
  * Propiedades del script (Configuración del proyecto > Propiedades del script). Las carga Agustín:
  *   TELEGRAM_TOKEN  clave del bot (BotFather)
@@ -264,7 +265,7 @@ function vigiar_() {
   gmailLista_('in:inbox -from:me -category:promotions -category:social -category:updates -category:forums' + despues).forEach(m => {
     if (vistos.indexOf(m.id) >= 0) return;
     vistos.push(m.id);
-    const meta = gmail_('messages/' + m.id + '?format=metadata&metadataHeaders=From');
+    const meta = Gmail.Users.Messages.get('me', m.id, { format: 'metadata', metadataHeaders: ['From'] });
     const de = cabecera_(meta, 'From');
     const etiquetas = meta.labelIds || [];
     const vip = vip_(de);
@@ -300,17 +301,9 @@ function vigiar_() {
   p.deleteProperty('VIGIA_PEND');
 }
 
-function gmail_(ruta) {
-  const r = UrlFetchApp.fetch('https://gmail.googleapis.com/gmail/v1/users/me/' + ruta, {
-    headers: { Authorization: 'Bearer ' + ScriptApp.getOAuthToken() },
-    muteHttpExceptions: true
-  });
-  if (r.getResponseCode() >= 300) throw new Error('Gmail ' + r.getResponseCode());
-  return JSON.parse(r.getContentText());
-}
-
+// Usa el servicio avanzado "Gmail" (Editor > Servicios > Gmail API), en solo lectura.
 function gmailLista_(q) {
-  return gmail_('messages?maxResults=50&q=' + encodeURIComponent(q)).messages || [];
+  return Gmail.Users.Messages.list('me', { q: q, maxResults: 50 }).messages || [];
 }
 
 function cabecera_(meta, nombre) {
