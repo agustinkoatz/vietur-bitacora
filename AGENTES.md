@@ -73,6 +73,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
   - "GMAIL · Pasadas 11:20, 14:20 y 17:20" · `trig_01SbR5NhSRei6iNmReGSXpVo` · L-V 11:20, 14:20 y 17:20 (desde el 04/12/2026; se sacaron 9:20, 15:20 y 19:20). Sin mails, salvo el briefing atrasado. Respeta la tabla de dueños de SISTEMA.md y le pasa a VIE NEWS los textos de Producto.
   - "GMAIL · Cierre del día 18:25" · `trig_01CHMDCWRPuEoWo8vkgepoPJ` · L-V 18:25. Por ADA y chat: reuniones sin minuta (lista que deja MINUTADOR a las 18:10) y "Querés que puntúe el día?". Sin mails.
   - Los envíos de una sola vez del 02/12 y 04/12 (Victoria, Joaquín, Vanesa, Juliá, Outlet) ya corrieron. El de Vitor se borró y el mail salió a mano el 03/12.
+- **Vigía de la casilla (desde el 09/12/2026):** además de las tareas, lo despierta el script de Google cuando entra un mail importante (L-V 8:20 a 19:00, como mucho cada 5 minutos), por el PR buzón `vietur-bitacora#2`, al que está suscrita la sesión. Detalle en `SISTEMA.md` → Vigía de la casilla.
 - **Memoria:** `dominios/GMAIL_NOTION.md` de esta bitácora (desde el 25/11/2026). El Google Doc "Memoria del agente – Gmail" es histórico y está bloqueado contra edición. Prompts vigentes en `prompts/`.
 - **Repo:** conectado a `vietur-bitacora` (lee todo; escribe en `decisiones/`, `estado/` y su copia de `prompts/`).
 - **Permisos:** etiquetar (sin crear etiquetas), archivar solo FUP cargados y el informe de backup, escribir en FUPS y BACKLOG según reglas, borrar eventos verdes ya pasados a BACKLOG. Archiva sin consultar: Price Navigator / Nemo, Naaloo, Trello y "TIPO DE CAMBIO".
@@ -182,7 +183,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 ### TELEGRAM · Cartero
 - **Qué hace:** solo lleva y trae. Recibe lo que Agustín le manda al bot ADA (texto o audio ya transcrito), elige el agente por tema o por nombre y se lo pasa con send_message, con sus palabras literales. Le confirma a Agustín por ADA "Se lo pasé a X". No hace tareas ni usa conectores.
 - **Dónde corre:** sesión TELEGRAM `session_01Pa7M7iQQgT5GEvM6Ln8SBc` (Sonnet), suscrita al PR buzón vietur-bitacora#1, donde el script de Google deja cada mensaje de ADA. Tabla de reparto vigente en `estado/fase2-textos/TELEGRAM.txt` (se la pasó ORQ por mensaje el 04/12/2026). La vieja tarea por API "TELEGRAM · Cartero" la borró Agustín el 04/12/2026. Detalle técnico en `SISTEMA.md`, sección Telegram.
-- **Tareas programadas:** ninguna. Lo despierta cada mensaje (1-2 minutos de demora).
+- **Tareas programadas:** ninguna. Lo despierta cada mensaje (1-2 minutos de demora). Entrega con send_message prioridad "next" (desde el 09/12/2026), para que el agente lo lea aunque esté en medio de una tarea.
 - **Límites:** no cambia ni resume el texto, no decide por los agentes; si no está claro a quién va, le pregunta a Agustín por ADA. No mergea ni cierra el PR buzón.
 
 ## Sesiones que no son agentes

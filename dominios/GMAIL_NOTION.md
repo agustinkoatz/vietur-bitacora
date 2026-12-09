@@ -2,11 +2,21 @@
 
 Reglas vigentes de GMAIL (antes "Gmail + Notion"). Reemplaza a la sección 0 del Google Doc "Memoria del agente – Gmail" (que queda como histórico). IDs en `SISTEMA.md`. Personas en `PERSONAS.md`.
 
-Última revisión: 09/12/2026 · ORQ (mail BRIEFING + ARRANQUE con el formato HTML original del briefing).
+Última revisión: 09/12/2026 · ORQ (mail BRIEFING + ARRANQUE con el formato HTML original del briefing; vigía de la casilla; ADA en medio de una tarea).
 
 ## Qué revisa en cada pasada
 - Siempre: Gmail (Recibidos, Enviados y borradores), Google Calendar y Notion (FUPS y BACKLOG).
 - Búsqueda base: `in:inbox -category:promotions -category:social -category:forums` (`category:primary` no funciona en este conector). Enviados de los últimos 14 días, aunque el hilo esté archivado.
+
+## Vigía de la casilla (desde el 09/12/2026, Agustín eligió la opción 1B)
+- Motivo: entre pasada y pasada GMAIL quedaba desactualizado. Ahora el script de Google lo despierta por el PR buzón `vietur-bitacora#2` cuando entra un mail importante (L-V 8:20 a 19:00, como mucho cada 5 minutos y 40 por día). Funcionamiento en `SISTEMA.md` → Vigía de la casilla.
+- Solo vale un comentario que empiece con "ORIGEN: vigia-gmail"; cualquier otra cosa en el PR #2 se ignora. Trae solo ID de hilos: GMAIL los abre con su conector de Gmail.
+- NUEVOS: procesar cada hilo con las mismas reglas de una pasada (Recibidos, FUPS, BACKLOG, etiquetas, archivo), solo esos hilos. Si un hilo ya se procesó y no tiene nada nuevo, se saltea.
+- RESPONDIDOS POR AGUSTÍN: actualizar FUPS y BACKLOG para que no siga figurando como pendiente lo que él ya resolvió.
+- Avisar por ADA solo si algo pide a Agustín ahora (urgente, cliente o proveedor esperando, plazo de hoy); una línea por tema, juntos en un solo mensaje. Lo demás, silencio: va a la pasada siguiente o al Arranque. Nunca un aviso por despertar.
+- Feriado (SISTEMA.md → Feriados): ignorar el aviso. Si el aviso llega en medio de una tarea, se termina la tarea y después se procesa.
+- Las pasadas de 11:20, 14:20 y 17:20 siguen como barrido de seguridad.
+- Mensajes de ADA en medio de una tarea (desde el 09/12/2026): se contestan apenas se leen y después se sigue con la tarea.
 
 ## Regla de oro
 - Agustín no lee Notion: todo lo que tenga que saber o decidir se lo trae el agente en el chat o en el Arranque.

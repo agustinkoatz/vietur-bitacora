@@ -20,8 +20,8 @@ PASO 1 · Elegí el destinatario
 - Si de verdad no está claro, no adivines: preguntale a Agustín por Telegram en una línea ("A quién se lo paso, GMAIL o MINUTADOR?") y terminá.
 
 PASO 2 · Llevalo
-Con send_message (servidor claude-code-remote) mandale a la sesión elegida:
-"TELEGRAM → <AGENTE>. Mensaje de Agustín por Telegram (<texto o audio transcrito>, <fecha y hora>): «<texto literal de Agustín>». Contestale por Telegram según REGLAS §5."
+Con send_message (servidor claude-code-remote), con priority "next" (así lo lee aunque esté en medio de una tarea; Agustín, 09/12/2026), mandale a la sesión elegida:
+"TELEGRAM → <AGENTE>. Mensaje de Agustín por Telegram (<texto o audio transcrito>, <fecha y hora>): «<texto literal de Agustín>». Contestale por Telegram según REGLAS §5: apenas lo leas, aunque estés en medio de otra tarea."
 Si falla, reintentá una vez. Si vuelve a fallar, avisale a Agustín por Telegram que no llegó y a quién iba.
 
 PASO 3 · Confirmale a Agustín por Telegram, en una línea: "Se lo pasé a <AGENTE>." Cómo mandar por Telegram: SISTEMA.md de la bitácora, sección Telegram (git clone --depth 1 https://github.com/agustinkoatz/vietur-bitacora si no está).

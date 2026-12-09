@@ -1,40 +1,61 @@
 /**
- * TELEGRAM · puente entre el bot ADA (@ada_adola_bot) y los agentes de Agustín.
+ * TELEGRAM · puente entre el bot ADA (@ada_adola_bot) y los agentes de Agustín, y vigía de la casilla para GMAIL.
  * Corre en Google Apps Script con la cuenta agustin@vietur.com.ar.
  *
  * Ida (Agustín -> agentes): cada 1 minuto lee los mensajes nuevos del bot. Si es audio, lo transcribe
  * con Gemini. Deja el mensaje como comentario de revisión en el PR buzón de GitHub (vietur-bitacora #1), que
- * despierta a la sesión TELEGRAM.
+ * despierta a la sesión TELEGRAM. A los textos les contesta "Recibido." apenas los deja en el buzón.
  * Vuelta (agentes -> Agustín): doPost recibe {"from":"AGENTE","text":"..."} y lo manda al chat de Agustín.
+ * Vigía (casilla -> GMAIL): de lunes a viernes de 8:20 a 19:00 mira la casilla cada 2 minutos (solo lectura).
+ * Si entró un mail importante, deja los ID de los hilos (sin asunto ni contenido) en el PR buzón #2, que
+ * despierta a la sesión GMAIL. Como mucho un aviso cada 5 minutos y 40 por día.
+ *
+ * Permisos (appsscript.json -> oauthScopes): script.external_request, script.scriptapp, gmail.readonly.
  *
  * Propiedades del script (Configuración del proyecto > Propiedades del script). Las carga Agustín:
  *   TELEGRAM_TOKEN  clave del bot (BotFather)
  *   GEMINI_KEY      clave de Gemini (aistudio.google.com)
  *   GITHUB_TOKEN    token de GitHub con permiso solo sobre vietur-bitacora
+ *   VIGIA_VIP       (opcional) direcciones o dominios separados por coma que siempre despiertan a GMAIL
  * Se completan solas:
  *   ALLOWED_CHAT_ID chat de Agustín (se fija con el primer mensaje)
  *   LAST_UPDATE_ID  último mensaje procesado
  *   PENDIENTES      mensajes que fallaron y se reintentan cada minuto (hasta 5 veces)
+ *   VIGIA_*         estado del vigía (desde cuándo miró, mails ya vistos, avisos del día)
  */
 
 const REPO = 'agustinkoatz/vietur-bitacora';
-const PR_BUZON = 1;
+const PR_BUZON = 1;       // despierta a TELEGRAM
+const PR_VIGIA = 2;       // despierta a GMAIL
+const TZ = 'America/Argentina/Buenos_Aires';
 // Modelos de respaldo si no se puede leer la lista de Gemini. Si uno está saturado o no existe, prueba el siguiente.
 const GEMINI_RESPALDO = ['gemini-flash-latest', 'gemini-flash-lite-latest', 'gemini-pro-latest'];
+const GEMINI_TOPE_MS = 60000; // tope total por intento de transcripción
 const MAX_INTENTOS = 5; // corridas (1 por minuto) que reintenta un mensaje que falló
+
+// Vigía
+const VIGIA_CADA_MIN = 2;           // mira la casilla cada 2 minutos
+const VIGIA_ENTRE_AVISOS_MIN = 5;   // como mucho un despertar a GMAIL cada 5 minutos (junta lo que entre)
+const VIGIA_MAX_DIA = 40;           // tope de despertares por día; lo que siga queda para la pasada siguiente
+const VIGIA_DESDE_HHMM = 820;       // lunes a viernes, hora de Argentina
+const VIGIA_HASTA_HHMM = 1900;
+const VIGIA_SOLAPE_MS = 600000;     // vuelve a mirar 10 minutos para atrás (Gmail indexa con atraso); los ya vistos se saltean
+const VIGIA_EXCLUIR = /no-?reply|mailer-daemon|postmaster|notificaci|notification|newsletter/i;
 
 function props_() { return PropertiesService.getScriptProperties(); }
 
-// ---------- Instalación: correr UNA vez a mano ----------
+// ---------- Instalación: correr UNA vez a mano (y de nuevo si cambian los permisos) ----------
 function instalar() {
   ScriptApp.getProjectTriggers().forEach(t => ScriptApp.deleteTrigger(t));
   ScriptApp.newTrigger('revisar').timeBased().everyMinutes(1).create();
   // Por si el bot tenía un webhook viejo, que no tape getUpdates.
   tg_('deleteWebhook', {});
-  Logger.log('Listo: revisa el bot cada 1 minuto.');
+  // Prueba de lectura de la casilla (solo cuenta, no lee contenido).
+  const n = gmailLista_('in:inbox newer_than:1d').length;
+  Logger.log('Listo: revisa el bot cada 1 minuto y la casilla cada 2 en horario hábil. Mails de hoy en la bandeja: ' + n);
 }
 
-// ---------- Ida: Telegram -> GitHub ----------
+// ---------- Cada minuto ----------
 function revisar() {
   const lock = LockService.getScriptLock();
   if (!lock.tryLock(5000)) return;
@@ -70,11 +91,21 @@ function revisar() {
       }
       p.setProperty('PENDIENTES', JSON.stringify(cola));
     }
+    // 3) Vigía de la casilla. Si falla, no toca lo de Telegram.
+    try {
+      vigiar_();
+      p.deleteProperty('VIGIA_ERRORES');
+    } catch (e) {
+      const n = Number(p.getProperty('VIGIA_ERRORES') || 0) + 1;
+      p.setProperty('VIGIA_ERRORES', String(n));
+      if (n === 3) avisar_('VIGÍA: no puedo mirar la casilla (' + e.message + '). Las pasadas de GMAIL siguen igual. Avisale a ORQ.');
+    }
   } finally {
     lock.releaseLock();
   }
 }
 
+// ---------- Ida: Telegram -> GitHub ----------
 function procesar_(m) {
   if (!m) return;
   const p = props_();
@@ -98,61 +129,81 @@ function procesar_(m) {
     return;
   }
 
-  const fecha = Utilities.formatDate(new Date(m.date * 1000), 'America/Argentina/Buenos_Aires', 'dd/MM/yyyy HH:mm');
+  const fecha = Utilities.formatDate(new Date(m.date * 1000), TZ, 'dd/MM/yyyy HH:mm');
   let cuerpo = 'ORIGEN: telegram-agustin\nTIPO: ' + tipo + '\nFECHA: ' + fecha + '\n';
   if (m.reply_to_message && m.reply_to_message.text) {
     cuerpo += 'EN RESPUESTA A: ' + m.reply_to_message.text.slice(0, 1500) + '\n';
   }
   cuerpo += 'MENSAJE:\n' + texto;
 
-  // Comentario de revisión (los comentarios comunes no despiertan a la sesión; probado 03/12/2026).
-  const r = UrlFetchApp.fetch('https://api.github.com/repos/' + REPO + '/pulls/' + PR_BUZON + '/reviews', {
+  revision_(PR_BUZON, cuerpo);
+  // Acuse inmediato: Agustín sabe que llegó antes de que lo reparta TELEGRAM.
+  tg_('sendMessage', { chat_id: permitido, text: audio ? 'TELEGRAM: recibido, entendí esto\n«' + texto + '»' : 'TELEGRAM: recibido.' });
+}
+
+// Comentario de revisión en un PR buzón (los comentarios comunes no despiertan a la sesión; probado 03/12/2026).
+function revision_(pr, cuerpo) {
+  const r = UrlFetchApp.fetch('https://api.github.com/repos/' + REPO + '/pulls/' + pr + '/reviews', {
     method: 'post',
     contentType: 'application/json',
-    headers: { Authorization: 'Bearer ' + p.getProperty('GITHUB_TOKEN'), Accept: 'application/vnd.github+json' },
+    headers: { Authorization: 'Bearer ' + props_().getProperty('GITHUB_TOKEN'), Accept: 'application/vnd.github+json' },
     payload: JSON.stringify({ body: cuerpo, event: 'COMMENT' }),
     muteHttpExceptions: true
   });
   if (r.getResponseCode() >= 300) throw new Error('GitHub ' + r.getResponseCode());
-  if (audio) tg_('sendMessage', { chat_id: permitido, text: 'TELEGRAM: entendí esto\n«' + texto + '»' });
 }
 
 function transcribir_(fileId, mime) {
   const f = tg_('getFile', { file_id: fileId });
   const url = 'https://api.telegram.org/file/bot' + props_().getProperty('TELEGRAM_TOKEN') + '/' + f.result.file_path;
   const blob = UrlFetchApp.fetch(url).getBlob();
-  const body = {
+  const base = {
     contents: [{ parts: [
       { text: 'Transcribí este audio en español rioplatense, palabra por palabra, sin resumir ni agregar nada. Devolvé solo el texto.' },
       { inline_data: { mime_type: mime.split(';')[0], data: Utilities.base64Encode(blob.getBytes()) } }
     ] }]
   };
+  // Modelos que no aceptan apagar el razonamiento (se recuerda 6 horas).
+  const cache = CacheService.getScriptCache();
+  const conRazonamiento = JSON.parse(cache.get('CON_RAZONAMIENTO') || '[]');
   let ultimo = '';
   const modelos = modelos_();
   const inicio = Date.now();
   for (let i = 0; i < modelos.length; i++) {
-    if (Date.now() - inicio > 120000) { ultimo += ', Gemini muy lento'; break; } // máx. 2 minutos por intento
+    if (Date.now() - inicio > GEMINI_TOPE_MS) { ultimo += ', Gemini muy lento'; break; }
     const modelo = modelos[i];
-    const r = UrlFetchApp.fetch('https://generativelanguage.googleapis.com/v1beta/models/' + modelo + ':generateContent', {
-      method: 'post',
-      contentType: 'application/json',
-      headers: { 'x-goog-api-key': props_().getProperty('GEMINI_KEY') },
-      payload: JSON.stringify(body),
-      muteHttpExceptions: true
-    });
+    const apagar = conRazonamiento.indexOf(modelo) < 0;
+    let r = gemini_(modelo, base, apagar);
+    if (apagar && r.getResponseCode() === 400) { // no acepta apagar el razonamiento: se prueba igual, sin esa opción
+      conRazonamiento.push(modelo);
+      cache.put('CON_RAZONAMIENTO', JSON.stringify(conRazonamiento), 21600);
+      r = gemini_(modelo, base, false);
+    }
     const code = r.getResponseCode();
     if (code < 300) {
       const j = JSON.parse(r.getContentText());
-      const t = ((j.candidates && j.candidates[0].content && j.candidates[0].content.parts) || []).map(x => x.text || '').join('').trim();
+      const t = ((j.candidates && j.candidates[0] && j.candidates[0].content && j.candidates[0].content.parts) || []).map(x => x.text || '').join('').trim();
       if (t) return t;
       ultimo = modelo + ' sin texto';
     } else {
       ultimo = modelo + ' ' + code;
       if (code === 400 || code === 401 || code === 403) break; // clave o pedido mal: no sirve seguir
     }
-    Utilities.sleep(2000);
+    // Sin espera: si un modelo está saturado, pasa directo al siguiente.
   }
   throw new Error('Gemini ' + ultimo);
+}
+
+// Transcribir no necesita razonar: apagarlo baja varios segundos por audio.
+function gemini_(modelo, base, apagarRazonamiento) {
+  const body = apagarRazonamiento ? Object.assign({}, base, { generationConfig: { thinkingConfig: { thinkingBudget: 0 } } }) : base;
+  return UrlFetchApp.fetch('https://generativelanguage.googleapis.com/v1beta/models/' + modelo + ':generateContent', {
+    method: 'post',
+    contentType: 'application/json',
+    headers: { 'x-goog-api-key': props_().getProperty('GEMINI_KEY') },
+    payload: JSON.stringify(body),
+    muteHttpExceptions: true
+  });
 }
 
 // Modelos "flash" que hoy existen en la cuenta de Gemini (lista guardada 6 horas).
@@ -183,7 +234,94 @@ function modelos_() {
 // Para revisar a mano qué modelos usa (Ejecutar > probarGemini, mirar el registro).
 function probarGemini() {
   CacheService.getScriptCache().remove('MODELOS');
+  CacheService.getScriptCache().remove('CON_RAZONAMIENTO');
   Logger.log(modelos_().join(', '));
+}
+
+// ---------- Vigía: casilla de Agustín -> GMAIL ----------
+function vigiar_() {
+  const p = props_();
+  const ahora = Date.now();
+  const d = new Date(ahora);
+  const dia = Number(Utilities.formatDate(d, TZ, 'u')); // 1 lunes ... 7 domingo
+  const hhmm = Number(Utilities.formatDate(d, TZ, 'HHmm'));
+  const hoy = Utilities.formatDate(d, TZ, 'yyyyMMdd');
+  if (dia > 5 || hhmm < VIGIA_DESDE_HHMM || hhmm >= VIGIA_HASTA_HHMM) {
+    // Fuera de horario no mira: lo de la noche lo cubre el Arranque de las 8:20.
+    p.setProperty('VIGIA_DESDE', String(ahora));
+    p.deleteProperty('VIGIA_PEND');
+    return;
+  }
+  if (ahora - Number(p.getProperty('VIGIA_ULTIMA') || 0) < VIGIA_CADA_MIN * 60000 - 5000) return;
+  p.setProperty('VIGIA_ULTIMA', String(ahora));
+
+  const desde = Number(p.getProperty('VIGIA_DESDE') || ahora);
+  const despues = ' after:' + Math.floor((desde - VIGIA_SOLAPE_MS) / 1000);
+  const vistos = JSON.parse(p.getProperty('VIGIA_VISTOS') || '[]');
+  const pend = JSON.parse(p.getProperty('VIGIA_PEND') || '{"n":[],"r":[]}');
+
+  // Mails entrados que importan: marcados importantes o destacados por Gmail, o de un remitente VIP.
+  gmailLista_('in:inbox -from:me -category:promotions -category:social -category:updates -category:forums' + despues).forEach(m => {
+    if (vistos.indexOf(m.id) >= 0) return;
+    vistos.push(m.id);
+    const meta = gmail_('messages/' + m.id + '?format=metadata&metadataHeaders=From');
+    const de = cabecera_(meta, 'From');
+    const etiquetas = meta.labelIds || [];
+    const vip = vip_(de);
+    if (!vip && VIGIA_EXCLUIR.test(de)) return;
+    if (!vip && etiquetas.indexOf('IMPORTANT') < 0 && etiquetas.indexOf('STARRED') < 0) return;
+    if (pend.n.indexOf(m.threadId) < 0) pend.n.push(m.threadId);
+  });
+  // Hilos que Agustín respondió (para que GMAIL los saque de pendientes). Van junto con el próximo aviso.
+  gmailLista_('in:sent' + despues).forEach(m => {
+    if (vistos.indexOf(m.id) >= 0) return;
+    vistos.push(m.id);
+    if (pend.r.indexOf(m.threadId) < 0) pend.r.push(m.threadId);
+  });
+  pend.n = pend.n.slice(-100);
+  pend.r = pend.r.slice(-100);
+  p.setProperty('VIGIA_VISTOS', JSON.stringify(vistos.slice(-250)));
+  p.setProperty('VIGIA_DESDE', String(ahora));
+
+  const avisosHoy = p.getProperty('VIGIA_DIA') === hoy ? Number(p.getProperty('VIGIA_AVISOS') || 0) : 0;
+  const espera = ahora - Number(p.getProperty('VIGIA_ULTIMO_AVISO') || 0) < VIGIA_ENTRE_AVISOS_MIN * 60000;
+  if (!pend.n.length || espera || avisosHoy >= VIGIA_MAX_DIA) {
+    p.setProperty('VIGIA_PEND', JSON.stringify(pend));
+    return;
+  }
+  let cuerpo = 'ORIGEN: vigia-gmail\nFECHA: ' + Utilities.formatDate(d, TZ, 'dd/MM/yyyy HH:mm') + '\n' +
+    'NUEVOS (ID de hilos con mail importante entrado): ' + pend.n.join(', ') + '\n' +
+    'RESPONDIDOS POR AGUSTÍN (ID de hilos donde mandó algo): ' + (pend.r.join(', ') || 'ninguno');
+  if (avisosHoy + 1 === VIGIA_MAX_DIA) cuerpo += '\nTOPE DEL DÍA: es el último aviso de hoy; lo que siga entra en la pasada siguiente.';
+  revision_(PR_VIGIA, cuerpo);
+  p.setProperty('VIGIA_ULTIMO_AVISO', String(ahora));
+  p.setProperty('VIGIA_DIA', hoy);
+  p.setProperty('VIGIA_AVISOS', String(avisosHoy + 1));
+  p.deleteProperty('VIGIA_PEND');
+}
+
+function gmail_(ruta) {
+  const r = UrlFetchApp.fetch('https://gmail.googleapis.com/gmail/v1/users/me/' + ruta, {
+    headers: { Authorization: 'Bearer ' + ScriptApp.getOAuthToken() },
+    muteHttpExceptions: true
+  });
+  if (r.getResponseCode() >= 300) throw new Error('Gmail ' + r.getResponseCode());
+  return JSON.parse(r.getContentText());
+}
+
+function gmailLista_(q) {
+  return gmail_('messages?maxResults=50&q=' + encodeURIComponent(q)).messages || [];
+}
+
+function cabecera_(meta, nombre) {
+  const h = ((meta.payload && meta.payload.headers) || []).filter(x => x.name.toLowerCase() === nombre.toLowerCase())[0];
+  return h ? h.value : '';
+}
+
+function vip_(de) {
+  const x = String(de).toLowerCase();
+  return (props_().getProperty('VIGIA_VIP') || '').toLowerCase().split(',').map(s => s.trim()).filter(String)
+    .some(v => x.indexOf(v) >= 0);
 }
 
 // ---------- Vuelta: agentes -> Agustín ----------

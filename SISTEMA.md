@@ -117,13 +117,20 @@ VIETUR es mayorista B2B y no le vende al público. Los particulares que cotizan 
 ## Telegram (canal de Agustín con los agentes)
 - Bot **ADA** (@ada_adola_bot), creado por Agustín. Solo atiende su chat (fijado con el primer mensaje).
 - TELEGRAM le lleva cada mensaje de Agustín al agente que corresponde, con sus palabras literales. Los mails y el chat de cada agente siguen funcionando igual que siempre; ADA es un canal más.
-- **Ida (Agustín → agentes):** script de Google Apps Script "TELEGRAM · ADA" en la cuenta agustin@vietur.com.ar (código: `respaldos/telegram/Codigo.gs`). Cada 1 minuto lee el bot, transcribe los audios con Gemini (capa gratis; Google puede usar el audio para mejorar sus productos) y deja el mensaje como comentario de revisión en el PR buzón `agustinkoatz/vietur-bitacora#1` (no se mergea ni se cierra). La sesión TELEGRAM está suscrita a ese PR y lo reparte. Demora típica 1-2 minutos.
+- **Ida (Agustín → agentes):** script de Google Apps Script "TELEGRAM · ADA" en la cuenta agustin@vietur.com.ar (código: `respaldos/telegram/Codigo.gs`). Cada 1 minuto lee el bot, transcribe los audios con Gemini (capa gratis; Google puede usar el audio para mejorar sus productos) y deja el mensaje como comentario de revisión en el PR buzón `agustinkoatz/vietur-bitacora#1` (no se mergea ni se cierra). La sesión TELEGRAM está suscrita a ese PR y lo reparte. Demora típica 1-2 minutos. Desde el 09/12/2026: el script contesta "TELEGRAM: recibido." apenas deja un texto en el buzón (a los audios, con la transcripción), transcribe con el razonamiento de Gemini apagado y sin esperas entre modelos (tope 60 s por intento), y TELEGRAM entrega con prioridad "next", así el agente lo lee aunque esté en medio de una tarea.
 - **Vuelta (agentes → Agustín):** cualquier sesión le escribe a Agustín por ADA con:
   `curl -sL "https://script.google.com/macros/s/AKfycbyjyuXC2Q7KEi7V9buG2I57kVjcCvWAbnmNHfCEQpVfq-HX5p6vqVgaLy9r9mXmyw42SQ/exec" -H "Content-Type: application/json" -d '{"from":"AGENTE","text":"..."}'`
   Responde `{"ok":true}`. No usar `-X POST` (rompe la redirección). Máximo ~3.900 caracteres por mensaje. El mensaje le llega como "AGENTE: texto". La URL no se publica fuera de este repo privado.
 - Red: el environment Default permite `script.google.com` y `script.googleusercontent.com` (03/12/2026).
 - Claves (las cargó Agustín en las propiedades del script, nunca en la bitácora): token del bot, clave de Gemini y token de GitHub "ADA Telegram" (solo Pull requests de vietur-bitacora).
 - Si falla la transcripción, el script avisa por ADA y reintenta solo cada minuto, hasta 5 veces.
+
+### Vigía de la casilla (desde el 09/12/2026, opción 1B que eligió Agustín)
+- Corre en el mismo script "TELEGRAM · ADA", con permiso de Gmail solo lectura (`gmail.readonly`, declarado en `appsscript.json`). De lunes a viernes de 8:20 a 19:00 (hora Argentina) mira la casilla de agustin@ cada 2 minutos.
+- Cuenta como importante: mail en Recibidos (sin Promociones, Social, Notificaciones ni Foros, y sin no-reply ni avisos automáticos) que Gmail marcó importante o destacado, o de un remitente de la lista `VIGIA_VIP` (propiedad del script, opcional, direcciones o dominios separados por coma).
+- Si hay algo, deja un comentario de revisión en el PR buzón `agustinkoatz/vietur-bitacora#2` con "ORIGEN: vigia-gmail", los ID de los hilos nuevos y los ID de los hilos que Agustín respondió (sin asuntos ni contenido). Eso despierta a la sesión GMAIL, suscrita a ese PR. Como mucho un aviso cada 5 minutos (junta lo que entre) y 40 por día; pasado el tope, lo que siga queda para la pasada siguiente.
+- No mira fines de semana ni de noche (lo cubre el Arranque). No sabe de feriados: ese día GMAIL ignora los avisos. Si falla 3 veces seguidas, avisa por ADA ("VIGÍA: ...").
+- Cuando GMAIL se renueva, la sesión vieja se desuscribe del PR #2 y la nueva se suscribe (paso 4 y 5 de la renovación).
 
 ## Gerente de Ventas en Google Cloud
 - Proyecto `vietur-gerente-ventas` (us-central1). Cloud Scheduler `resumen-diario-1830` → Cloud Run job `resumen-diario`. Cloud Scheduler `manana-vendedores-0925` → Cloud Run job `manana-vendedores` (misma imagen, `--manana --enviar`). Datos en `gs://vietur-gerente-ventas-datos` (nunca en GitHub).
