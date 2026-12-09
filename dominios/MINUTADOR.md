@@ -1,8 +1,8 @@
 # Dominio · MINUTADOR
 
-Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Tactiq desde el 03/12/2026; antes Fathom), la guarda como Google Doc en la carpeta "Minutas" de Drive, con una fila en la pestaña MINUTAS del Tablero (desde el 09/12/2026; antes Notion), y le pasa los accionables a GMAIL. IDs en `SISTEMA.md`.
+Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Tactiq desde el 03/12/2026; antes Fathom), la guarda como Google Doc en la carpeta "Minutas" de Drive, con una fila en la pestaña MINUTAS del Tablero, y le pasa los accionables a GMAIL. IDs en `SISTEMA.md`.
 
-Última revisión: 04/12/2026 · ORQ (consolidación 19:37).
+Última revisión: 09/12/2026 · ORQ (Notion borrado; MINUTAS termina en la columna L y se ordena de la más nueva a la más vieja).
 
 ## Herramienta (desde el 03/12/2026)
 - Tactiq: extensión de Chrome sin bot, instalada por Agustín, con acceso a Calendar y Drive. Transcribe los subtítulos de Meet y guarda cada transcripción como Google Doc en la carpeta "Tactiq Transcription" de Drive. MINUTADOR lee los Docs desde ahí.
@@ -56,7 +56,6 @@ Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Ta
 
 ## Pendientes y riesgos
 - Sin reportes cuando no hubo reuniones nuevas.
-- Notion Notetaker no: pide el plan Business de Notion.
 
 ## Telegram
 - Las minutas dictadas que llegan por TELEGRAM valen como pedido de Agustín.

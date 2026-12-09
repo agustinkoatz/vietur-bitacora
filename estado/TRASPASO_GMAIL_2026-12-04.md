@@ -86,7 +86,6 @@ Las recurrentes siguen en esta sesión hasta que ORQ las mueva:
 - **Tono:** releer "Tono con el equipo" del dominio, PERSONAS y la skill de voz antes de cada borrador. Hoy fallé dos veces (Eli y Male), primero seco y después blando. El punto medio está en el dominio.
 - **Lunes 07/12:** Agustín TRABAJA. Se enojó porque se lo volví a plantear.
 - **FUPS:** el select Persona no tiene opción para Lula, Gustavo, Martín Ponce, Male y otros. En esos casos dejar Persona vacío.
-- **Notion:** `notion-update-page` con `update_content` y una lista vacía da error. Para notas, usar `update_properties` sobre "Notas".
 - **Hilo "Accesos Naty V" y el de Armstrong:** tienen credenciales. Nunca copiarlas.
 - **WhatsApp de Agustín:** está en sus Enviados (hilo Empretur y en el de Facundo). Usarlo solo si él pide dejarlo en un mail. No guardarlo en la bitácora.
 - **Mails de Davetur:** los responde Agustín desde la casilla de Davetur, no desde agustin@.

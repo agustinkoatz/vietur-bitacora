@@ -77,7 +77,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
   - Briefing atrasado: GMAIL lo manda apenas BRIEFING se lo pasa (desde el 09/12/2026).
   - Los envíos de una sola vez del 02/12 y 04/12 (Victoria, Joaquín, Vanesa, Juliá, Outlet) ya corrieron. El de Vitor se borró y el mail salió a mano el 03/12.
 - **Vigía de la casilla (desde el 09/12/2026):** además de las tareas, lo despierta el script de Google cuando entra un mail importante (L-V 8:20 a 19:00, como mucho cada 5 minutos y 60 por día) y cuando Agustín manda o delega un mail, por el PR buzón `vietur-bitacora#2`, al que está suscrita la sesión. Detalle en `SISTEMA.md` → Vigía de la casilla.
-- **Memoria:** `dominios/GMAIL_NOTION.md` de esta bitácora (desde el 25/11/2026). El Google Doc "Memoria del agente – Gmail" es histórico y está bloqueado contra edición. Prompts vigentes en `prompts/`.
+- **Memoria:** `dominios/GMAIL.md` de esta bitácora (desde el 25/11/2026). El Google Doc "Memoria del agente – Gmail" es histórico y está bloqueado contra edición. Prompts vigentes en `prompts/`.
 - **Repo:** conectado a `vietur-bitacora` (lee todo; escribe en `decisiones/`, `estado/` y su copia de `prompts/`).
 - **Permisos:** etiquetar (sin crear etiquetas), archivar solo FUP cargados y el informe de backup, escribir en FUPS y BACKLOG según reglas, borrar eventos verdes ya pasados a BACKLOG. Archiva sin consultar: Price Navigator / Nemo, Naaloo, Trello y "TIPO DE CAMBIO".
 - **Nunca:** enviar (salvo el Arranque a agustin@), reenviar, responder, crear/editar/borrar borradores sin pedido, invitar, tocar Google Tasks ni ROADMAP.
@@ -192,7 +192,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 ## Sesiones que no son agentes
 
 - "SKILL DE REDACCIÓN AK" (`session_01Pa7M7j6DKwDYBhcHx765QF`): armó la skill `agustin-koatz-voz`, que ya está activa en la cuenta. Archivada el 25/11/2026 con OK de Agustín.
-- "GMAIL AGENT" (`session_01Pa7M7ecfGShHe2Fa2hUt58`): archivada, reemplazada por Gmail + Notion.
+- "GMAIL AGENT" (`session_01Pa7M7ecfGShHe2Fa2hUt58`): archivada, reemplazada por GMAIL.
 
 ## Cómo registrar un agente nuevo
 

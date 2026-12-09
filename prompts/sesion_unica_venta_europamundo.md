@@ -1,6 +1,6 @@
 # Sesión única · Planilla comparativa del Reporte de Ventas de Europamundo
 
-- Armado por el agente Gmail + Notion el 26/11/2026 a pedido de Agustín, para pegar en una sesión nueva de Claude Code.
+- Armado por el agente GMAIL el 26/11/2026 a pedido de Agustín, para pegar en una sesión nueva de Claude Code.
 - No es una tarea programada: se corre una sola vez.
 
 ## Prompt
@@ -19,7 +19,7 @@ DÓNDE ESTÁN LOS DATOS
 - Leé el cuerpo completo de cada mail (el reporte suele venir en el cuerpo, como tabla). Si viene como adjunto (PDF o Excel), descargalo y leelo.
 
 DÓNDE GUARDARLO
-- Planilla de Google Sheets "Numbers" de Agustín (buscala en Drive por título "Numbers"; es una planilla de Google, no un archivo .numbers). El link completo está en el chat del agente Gmail + Notion del 26/11.
+- Planilla de Google Sheets "Numbers" de Agustín (buscala en Drive por título "Numbers"; es una planilla de Google, no un archivo .numbers). El link completo está en el chat del agente GMAIL del 26/11.
 - Ya tiene estas solapas, que NO se tocan: FACTURACIÓN, PAX VENDIDOS POR TIPO DE CLIENTE, PAX VENDIDOS POR DESTINO, PAX VIAJADOS POR DESTINO, RANKING DE CLIENTES, NEWSLETTER SEMANAL, SALIDAS GRUPALES.
 - Creá una solapa nueva "Venta Europamundo" y escribí ahí. No crees otro archivo.
 

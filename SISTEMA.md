@@ -2,7 +2,7 @@
 
 Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciales: las claves y los datos de facturación no van acá.
 
-Última revisión: 09/12/2026 · ORQ (plantilla nueva del certificado Eduvie; Telegram y candado de Davetur desde REGLAS).
+Última revisión: 09/12/2026 · ORQ (Tablero sin columnas de Notion, orden automático y bases de Notion borradas).
 
 ## Mapa visual para Agustín
 - Wiki "Mapa de tus agentes": https://claude.ai/artifact/JbPz9dWW1EKr3bfQKkVagS (privada). La mantiene ORQ: cuando cambia un agente, un horario o un vencimiento, se actualiza en la consolidación de las 19:37. Fuente en `respaldos/mapa-agentes.html`.
@@ -37,27 +37,30 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 - GitHub: usuario `agustinkoatz`. Repos privados: `vietur-bitacora` (esta bitácora), `vietur-gerente-ventas`, `linkedin-agente`, `vietur-blog`.
 
 ## Tablero (centro de comando, desde el 09/12/2026)
-FUPS, BACKLOG, ROADMAP y MINUTAS viven en la planilla de Google Sheets **"VIETUR · Tablero"** (Drive de agustin@, carpeta 5. Agentes IA). Reemplaza a Notion (Agustín, 09/12/2026, `decisiones/2026-12-09_1500_orq.md`). Las reglas de cada base no cambiaron: solo cambió el lugar.
+FUPS, BACKLOG, ROADMAP y MINUTAS viven en la planilla de Google Sheets **"VIETUR · Tablero"** (Drive de agustin@, carpeta 5. Agentes IA). Es la única fuente de FUPS, BACKLOG, ROADMAP y MINUTAS: Notion no se usa más y sus bases se borraron el 09/12/2026 (Agustín, `decisiones/2026-12-09_1500_orq.md` y `decisiones/2026-12-09_1700_orq.md`).
 - spreadsheetId `1C8EsyIp3HrdflWiY5vHdkH8gDXvmMe7eVyZcAchEhN4` · link https://docs.google.com/spreadsheets/d/1C8EsyIp3HrdflWiY5vHdkH8gDXvmMe7eVyZcAchEhN4/edit
 - Pestañas (gid): FUPS `1085923807` · BACKLOG `369782112` · ROADMAP `722946455` · MINUTAS `1726976341`. Link directo a una pestaña: `https://docs.google.com/spreadsheets/d/1C8EsyIp3HrdflWiY5vHdkH8gDXvmMe7eVyZcAchEhN4/edit#gid=<gid>`.
 - Columnas (fila 1 = encabezado, congelada; el orden no se cambia):
-  - **FUPS** A ID (F-001…) · B Tema · C Persona · D Tipo (Equipo, Dirección, Externo) · E Estado (Esperando, Respondieron, Cerrado) · F Prioridad (Alta, Normal) · G Próximo FUP · H Último movimiento · I Mail (link completo al hilo) · J Notas · K Creado · L Notion (solo filas migradas).
-  - **BACKLOG** A ID (B-001…) · B Tarea · C Tipo (Tarea, Decisión, Idea) · D Estado (Pendiente, En curso, Hecho) · E Prioridad (Alta, Media, Baja) · F Fecha · G Hora (HH:MM, solo si tiene horario) · H Repite (Cada miércoles, Cada jueves, Mensual día 1, 5, 7 y 25) · I Notas · J Creado · K Notion.
+  - **FUPS** A ID (F-001…) · B Tema · C Persona · D Tipo (Equipo, Dirección, Externo) · E Estado (Esperando, Respondieron, Cerrado) · F Prioridad (Alta, Normal) · G Próximo FUP · H Último movimiento · I Mail (link completo al hilo) · J Notas · K Creado. Ocultas (no se escriben): L orden · M calc.
+  - **BACKLOG** A ID (B-001…) · B Tarea · C Tipo (Tarea, Decisión, Idea) · D Estado (Pendiente, En curso, Hecho) · E Prioridad (Alta, Media, Baja) · F Fecha · G Hora (HH:MM, solo si tiene horario) · H Repite (Cada miércoles, Cada jueves, Mensual día 1, 5, 7 y 25) · I Notas · J Creado. Ocultas (no se escriben): K orden · L calc.
   - Repetitivas de BACKLOG hoy: Minuta Reunión Gerencial y FUP Tareas Reunión Gerencial Pasada (jueves) · Comisiones Dpto Comercial y Factura VIE (día 1) · Numbers (día 7) · Ingresos/Egresos Newton y Facturación WL Newton (día 25).
-  - **ROADMAP** A ID (R-001…) · B Iniciativa · C Área (Comercial, Marketing, Prensa, Tecnología, Equipo) · D Estado (Idea, En curso, Hecho) · E Horizonte (Este trimestre, Próximo trimestre, 2027, Sin definir) · F Notas · G Creado · H Notion.
-  - **MINUTAS** A ID (MINUTA-1…) · B Fecha · C Hora · D Reunión · E Tipo (Equipo, Dirección, Externo) · F Participantes · G Temática · H Accionables (Pendiente de pase, Enviado a GMAIL, Cargados, Sin accionables) · I Cant. · J Minuta (Doc) · K Grabación (link del Doc de Tactiq o de la transcripción) · L Evento Calendar · M Notion.
+  - **ROADMAP** A ID (R-001…) · B Iniciativa · C Área (Comercial, Marketing, Prensa, Tecnología, Equipo) · D Estado (Idea, En curso, Hecho) · E Horizonte (Este trimestre, Próximo trimestre, 2027, Sin definir) · F Notas · G Creado. Ocultas (no se escriben): H orden · I calc.
+  - **MINUTAS** A ID (MINUTA-1…) · B Fecha · C Hora · D Reunión · E Tipo (Equipo, Dirección, Externo) · F Participantes · G Temática · H Accionables (Pendiente de pase, Enviado a GMAIL, Cargados, Sin accionables) · I Cant. · J Minuta (Doc) · K Grabación (link del Doc de Tactiq o de la transcripción) · L Evento Calendar.
 - Cómo se lee y se escribe (conector Google Sheets):
-  1. Leer: `get_values` de la pestaña entera (ej. `BACKLOG!A1:K`). Es una sola llamada, sin límites de plan. "Hoy y atrasadas" = Estado distinto de Hecho/Cerrado y Fecha (o Próximo FUP) menor o igual a hoy.
-  2. Fila nueva: `append_values` en `<PESTAÑA>!A1` con todas las columnas en orden. ID = el siguiente correlativo al más alto de la columna A (F-067, B-094, R-017, MINUTA-15…). Creado = fecha de hoy. Antes, revisar que no exista (por tema, persona o hilo).
-  3. Actualizar: buscar la fila por ID en la columna A (número de fila = posición en la lectura, contando el encabezado como 1) y escribir con `update_values` solo las celdas que cambian (ej. `FUPS!E12:H12`). Siempre releer antes de escribir: si alguien ordenó o filtró, el número de fila cambia.
+  1. Leer: `get_values` de la pestaña entera (FUPS `A1:K`, BACKLOG `A1:J`, ROADMAP `A1:G`, MINUTAS `A1:L`). Es una sola llamada, sin límites de plan. "Hoy y atrasadas" = Estado distinto de Hecho/Cerrado y Fecha (o Próximo FUP) menor o igual a hoy.
+  2. Fila nueva: `append_values` en `<PESTAÑA>!A1` con las columnas visibles en orden (FUPS 11 valores, BACKLOG 10, ROADMAP 7, MINUTAS 12; las ocultas no se tocan). ID = el siguiente correlativo al más alto de la columna A (F-067, B-094, R-017, MINUTA-15…). Creado = fecha de hoy. Antes, revisar que no exista (por tema, persona o hilo).
+  3. Actualizar: buscar la fila por ID en la columna A (número de fila = posición en la lectura, contando el encabezado como 1) y escribir con `update_values` solo las celdas que cambian (ej. `FUPS!E12:H12`). Siempre releer antes de escribir: el orden automático (paso 7) mueve las filas.
   4. Fechas siempre como texto `AAAA-MM-DD` y horas `HH:MM` (las columnas están en formato texto: así se ordenan y comparan bien). Los valores de las listas, escritos exactos.
   5. Notas: se agrega al final con "dd/mm: …", sin borrar lo anterior. Links a hilos, minutas y eventos, completos.
   6. Nunca se borran filas ni columnas, no se cambia el orden de columnas ni el formato. Lo cerrado queda con Estado = Hecho/Cerrado (se ve en gris).
+  7. Orden automático (Agustín, 09/12/2026: lo abierto arriba, lo cerrado o hecho abajo). Al final de cada pasada que escribió en una pestaña, después de todas las escrituras y en una llamada `update_spreadsheet` aparte, se manda el pedido de orden de esa pestaña y después se relee. Las columnas ocultas: `calc` (fórmula, fuera del rango ordenado) calcula el grupo de cada fila y `orden` guarda su valor para ordenar.
+     - FUPS (sheetId 1085923807): `copyPaste` PASTE_VALUES de la columna 12 a la 11 (filas 1 a 1000) y `sortRange` filas 1 a 1000, columnas 0 a 12, por columna 11 ASC y 6 (Próximo FUP) ASC. Queda Respondieron, Esperando y Cerrado.
+     - BACKLOG (369782112): `copyPaste` de la columna 11 a la 10 y `sortRange` columnas 0 a 11, por 10 ASC y 5 (Fecha) ASC. Queda lo abierto por fecha y Hecho abajo.
+     - ROADMAP (722946455): `copyPaste` de la columna 8 a la 7 y `sortRange` columnas 0 a 8, por 7 ASC y 6 (Creado) ASC. Queda En curso, Idea y Hecho.
+     - MINUTAS (1726976341): solo `sortRange` columnas 0 a 12, por 1 (Fecha) DESC y 2 (Hora) DESC. La más nueva arriba.
+     - En todos, `sortRange` y `copyPaste` con startRowIndex 1 (la fila 1 es el encabezado) y endRowIndex 1000. Nunca en el mismo pedido que una escritura de datos: la fórmula todavía no recalculó.
 - Formato: encabezado azul, franjas, filtros, desplegables en las columnas de lista, fechas vencidas en rojo y las de hoy en amarillo (sobre lo abierto).
-- La columna "Notion" queda solo durante el período de prueba; se borra cuando se borren las bases de Notion.
-
-## Notion (en desuso desde el 09/12/2026)
-- Ya no se lee ni se escribe. Queda como respaldo de solo lectura hasta que pasen las pruebas de la migración; después se borra (OK de Agustín del 09/12/2026). Data sources viejos, solo para el control final: FUPS `collection://4227be59-807c-81bf-ac34-000b2bc0a31f` · BACKLOG `collection://4227be59-807c-81a2-a065-000bce46393c` · ROADMAP `collection://4227be59-807c-814b-b5c7-000b935bbdca` · MINUTAS `collection://4257be59-807c-81e0-81c8-000b9fd31e10`.
+- Encabezados sin cortar palabras (ajuste de texto en recorte, alto 30): si se agrega una columna, ensancharla para que entre el título.
 
 ## Google Calendar (agustin@vietur.com.ar)
 - Colores: reuniones en azul por defecto, personales en violeta. El verde de día completo (colorId 10) ya no se usa: si aparece, va a BACKLOG.
@@ -83,7 +86,7 @@ FUPS, BACKLOG, ROADMAP y MINUTAS viven en la planilla de Google Sheets **"VIETUR
 ## MINUTAS y transcripciones
 - Cada minuta es un Google Doc en la carpeta **"Minutas"** `1ONnQILhP544c4sTUTqM-zo2nGQLeFBqH` (dentro de 5. Agentes IA), con título `AAAA-MM-DD · <Reunión> (MINUTA-N)`, y una fila en la pestaña MINUTAS del Tablero (columnas en "Tablero"). El link de la minuta es el del Doc (columna J).
   - Formato del Doc: título (la Reunión) · línea "MINUTA-N · dd/mm/aaaa HH:MM hs · Tipo" · Participantes · Temática · links a Grabación y Evento de Calendar · separador · origen (transcripción, dictado, sin grabación) · "Resumen" (viñetas cortas) · "Accionables" (qué, responsable, fecha y destino sugerido). Se crea subiendo Markdown con `create_file` (contentMimeType `text/markdown`, parentId de la carpeta Minutas): Drive lo convierte en Doc con títulos y viñetas.
-  - Las minutas 1 a 14 se migraron de Notion el 09/12/2026. Las de la Reunión Gerencial siguen aparte (carpeta de Drive de la sección Drive).
+  - Las de la Reunión Gerencial siguen aparte (carpeta de Drive de la sección Drive).
 - Tactiq (desde el 03/12/2026): extensión de Chrome sin bot; transcripciones como Google Docs en la carpeta de Drive "Tactiq Transcription". Conector "Tactiq" en Claude, solo para listar reuniones (leer el contenido pide el plan Team). En la pestaña MINUTAS, Grabación guarda el link del Doc de Tactiq.
 
 ## Dueño único por tipo de mail
