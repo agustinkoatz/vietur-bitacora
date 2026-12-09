@@ -2,7 +2,7 @@
 
 Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciales: las claves y los datos de facturación no van acá.
 
-Última revisión: 09/12/2026 · ORQ (Tablero sin columnas de Notion, orden automático y bases de Notion borradas).
+Última revisión: 09/12/2026 · ORQ (Tablero con filas fijas, vistas ordenadas, HISTORIAL y validación estricta; bases de Notion borradas).
 
 ## Mapa visual para Agustín
 - Wiki "Mapa de tus agentes": https://claude.ai/artifact/JbPz9dWW1EKr3bfQKkVagS (privada). La mantiene ORQ: cuando cambia un agente, un horario o un vencimiento, se actualiza en la consolidación de las 19:37. Fuente en `respaldos/mapa-agentes.html`.
@@ -37,30 +37,28 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 - GitHub: usuario `agustinkoatz`. Repos privados: `vietur-bitacora` (esta bitácora), `vietur-gerente-ventas`, `linkedin-agente`, `vietur-blog`.
 
 ## Tablero (centro de comando, desde el 09/12/2026)
-FUPS, BACKLOG, ROADMAP y MINUTAS viven en la planilla de Google Sheets **"VIETUR · Tablero"** (Drive de agustin@, carpeta 5. Agentes IA). Es la única fuente de FUPS, BACKLOG, ROADMAP y MINUTAS: Notion no se usa más y sus bases se borraron el 09/12/2026 (Agustín, `decisiones/2026-12-09_1500_orq.md` y `decisiones/2026-12-09_1535_orq.md`).
-- spreadsheetId `1C8EsyIp3HrdflWiY5vHdkH8gDXvmMe7eVyZcAchEhN4` · link https://docs.google.com/spreadsheets/d/1C8EsyIp3HrdflWiY5vHdkH8gDXvmMe7eVyZcAchEhN4/edit
-- Pestañas (gid): FUPS `1085923807` · BACKLOG `369782112` · ROADMAP `722946455` · MINUTAS `1726976341`. Link directo a una pestaña: `https://docs.google.com/spreadsheets/d/1C8EsyIp3HrdflWiY5vHdkH8gDXvmMe7eVyZcAchEhN4/edit#gid=<gid>`.
-- Columnas (fila 1 = encabezado, congelada; el orden no se cambia):
-  - **FUPS** A ID (F-001…) · B Tema · C Persona · D Tipo (Equipo, Dirección, Externo) · E Estado (Esperando, Respondieron, Cerrado) · F Prioridad (Alta, Normal) · G Próximo FUP · H Último movimiento · I Mail (link completo al hilo) · J Notas · K Creado. Ocultas (no se escriben): L orden · M calc.
-  - **BACKLOG** A ID (B-001…) · B Tarea · C Tipo (Tarea, Decisión, Idea) · D Estado (Pendiente, En curso, Hecho) · E Prioridad (Alta, Media, Baja) · F Fecha · G Hora (HH:MM, solo si tiene horario) · H Repite (Cada miércoles, Cada jueves, Mensual día 1, 5, 7 y 25) · I Notas · J Creado. Ocultas (no se escriben): K orden · L calc.
+FUPS, BACKLOG, ROADMAP y MINUTAS viven en la planilla de Google Sheets **"VIETUR · Tablero"** (Drive de agustin@, carpeta 5. Agentes IA). Es la única fuente: Notion no se usa más y sus bases se borraron el 09/12/2026 (Agustín, `decisiones/2026-12-09_1500_orq.md`, `decisiones/2026-12-09_1535_orq.md` y `decisiones/2026-12-09_1600_orq.md`).
+- spreadsheetId `1C8EsyIp3HrdflWiY5vHdkH8gDXvmMe7eVyZcAchEhN4` · link https://docs.google.com/spreadsheets/d/1C8EsyIp3HrdflWiY5vHdkH8gDXvmMe7eVyZcAchEhN4/edit · link a una pestaña: `…/edit#gid=<gid>`.
+- Dos tipos de pestaña:
+  - **Vistas, para Agustín** (las primeras, solo lectura, se ordenan solas con una fórmula: lo abierto arriba y lo cerrado o hecho abajo): `FUPS · vista` (gid `1085923808`: Respondieron, Esperando y Cerrado, por Próximo FUP) · `BACKLOG · vista` (`369782113`: lo abierto por Fecha y Hecho abajo) · `ROADMAP · vista` (`722946456`: En curso, Idea y Hecho) · `MINUTAS · vista` (`1726976342`: la más nueva arriba). Nadie escribe en las vistas: tienen protección con aviso. Los links que se le pasan a Agustín (Arranque, avisos) van a las vistas.
+  - **Datos, para los agentes**: `FUPS` (gid `1085923807`) · `BACKLOG` (`369782112`) · `ROADMAP` (`722946455`) · `MINUTAS` (`1726976341`) · `HISTORIAL` (`515151515`). Las filas quedan fijas en orden de alta y no se ordenan nunca: cada ID está siempre en la misma fila.
+- Columnas de datos (fila 1 = encabezado, congelada; el orden no se cambia):
+  - **FUPS** A ID (F-001…) · B Tema · C Persona · D Tipo (Equipo, Dirección, Externo) · E Estado (Esperando, Respondieron, Cerrado) · F Prioridad (Alta, Normal) · G Próximo FUP · H Último movimiento · I Mail (link completo al hilo) · J Notas · K Creado.
+  - **BACKLOG** A ID (B-001…) · B Tarea · C Tipo (Tarea, Decisión, Idea) · D Estado (Pendiente, En curso, Hecho) · E Prioridad (Alta, Media, Baja) · F Fecha · G Hora (HH:MM, solo si tiene horario) · H Repite (Cada miércoles, Cada jueves, Mensual día 1, 5, 7 y 25) · I Notas · J Creado.
   - Repetitivas de BACKLOG hoy: Minuta Reunión Gerencial y FUP Tareas Reunión Gerencial Pasada (jueves) · Comisiones Dpto Comercial y Factura VIE (día 1) · Numbers (día 7) · Ingresos/Egresos Newton y Facturación WL Newton (día 25).
-  - **ROADMAP** A ID (R-001…) · B Iniciativa · C Área (Comercial, Marketing, Prensa, Tecnología, Equipo) · D Estado (Idea, En curso, Hecho) · E Horizonte (Este trimestre, Próximo trimestre, 2027, Sin definir) · F Notas · G Creado. Ocultas (no se escriben): H orden · I calc.
+  - **ROADMAP** A ID (R-001…) · B Iniciativa · C Área (Comercial, Marketing, Prensa, Tecnología, Equipo) · D Estado (Idea, En curso, Hecho) · E Horizonte (Este trimestre, Próximo trimestre, 2027, Sin definir) · F Notas · G Creado.
   - **MINUTAS** A ID (MINUTA-1…) · B Fecha · C Hora · D Reunión · E Tipo (Equipo, Dirección, Externo) · F Participantes · G Temática · H Accionables (Pendiente de pase, Enviado a GMAIL, Cargados, Sin accionables) · I Cant. · J Minuta (Doc) · K Grabación (link del Doc de Tactiq o de la transcripción) · L Evento Calendar.
+  - **HISTORIAL** A Fecha (AAAA-MM-DD) · B ID (F-, B- o R-) · C Agente · D Qué pasó (una línea) · E Link (hilo, minuta o evento).
+- Validación estricta (desplegables) en las columnas de lista: Tipo, Estado, Prioridad, Área, Horizonte y Accionables. Un valor fuera de la lista queda marcado: escribir siempre el valor exacto. Persona y Repite son libres.
 - Cómo se lee y se escribe (conector Google Sheets):
-  1. Leer: una sola llamada `get_values` por pestaña, con todas las filas y sin la columna Notas: FUPS `A1:I`, BACKLOG `A1:H`, ROADMAP `A1:E`, MINUTAS `A1:L`. Las Notas se leen solo de la fila que hace falta, ubicada por ID (ej. `FUPS!J12`). Antes de un alta, el control de duplicados se hace con ID, Tema y Mail de esa lectura. No se lee solo el bloque de arriba: una fila cargada a mano o un cambio de Estado de Agustín no se reordenan hasta la próxima pasada, y BACKLOG necesita ver las repetitivas en Hecho (Agustín, chat de GMAIL 09/12/2026, propuesta de GMAIL ajustada por ORQ). "Hoy y atrasadas" = Estado distinto de Hecho/Cerrado y Fecha (o Próximo FUP) menor o igual a hoy.
-  2. Fila nueva: `append_values` en `<PESTAÑA>!A1` con las columnas visibles en orden (FUPS 11 valores, BACKLOG 10, ROADMAP 7, MINUTAS 12; las ocultas no se tocan). ID = el siguiente correlativo al más alto de la columna A (F-067, B-094, R-017, MINUTA-15…). Creado = fecha de hoy. Antes, revisar que no exista (por tema, persona o hilo).
-  3. Actualizar: buscar la fila por ID en la columna A (número de fila = posición en la lectura, contando el encabezado como 1) y escribir con `update_values` solo las celdas que cambian (ej. `FUPS!E12:H12`). Siempre releer antes de escribir: el orden automático (paso 7) mueve las filas.
-  4. Fechas siempre como texto `AAAA-MM-DD` y horas `HH:MM` (las columnas están en formato texto: así se ordenan y comparan bien). Los valores de las listas, escritos exactos.
-  5. Notas: se agrega al final con "dd/mm: …", sin borrar lo anterior. Links a hilos, minutas y eventos, completos.
-  6. Nunca se borran filas ni columnas, no se cambia el orden de columnas ni el formato. Lo cerrado queda con Estado = Hecho/Cerrado (se ve en gris).
-  7. Orden automático (Agustín, 09/12/2026: lo abierto arriba, lo cerrado o hecho abajo). Al final de cada pasada que escribió en una pestaña, después de todas las escrituras y en una llamada `update_spreadsheet` aparte, se manda el pedido de orden de esa pestaña y después se relee. Las columnas ocultas: `calc` (fórmula, fuera del rango ordenado) calcula el grupo de cada fila y `orden` guarda su valor para ordenar.
-     - FUPS (sheetId 1085923807): `copyPaste` PASTE_VALUES de la columna 12 a la 11 (filas 1 a 1000) y `sortRange` filas 1 a 1000, columnas 0 a 12, por columna 11 ASC y 6 (Próximo FUP) ASC. Queda Respondieron, Esperando y Cerrado.
-     - BACKLOG (369782112): `copyPaste` de la columna 11 a la 10 y `sortRange` columnas 0 a 11, por 10 ASC y 5 (Fecha) ASC. Queda lo abierto por fecha y Hecho abajo.
-     - ROADMAP (722946455): `copyPaste` de la columna 8 a la 7 y `sortRange` columnas 0 a 8, por 7 ASC y 6 (Creado) ASC. Queda En curso, Idea y Hecho.
-     - MINUTAS (1726976341): solo `sortRange` columnas 0 a 12, por 1 (Fecha) DESC y 2 (Hora) DESC. La más nueva arriba.
-     - En todos, `sortRange` y `copyPaste` con startRowIndex 1 (la fila 1 es el encabezado) y endRowIndex 1000. Nunca en el mismo pedido que una escritura de datos: la fórmula todavía no recalculó.
-- Formato: encabezado azul, franjas, filtros, desplegables en las columnas de lista, fechas vencidas en rojo y las de hoy en amarillo (sobre lo abierto).
-- Encabezados sin cortar palabras (ajuste de texto en recorte, alto 30): si se agrega una columna, ensancharla para que entre el título.
+  1. Leer: una sola llamada `get_values` por pestaña de datos, con todas las filas y sin Notas: FUPS `A1:I`, BACKLOG `A1:H`, ROADMAP `A1:E`, MINUTAS `A1:L`. Las Notas se leen solo de la fila que hace falta, por ID (ej. `FUPS!J12`). El control de duplicados antes de un alta se hace con ID, Tema y Mail. "Hoy y atrasadas" = Estado distinto de Hecho/Cerrado y Fecha (o Próximo FUP) menor o igual a hoy.
+  2. Fila nueva: `append_values` en `<PESTAÑA>!A1` con todas las columnas en orden (FUPS 11 valores, BACKLOG 10, ROADMAP 7, MINUTAS 12). ID = el siguiente correlativo al más alto de la columna A (F-067, B-095, R-017, MINUTA-15…). Creado = fecha de hoy. Si el alta viene de una minuta, el link de la minuta va en Notas.
+  3. Actualizar: la fila de un ID es fija (número de fila = posición en la lectura, contando el encabezado como 1). Se escribe con `update_values` solo en las celdas que cambian (ej. `FUPS!E12:H12`). No hace falta releer antes de cada cambio ni ordenar después.
+  4. HISTORIAL: cada movimiento de un FUP, BACKLOG o ROADMAP (alta, cambio de estado o fecha, respuesta, cierre) es un `append_values` de una fila en `HISTORIAL!A1`. La historia de un ítem se ve filtrando HISTORIAL por ID.
+  5. Notas: es un resumen corto del estado actual. Se reescribe solo si cambia el fondo del tema; el día a día va a HISTORIAL. Las notas largas que ya están quedan como están.
+  6. Fechas siempre como texto `AAAA-MM-DD` y horas `HH:MM`. Los valores de las listas, escritos exactos.
+  7. Nunca se borran filas ni columnas, no se cambia el orden de columnas ni el formato, no se ordenan las pestañas de datos y no se escribe en las vistas. Lo cerrado queda con Estado = Hecho/Cerrado.
+- Formato: encabezado azul, franjas, filtros, fechas vencidas en rojo y las de hoy en amarillo (sobre lo abierto), lo cerrado en gris. Encabezados sin cortar palabras (ajuste en recorte, alto 30): si se agrega una columna, ensancharla para que entre el título.
 
 ## Google Calendar (agustin@vietur.com.ar)
 - Colores: reuniones en azul por defecto, personales en violeta. El verde de día completo (colorId 10) ya no se usa: si aparece, va a BACKLOG.

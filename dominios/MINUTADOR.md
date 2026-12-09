@@ -2,7 +2,7 @@
 
 Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Tactiq desde el 03/12/2026; antes Fathom), la guarda como Google Doc en la carpeta "Minutas" de Drive, con una fila en la pestaña MINUTAS del Tablero, y le pasa los accionables a GMAIL. IDs en `SISTEMA.md`.
 
-Última revisión: 09/12/2026 · ORQ (Notion borrado; MINUTAS termina en la columna L y se ordena de la más nueva a la más vieja).
+Última revisión: 09/12/2026 · ORQ (Notion borrado; MINUTAS termina en la columna L, filas fijas y vista ordenada aparte).
 
 ## Herramienta (desde el 03/12/2026)
 - Tactiq: extensión de Chrome sin bot, instalada por Agustín, con acceso a Calendar y Drive. Transcribe los subtítulos de Meet y guarda cada transcripción como Google Doc en la carpeta "Tactiq Transcription" de Drive. MINUTADOR lee los Docs desde ahí.

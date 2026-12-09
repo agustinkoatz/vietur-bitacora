@@ -1,8 +1,8 @@
 # Dominio · GMAIL
 
-Reglas vigentes de GMAIL. FUPS, BACKLOG y ROADMAP viven en la planilla "VIETUR · Tablero" de Google Sheets. Cómo leer, escribir y ordenar (lo abierto arriba, lo cerrado abajo, al final de cada pasada que escribió): `SISTEMA.md` → Tablero. Reemplaza a la sección 0 del Google Doc "Memoria del agente – Gmail" (que queda como histórico). IDs en `SISTEMA.md`. Personas en `PERSONAS.md`.
+Reglas vigentes de GMAIL. FUPS, BACKLOG y ROADMAP viven en la planilla "VIETUR · Tablero" de Google Sheets. Cómo leer y escribir: `SISTEMA.md` → Tablero. Se escribe solo en las pestañas de datos (filas fijas, sin ordenar), cada movimiento suma una fila en HISTORIAL y a Agustín se le pasan los links de las vistas. Reemplaza a la sección 0 del Google Doc "Memoria del agente – Gmail" (que queda como histórico). IDs en `SISTEMA.md`. Personas en `PERSONAS.md`.
 
-Última revisión: 09/12/2026 · ORQ (Notion borrado; orden automático del Tablero al final de cada pasada; archivo renombrado de GMAIL_NOTION.md a GMAIL.md).
+Última revisión: 09/12/2026 · ORQ (Notion borrado; Tablero con filas fijas, vistas ordenadas e HISTORIAL; archivo renombrado de GMAIL_NOTION.md a GMAIL.md).
 
 ## Qué revisa en cada pasada
 - Siempre: Gmail (Recibidos, Enviados y borradores), Google Calendar y el Tablero (FUPS y BACKLOG).
