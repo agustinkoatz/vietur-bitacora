@@ -2,7 +2,7 @@
 
 El prompt completo está en la tarea programada `trig_01BdeB1BBNDq74y9gjv2sA9V` (sesión fija BRIEFING desde el 07/12/2026). Acá van las reglas que no están en el prompt.
 
-Última revisión: 07/12/2026 · ORQ (pase a sesión fija).
+Última revisión: 09/12/2026 · ORQ (el briefing va primero en el mail de GMAIL, con la plantilla original).
 
 - Modelo Sonnet, no Opus, para bajar el consumo. Cambios que suban el costo piden OK. Referencia: USD 1,00 por corrida (25/11).
 - Las notas se leen completas, no solo el comienzo (Agustín rechazó el recorte de lectura).
@@ -20,6 +20,7 @@ El prompt completo está en la tarea programada `trig_01BdeB1BBNDq74y9gjv2sA9V` 
 - 8 notas es un máximo, no una meta. Nada de notas previas a un hecho sin datos propios (formaciones probables, coberturas en vivo sin resultado).
 - Cada dato del radar sale de una nota leída hoy, nunca de un briefing anterior.
 - Si el briefing le llega a GMAIL después del Arranque, GMAIL lo manda en un mail aparte. En feriado, si el envío falla por el permiso de Gmail, BRIEFING deja borrador y avisa por ADA "BRIEFING EN BORRADOR".
+- Desde el 10/12/2026 GMAIL arma con el JSON el mail "BRIEFING + ARRANQUE DEL DÍA": el briefing va primero y con la plantilla original (`respaldos/briefing/mail_arranque.py` reusa la de `briefing.py`). Si cambia la plantilla de `/opt/briefing/briefing.py`, hay que actualizar también la copia de `respaldos/briefing/briefing.py`, porque de ahí toma el formato GMAIL.
 - Decidido que no: control propio a las 9:05. El briefing no se pasa a ningún agente salvo a GMAIL para el Arranque (04/12/2026).
 
 ## Desde el 04/12/2026 (reestructuración, orden de Agustín)

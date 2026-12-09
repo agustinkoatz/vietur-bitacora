@@ -2,7 +2,7 @@
 
 Reglas vigentes de GMAIL (antes "Gmail + Notion"). Reemplaza a la sección 0 del Google Doc "Memoria del agente – Gmail" (que queda como histórico). IDs en `SISTEMA.md`. Personas en `PERSONAS.md`.
 
-Última revisión: 04/12/2026 · ORQ (calibración de tono con el equipo y renovación mensual de la sesión, a pedido de Agustín).
+Última revisión: 09/12/2026 · ORQ (mail BRIEFING + ARRANQUE con el formato HTML original del briefing).
 
 ## Qué revisa en cada pasada
 - Siempre: Gmail (Recibidos, Enviados y borradores), Google Calendar y Notion (FUPS y BACKLOG).
@@ -162,8 +162,9 @@ Antes de mostrarle CUALQUIER borrador a Agustín (y siempre después de una comp
 - "Reunión Planificación" (jueves 12-13) la organiza Vanesa: no se toca.
 
 ## Arranque del día (mail de las 8:20)
-- Único mail del día, a agustin@vietur.com.ar, asunto "Arranque del día | <Día dd/mm>". Sin firma ni nombre del agente. Sin signo de pregunta de apertura.
-- Arriba de todo, bloque destacado "Infaltables de hoy" con las recurrentes de BACKLOG que caen ese día. Después, links a FUPS y BACKLOG. Secciones: urgentes, tareas de hoy y atrasadas, para responder o hacer, borradores sin enviar, FUP de hoy o vencidos (por persona), FUP que respondieron, FUP sin movimiento hace 7 días o más, plazos de los próximos 3 días hábiles, agenda de hoy con contexto, info@, cambios, dudas y sospechosos.
+- Único mail del día, a agustin@vietur.com.ar, asunto "BRIEFING + ARRANQUE DEL DÍA | <DÍA DD/MM>" en mayúsculas (desde el 10/12/2026). Sin firma ni nombre del agente. Sin signo de pregunta de apertura.
+- Formato (Agustín, 09/12/2026, decisiones/2026-12-09_0908_orq.md): todo el mail con el HTML original del briefing, armado con `respaldos/briefing/mail_arranque.py` (GMAIL escribe el arranque en Markdown simple y el script arma el HTML y el texto). Primero el briefing completo, tal cual lo mandó BRIEFING; después el arranque. Si no llegó el briefing, el script pone "Briefing no disponible hoy". El briefing atrasado de la pasada de las 11:20 sale con el mismo script (--solo-briefing), con el formato original.
+- En el arranque, arriba de todo, bloque destacado "0) Infaltables de hoy" con las recurrentes de BACKLOG que caen ese día. Antes, links a FUPS y BACKLOG. Secciones: urgentes, tareas de hoy y atrasadas, para responder o hacer, borradores sin enviar, FUP de hoy o vencidos (por persona), FUP que respondieron, FUP sin movimiento hace 7 días o más, plazos de los próximos 3 días hábiles, agenda de hoy con contexto, info@, cambios, dudas y sospechosos.
 - Cada ítem de mail con link al hilo. El lunes incluye el fin de semana. No corre sábado ni domingo.
 
 ## Nunca

@@ -11,7 +11,7 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 | Hora | Qué | Quién |
 |---|---|---|
 | 8:05 L-V | Arma el briefing y se lo pasa a GMAIL (en feriado, mail aparte) | BRIEFING |
-| 8:20 L-V | Mail "Arranque del día", con el briefing al final | GMAIL |
+| 8:20 L-V | Mail "BRIEFING + ARRANQUE DEL DÍA": primero el briefing, después el arranque, todo con el HTML original del briefing (desde el 10/12) | GMAIL |
 | 9:25 L-V sin feriados | Mail "Tu día" a cada vendedor (~9:28) | VENTAS (Google Cloud) |
 | 9:47 lun | Plan semanal de LinkedIn (3 borradores al chat) | LINKEDIN |
 | 10:12 jue | Carga de presupuestos de particulares en el Sheet de Davetur, aviso por ADA | PRESUPUESTOS EM |
