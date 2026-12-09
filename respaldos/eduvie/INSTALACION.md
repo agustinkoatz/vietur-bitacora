@@ -3,7 +3,7 @@
 ## Estado actual (07/12/2026)
 - Instalado en desarrollo@ (proyecto Apps Script "EDUVIE · Automatización", independiente). Disparador `tick` cada 5 minutos.
 - **Modo PRODUCCION** desde el 07/12/2026, después de la prueba aprobada por Agustín (decisiones/2026-12-07_1935_eduvie.md). Prueba limpiada con `limpiarPrueba()`.
-- Carpeta base "EDUVIE · Automatización" (1GCAlDZ76H9p7j6iIJ5_h3uuqSRySnsPP), compartida con agustin@ como editor. Modelos: inscripción 1CBFMLwzPEt0t9E4V9EhIz2uzlmroHrQ8fIqaGBg6Clw, encuesta 1dpSA69Q5qDJ7_we2NS0pKbaixN0vjJtYLQEGrRW1m0c (con encabezado y color VIE). Plantilla del certificado 1AAOK1IwdmQa_LhJX3Jzgr6ip7bZubDeRh5owKU6htDg (propiedad TPL_CERT).
+- Carpeta base "EDUVIE · Automatización" (1GCAlDZ76H9p7j6iIJ5_h3uuqSRySnsPP), compartida con agustin@ como editor. Modelos: inscripción 1CBFMLwzPEt0t9E4V9EhIz2uzlmroHrQ8fIqaGBg6Clw, encuesta 1dpSA69Q5qDJ7_we2NS0pKbaixN0vjJtYLQEGrRW1m0c (con encabezado y color VIE). Plantilla del certificado con N° de Eduvie 1y_-afV9K43MQ3E6-LsB0DvVCXVeqkxmf4fyb0lkvt5Y (CFG.TPL_CERT_ID, desde el 09/12/2026).
 - Propiedades del script: MODO, FOLDER_ID, TPL_INSC, TPL_ENC, TPL_CERT, PRUEBA_MAILS (casilla personal de Agustín para pruebas) y un estado `EDU|...` por Eduvie.
 - Aprendizajes: script.google.com falla con varias cuentas abiertas (usar incógnito); la API de Slides ignora el tamaño de página al crear (por eso la plantilla viene de un .pptx); las copias de un formulario nacen sin publicar y hay que publicarlas antes de configurarlas; el encabezado se copia del modelo tal como está al momento de crear el Eduvie.
 
@@ -12,7 +12,7 @@
 Lo hace Agustín entrando a la cuenta de Naty (desarrollo@vietur.com.ar). Lleva unos 10 minutos. Mientras no se apruebe la prueba, el script queda en **modo prueba**: solo procesa filas con "PRUEBA" en la columna Edición y solo manda mails a agustin@vietur.com.ar y a las casillas de la propiedad PRUEBA_MAILS.
 
 1. **Alias.** En Gmail de Naty, Configuración > Ver toda la configuración > Cuentas > "Enviar como". Tiene que figurar eduvie@vietur.com.ar. Si no está, el paso 7 frena con un aviso.
-2. **Fondo y plantilla del certificado.** Ya están en la carpeta del Calendario EDUVIES (Naty los puede leer): `EDUVIE - fondo certificado.jpg` (1wBkJzgQ8D7e0wdscAfdYuMY5ffeL1fZn) y "MODELO · Certificado Eduvie (no tocar)" (1AAOK1IwdmQa_LhJX3Jzgr6ip7bZubDeRh5owKU6htDg, convertida de `EDUVIE - plantilla certificado.pptx`). Si se pierden, se vuelven a subir desde esta carpeta del repo.
+2. **Fondo y plantilla del certificado.** Ya están en la carpeta del Calendario EDUVIES (Naty los puede leer): `EDUVIE - fondo certificado.jpg` (1wBkJzgQ8D7e0wdscAfdYuMY5ffeL1fZn) y "MODELO · Certificado Eduvie con N° (no tocar)" (1y_-afV9K43MQ3E6-LsB0DvVCXVeqkxmf4fyb0lkvt5Y, copia de la convertida de `EDUVIE - plantilla certificado.pptx` más el marcador {{NUM}}). Si se pierden, se vuelven a subir desde esta carpeta del repo.
    Ojo: script.google.com falla con varias cuentas abiertas. Hacer todo en una ventana de incógnito con solo la cuenta de Naty.
 3. **Proyecto nuevo.** Entrá a https://script.google.com > Nuevo proyecto. Ponele de nombre "EDUVIE · Automatización".
 4. **Manifiesto.** Configuración del proyecto (engranaje) > tildar "Mostrar el archivo de manifiesto appsscript.json en el editor". Volvé al Editor, abrí `appsscript.json` y reemplazá todo por el contenido de `appsscript.json` de esta carpeta.
