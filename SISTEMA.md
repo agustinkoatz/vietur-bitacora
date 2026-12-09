@@ -36,14 +36,28 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 - Trabajo: agustin@vietur.com.ar (Gmail, Calendar, Drive, Docs conectados en claude.ai).
 - GitHub: usuario `agustinkoatz`. Repos privados: `vietur-bitacora` (esta bitácora), `vietur-gerente-ventas`, `linkedin-agente`, `vietur-blog`.
 
-## Notion (centro de comando)
-- **FUPS** 📌 · página https://app.notion.com/p/4227be59807c8103be48cff4e760ca0f · base `4227be59807c81fbb4cce75dcd5bcc11` · data source `collection://4227be59-807c-81bf-ac34-000b2bc0a31f` · vistas "📋 Todos" `view://4227be59-807c-81b8-a469-000cb8001655` y "👥 Por persona".
-- **BACKLOG** 🗂️ · página https://app.notion.com/p/4227be59807c81709669ce5d3c622bed · base `4227be59807c81d99c8ecab318971257` · data source `collection://4227be59-807c-81a2-a065-000bce46393c`.
-  - Propiedades: Tarea, Tipo (Decisión, Tarea, Idea), Prioridad (Alta, Media, Baja), Estado (Pendiente, En curso, Hecho), Fecha, Repite (Cada miércoles, Cada jueves, Mensual día 1, 5, 7 y 25), Notas. Para sumar una opción a un select: ALTER COLUMN listando todas las existentes.
-  - Vistas: Lista `view://4227be59-807c-811c-b2eb-000cc1f002f8` · Por estado `view://4227be59-807c-81ef-ac90-000c17cd32d3` · Hoy y atrasadas `view://4237be59-807c-8143-9e93-000cbe7c3c19` · Calendario `view://4237be59-807c-81c1-9fbd-000c51028a75` · Sin fecha `view://4237be59-807c-81cc-9a86-000cb4ef8ac4` (vista vieja de las Sesiones 60', que Agustín dejó el 02/12/2026; BACKLOG ya no lleva tareas sin fecha: van a ROADMAP).
-  - Repetitivas: Minuta Reunión Gerencial, FUP Tareas Reunión Gerencial Pasada (jue); Comisiones Dpto Comercial, Factura VIE (día 1); Coord Reunión c/ Gustavo (día 5); Numbers (día 7); Ingresos/Egresos Newton, Facturación WL Newton (día 25).
-- Vistas para agentes (leer Notion sin el límite de SQL del plan, con query_data_sources en mode "view"): BACKLOG "Agente · Pendientes" `v=4257be59807c810da030000c80314c34` y "Agente · Repetitivas" `v=4257be59807c813c85b0000c3d5c43f3`; FUPS "Agente · Abiertos" `v=4257be59807c81e79126000c15abded7`; ROADMAP "Agente · Abiertas" `v=4257be59807c81188be7000c97d51055`. SQL solo para consultas puntuales.
-- **ROADMAP** 🧭 · página https://app.notion.com/p/4227be59807c8134a8c1eed0a4d3b7a4 · base `4227be59807c8178a9dde2dc7f553a36` · data source `collection://4227be59-807c-814b-b5c7-000b935bbdca`. Lo maneja Agustín.
+## Tablero (centro de comando, desde el 09/12/2026)
+FUPS, BACKLOG, ROADMAP y MINUTAS viven en la planilla de Google Sheets **"VIETUR · Tablero"** (Drive de agustin@, carpeta 5. Agentes IA). Reemplaza a Notion (Agustín, 09/12/2026, `decisiones/2026-12-09_1500_orq.md`). Las reglas de cada base no cambiaron: solo cambió el lugar.
+- spreadsheetId `1C8EsyIp3HrdflWiY5vHdkH8gDXvmMe7eVyZcAchEhN4` · link https://docs.google.com/spreadsheets/d/1C8EsyIp3HrdflWiY5vHdkH8gDXvmMe7eVyZcAchEhN4/edit
+- Pestañas (gid): FUPS `1085923807` · BACKLOG `369782112` · ROADMAP `722946455` · MINUTAS `1726976341`. Link directo a una pestaña: `https://docs.google.com/spreadsheets/d/1C8EsyIp3HrdflWiY5vHdkH8gDXvmMe7eVyZcAchEhN4/edit#gid=<gid>`.
+- Columnas (fila 1 = encabezado, congelada; el orden no se cambia):
+  - **FUPS** A ID (F-001…) · B Tema · C Persona · D Tipo (Equipo, Dirección, Externo) · E Estado (Esperando, Respondieron, Cerrado) · F Prioridad (Alta, Normal) · G Próximo FUP · H Último movimiento · I Mail (link completo al hilo) · J Notas · K Creado · L Notion (solo filas migradas).
+  - **BACKLOG** A ID (B-001…) · B Tarea · C Tipo (Tarea, Decisión, Idea) · D Estado (Pendiente, En curso, Hecho) · E Prioridad (Alta, Media, Baja) · F Fecha · G Hora (HH:MM, solo si tiene horario) · H Repite (Cada miércoles, Cada jueves, Mensual día 1, 5, 7 y 25) · I Notas · J Creado · K Notion.
+  - Repetitivas de BACKLOG hoy: Minuta Reunión Gerencial y FUP Tareas Reunión Gerencial Pasada (jueves) · Comisiones Dpto Comercial y Factura VIE (día 1) · Numbers (día 7) · Ingresos/Egresos Newton y Facturación WL Newton (día 25).
+  - **ROADMAP** A ID (R-001…) · B Iniciativa · C Área (Comercial, Marketing, Prensa, Tecnología, Equipo) · D Estado (Idea, En curso, Hecho) · E Horizonte (Este trimestre, Próximo trimestre, 2027, Sin definir) · F Notas · G Creado · H Notion.
+  - **MINUTAS** A ID (MINUTA-1…) · B Fecha · C Hora · D Reunión · E Tipo (Equipo, Dirección, Externo) · F Participantes · G Temática · H Accionables (Pendiente de pase, Enviado a GMAIL, Cargados, Sin accionables) · I Cant. · J Minuta (Doc) · K Grabación (link del Doc de Tactiq o de la transcripción) · L Evento Calendar · M Notion.
+- Cómo se lee y se escribe (conector Google Sheets):
+  1. Leer: `get_values` de la pestaña entera (ej. `BACKLOG!A1:K`). Es una sola llamada, sin límites de plan. "Hoy y atrasadas" = Estado distinto de Hecho/Cerrado y Fecha (o Próximo FUP) menor o igual a hoy.
+  2. Fila nueva: `append_values` en `<PESTAÑA>!A1` con todas las columnas en orden. ID = el siguiente correlativo al más alto de la columna A (F-067, B-094, R-017, MINUTA-15…). Creado = fecha de hoy. Antes, revisar que no exista (por tema, persona o hilo).
+  3. Actualizar: buscar la fila por ID en la columna A (número de fila = posición en la lectura, contando el encabezado como 1) y escribir con `update_values` solo las celdas que cambian (ej. `FUPS!E12:H12`). Siempre releer antes de escribir: si alguien ordenó o filtró, el número de fila cambia.
+  4. Fechas siempre como texto `AAAA-MM-DD` y horas `HH:MM` (las columnas están en formato texto: así se ordenan y comparan bien). Los valores de las listas, escritos exactos.
+  5. Notas: se agrega al final con "dd/mm: …", sin borrar lo anterior. Links a hilos, minutas y eventos, completos.
+  6. Nunca se borran filas ni columnas, no se cambia el orden de columnas ni el formato. Lo cerrado queda con Estado = Hecho/Cerrado (se ve en gris).
+- Formato: encabezado azul, franjas, filtros, desplegables en las columnas de lista, fechas vencidas en rojo y las de hoy en amarillo (sobre lo abierto).
+- La columna "Notion" queda solo durante el período de prueba; se borra cuando se borren las bases de Notion.
+
+## Notion (en desuso desde el 09/12/2026)
+- Ya no se lee ni se escribe. Queda como respaldo de solo lectura hasta que pasen las pruebas de la migración; después se borra (OK de Agustín del 09/12/2026). Data sources viejos, solo para el control final: FUPS `collection://4227be59-807c-81bf-ac34-000b2bc0a31f` · BACKLOG `collection://4227be59-807c-81a2-a065-000bce46393c` · ROADMAP `collection://4227be59-807c-814b-b5c7-000b935bbdca` · MINUTAS `collection://4257be59-807c-81e0-81c8-000b9fd31e10`.
 
 ## Google Calendar (agustin@vietur.com.ar)
 - Colores: reuniones en azul por defecto, personales en violeta. El verde de día completo (colorId 10) ya no se usa: si aparece, va a BACKLOG.
@@ -67,9 +81,10 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 - Manual de voz (respaldo de la skill): Google Doc `1jKZeyYBfFHyHsfyap2GqBaqzP4gwFBnooxBFMGe4lZE`.
 
 ## MINUTAS y transcripciones
-- MINUTAS (Notion): página https://app.notion.com/p/4257be59807c81fe883bc72ca211296f · base `4257be59-807c-81a7-8034-e6bdf9823829` · data source `collection://4257be59-807c-81e0-81c8-000b9fd31e10`.
-  - Propiedades: Reunión (título), Fecha, Participantes, Temática, Tipo (Equipo, Dirección, Externo), Accionables (Pendiente de pase, Enviado a GMAIL + NOTION, Cargados, Sin accionables), Cantidad accionables, Grabación (URL del Doc de Tactiq; antes Fathom), Evento Calendar (URL), N° (prefijo MINUTA).
-- Tactiq (desde el 03/12/2026): extensión de Chrome sin bot; transcripciones como Google Docs en la carpeta de Drive "Tactiq Transcription". Conector "Tactiq" en Claude, solo para listar reuniones (leer el contenido pide el plan Team). En MINUTAS, Grabación guarda el link del Doc.
+- Cada minuta es un Google Doc en la carpeta **"Minutas"** `1ONnQILhP544c4sTUTqM-zo2nGQLeFBqH` (dentro de 5. Agentes IA), con título `AAAA-MM-DD · <Reunión> (MINUTA-N)`, y una fila en la pestaña MINUTAS del Tablero (columnas en "Tablero"). El link de la minuta es el del Doc (columna J).
+  - Formato del Doc: título (la Reunión) · línea "MINUTA-N · dd/mm/aaaa HH:MM hs · Tipo" · Participantes · Temática · links a Grabación y Evento de Calendar · separador · origen (transcripción, dictado, sin grabación) · "Resumen" (viñetas cortas) · "Accionables" (qué, responsable, fecha y destino sugerido). Se crea subiendo Markdown con `create_file` (contentMimeType `text/markdown`, parentId de la carpeta Minutas): Drive lo convierte en Doc con títulos y viñetas.
+  - Las minutas 1 a 14 se migraron de Notion el 09/12/2026. Las de la Reunión Gerencial siguen aparte (carpeta de Drive de la sección Drive).
+- Tactiq (desde el 03/12/2026): extensión de Chrome sin bot; transcripciones como Google Docs en la carpeta de Drive "Tactiq Transcription". Conector "Tactiq" en Claude, solo para listar reuniones (leer el contenido pide el plan Team). En la pestaña MINUTAS, Grabación guarda el link del Doc de Tactiq.
 
 ## Dueño único por tipo de mail
 Cada tipo de mail lo procesa un solo agente. Hoy es solo documentación: los filtros y etiquetas de Gmail quedan para OK de Agustín (Agustín, 04/12/2026).
@@ -130,7 +145,7 @@ VIETUR es mayorista B2B y no le vende al público. Los particulares que cotizan 
 - Cuenta como importante: mail en Recibidos (sin Promociones, Social, Notificaciones ni Foros, y sin no-reply ni avisos automáticos) que Gmail marcó importante o destacado, o de un remitente de la lista `VIGIA_VIP` (propiedad del script, opcional, direcciones o dominios separados por coma).
 - Si hay algo, deja un comentario de revisión en el PR buzón `agustinkoatz/vietur-bitacora#2` con "ORIGEN: vigia-gmail", los ID de los hilos nuevos ("NUEVOS") y los de los hilos donde Agustín respondió o delegó ("ENVIADOS POR AGUSTÍN", desde el 09/12/2026; no cuenta lo que se manda solo a sí mismo), sin asuntos ni contenido. Eso despierta a la sesión GMAIL, suscrita a ese PR. Como mucho un aviso cada 5 minutos (junta lo que entre) y 60 por día (desde el 09/12/2026); pasado el tope, lo que siga queda para la pasada siguiente.
 - Ignorados (desde el 09/12/2026): sección "IGNORAR:" de la descripción del PR #2, una línea "- texto" por regla. Si el texto aparece en "remitente | asunto" (sin distinguir mayúsculas), ese mail no despierta a GMAIL. El script la relee cada 15 minutos y guarda la última buena en la propiedad VIGIA_IGNORAR. La mantiene ORQ sin pedir OK a Agustín.
-- Lo que el vigía no ve (borradores, agenda, Notion, mails no importantes) lo barre la pasada de GMAIL de las 14:20. Su salud la controla ORQ en la consolidación de las 19:37.
+- Lo que el vigía no ve (borradores, agenda, Tablero, mails no importantes) lo barre la pasada de GMAIL de las 14:20. Su salud la controla ORQ en la consolidación de las 19:37.
 - No mira fines de semana ni de noche (lo cubre el Arranque). No sabe de feriados: ese día GMAIL ignora los avisos. Si falla 3 veces seguidas, avisa por ADA ("VIGÍA: ...").
 - Cuando GMAIL se renueva, la sesión vieja se desuscribe del PR #2 y la nueva se suscribe (paso 4 y 5 de la renovación).
 

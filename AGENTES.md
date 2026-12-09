@@ -10,7 +10,7 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 | Nombre | Agente | Sesión |
 |---|---|---|
 | ORQ | Orquestador | `session_01Pa7M7i8kbivcgUX2CUsG3j` |
-| GMAIL | Asistente diario: Gmail, Calendar y Notion (FUPS, BACKLOG, ROADMAP) | `session_01Pa7M7h6GVyJzXSH4xeCxoC` |
+| GMAIL | Asistente diario: Gmail, Calendar y el Tablero (FUPS, BACKLOG, ROADMAP) | `session_01Pa7M7h6GVyJzXSH4xeCxoC` |
 | VENTAS | Gerente de Ventas IA | `session_01Pa7M7giud2ZzZRiPExnU1u` |
 | NEWTON PM | Newton PM | `session_01Pa7M7iGhqNWQFj1a8omqsq` |
 | BRIEFING | Briefing diario | `session_01Pa7M7g6cZMLQPhAyqQbZEj` |
@@ -67,7 +67,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 - **Permisos y límites:** presidente del sistema (ver Roles). Escribe en `vietur-bitacora` y cambia horarios, estado y texto de las tareas de todos. Las instrucciones de una tarea atada a otra sesión se las manda al agente para que las aplique desde su sesión.
 
 ### GMAIL
-- **Qué hace:** procesa Recibidos y Enviados de agustin@vietur.com.ar, carga y sigue FUP en Notion, rueda tareas repetitivas de BACKLOG, cruza Calendar, revisa borradores y manda el mail "Arranque del día".
+- **Qué hace:** procesa Recibidos y Enviados de agustin@vietur.com.ar, carga y sigue FUP en el Tablero (Google Sheets), rueda tareas repetitivas de BACKLOG, cruza Calendar, revisa borradores y manda el mail "Arranque del día".
 - **Dónde corre:** sesión `session_01Pa7M7h6GVyJzXSH4xeCxoC` ("GMAIL", desde el 04/12/2026). Reemplazó a `session_01Pa7M7gUAcBbeZbqXmQUbpR` ("GMAIL (vieja, no usar)", tareas apagadas, archivada el 04/12 a pedido de Agustín). Traspaso en `estado/TRASPASO_GMAIL_2026-12-04.md`.
 - **Renovación:** cada 20 días, a las 07:43, la hace ORQ completa (sesión nueva, traspaso, tareas, bitácora y aviso a todos los agentes). Próxima: lunes 14/12/2026 (`trig_01299fivC5bD8k1LcQxuvnb9`; se adelantó del 24/12 a pedido de Agustín el 09/12). Procedimiento en `prompts/orq_renovacion_gmail_20_dias.md`. Pedido de Agustín el 04/12/2026.
 - **Tareas programadas** (todas disparan en la misma sesión):
@@ -160,7 +160,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 - **Límites:** Gmail en solo lectura; mails solo con OK de Agustín. Solo toca la solapa VENTA EUROPAMUNDO.
 
 ### MINUTADOR
-- **Qué hace:** minuta las Google Meet de Agustín con la transcripción de Tactiq (desde el 03/12/2026), guarda la minuta en MINUTAS (Notion) y le pasa los accionables a Gmail + Notion.
+- **Qué hace:** minuta las Google Meet de Agustín con la transcripción de Tactiq (desde el 03/12/2026), guarda la minuta como Doc en la carpeta Minutas con su fila en la pestaña MINUTAS del Tablero y le pasa los accionables a GMAIL.
 - **Dónde corre:** sesión `session_01Pa7M7g2Na4ZgaoacJGgF67` ("MINUTADOR").
 - **Tareas programadas** (todas en su sesión):
   - "MINUTADOR · Revisión de reuniones (12:13 y 16:13)" · `trig_012PazVzVcQJu5gBwPhj7tRw` · L-V 12:13 y 16:13. Pasadas principales desde el 04/12/2026: minutan todas las reuniones terminadas sin minuta.

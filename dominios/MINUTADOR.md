@@ -1,6 +1,6 @@
 # Dominio · MINUTADOR
 
-Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Tactiq desde el 03/12/2026; antes Fathom), la guarda en la base MINUTAS de Notion y le pasa los accionables a GMAIL. IDs en `SISTEMA.md`.
+Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Tactiq desde el 03/12/2026; antes Fathom), la guarda como Google Doc en la carpeta "Minutas" de Drive, con una fila en la pestaña MINUTAS del Tablero (desde el 09/12/2026; antes Notion), y le pasa los accionables a GMAIL. IDs en `SISTEMA.md`.
 
 Última revisión: 04/12/2026 · ORQ (consolidación 19:37).
 
@@ -15,10 +15,10 @@ Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Ta
 2. MINUTADOR lee esos Docs.
 3. Las cruza con Google Calendar: solo eventos con Google Meet, organizados por Agustín o por otros.
 4. Arma la minuta: fecha, participantes, temática, resumen y accionables (qué, responsable, fecha y si va a FUPS, BACKLOG o ROADMAP).
-5. Crea la fila en MINUTAS (Notion).
+5. Crea el Doc de la minuta en la carpeta "Minutas" y la fila en la pestaña MINUTAS del Tablero (formato e IDs en `SISTEMA.md` → MINUTAS y Tablero). El link de la minuta es el del Doc.
 6. Le pasa los accionables a GMAIL con `send_message`, citando la entrada de `DECISIONES.md` del 27/11 sobre ese traspaso. Por cada accionable: qué hacer, responsable, fecha, link a la minuta y si sugiere FUPS, BACKLOG o ROADMAP. El destino final lo decide GMAIL. GMAIL carga directo en FUPS, BACKLOG o ROADMAP, sin pedir OK (Agustín, 27/11/2026). Si la próxima acción la tiene que hacer Agustín, sugiere BACKLOG. FUPS es solo para lo que Agustín espera de otro (Agustín, 04/12/2026).
-- GMAIL los carga en Notion. Ningún mail, invitación ni evento sale por un pedido de MINUTADOR sin OK de Agustín.
-- Detecta reuniones nuevas comparando los Docs de Tactiq con el campo Grabación de MINUTAS, que guarda el link del Doc.
+- GMAIL los carga en el Tablero. Ningún mail, invitación ni evento sale por un pedido de MINUTADOR sin OK de Agustín.
+- Detecta reuniones nuevas comparando los Docs de Tactiq con la columna Grabación de la pestaña MINUTAS, que guarda el link del Doc.
 
 ## Reglas de Agustín
 - Minutar todas sus reuniones de Google Meet, propias o de otros.
@@ -41,7 +41,7 @@ Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Ta
 ## Reunión Gerencial de los jueves (desde el 27/11/2026)
 - En el Calendar se llama "Reunión Planificación"; Agustín la llama "Reunión Gerencial". Jueves 12 a 13, presencial: no se transcribe.
 - MINUTADOR la minuta **solo cuando Agustín se lo pide por chat**, después de que termina la reunión (o cuando termine, si se movió en el Calendar). El contenido lo dicta Agustín: no inventar temas ni decisiones.
-- **No va a Notion.** Mantiene formato y ubicación: carpeta de minutas de Drive (ver `SISTEMA.md`).
+- **No va a la carpeta Minutas ni al Tablero.** Mantiene formato y ubicación: carpeta de minutas de Drive (ver `SISTEMA.md`).
 - Procedimiento (el mismo que usaba GMAIL):
   1. Buscar en la carpeta la última minuta "N. Reunion Gerencial DDMMAAAA" (la 22 es del 26/11/2026).
   2. Duplicarla con `copy_file` en la misma carpeta y titularla "N+1. Reunion Gerencial DDMMAAAA" (fecha de la reunión, sin barras ni guiones).

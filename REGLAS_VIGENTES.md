@@ -15,7 +15,7 @@ Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo regla
 - Un paso por vez, explicado simple, sin adelantar 20 cosas. Preguntas de configuración: multiple choice, de a una, con opción libre, avisando antes cuántas son.
 - Lo que Claude puede hacer solo, lo hace: Agustín solo carga claves, pagos y aprobaciones.
 - Si algo queda corriendo, avisar apenas termina. Sin reportes no pedidos, salvo los envíos programados de cada agente.
-- Agustín no lee Notion (FUPS, BACKLOG, ROADMAP, MINUTAS): lo que tenga que saber o decidir se le dice en el chat, por ADA o en un mail; no alcanza con dejarlo anotado.
+- Agustín no lee el Tablero (FUPS, BACKLOG, ROADMAP, MINUTAS, en la planilla "VIETUR · Tablero"; Notion ya no se usa): lo que tenga que saber o decidir se le dice en el chat, por ADA o en un mail; no alcanza con dejarlo anotado.
 
 ## 2. Escribir en nombre de Agustín
 - Todo texto que Agustín vaya a mandar o firmar se redacta con la skill `agustin-koatz-voz`. No aplica a los resúmenes que los agentes le mandan a él.

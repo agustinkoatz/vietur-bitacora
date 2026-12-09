@@ -6,7 +6,7 @@ Maneja el LinkedIn PERSONAL de Agustín para hacerlo conocido, sin fines de vent
 
 ## Alcance
 - Solo posts propios: ideas, redacción, calendario y publicación.
-- Fuera de alcance: bandeja de mensajes, comentarios en posts ajenos, respuestas a comentarios e invitaciones. Las notificaciones de LinkedIn que llegan por mail siguen siendo informativas para Gmail + Notion.
+- Fuera de alcance: bandeja de mensajes, comentarios en posts ajenos, respuestas a comentarios e invitaciones. Las notificaciones de LinkedIn que llegan por mail siguen siendo informativas para GMAIL.
 
 ## Reglas de Agustín
 - Ningún post se publica sin OK explícito de Agustín para ese post, en el chat del agente o por ADA.
