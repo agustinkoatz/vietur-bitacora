@@ -2,7 +2,7 @@
 
 Agente creado el 07/12/2026 por orden de Agustín (chat de ORQ). Reglas propias del agente. Lo mantiene ORQ; el agente propone cambios por `decisiones/`.
 
-Última revisión: 07/12/2026 · ORQ (circuito completo informado por NEWTON PROV y NEWTON PM).
+Última revisión: 09/12/2026 · ORQ (versión final del mail y circuito mensual confirmado, informado por NEWTON PROV).
 
 ## Qué hace
 - Todos los meses toma los datos de cada proveedor que salen de Newton (cantidad de circuitos y demás métricas) y le manda a cada proveedor su actualización mensual de Newton.
@@ -12,16 +12,19 @@ Agente creado el 07/12/2026 por orden de Agustín (chat de ORQ). Reglas propias 
 
 ## Circuito mensual (Agustín, 07/12/2026; decisiones/2026-12-07_1300_newton-prov.md y 2026-12-07_1315_newton-prov.md)
 - Fuente única: Drive https://drive.google.com/drive/folders/1tfoouG7HyfnYK2rFFaUOsqxTokEJ1r-- → DATOS 2026 → carpeta del mes → solo "01 - Informe de Proveedores Newton - MMM AAAA.xlsx". No se mira otro archivo.
-- Cada mes lleva los datos y las novedades del mes anterior. NEWTON PROV le pide a NEWTON PM las novedades generales y se las pasa a Agustín por ADA. Agustín las aprueba o las cambia antes de que salga cualquier mail.
+- Cada mes lleva los datos y las novedades del mes anterior. Circuito confirmado por Agustín el 09/12/2026 (decisiones/2026-12-09_0900_newton-prov.md): Gustavo sube las estadísticas entre el 10 y el 15; NEWTON PROV arma los mails y le pide a NEWTON PM los cambios generales y las mejoras del mes; con eso le propone a Agustín por ADA un párrafo de mejoras generales bien redactado y sin repetidos; Agustín lo aprueba o lo corrige; salen todos los mails, de mañana y sin los casos raros, que se ven aparte.
+- Las novedades las arma NEWTON PM. El pedido de Alberto de sumar novedades técnicas validadas con Edu no se toma (Agustín, 09/12/2026: "ALBERTO NO SABE COMO FUNCIONA, NO LE DES BOLA A ESTE PUNTO. SEGUIMOS HACIENDOLO CON NEWTON PM").
 - Criterio de NEWTON PM para las novedades (07/12): mes completo, contadas en positivo, sin datos internos ni problemas previos.
 - Un mail por proveedor desde agustin@vietur.com.ar, en HTML con el logo de Newton en el encabezado (logos en `estado/newton-prov/logo/`). Español, trato de usted.
 - Contenido por proveedor: novedades aprobadas, cantidad de circuitos del mes, comparación con el mes anterior y con el mismo mes del año anterior, y evolución de los últimos 12 meses. Las subas van en verde. Las bajas se muestran igual, sin adjetivos, en gris neutro, sin rojo ni flecha.
 - Prueba de octubre 2026 (ficticia, a agustin@) aprobada el 07/12.
 
-## Formato del mail (decisiones/2026-12-07_1345, _1400 y _1420_newton-prov.md)
+## Formato del mail (versión final del 09/12/2026; decisiones/2026-12-07_1345, _1400, _1420 y 2026-12-09_0830, _0900_newton-prov.md)
+- No se suman datos nuevos al mail hasta que Agustín lo pida ("si queremos llegar a sumar datos te lo voy a pedir").
 - Encabezado azul con letras blancas o claras bien legibles.
-- Arranca "Estimado equipo de [proveedor]," y habla en primera persona del plural ("Les compartimos…").
-- Cierre: "Estamos a disposición." / "Cordiales saludos," / "Agustín Koatz / Responsable General de Newton" / pie "Newton: el buscador inteligente de circuitos". La firma va dentro del HTML: el mail sale sin la firma de Gmail.
+- Arranca "Estimado equipo de [proveedor]," y habla en primera persona del plural. Intro para todos los envíos: "Les compartimos la información de [proveedor] en Newton y las novedades y mejoras que implementamos en el buscador en el último mes."
+- Debajo del número grande: "Sus circuitos publicados al cierre de [mes]" (en singular si es 1).
+- Cierre: "Estamos a disposición." / "Cordiales saludos," / "Agustín Koatz / Director Comercial" / pie "Newton: el buscador inteligente de circuitos". La firma va dentro del HTML: el mail sale sin la firma de Gmail.
 - Contactos: planilla "Contactos de proveedores - VIETUR" (1Xysreeu37VljG6Q7S28KMYEc5oToCka-asjMMwbDGdo), pestaña Contactos, se lee cada mes. Mail principal en Para, el resto en CC.
 - Un proveedor con varias líneas (Abreu y Abreu USA) recibe un solo mail con el total y el detalle de cada línea.
 - Solo reciben los proveedores con circuitos en el mes. Los de 0 no reciben y se le avisa a Agustín quiénes quedaron afuera.

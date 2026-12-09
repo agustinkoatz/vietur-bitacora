@@ -2,7 +2,7 @@
 
 Carga mensual del reporte de ventas que Europamundo le manda a VIETUR en la solapa VENTA EUROPAMUNDO de la planilla Numbers. IDs en `SISTEMA.md`.
 
-Última revisión: 03/12/2026 · ORQ (revisión del sistema y consolidación 19:37).
+Última revisión: 09/12/2026 · ORQ (registro en decisiones/ y disparo por GMAIL, informado por REPORTE EM).
 
 ## Proceso (sin tarea programada: lo dispara GMAIL cuando llega el reporte, o Agustín a pedido)
 1. En Gmail (agustin@vietur.com.ar), buscar "Reporte de Ventas VIETUR (ARGENTINA) del DD/MM/AAAA al DD/MM/AAAA". Lo manda comercial@europamundo.com a Alberto, Vanesa y Carmen Ramírez; Vanesa se lo reenvía a Agustín (lo habitual); Agustín pidió que Europamundo se lo mande directo, así que puede llegar de las dos formas. GMAIL lo detecta y avisa a REPORTE EM con remitente, asunto y mes. Una versión por mes.
@@ -13,7 +13,7 @@ Carga mensual del reporte de ventas que Europamundo le manda a VIETUR en la sola
    - Comparación: por métrica, filas 2026 / 2025 / VAR. % pegadas (plazas netas, vendidas, pax viajados, Clásica plazas netas y Clásica pax). Canceladas: filas 2026 / 2025 / DIF. (diferencia absoluta), porque las bases chicas dan porcentajes sin sentido (03/12/2026). Las series Concursos, KANNAK y Land Cruise (0 en 23 meses) no se muestran (03/12/2026). ACUM. COMP. suma solo los meses que existen en los dos años.
    - Todo por fórmula (SUM, IF/SUMPRODUCT), separador ";" por el locale es_ES.
 4. Verificar releyendo la solapa: los totales por Serie tienen que cerrar con el TOTAL del reporte.
-5. Registrar en `DECISIONES.md` el mes cargado y cualquier diferencia entre la columna "Año Anterior" y el cierre original ya cargado, y avisarle a Agustín en una línea.
+5. Registrar en `decisiones/` (archivo nuevo) el mes cargado y cualquier diferencia entre la columna "Año Anterior" y el cierre original ya cargado, y avisarle a Agustín en una línea por ADA.
 6. Un link de Gmail web (…#inbox/FMfcg…) no sirve para la API: buscar por asunto con el mes.
 - Decidido que no (03/12/2026): tarea programada propia para buscar el reporte.
 - Datos cargados: ene-2025 a nov-2026 (nov 2026: 40 plazas netas, 60 vendidas y 20 canceladas, 28 pax viajados; reenviado por Vanesa el 1/12). En el reporte nuevo, nov 2025 figura con 100 netas contra 99 del cierre original: se mantiene el original. Feb-jul y nov 2025 salen del Excel "Europamundo_Vietur_2025.xlsx" que mandó Vanesa el 27/11.
@@ -35,7 +35,7 @@ Carga mensual del reporte de ventas que Europamundo le manda a VIETUR en la sola
 - Se le pidió a Vanesa (26/11) que Europamundo sume a Agustín al envío directo. Sin respuesta. Hoy los reportes dependen de que Vanesa los reenvíe.
 - Europamundo corrige meses anteriores (diferencias de 1 a 7 plazas): se usa el cierre original.
 - Si cambia el locale de la planilla, revisar las fórmulas.
-- Sin tarea programada: la carga depende de que Agustín la pida.
+- Sin tarea programada propia: desde el 03/12/2026 la carga arranca cuando GMAIL detecta el reporte y le avisa a REPORTE EM (paso 1).
 
 ## Desde el 04/12/2026 (reestructuración, orden de Agustín)
 - Roles: ORQ presidente, GMAIL CEO, cada uno de los demás solo su función (AGENTES.md → Roles).

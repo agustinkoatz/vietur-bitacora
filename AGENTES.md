@@ -2,7 +2,7 @@
 
 Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente, una tarea programada o cambiás un horario, avisale a ORQ para que lo registre acá.
 
-Última revisión: 07/12/2026 · ORQ (alta de NEWTON PROV y EDUVIE).
+Última revisión: 09/12/2026 · ORQ (REPORTE EM lo dispara GMAIL; decisiones en decisiones/, no en DECISIONES.md).
 
 ## Nombres (desde el 03/12/2026)
 Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Usar siempre estos nombres. Agustín también dice "Daily Work" o "CEO" (GMAIL), "PM de Newton" (NEWTON PM, así desde el 07/12/2026 para distinguirlo de NEWTON PROV) y "Gerente de Ventas" (VENTAS). Los nombres quedan como están (Agustín, 03/12/2026).
@@ -85,7 +85,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
   - Cloud Scheduler `resumen-diario-1830` (L-V 18:30, sin feriados) → Cloud Run job `resumen-diario`. Mail "Resumen de ventas · <día> dd/mm" (viernes: "diario + semanal") solo a agustin@ (Lula estuvo en copia del 30/11 al 01/12/2026; sale el 02/12 y sigue con su mail de las 9:28).
   - Cloud Scheduler `manana-vendedores-0925` (L-V 9:25, sin feriados) → Cloud Run job `manana-vendedores`. Mail "Tu día · <nombre>" a cada vendedor (~9:28), desde el 1/12/2026.
 - **Memoria:** `CLAUDE.md` del repo `vietur-gerente-ventas` + documento de definición https://claude.ai/artifact/DHpYeCTN2KMU7A24h8fATs.
-- **Bitácora:** conectado desde el 25/11/2026 (lee todo; escribe solo en `DECISIONES.md`).
+- **Bitácora:** conectado desde el 25/11/2026 (lee todo; escribe solo archivos nuevos en `decisiones/`).
 - **Costo:** ~USD 0,02-0,05 por día L-J, ~USD 0,15-0,25 el viernes (crédito prepago de Anthropic, sin recarga automática).
 - **Límites:** solo lectura de casillas; envío solo a agustin@. Desde el 30/11/2026 también manda mails a los vendedores (ventas@, ventas1@, ventas3@, ventas5@), aprobado por Agustín. Escribe en la PLANILLA COTIZACIONES, solo en la pestaña "2026 IA" (desde el 30/11/2026, en prueba). Pedidos de IA > USD 0,50 piden OK.
 
@@ -96,7 +96,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
   - "Newton PM - Resumen semanal viernes" · `trig_016aycM1ajNRYeRc9SQyrvBU` · viernes 17:30. Manda el resumen a Agustín y deja la versión para Alberto como borrador en Gmail. Termina con "Sale a Alberto a las 18:30, salvo que me digas que no".
   - "Newton PM - Envío a Alberto viernes 18:30" · `trig_01QgcieEgA7bALfzSVqeLh5e` · viernes 18:30. Manda el borrador salvo que exista `estado/newton/veto-AAAA-MM-DD.md`, que NEWTON PM crea si Agustín le dice "no a Alberto" (chat o ADA).
 - **Memoria:** Google Doc "Newton | Historial de resúmenes semanales" (`1zr_57QoClJHvNZ9syn2tXRy0QJKRB4nik1gDjIYKX5w`).
-- **Bitácora:** conectado desde el 25/11/2026 (lee todo; escribe solo en `DECISIONES.md`).
+- **Bitácora:** conectado desde el 25/11/2026 (lee todo; escribe solo archivos nuevos en `decisiones/`).
 - **Límites:** el resumen a agustin@ (17:30) y la versión informativa a Alberto (acrupnicoff@, 18:30, con ventana de veto) desde la casilla de Agustín y con su firma. Trello en lectura.
 - **Ojo:** no archivar su sesión: ahí caen el resumen y las consultas ad hoc.
 
@@ -134,7 +134,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 - **Dónde corre:** sesión `session_01Pa7M7gLunZMuKat5FFgVVh` ("VIE NEWS").
 - **Corre por evento** desde el 04/12/2026: GMAIL detecta los textos de Producto y se los pasa por send_message. Procedimiento en `estado/fase2-textos/VIE_NEWS_por_evento.md`.
 - **Tareas programadas:** ninguna fija: corre por evento, cuando GMAIL le pasa los textos de Producto (ver `estado/fase2-textos/VIE_NEWS_por_evento.md`). Control de corte única `trig_01XR3ywVRJyag9YSEX5xYfa9` · 18/12/2026 19:00: cuenta las correcciones que Producto aceptó.
-- **Bitácora:** conectado desde el 25/11/2026 (lee todo; escribe solo en `DECISIONES.md`).
+- **Bitácora:** conectado desde el 25/11/2026 (lee todo; escribe solo archivos nuevos en `decisiones/`).
 - **Límites:** no envía, no responde, no crea borradores. Solo crea/aplica la etiqueta "VIE NEWS-revisado". Avisa por ADA cuando hay revisión.
 
 ### PRESUPUESTOS EM · Presupuestos Europamundo (línea Davetur)
@@ -144,15 +144,15 @@ Agrupan a los agentes por área, igual que en el mapa visual.
   - "Europamundo: cargar particulares al Sheet (jueves)" · `trig_01HRnXfeumK9A7XtuggHyYtd` · jueves 10:12. Avisa por ADA cuántos cargó y lo raro (duplicados, datos vacíos). Push apagada por Agustín desde claude.ai el 04/12/2026.
   - Fuera de Claude: activador del Apps Script `enviarMailsAutomatico`, jueves 11:00 a 11:30 (corre como ventas@davetur.com.ar).
 - **Memoria:** `dominios/PRESUPUESTOS_EUROPAMUNDO.md`. Prompt en `prompts/` con credenciales redactadas.
-- **Bitácora:** conectado desde el 27/11/2026 (lee todo; escribe en `DECISIONES.md` y en su copia de `prompts/`).
+- **Bitácora:** conectado desde el 27/11/2026 (lee todo; escribe archivos nuevos en `decisiones/` y su copia de `prompts/`).
 - **Límites:** no manda mails; no toca otras filas del Sheet; no borra. La clave del portal vive solo en el prompt real de la tarea.
 
 ### REPORTE EM · Reporte Ventas Europamundo
 - **Qué hace:** carga el reporte mensual de ventas de Europamundo (plazas y pax por Serie) en la solapa VENTA EUROPAMUNDO de la planilla Numbers, con comparación contra el año anterior.
 - **Dónde corre:** sesión `session_01Pa7M7iN7GeaRqEvm1b6nBL` ("REPORTE EM").
-- **Tareas programadas:** ninguna. Trabaja a pedido; el reporte llega entre el 1 y el 5 de cada mes.
+- **Tareas programadas:** ninguna. Arranca cuando GMAIL detecta el reporte (llega entre el 1 y el 5 de cada mes) y le avisa, o a pedido de Agustín.
 - **Memoria:** `dominios/REPORTE_VENTAS_EUROPAMUNDO.md`.
-- **Bitácora:** conectado desde el 27/11/2026 (lee todo; escribe solo en `DECISIONES.md`).
+- **Bitácora:** conectado desde el 27/11/2026 (lee todo; escribe solo archivos nuevos en `decisiones/`).
 - **Límites:** Gmail en solo lectura; mails solo con OK de Agustín. Solo toca la solapa VENTA EUROPAMUNDO.
 
 ### MINUTADOR
@@ -165,7 +165,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
   - A pedido por ADA: "minutá la de recién".
 - **Estado:** en producción desde el 27/11/2026. La única minuta de grabación (MINUTA-2, 30/11) se hizo a pedido por chat, no sola: el circuito automático con Tactiq todavía no armó ninguna minuta sola (al 03/12). Corte el 17/12/2026.
 - **Memoria:** `dominios/MINUTADOR.md`.
-- **Bitácora:** conectado desde el 27/11/2026 (lee todo; escribe en `DECISIONES.md` y en su copia de `prompts/`).
+- **Bitácora:** conectado desde el 27/11/2026 (lee todo; escribe archivos nuevos en `decisiones/` y su copia de `prompts/`).
 - **Límites:** no usa Gmail. No carga accionables: se los pasa a GMAIL. La Reunión Gerencial de los jueves la minuta solo a pedido de Agustín por chat y va a Drive, no a MINUTAS.
 
 ### LINKEDIN · LinkedIn personal
@@ -176,7 +176,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
   - "LinkedIn · Publicación (ma-mi-ju)" · `trig_01G3GLMAf3yK2N6BtiK5QzxN` · ma, mi y ju 11:07. Publica solo lo aprobado; sin OK, avisa por ADA y no publica.
   - Aviso único de vencimiento del token · `trig_01Fttz4FVnxwEriGg1E41xyA` · 18/01/2027 9:41.
 - **Memoria:** `dominios/LINKEDIN.md` y el repo linkedin-agente. Prompts en `prompts/`.
-- **Bitácora:** conectado desde el 29/11/2026 (lee todo; escribe en `DECISIONES.md` y en su copia de `prompts/`).
+- **Bitácora:** conectado desde el 29/11/2026 (lee todo; escribe archivos nuevos en `decisiones/` y su copia de `prompts/`).
 - **Límites:** nada se publica sin OK de Agustín para ese post; solo API oficial; nada confidencial ni inventado; no envía mails. Costo estimado ~USD 6 por mes.
 
 ### TELEGRAM · Cartero
@@ -194,7 +194,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 
 1. Nombre, qué hace, sesión, tareas programadas (ID y horario), memoria propia, permisos y límites.
 2. ORQ le manda el protocolo de arranque y cierre.
-3. Entrada en `DECISIONES.md`: fecha, "alta de agente", quién lo pidió.
+3. Archivo nuevo en `decisiones/`: fecha, "alta de agente", quién lo pidió.
 
 
 Limpieza 04/12/2026 (orden de Agustín, "BORRA TODO LO QUE NO SE USE"): ORQ borró las 46 tareas pausadas o ya disparadas de todos los agentes. Regla desde ahora: lo que se reemplaza o deja de usarse se borra, no se pausa. Las instrucciones de las tareas borradas quedan en `estado/foto-2026-12-04/tareas/` y en `prompts/`.
