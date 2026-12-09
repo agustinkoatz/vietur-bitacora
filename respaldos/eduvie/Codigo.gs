@@ -37,7 +37,7 @@ const CFG = {
   FONDO_CERT: 'EDUVIE - fondo certificado.jpg',
   // Plantilla del certificado con la medida exacta (562,2 x 357,24 pt), convertida desde "EDUVIE - plantilla certificado.pptx".
   // La API de Slides ignora el tamaño de página al crear, por eso crearPlantillaCertificado_ queda solo como respaldo.
-  TPL_CERT_ID: '1AAOK1IwdmQa_LhJX3Jzgr6ip7bZubDeRh5owKU6htDg',
+  TPL_CERT_ID: '1y_-afV9K43MQ3E6-LsB0DvVCXVeqkxmf4fyb0lkvt5Y', // con {{NUM}} (N° de Eduvie) después de "EDUVIE", desde el 09/12/2026
   LOGO_ID: '1efVmw58HVde3bYZGZzr9hAIpbRrbZQ3H', // LOGO VIETUR BLANCO HORIZONTAL TRANSPARENTE.png (sobre la franja azul)
   COLOR: '#0B3D91',
   COLOR2: '#1E9BD7',
@@ -113,7 +113,7 @@ function limpiarPrueba() {
 
 /** Genera un certificado de muestra y lo manda a CFG.AVISO_ERRORES, para revisar el diseño. */
 function probarCertificado() {
-  const pdf = generarCertificado_('Natalia Godino', '"Novedades del destino Dubai"', fechaLarga_(new Date()));
+  const pdf = generarCertificado_('Natalia Godino', '"Novedades del destino Dubai"', fechaLarga_(new Date()), 'N° 1079');
   GmailApp.sendEmail(CFG.AVISO_ERRORES, 'Eduvie · certificado de muestra', 'Adjunto el certificado de muestra.',
     { from: CFG.FROM, name: CFG.FROM_NAME, attachments: [pdf] });
 }
@@ -473,7 +473,7 @@ function procesarEncuestas_(st, ev, ss) {
     } else if (!puedeEnviar_(mail)) {
       res = 'Bloqueado (modo prueba)';
     } else {
-      const pdf = generarCertificado_(nombre + ' ' + apellido, textoCert, fechaCert);
+      const pdf = generarCertificado_(nombre + ' ' + apellido, textoCert, fechaCert, numEduvie_(ev.edicion));
       res = enviar_(mail, 'Tu certificado · Eduvie ' + ev.edicion, ...mailCertificado_(nombre, ev), [pdf]);
       yaCertificados.add(mail);
     }
@@ -499,15 +499,16 @@ function crearEvento_(ev, ini, fin, zoom) {
 
 /* ============================== CERTIFICADO ============================== */
 
-function generarCertificado_(nombreCompleto, texto, fecha) {
+function generarCertificado_(nombreCompleto, texto, fecha, num) {
   const props = PropertiesService.getScriptProperties();
-  const tmp = DriveApp.getFileById(props.getProperty('TPL_CERT')).makeCopy('tmp certificado ' + nombreCompleto, subcarpeta_('tmp'));
+  const tmp = DriveApp.getFileById(CFG.TPL_CERT_ID || props.getProperty('TPL_CERT')).makeCopy('tmp certificado ' + nombreCompleto, subcarpeta_('tmp'));
   try {
     const p = SlidesApp.openById(tmp.getId());
     const s = p.getSlides()[0];
     s.replaceAllText('{{NOMBRE}}', nombreCompleto);
     s.replaceAllText('{{TEXTO}}', texto);
     s.replaceAllText('{{FECHA}}', fecha);
+    s.replaceAllText('{{NUM}}', num || '');
     // Achicar letra si el texto es largo, para que no pise la fecha.
     s.getShapes().forEach(sh => {
       const t = sh.getText().asString().trim();
@@ -829,6 +830,12 @@ function textoCertificadoPorDefecto_(tema) {
   if (partes.length > 1 && partes[0].length < 40) partes = partes.slice(1);
   if (partes.length > 1 && partes[partes.length - 1] === partes[partes.length - 1].toUpperCase()) partes = partes.slice(0, -1);
   return '"' + partes.join(' - ').replace(/^["“]+|["”]+$/g, '').trim() + '"';
+}
+
+/** "N° 1079" a partir de la columna Edición; vacío si no tiene número (por ejemplo "VIETUR te cuenta"). */
+function numEduvie_(edicion) {
+  const m = String(edicion || '').match(/\d+/);
+  return m ? 'N° ' + m[0] : '';
 }
 
 function nombreCorto_(ev) { return (ev.edicion + ' ' + ev.tema).replace(/[\\/:*?"<>|]/g, '').slice(0, 80); }
