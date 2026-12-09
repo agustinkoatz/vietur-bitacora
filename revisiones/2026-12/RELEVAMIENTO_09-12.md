@@ -27,4 +27,4 @@ Respondieron los 12 agentes. Respuestas completas en el chat de ORQ (sin datos d
 13. VIE NEWS deja el borrador de respuesta a Producto en Gmail.
 14. VENTAS: "cotización para mejorar" por vendedor los viernes (USD 0,15-0,20 por semana).
 
-Estado: esperando respuesta de Agustín.
+Estado: Agustín respondió el 09/12 (decisiones/2026-12-09_1830_orq.md). Se aplica con prompts/orq_aplicar_relevamiento_2026-12-09.md cuando él lo pegue.
