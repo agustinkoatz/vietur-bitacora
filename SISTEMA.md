@@ -2,7 +2,7 @@
 
 Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciales: las claves y los datos de facturación no van acá.
 
-Última revisión: 07/12/2026 · ORQ (NEWTON PROV y renombre a NEWTON PM).
+Última revisión: 09/12/2026 · ORQ (recibe de REGLAS el detalle de Telegram y el candado de Davetur).
 
 ## Mapa visual para Agustín
 - Wiki "Mapa de tus agentes": https://claude.ai/artifact/JbPz9dWW1EKr3bfQKkVagS (privada). La mantiene ORQ: cuando cambia un agente, un horario o un vencimiento, se actualiza en la consolidación de las 19:37. Fuente en `respaldos/mapa-agentes.html`.
@@ -90,6 +90,7 @@ Cada tipo de mail lo procesa un solo agente. Hoy es solo documentación: los fil
 
 ## Davetur (línea propia, separada de Comercial VIETUR)
 VIETUR es mayorista B2B y no le vende al público. Los particulares que cotizan en el portal de Europamundo se contactan desde Davetur (ventas@davetur.com.ar), que funciona como agencia minorista. Piezas de la línea: PRESUPUESTOS EM (carga de los jueves 10:12) y el Sheet de Davetur con su Apps Script (mails de los jueves 11:00 a 11:30). IDs abajo, en "Europamundo".
+- Pendiente: el candado de validación del Sheet antes de los mails de los jueves (la autorización permanente de esos mails rige igual).
 
 ## Europamundo
 - Portal: europamundo-online.com (hosts permitidos en el environment Default). Usuario dedicado; la clave vive solo en el prompt de `trig_01HRnXfeumK9A7XtuggHyYtd`.
@@ -115,6 +116,7 @@ VIETUR es mayorista B2B y no le vende al público. Los particulares que cotizan 
 
 ## Telegram (canal de Agustín con los agentes)
 - Bot **ADA** (@ada_adola_bot), creado por Agustín. Solo atiende su chat (fijado con el primer mensaje).
+- TELEGRAM le lleva cada mensaje de Agustín al agente que corresponde, con sus palabras literales. Los mails y el chat de cada agente siguen funcionando igual que siempre; ADA es un canal más.
 - **Ida (Agustín → agentes):** script de Google Apps Script "TELEGRAM · ADA" en la cuenta agustin@vietur.com.ar (código: `respaldos/telegram/Codigo.gs`). Cada 1 minuto lee el bot, transcribe los audios con Gemini (capa gratis; Google puede usar el audio para mejorar sus productos) y deja el mensaje como comentario de revisión en el PR buzón `agustinkoatz/vietur-bitacora#1` (no se mergea ni se cierra). La sesión TELEGRAM está suscrita a ese PR y lo reparte. Demora típica 1-2 minutos.
 - **Vuelta (agentes → Agustín):** cualquier sesión le escribe a Agustín por ADA con:
   `curl -sL "https://script.google.com/macros/s/AKfycbyjyuXC2Q7KEi7V9buG2I57kVjcCvWAbnmNHfCEQpVfq-HX5p6vqVgaLy9r9mXmyw42SQ/exec" -H "Content-Type: application/json" -d '{"from":"AGENTE","text":"..."}'`
