@@ -2,7 +2,7 @@
 
 Control interno de ORQ. No lo editan los demás agentes.
 
-- Última consolidación: 07/12/2026 19:37, hasta decisiones/2026-12-07_2045_eduvie.md inclusive (marca en decisiones/_consolidado_hasta.txt). Hash previo a la consolidación: f97a36b.
+- Última consolidación: 09/12/2026 19:37, hasta decisiones/2026-12-09_2115_eduvie.md inclusive (marca en decisiones/_consolidado_hasta.txt). Hash previo a la consolidación: 9aa3f01. Pendiente: 1830_orq (respuestas al relevamiento) se aplica cuando Agustín pegue prompts/orq_aplicar_relevamiento_2026-12-09.md. Consulta abierta por ADA: Tip Travel (la pasada le saca INBOX).
 - Riesgos aceptados por Agustín (04/12/2026, decisiones/2026-12-04_2041_orq.md), no volver a proponerlos salvo error real: GMAIL concentrando tareas, la cadena BRIEFING → GMAIL, el envío automático a Alberto de los viernes y la demora de MINUTADOR sin despertadores.
 - La consolidación diaria (L-V 19:37) toma los archivos de decisiones/ posteriores a esa marca. DECISIONES.md está congelado desde el 04/12/2026.
 

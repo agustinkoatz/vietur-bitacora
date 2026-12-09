@@ -27,6 +27,7 @@ Agente creado el 07/12/2026 por orden de Agustín (chat de ORQ). Reglas propias 
 - El script no escribe latidos en la bitácora: el control es la columna M y los mails de error a agustin@.
 - Hoja (decisiones/2026-12-07_2045_eduvie.md): todas las columnas con el mismo formato (Arial Narrow 10, centrado, bordes negros, encabezado en negrita). Colores para Naty: verde = lo completa ella (Fecha, Hora, Edición, Temática, Disertante, Link de Zoom), gris = automático. Solapas 2026 y 2027. Las solapas de años nuevos las prepara solo el script (prepararSolapa_), en producción desde el 09/12/2026.
 - Certificado con el N° de Eduvie (Agustín, 09/12/2026, decisiones/2026-12-09_1200 y _1205_eduvie.md): después de "Por su participación en el EDUVIE" va "EDUVIE N° 1079" (Arial 14 negrita), tomado de la columna Edición; si la fila no tiene número, queda vacío. Plantilla en SISTEMA.md → Eduvie. En producción, probado por Agustín con probarCertificado.
+- En pausa hasta que Agustín lo retome (09/12/2026, "Olvidate x ahora de esos 2 temas"): publicar las grabaciones en YouTube y la consulta de FA Viajes sobre el Eduvie ONVIA. No se proponen ni se recuerdan.
 - Descartado (Agustín, 09/12/2026): la propuesta de Alberto de cambiar la palabra clave por una frase de producto o renombrarla. No se vuelve a proponer.
 
 ## Límites

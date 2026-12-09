@@ -23,7 +23,7 @@ A2. Respuestas puntuales, a cada agente por send_message, y a la bitácora cuand
   - MINUTADOR (P4): la minuta del 04/12 con Sofía Deane no se borra. La reunión con Estefanía Repetti se descarta.
   - PRESUPUESTOS EM (P5): sí a los dos criterios. Los mails de dominio de empresa no se mandan, y los de viajes ya salidos tampoco. Al dominio.
   - VENTAS (P6): sí, que compare "2026" con "2026 IA" y le dé a Agustín la recomendación para contestar sí o no.
-  - EDUVIE (P7): que se olvide de YouTube y de quién atiende eduvie@ hasta que Agustín lo retome.
+  - EDUVIE (P7): sigue en pausa lo que Agustín le dijo el 09/12 (YouTube y la consulta de FA Viajes sobre el Eduvie ONVIA), ya anotado en su dominio. No se retoma hasta que Agustín avise.
   - P8: las respuestas de particulares a ventas@davetur las atiende Uri (vuelve el 10/12). Va a PERSONAS y al dominio de PRESUPUESTOS EM. La caída de Europamundo no es un FUP: que GMAIL no cargue nada.
   - BRIEFING (8): no cambia nada del criterio de notas. Sigue la prioridad a operadores mayoristas competidores, y si no hay, está bien.
   - 9 NO se aplica (publicar LinkedIn en sesión nueva por disparo): crearía una sesión nueva por publicación, 3 por semana, justo el desorden que no quiero. En su lugar se renueva la sesión de LINKEDIN (Fase D).
