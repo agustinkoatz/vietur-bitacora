@@ -1,0 +1,14 @@
+[
+ {
+  "titulo": "Búsquedas más rápidas",
+  "texto": "La página de inicio de Newton carga en menos de 1 segundo y las búsquedas con filtros responden en 2,5 a 3 segundos. El catálogo completo, con más de 7.700 circuitos, abre en alrededor de 1 segundo."
+ },
+ {
+  "titulo": "Catálogos que se actualizan hasta 3 veces más rápido",
+  "texto": "Optimizamos la base de datos y las sincronizaciones automáticas con cada proveedor ahora se procesan en paralelo. Los cambios de salidas, tarifas y disponibilidad llegan antes al buscador y a las marcas blancas."
+ },
+ {
+  "titulo": "Actualizaciones automáticas más estables",
+  "texto": "Las actualizaciones de catálogo corren en un servidor propio, por turnos y con monitoreo permanente. Si alguna no se completa como corresponde, el equipo técnico recibe una alerta y lo revisa en el momento."
+ }
+]
