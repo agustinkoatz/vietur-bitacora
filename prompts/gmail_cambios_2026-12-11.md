@@ -18,4 +18,4 @@ Las dos con el mismo texto de la Pasada vieja, con estos cambios:
 ## 3. Después
 - Copias en prompts/ con los ids nuevos; borrar la copia de la Pasada 14:20 y este archivo.
 - AGENTES.md, SISTEMA.md (mapa del día: 12:20 y 16:20), mapa.json y la wiki.
-- El latido gmail-pasada pasa a dos líneas por día (12:20 y 16:20): ya está así en la consolidación.
+- El latido gmail-pasada pasa a dos líneas por día (12:20 y 16:20): cambiá en la tarea de consolidación de ORQ (trig_01AR9c6XSL4TvSUBXc2r4LGT, corre en la sesión de ORQ, así que update_trigger funciona) "gmail-pasada (una línea, la de las 14:20)" por "gmail-pasada (dos líneas: 12:20 y 16:20)" y actualizá su copia en prompts/.
