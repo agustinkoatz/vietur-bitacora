@@ -79,3 +79,4 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - 17:23 · Starlings: Vanesa respondió "ok". F-006: le pediste a Fede que mañana le pregunte a Guglielmi por el pago de NOV; Esperando, FUP 14/12. Joaquín: sin respuesta todavía.
 - 17:29 · Abril respondió los files de sus comisiones de Juntas a Perú: 23683 (Posso), 23684 y 23686 (Lugo Zulma y Lugo Rosa). Queda en Recibidos, acción tuya.
 - 17:29 · Vanesa te reenvió el informe de I Need Tours (2026: EUR 74.579 en 147 reservas, +304,7% vs 2025; 2027 ya EUR 9.015). Ya le pidió que los copie mensual. Gabriel Genovesi pide pasar el jueves 17/12 desde las 15 a dejar un regalo (se lo pidió a Cin y Lula). Queda en Recibidos.
+- 17:41 · F-006 Fede: Guglielmi le pidió todas las facturas del año y de paso le informa la de NOV pendiente. Sigue Esperando, FUP 14/12. I Need Tours: reaccionaste 👍 al mail de Vanesa.
