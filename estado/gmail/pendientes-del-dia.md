@@ -62,3 +62,5 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - 15:39 · Puntos Comunidad: le respondiste a Naty "Dale, yo le paso" (le pasás vos el resumen de puntos a Eli). Hilo 1a2613fa6c1c2ad9: Gmail no me deja leerlo (lo marca sensible o sospechoso). Revisalo vos cuando puedas; queda en Recibidos.
 - 15:51 · F-063 UA: Vanesa respondió "si 12" (avanzar con UA a 12 meses). Paso siguiente tuyo: confirmarle a Jessica la de 12 meses y pedir por escrito la comisión de folleto del 45%. F-063 en Respondieron, queda en Recibidos.
 - 16:05 · VIFTransfer (info@airporttaxitransferline.com, Suiza): propuesta B2B de traslados privados en Suiza, Europa y Turquía, a comercial@. Queda en Recibidos.
+- 16:11 · Le pasaste a Pato la FC del envío de Eli a BHI para pagar mañana y pediste el comprobante; Pato reaccionó 👍. Delegación de rutina, sin FUP.
+- 16:11 · Abril te mandó sus viáticos de noviembre ("Fc Noviembre"). Queda en Recibidos, acción tuya.
