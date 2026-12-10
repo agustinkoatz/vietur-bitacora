@@ -77,3 +77,5 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - 17:02 · Starlings: mail a Joaquín enviado con tu OK. B-094 Hecho.
 - 17:05 · Se me pasaron y no estuvieron en el ping pong: Fede (14:47, entró el pago de OCT, NOV sigue sin cobrar; F-006 Respondieron) y Araceli/Aero (14:53, su equipo comercial pide las credenciales; F-047 Esperando 16/12). Splendid (16:49) llegó después del ping pong. VIE NEWS de Lara lo lleva el agente VIE NEWS.
 - 17:23 · Starlings: Vanesa respondió "ok". F-006: le pediste a Fede que mañana le pregunte a Guglielmi por el pago de NOV; Esperando, FUP 14/12. Joaquín: sin respuesta todavía.
+- 17:29 · Abril respondió los files de sus comisiones de Juntas a Perú: 23683 (Posso), 23684 y 23686 (Lugo Zulma y Lugo Rosa). Queda en Recibidos, acción tuya.
+- 17:29 · Vanesa te reenvió el informe de I Need Tours (2026: EUR 74.579 en 147 reservas, +304,7% vs 2025; 2027 ya EUR 9.015). Ya le pidió que los copie mensual. Gabriel Genovesi pide pasar el jueves 17/12 desde las 15 a dejar un regalo (se lo pidió a Cin y Lula). Queda en Recibidos.
