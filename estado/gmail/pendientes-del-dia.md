@@ -67,3 +67,4 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - 16:25 · Lara (producto1@) mandó la propuesta de textos para el VIE NEWS de mañana ("PROPUESTA INFO PARA VIE NEWS"). Pasado a VIE NEWS. Queda en Recibidos.
 - 16:33 · Outlet de Viajes (F-042): Lula coordina con Cele y Naty cómo llegan mañana a la visita (vos en copia). Informativo, sin cambio en el FUP.
 - 16:39 · Le mandaste a Eli (Naty en copia) las 10 agencias prioritarias de BHI para reuniones virtuales (al menos 4 antes de fin de año). Cargado F-069 (FUP 17/12). Prometiste pasarle mañana los puntos de Comunidad: B-099 para el 11/12. Outlet: sin novedad nueva.
+- 16:45 · Repaso de enviados antes del ping pong: F-018 Edu, le mandaste 2 opciones de filtro para que elijan e implementen; vuelve a Esperando (FUP 14/12). Resto de los enviados ya estaba registrado.
