@@ -49,3 +49,4 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - 14:29 · Uri (vos en copia oculta): pidió a Lula y Male bloquear 20 plazas UX para la peregrinación del Padre Cristian (sept 2027, La Agencia de las Chicas). Informativo. Archivado.
 - 14:35 · FC AK: le respondiste a Pato a las 14:29 (se entiende que mandaste la FC). Punto 3 del ping pong resuelto.
 - 14:35 · Uri le escribió a Jorgelina (La Agencia de las Chicas) por la peregrinación sept 2027, vos en copia oculta. Informativo. Archivado.
+- 14:40 · Ping pong respondido (decisiones/2026-12-10_1440_gmail.md). Mail a Vanesa por UA enviado. Borradores para aprobar: Aero (Araceli), Fede (pago Viajes Fama nov), Edu (filtro de ciudades). Sin respuesta todavía: 20 a 26 (Hummus, borradores MINUTA-15, Vanesa Jury, IGNORAR, archivar, alertas, VEMSA).
