@@ -1,6 +1,6 @@
 # MINUTADOR · Procedimiento por evento
 
-Estado: **borrador, todavía no rige**. Se activa cuando ORQ avise que el detector de Tactiq del script de Google está probado. Ese día MINUTADOR se suscribe al PR buzón que pase ORQ y se borran las tres tareas programadas (trig_012PazVzVcQJu5gBwPhj7tRw, trig_01FDHm4n5zbCxA429dmonsiJ y trig_01TYoP1igoZ8u18MyoSJpvHP). La lista de reuniones sin minuta pasa a GMAIL. Origen: decisiones/2026-12-09_1830_orq.md, punto 5 de Agustín ("quiero que solo tome minutas si tengo una reunión ... me rompe las bolas las revisiones programadas de minutador").
+Estado: **vigente desde el 10/12/2026** (detector de Tactiq probado por ORQ). MINUTADOR está suscripto al PR buzón agustinkoatz/vietur-bitacora#3 ("MINUTADOR · Buzón de Tactiq"). La tarea del corte del 17/12 se borró. Las pasadas de 12:13/16:13 y 18:10 están apagadas (enabled=false) hasta que Agustín confirme su borrado. La lista de reuniones sin minuta la arma GMAIL desde el 11/12. Origen: decisiones/2026-12-09_1830_orq.md, punto 5 de Agustín ("quiero que solo tome minutas si tengo una reunión ... me rompe las bolas las revisiones programadas de minutador").
 
 ## Disparadores
 - A. Comentario "ORIGEN: tactiq" en el PR buzón de MINUTADOR, con el ID del Doc de Tactiq. Si un comentario trae varios IDs, se procesa uno por uno.

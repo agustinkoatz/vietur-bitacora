@@ -1,0 +1,1 @@
+- 10/12/2026 · ¿Borro del todo las dos tareas de revisión de MINUTADOR (12:13/16:13 y 18:10)? Ya están apagadas. Borrarlas elimina también los chats de sus corridas pasadas, sin vuelta atrás. Opciones: sí, borralas / no, dejalas apagadas.
