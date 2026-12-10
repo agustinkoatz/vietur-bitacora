@@ -74,3 +74,4 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - 16:55 · Splendid (B-087): Amal respondió agradeciendo y explica que avisaron con tiempo para que se busquen tarifas aéreas del fam trip a Egipto (18-29/04/2027). Sigue la tarea del 11/01. Queda en Recibidos.
 - 17:00 · Agustín marcó el error del mail a Jessica ("nuestra CEO", enviado sin mostrar). Registrado en decisiones/2026-12-10_1700_gmail.md. Mail a Vanesa por Starlings enviado con su OK. Borrador a Joaquín reescrito con más contexto, para aprobar.
 - 17:01 · ORQ aplicó en REGLAS_VIGENTES §2 y PERSONAS.md: lo que GMAIL cambie de lo dictado se muestra antes de enviar; a terceros se nombra "Vanesa", nunca "nuestra CEO".
+- 17:02 · Starlings: mail a Joaquín enviado con tu OK. B-094 Hecho.

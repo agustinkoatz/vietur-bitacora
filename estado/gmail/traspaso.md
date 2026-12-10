@@ -28,6 +28,6 @@ Estado al 10/12/2026 ~14:10. Leer junto con REGLAS_VIGENTES.md, dominios/GMAIL.m
 
 ## Para el 11/12 (ping pong 10/12 16:55)
 - 15:00: mandar a Vanesa el borrador r5008101238831623321 ("The Jury Experience"), F-068. Lo programa ORQ en la renovación (prompts/gmail_cambios_2026-12-11.md).
-- Borradores esperando OK de Agustín: Joaquín/Starlings r-7754100688701131796 (hilo 1a23309d68c0a8fd) y Vanesa/Starlings r7302783927191240517. Al enviarlos, B-094 Hecho + HISTORIAL.
+- Starlings: mails a Joaquín y a Vanesa enviados el 10/12 (B-094 Hecho).
 - B-097 Lara: si no contesta el WhatsApp, va por mail. B-098 Mati y B-075 Gustavo: llamadas. B-099 puntos a Eli: Agustín lo programó 15:24 (hecho).
 - F-069 Eli: 10 agencias BHI, FUP 17/12.
