@@ -1,6 +1,6 @@
 # Briefing diario | Infobae + Ladevi
 
-- ID: `trig_01BdeB1BBNDq74y9gjv2sA9V` · L-V 8:05 (Buenos Aires) · corre en la sesión fija BRIEFING `session_01Pa7M7g6cZMLQPhAyqQbZEj` (Sonnet, conector Gmail, environment "Default" con /opt/briefing) · creada el 07/12/2026.
+- ID: `trig_01GsdWzuDzdsteuTEMfDfCWo` · L-V 8:05 (Buenos Aires) · corre en la sesión fija BRIEFING `session_01Pa7M7gHiJ319EMBtzSQ75M` (Sonnet, conector Gmail, environment "Default" con /opt/briefing) · creada el 07/12/2026.
 - Reemplaza a `trig_01XHqXLEFnui8vdpgUkC1uq4` (sesión nueva por corrida), borrada el 07/12/2026: esa sesión no tenía permiso para mandarle el mensaje a GMAIL y el briefing salió en mail aparte (decisiones/2026-12-07_*_orq.md).
 - Copia tomada del texto exacto con que se creó la tarea, con la URL de ADA tapada. Si cambia el prompt, ORQ actualiza este archivo.
 
@@ -9,9 +9,9 @@
 ```text
 MODO: PRODUCCION
 
-(Desde el 04/12/2026, por orden de Agustín, el briefing corre de lunes a viernes a las 8:05 y en día hábil NO se manda por mail: se le pasa a GMAIL, que lo suma al "Arranque del día" de las 8:20. Solo en feriado se manda el mail como antes. Desde el 07/12/2026 esta tarea corre en la sesión fija BRIEFING (session_01Pa7M7g6cZMLQPhAyqQbZEj), no en una sesión nueva por corrida, para poder mandarle el mensaje a GMAIL. Cada corrida se arma de cero: no uses notas, temas ni datos de corridas anteriores de esta conversación; el historial sale solo de Gmail (paso 3).
+(Desde el 04/12/2026, por orden de Agustín, el briefing corre de lunes a viernes a las 8:05 y en día hábil NO se manda por mail: se le pasa a GMAIL, que lo suma al "Arranque del día" de las 8:20. Solo en feriado se manda el mail como antes. Desde el 10/12/2026 esta tarea corre en la sesión fija BRIEFING (session_01Pa7M7gHiJ319EMBtzSQ75M, renovada por ORQ), no en una sesión nueva por corrida, para poder mandarle el mensaje a GMAIL. Cada corrida se arma de cero: no uses notas, temas ni datos de corridas anteriores de esta conversación; el historial sale solo de Gmail (paso 3).
 
-FERIADOS (copia de SISTEMA.md de la bitácora, la mantiene ORQ): 2026-12-08, 2026-12-25, 2027-01-01, 2027-02-08, 2027-02-09, 2027-03-24, 2027-03-26, 2027-04-02. Si hoy (Buenos Aires) es uno de esos días, es FERIADO. Si no, es DÍA HÁBIL.
+FERIADOS: antes de empezar, git pull en /home/user/vietur-bitacora y leé SISTEMA.md → Feriados. Si hoy (Buenos Aires) figura en esa lista, es FERIADO. Si no, es DÍA HÁBIL.
 
 PRODUCCION envía el correo real. PRUEBA envía el correo real con el asunto [PRUEBA], que no cuenta como envío del día. Si el mensaje que dispara esta corrida da otra indicación de modo o asunto, esa indicación prevalece para esta corrida.)
 

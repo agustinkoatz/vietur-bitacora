@@ -1,6 +1,6 @@
 # Dominio · Briefing diario (Infobae + Ladevi)
 
-El prompt completo está en la tarea programada `trig_01BdeB1BBNDq74y9gjv2sA9V` (sesión fija BRIEFING desde el 07/12/2026). Acá van las reglas que no están en el prompt.
+El prompt completo está en la tarea programada `trig_01GsdWzuDzdsteuTEMfDfCWo` (sesión fija BRIEFING desde el 07/12/2026). Acá van las reglas que no están en el prompt.
 
 Última revisión: 10/12/2026 · ORQ (criterio de notas confirmado).
 
