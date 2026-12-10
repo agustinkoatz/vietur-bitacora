@@ -22,12 +22,14 @@ Aprobado por Agustín el 10/12/2026 ("dale las tres", decisiones/2026-12-10_1730
    - AGENTES.md: tabla de nombres (GMAIL nuevo id, CASILLA nueva), sección GMAIL (mesa, sin tareas) y sección CASILLA (tareas con ids, vigía, renovación cada 10 días junto con GMAIL), roles.
    - REGLAS_VIGENTES.md: sumar CASILLA a la lista de nombres del índice.
    - SISTEMA.md: el vigía despierta a CASILLA; mapa del día (8:20, 12:20, 16:20 de CASILLA).
-   - prompts/: copias de las tareas nuevas de CASILLA y BRIEFING; borrar las de GMAIL viejas, gmail_cambios_2026-12-11.md y este archivo.
+   - prompts/: copias de las tareas nuevas de CASILLA y BRIEFING; borrar las de GMAIL viejas, gmail_cambios_2026-12-11.md, orq_mail_explicacion_gmail_casilla.md (después del paso 10 bis) y este archivo.
    - estado/mapa.json y la wiki (respaldos/mapa-agentes.html, misma URL): GMAIL mesa y CASILLA fondo.
    - Consolidación (trig_01AR9c6XSL4TvSUBXc2r4LGT, en la sesión de ORQ): el control del vigía mira a CASILLA; gmail-pasada con dos líneas (12:20 y 16:20); consumo diario de GMAIL y de CASILLA en estado/consumo-gmail.md. Actualizá su copia en prompts/.
    - Renovación (trig_01299fivC5bD8k1LcQxuvnb9, esta tarea): que renueve GMAIL y CASILLA juntas cada 10 días con prompts/orq_renovar_sesion.md (GMAIL sin tareas; CASILLA con sus tareas y el PR #2). Programá la próxima en 10 días a las 07:43.
    - Decisión en decisiones/ (solo esta vez) y commit.
 9. Archivá la GMAIL vieja.
 10. Avisale a Agustín, en este chat y por ADA (from "ORQ"), en pocas líneas: que ya están GMAIL (su mesa) y CASILLA (fondo, no hace falta abrirla), que fije los dos en la barra (tres puntitos → Fijar), y cómo se usa: escribirle "bandeja" a GMAIL.
+
+10 bis. Mail "EXPLICACION GMAIL + CASILLA" (pedido de Agustín, 10/12/2026): seguí prompts/orq_mail_explicacion_gmail_casilla.md. Ajustá el texto a cómo quedó todo de verdad, completá los dos links de sesión y mandalo de agustin@ a agustin@ con el asunto exacto. Solo si el split quedó hecho. Después borrá ese archivo.
 
 ÚLTIMO PASO · LATIDO: estado/latidos/orq-renovacion-gmail.md con "ok" o "error: motivo". Commit y push.
