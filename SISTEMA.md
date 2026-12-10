@@ -167,7 +167,7 @@ VIETUR es mayorista B2B y no le vende al público. Los particulares que cotizan 
 - ~21/02/2027: fin de la prueba gratuita de Google Cloud. Avisar antes para "activar cuenta completa".
 - 18/01/2027: aviso del vencimiento del token de LinkedIn (vence ~28/01/2027). Agustín tiene que renovarlo con su login.
 - 18/12/2026 19:00: corte de VIE NEWS. Criterio (Agustín, 04/12/2026): cantidad de correcciones que Producto aceptó.
-- 12/12/2026: renovación de ORQ. 14/12: NEWTON PM (y GMAIL, la de cada 20 días). 21/12: VIE NEWS si sigue. 07/01/2027: REPORTE EM y fecha para EDUVIE. NEWTON PROV: después de su primer envío real.
+- 12/12/2026: renovación de ORQ. 11/12: GMAIL (desde ahí cada 10 días). 14/12: NEWTON PM. 21/12: VIE NEWS si sigue. 07/01/2027: REPORTE EM y fecha para EDUVIE. NEWTON PROV: después de su primer envío real.
 - 31/01/2027: decidir la facturación de Google Cloud para VENTAS (la prueba vence ~21/02/2027).
 - Enero 2027: confirmar la lista de feriados de 2027 contra argentina.gob.ar.
 - 04/01/2027: primera revisión mensual del sistema (primer día hábil desde el 02/01).

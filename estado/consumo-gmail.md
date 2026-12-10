@@ -1,0 +1,7 @@
+# Consumo de GMAIL (plan de Claude, dólares de referencia)
+
+Medición diaria pedida por Agustín el 10/12/2026 para decidir entre el vigía y pasadas cada hora. La escribe la consolidación de las 19:37.
+Formato: fecha · sesión · cost_usd acumulado · diferencia · contexto used_tokens · despertadas del vigía.
+
+- 2026-12-09 21:51 UTC · sesión xC · 254,39 · (base) · ~190.000 · 50
+- 2026-12-10 12:46 UTC · sesión xC · 269,65 · +15,26 en 15 h · 564.074 · 3 hasta las 9:17

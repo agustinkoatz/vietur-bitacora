@@ -42,7 +42,7 @@ Lo que no figura acá pide OK de Agustín (Agustín, 04/12/2026). Las condicione
 - VENTAS: "Tu día" a cada vendedor, de lunes a viernes hábiles, y el "Resumen de ventas" a Agustín.
 - NEWTON PM: la versión informativa del resumen semanal a Alberto, los viernes, con ventana de veto.
 - Sheet de Davetur: los mails a clientes de los jueves a las 11:00.
-- ORQ: renovar la sesión de GMAIL cada 20 días, y cambiar tareas programadas solo con una orden de Agustín registrada.
+- ORQ: renovar la sesión de GMAIL cada 10 días, y cambiar tareas programadas solo con una orden de Agustín registrada.
 - LINKEDIN: publica solo con OK de Agustín por cada post.
 - NEWTON PROV: el mail mensual a cada proveedor con circuitos, desde agustin@, después de que Agustín aprueba las novedades generales del mes. Los casos raros no salen sin su OK. Horario y criterio en `dominios/NEWTON_PROV.md`.
 - EDUVIE: los mails automáticos de cada Eduvie a las agencias inscriptas, desde eduvie@, con los textos aprobados en `respaldos/eduvie/TEXTOS.md`. Si cambia un texto, vuelve a Agustín antes de usarse. Detalle en `dominios/EDUVIE.md`.

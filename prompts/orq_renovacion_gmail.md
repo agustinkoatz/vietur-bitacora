@@ -1,6 +1,8 @@
-# ORQ · Renovación de GMAIL (cada 20 días)
+> Desde el 10/12/2026 el texto vigente exacto está en la tarea trig_01299fivC5bD8k1LcQxuvnb9 (get_trigger): cada 10 días, la próxima el 11/12/2026 07:43; las tareas de la GMAIL nueva las crea ORQ con persistent_session_id. Esta copia puede no tener esos cambios.
 
-- Tipo: recordatorio de una sola vez (send_later) en la sesión de ORQ que, al terminar, se reprograma para dentro de 20 días. Hora: 07:43 (Buenos Aires), antes del Arranque de las 8:20.
+# ORQ · Renovación de GMAIL (cada 10 días)
+
+- Tipo: recordatorio de una sola vez (send_later) en la sesión de ORQ que, al terminar, se reprograma para dentro de 10 días. Hora: 07:43 (Buenos Aires), antes del Arranque de las 8:20.
 - Próxima: lunes 14/12/2026 07:43 (adelantada del 24/12 a pedido de Agustín el 09/12/2026) · `trig_01299fivC5bD8k1LcQxuvnb9` (cada renovación crea un id nuevo; el vigente está en AGENTES.md).
 - Pedido de Agustín el 04/12/2026 ("hagamoslo cada 20 dias. Vos haces el proceso completo y te encargas de notificar a la bitácora y a todos los agentes"). Reemplaza la renovación mensual del mismo día.
 - 09/12/2026: paso 3 pide Google Sheets y Drive (Tablero). Verificado con get_trigger.
@@ -21,7 +23,7 @@
 7. BITÁCORA: actualizá AGENTES.md (tabla de nombres, "Dónde corre", ids de tareas), los archivos de prompts/ de GMAIL (renombrados con el id nuevo y con la línea del cambio) y la sección "Sesión del agente" del dominio. Archivo de decisión en decisiones/ (AAAA-MM-DD_HHMM_orq.md, tipo solo esta vez). Commit y push.
 8. AGENTES: mandale a TODOS los agentes activos de la tabla de AGENTES.md (menos GMAIL y BRIEFING) un send_message "ORQ → <AGENTE>" con el id nuevo y el viejo, y pediles que cambien el id de GMAIL en el texto de sus tareas (update_trigger desde su sesión), lo verifiquen con get_trigger, actualicen prompts/ y te confirmen. Incluye MINUTADOR (paso d. de sus pasadas) y TELEGRAM (la sesión session_01Pa7M7gQU6wXdhxxmAizURz: cambia su tabla de reparto y te confirma "OK TELEGRAM"; actualizá también estado/fase2-textos/TELEGRAM.txt). El texto de BRIEFING (trig_01BdeB1BBNDq74y9gjv2sA9V, en la sesión fija BRIEFING, creada por ORQ el 07/12/2026) lo cambiás vos directo con update_trigger y actualizás su copia en prompts/. Revisá con grep que no quede el id viejo en prompts/ ni en dominios/.
 9. Avisale a Agustín en una línea, en este chat y por ADA (comando de SISTEMA.md, sección Telegram, from "ORQ"): que GMAIL se renovó, que el chat se llama "GMAIL" y que si quiere la separe al nivel superior de la barra.
-10. Programá la próxima renovación con send_later para dentro de 20 días a las 07:43 (hora Argentina), con este mismo texto, y anotá la fecha en AGENTES.md.
+10. Programá la próxima renovación con send_later para dentro de 10 días a las 07:43 (hora Argentina), con este mismo texto, y anotá la fecha en AGENTES.md.
 
 ÚLTIMO PASO · LATIDO (siempre, también si no hubo novedades o algo falló). Agregá al final de estado/latidos/orq-renovacion-gmail.md una línea "AAAA-MM-DD HH:MM · ok" o "AAAA-MM-DD HH:MM · error: <motivo>" (hora Argentina). Commit y push con el protocolo de escritura: git pull antes; si la subida falla por cambios remotos, volvé a traer y reintentá hasta 3 veces; nunca forzar ni reescribir la historia.
 
