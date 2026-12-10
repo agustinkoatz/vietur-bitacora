@@ -1,18 +1,24 @@
 # GMAIL · traspaso para la sesión renovada (renovación ORQ 11/12 7:43)
 
-Estado al 10/12/2026 ~10:00. Leer junto con REGLAS_VIGENTES.md, dominios/GMAIL.md y decisiones/ posteriores a _consolidado_hasta.txt.
+Estado al 10/12/2026 ~14:10. Leer junto con REGLAS_VIGENTES.md, dominios/GMAIL.md y decisiones/ posteriores a _consolidado_hasta.txt.
 
 ## Tareas programadas de GMAIL
 - Arranque L-V 8:20: trig_01LAPp14Cjj1pdDRngajb7e6 (prompt en prompts/). Incluye 0 bis TE ESPERAN y 9 bis AYER con reuniones sin minuta calculadas desde Calendar contra MINUTAS.
 - Pasada 14:20: trig_01SbR5NhSRei6iNmReGSXpVo (Tip Travel a Promociones sin sacar INBOX).
-- Pendiente de aplicar con OK de Agustín: paso 12 "trabajar callado" en Arranque y Pasada (decisiones/2026-12-10_1000_gmail.md). Textos listos: chat de una línea; lo demás a estado/gmail/pendientes-del-dia.md.
-- Una sola vez hoy 10:32: trig_01GMqG9WD9t3zGHoLDpFdPqW (FUP a Cele por Conatus y Artemis, F-048).
+- Paso 12 "trabajar callado" ya aplicado en la Pasada con OK de Agustín (decisiones/2026-12-10_1005_gmail.md). El Arranque queda como está (ORQ).
 
 ## Esperas abiertas que dependen de GMAIL
-- F-066 Taiar: si Federico (ventas3@taiar.com, hilo 19ef6084597fd557) confirma que el logo se ve bien, armar borrador para Angélica (comercialoficina@europamundo.com, hilo 19f0491afcb9ad4b) diciendo que todo OK y agradeciendo; mostrarlo a Agustín antes de enviar.
+- F-066 Taiar: Federico confirmó OK (10/12 14:00). Borrador a Angélica en Gmail (draft r1676099238447187808, hilo 19f0491afcb9ad4b, cc scabrera@) mostrado en el chat; esperando OK de Agustín para mandarlo. Al enviar, cerrar F-066 + HISTORIAL.
 - Milagros Talbot: confirmó la entrevista del viernes 11/12 15:00 (aceptó en Calendar). Nada pendiente.
 - F-067 canje ISC: confirmar con Agustín si se cierra.
-- Agustín responde hoy a Joaquín (Starlings, B-094) y a Gustavo Cabral (B-075) después de la reunión de las 11 con Alberto y Vanesa.
+- MINUTA-15 (reunión 10/12 11:00 con Alberto y Vanesa, https://docs.google.com/document/d/1JIF1ZRskON7rvmPHv9CIgp0pAqogvPQmvW3gzDoPKu8/edit). MINUTADOR pasó el contexto; los mensajes son para el 11/12 y, si van por mail, los redacta GMAIL con OK de Agustín. Ofrecerlos en el Arranque/ping pong:
+  1. Lara (Benteveo): estimación de horas y plazo para la web nueva con Newton, Nemo/Hotel Express y el nuevo Mi Gestión, más marcas blancas Disney, Civitatis y Europcar. Newton y Nemo OK, falta Mi Gestión.
+  2. Mati Yaskowiak: prueba de diseño y redes, mismo precio que hoy de enero a marzo 2027, evaluación en abril; contarle las necesidades de VIETUR.
+  3. Reunión Agustín + Mati + Cinthia la semana del 22/12 (no es mensaje).
+  4. Joaquín Navasal (Starlings, B-094): no se continúa hasta nuevo aviso, cuenta inactiva, no se pagan los 1.500 mientras tanto (moneda no dicha, preguntar). Se reserva por Amadeus y NDC propios mientras se define el sistema.
+  5. Gustavo Cabral (B-075): propuesta 2027, mitad de horas por EUR 500 (período no dicho, preguntar). La situación está complicada, es lo que se puede.
+  6. FUP a "Vanessa" por The Jury Experience: MINUTADOR preguntó quién es; esperar su aviso.
+  Contexto: con Hummus se deja de trabajar desde el 01/01/2027.
 
 ## Forma de trabajo con Agustín
 - Ping-pong: lista numerada, él contesta "1. hacer x". Borradores siempre se muestran antes de enviar salvo que diga "mandalo".
