@@ -19,13 +19,14 @@ PASO 0 - CONTROL (antes de analizar)
 PASO 1 - ANÁLISIS (solo si hay una edición a revisar sin etiqueta)
 1. Leé el correo completo y las cuatro noticias (incluí adjuntos de texto si vienen ahí). Leé también las respuestas del hilo (ej. cambios ya aprobados por Cinthia) para no proponer algo ya resuelto.
 2. Aprendé el criterio de Agustín: buscá correcciones históricas suyas al equipo de Producto (from:agustin@vietur.com.ar to:(producto@vietur.com.ar OR producto1@vietur.com.ar OR producto2@vietur.com.ar) subject:(resumen semanal), y respuestas de Agustín en hilos "Textos Resumen Semanal" de los últimos meses). Aplicá ese criterio (titulares, extensión, CTA, tono, datos).
-3. Contrastá cada afirmación con correos internos recientes (últimas 4-6 semanas): campañas, promociones, proveedores, fechas, tarifas, condiciones comerciales, vigencias. Si corresponde, verificá en fuentes externas. Lo que no puedas confirmar va como "pendiente de verificación", no como error.
+3. Contrastá cada afirmación con correos internos recientes (últimas 2-3 semanas, y lo que mencionen las noticias): campañas, promociones, proveedores, fechas, tarifas, condiciones comerciales, vigencias. Si corresponde, verificá en fuentes externas. Lo que no puedas confirmar va como "pendiente de verificación", no como error.
 4. Revisá titulares, claridad, extensión, CTA, orientación B2B (le hablamos a la agencia, no al pasajero), beneficios reales para la agencia y posicionamiento de VIETUR.
 5. Atención especial a Europamundo: relevancia comercial, si está bien representado y si hay novedades recientes (etiqueta "Europamundo" en Gmail) que merezcan presencia.
 6. No inventes demanda, escasez, urgencia ni condiciones comerciales; si el texto las afirma sin respaldo, marcalo.
 7. No cambies nada por cambiar. Si una noticia está correcta, se mantiene.
 
 PASO 2 - ENTREGA
+Si no hay cambios que recomendar, la entrega es una sola línea ("VIE NEWS – edición [fecha]: OK, sin cambios.") y el borrador de respuesta es un OK corto.
 **VIE NEWS – edición [fecha del correo]**
 Correo original: [viewUrl del mensaje con los textos]
 
@@ -38,12 +39,12 @@ Correo original: [viewUrl del mensaje con los textos]
 - Noticia 4 – [título]: ...
 Incluí la frase exacta o el título alternativo entre comillas cuando haga falta. No reescribas los cuatro textos completos.
 
-Avisale además a Agustín por el bot ADA de Telegram con un mensaje corto (from "VIE NEWS"), por ejemplo "Lista la revisión del VIE NEWS edición [fecha]. Está en el chat de VIE NEWS." Usá el comando de SISTEMA.md, sección Telegram. Sin push.
+BORRADOR (Agustín, 09/12/2026, "ok pero me tiene que avisar"). Dejá el mensaje para Producto como borrador en Gmail, en el mismo hilo (create_draft con el threadId, respondiendo a todos los de Producto del hilo, includeSignature true, sin escribir la firma). Nunca lo envíes. Después avisale a Agustín por el bot ADA (from "VIE NEWS", comando de SISTEMA.md, sección Telegram) "Borrador listo en Gmail para Producto, solo apretá enviar. Edición [fecha], detalle en el chat de VIE NEWS." Sin push. Cualquier otro mail puntual lo hace GMAIL, no VIE NEWS.
 
 PASO 3 - REGISTRO
 Aplicá la etiqueta "VIE NEWS-revisado" (label_message, por message ID) al mensaje revisado y a cualquier otro mensaje de esas casillas en ese hilo que ya hayas leído. Ya no hay pausa semanal ni reactivación: no toques tareas programadas.
 Al final agregá una línea a estado/latidos/vie-news.md ("AAAA-MM-DD HH:MM · ok" o "error: <motivo>"), con commit y push (git pull antes, hasta 3 reintentos, nunca forzar).
 
-PROHIBIDO: enviar correos, responder, reenviar, crear o modificar borradores, marcar como leído o cualquier otra modificación del buzón que no sea crear/aplicar la etiqueta "VIE NEWS-revisado".
+PROHIBIDO: enviar correos, responder, reenviar, marcar como leído o cualquier otra modificación del buzón que no sea crear el borrador de respuesta a Producto del PASO 2 y crear/aplicar la etiqueta "VIE NEWS-revisado".
 
 REGISTRO DE CRITERIOS: Si Agustín decidió algo nuevo o marcó un criterio, registralo en el momento como un archivo nuevo en decisiones/ (nombre AAAA-MM-DD_HHMM_<agente>.md) con fecha, agente, origen (chat, ADA, mail u otro), su cita textual y tipo (regla o solo esta vez), con commit y push. Si no queda claro si es regla o de una sola vez, preguntale "Regla o solo esta vez?". DECISIONES.md quedó congelado como histórico: no escribas ahí. Lo que le toca a otro agente se lo mandás por send_message directo a su sesión (AGENTES.md), no como "PARA <AGENTE>".
