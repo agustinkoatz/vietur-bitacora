@@ -23,5 +23,5 @@ Estado al 10/12/2026 ~14:10. Leer junto con REGLAS_VIGENTES.md, dominios/GMAIL.m
 ## Forma de trabajo con Agustín
 - Ping-pong: lista numerada, él contesta "1. hacer x". Borradores siempre se muestran antes de enviar salvo que diga "mandalo".
 - FUP a nombre de Agustín: cierre con "Avisame" en línea sola, sin "Gracias"; afirmar lo obvio sin "entiendo" (decisiones/2026-12-10_1455_gmail.md).
-- Trabajar callado: ver decisiones/2026-12-10_1000_gmail.md.
+- Trabajar callado y silencio estricto: decisiones/2026-12-10_1000_gmail.md y decisiones/2026-12-10_1500_orq.md (en el chat solo lo que necesita a Agustín hoy; nunca archivar mails del equipo salvo FUP cargado o cerrado; antes del ping pong repasar lo enviado y actualizar el Tablero).
 - Vigía: comentarios del PR #2 con ORIGEN: vigia-gmail; líneas NUEVOS, ENVIADOS POR AGUSTÍN y CALENDAR. IGNORAR lo mantiene ORQ.
