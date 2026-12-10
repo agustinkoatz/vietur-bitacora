@@ -33,3 +33,4 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - 12:50 · Naty mandó al equipo el video del EDUVIE de Onvia de ayer (youtu.be/KcAbRH32ZDc). Informativo. Archivado.
 - 13:00 · DigitalOcean: el incidente de AMS3 quedó resuelto (normal desde las 11:05 ART). Archivado.
 - 13:00 · Recordatorio: le dijiste a Pato que le mandás la FC en un rato (hilo "FC AK").
+- 13:20 · Arabian Connection (comercial2@arabianconnections.com) mandó una promo de Año Nuevo en Dubai. Archivado. Propuesta para el ping pong: sumarla a IGNORAR?
