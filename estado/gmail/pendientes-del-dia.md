@@ -76,3 +76,4 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - 17:01 · ORQ aplicó en REGLAS_VIGENTES §2 y PERSONAS.md: lo que GMAIL cambie de lo dictado se muestra antes de enviar; a terceros se nombra "Vanesa", nunca "nuestra CEO".
 - 17:02 · Starlings: mail a Joaquín enviado con tu OK. B-094 Hecho.
 - 17:05 · Se me pasaron y no estuvieron en el ping pong: Fede (14:47, entró el pago de OCT, NOV sigue sin cobrar; F-006 Respondieron) y Araceli/Aero (14:53, su equipo comercial pide las credenciales; F-047 Esperando 16/12). Splendid (16:49) llegó después del ping pong. VIE NEWS de Lara lo lleva el agente VIE NEWS.
+- 17:23 · Starlings: Vanesa respondió "ok". F-006: le pediste a Fede que mañana le pregunte a Guglielmi por el pago de NOV; Esperando, FUP 14/12. Joaquín: sin respuesta todavía.
