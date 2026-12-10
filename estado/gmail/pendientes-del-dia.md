@@ -11,3 +11,4 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - Digital Ocean (F-012): Diego cuestionó el ahorro (recordaba más de USD 100/mes) y qué droplet se reemplaza; aceptó que Nicolás le escriba por WhatsApp. Falta que Agustín le pase el contacto a Nico.
 - File 23016 (Lazo Europeo, Ricky Viñas): Uri reclamó de nuevo el pago de EUR 8000 vencido el 20/11 (vos en copia oculta). Informativo, lo maneja Uri.
 - Lula respondió el 'Tu día' con cosas que ve mal y que al abrir el mail lo ve en blanco. Se lo pasé a VENTAS.
+- VENTAS sobre el feedback de Lula (hilo 1a25ff9062efaa8c): le da la razón en casi todo y ya armó el arreglo (link que abría en blanco; promesas ya respondidas en otro hilo; trámites de reservas hechas que no son ventas; lo resuelto por teléfono o WhatsApp lo sigue viendo). Espera el OK de Agustín por ADA para activarlo. Si Agustín quiere contestarle a Lula, usar este contexto.
