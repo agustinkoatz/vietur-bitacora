@@ -24,3 +24,5 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - Lula: salió la respuesta aprobada en el chat de VENTAS (11:57 id 1a2603e44c0c9907). Lula repreguntó si se puede marcar un caso como perdido; se lo pasé a VENTAS.
 - Davetur: el envío automático de los jueves salió OK (29 enviados, 0 errores). Hubo una respuesta nueva en el hilo de Uri sobre el Israel Global Travel Summit.
 - CABA (presentación Europamundo 4/2 en el Sheraton): Juliá dio OK. Informativo.
+- DigitalOcean: nueva actualización del incidente de red AMS3 (probablemente resuelto). Informativo.
+- Comitel & Partners: invitación masiva a ITWOW (proveedores italianos, Madrid 19/01/2027), segundo envío. Proponer en el ping-pong sumarlo a IGNORAR.
