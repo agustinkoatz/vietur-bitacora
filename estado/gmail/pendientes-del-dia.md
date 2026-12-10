@@ -20,3 +20,4 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - Aero: Agustín les pidió que no reserven con las credenciales que tienen configuradas (son las de VIETUR por defecto). F-047 Esperando, FUP 16/12, hilo archivado.
 - VPT: confirmó la anulación sin gastos de la reserva Japón 539340 (para Operaciones). Informativo.
 - Uri: mail a Alberto, Vanesa y vos sobre el Israel Global Travel Summit (29/11 al 03/12) y su charla con Mariela Giezzes (Torremolinos). Informativo, en Recibidos.
+- Add Travel (pauta USD 350): Adriana le pidió a Patricia pagar la factura de Add Travel (vos en copia). Cierra lo que acordaste el 2/12. Informativo.
