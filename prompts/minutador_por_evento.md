@@ -1,0 +1,30 @@
+# MINUTADOR · Procedimiento por evento
+
+Estado: **borrador, todavía no rige**. Se activa cuando ORQ avise que el detector de Tactiq del script de Google está probado. Ese día MINUTADOR se suscribe al PR buzón que pase ORQ y se borran las tres tareas programadas (trig_012PazVzVcQJu5gBwPhj7tRw, trig_01FDHm4n5zbCxA429dmonsiJ y trig_01TYoP1igoZ8u18MyoSJpvHP). La lista de reuniones sin minuta pasa a GMAIL. Origen: decisiones/2026-12-09_1830_orq.md, punto 5 de Agustín ("quiero que solo tome minutas si tengo una reunión ... me rompe las bolas las revisiones programadas de minutador").
+
+## Disparadores
+- A. Comentario "ORIGEN: tactiq" en el PR buzón de MINUTADOR, con el ID del Doc de Tactiq. Si un comentario trae varios IDs, se procesa uno por uno.
+- B. Mensaje "TELEGRAM → MINUTADOR" de Agustín con "minutá la de recién" o con un dictado. Sigue igual que hoy: se procesa la última reunión terminada de hoy. Si la transcripción todavía no está, se le avisa por ADA y se reintenta una vez a los 15 minutos con send_later. La respuesta va por ADA.
+
+## Paso 1 · chequeo barato (antes de leer la bitácora)
+1. Tomar el ID del Doc de Tactiq del comentario.
+2. get_values MINUTAS!K1:K del Tablero (spreadsheetId 1C8EsyIp3HrdflWiY5vHdkH8gDXvmMe7eVyZcAchEhN4). Si algún link contiene ese ID, la reunión ya tiene minuta y se termina sin hacer nada más, sin commit.
+3. Leer el Doc con read_file_content. Si no existe o no tiene diálogo útil (vacío o muy corto), no se minuta. Se le avisa a GMAIL por send_message, con hora y título de la reunión, para su lista de reuniones sin minuta, y se termina.
+4. Si es la "Reunión Planificación" de los jueves, no se minuta acá. Esa va a Drive y solo a pedido de Agustín por chat.
+
+## Paso 2 · minutar (solo si el paso 1 dejó algo)
+1. git pull en /home/user/vietur-bitacora. Leer REGLAS_VIGENTES.md, dominios/MINUTADOR.md y los archivos de decisiones/ posteriores a decisiones/_consolidado_hasta.txt. Si contradicen este texto, mandan ellos.
+2. Cruzar con el evento de Google Calendar (título, participantes, invitados) y con PERSONAS.md para nombres y roles. Las entrevistas llevan minuta mínima, sin evaluaciones de la persona ni condiciones.
+3. Crear la minuta (formato en SISTEMA.md, secciones "Tablero" y "MINUTAS y transcripciones").
+   - ID: MINUTA-N, con N = el número de MINUTA más alto de la columna A + 1.
+   - Doc: create_file con parentId 1ONnQILhP544c4sTUTqM-zo2nGQLeFBqH, contentMimeType text/markdown, título "AAAA-MM-DD · <Reunión> (MINUTA-N)". Lleva título, la línea con el ID, la fecha, la hora y el tipo, Participantes, Temática, los links a Grabación y al Evento de Calendar, el separador, el origen, el Resumen y los Accionables.
+   - Fila: append_values en MINUTAS!A1 con los 12 valores (ID, Fecha, Hora, Reunión, Tipo, Participantes, Temática, Accionables = "Pendiente de pase", Cant., link del Doc de la minuta, Grabación, Evento Calendar).
+   - No se inventa nada que no esté en la transcripción. Lo que no se entiende se marca como dudoso.
+4. Si hay accionables, se mandan a GMAIL (session_01Pa7M7h6GVyJzXSH4xeCxoC), firmando "MINUTADOR → GMAIL".
+   - Destino sugerido BACKLOG si la próxima acción es de Agustín, FUPS si él espera algo de otro, ROADMAP si es una iniciativa.
+   - Después se pasa Accionables a "Enviado a GMAIL", ubicando la fila por ID. Sin accionables, va "Sin accionables" y no se le manda nada a GMAIL.
+
+## Paso 3 · avisos y registro
+- Resumen corto por ADA a Agustín (from "MINUTADOR") y en el chat, con título, cantidad de accionables y link al Doc.
+- Si Agustín marcó un criterio, va un archivo nuevo en decisiones/.
+- Commit y push solo si se escribió algo en la bitácora. Sin latido: no hay tarea programada, y la salud del detector la controla ORQ.
