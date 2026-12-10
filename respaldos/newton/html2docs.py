@@ -90,5 +90,9 @@ for s,e,b,i,l in styles:
     reqs.append({'updateTextStyle':{'range':{'startIndex':s,'endIndex':e},'textStyle':ts,'fields':','.join(f)}})
 for s,e in reversed(lists): reqs.append({'createParagraphBullets':{'range':{'startIndex':s,'endIndex':e},'bulletPreset':'BULLET_DISC_CIRCLE_SQUARE'}})
 json.dump({'documentId':'1zr_57QoClJHvNZ9syn2tXRy0QJKRB4nik1gDjIYKX5w','requests':reqs,'writeControl':{'requiredRevisionId':rev}},open(out,'w'),ensure_ascii=False)
+# createParagraphBullets borra los tabs iniciales de cada viñeta anidada: el fin real del documento queda corrido
+tabs_quitados=sum(pr['level'] for pr in paras if pr['kind']=='li')
+proximo_at=end-tabs_quitados
 print(len(paras),'paras',len(reqs),'reqs',len(lists),'lists','end',end)
+print('proximo_at',proximo_at)
 print(full[:600])

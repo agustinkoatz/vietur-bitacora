@@ -3,7 +3,7 @@
 - ID: `trig_016aycM1ajNRYeRc9SQyrvBU`
 - Horario: viernes 17:30 (`CRON_TZ=America/Argentina/Buenos_Aires 30 17 * * 5`)
 - Sesión: `session_01Pa7M7iGhqNWQFj1a8omqsq` (NEWTON PRODUCT MANAGER)
-- Estado: VIGENTE desde el 04/12/2026 (reestructuración fase 2: borrador para Alberto con envío 18:30 y veto; aplicado y verificado con get_trigger).  07/12/2026: aviso por ADA firmado "NEWTON PM" y decisiones como _newton-pm.md (orden de Agustín vía ORQ), verificado con get_trigger. Versiones anteriores en el historial de git.
+- Estado: VIGENTE desde el 04/12/2026 (reestructuración fase 2: borrador para Alberto con envío 18:30 y veto; aplicado y verificado con get_trigger).  07/12/2026: aviso por ADA firmado "NEWTON PM" y decisiones como _newton-pm.md (orden de Agustín vía ORQ), verificado con get_trigger. 10/12/2026: paso 3 sin leer el Doc entero (estado/newton/doc-fin.json), pedido de Agustín vía ORQ (decisiones/2026-12-09_1830_orq.md), verificado con get_trigger. Versiones anteriores en el historial de git.
 
 ## Prompt
 
@@ -46,7 +46,12 @@ Es viernes 17:30 (hora Argentina): toca el RESUMEN SEMANAL DE NEWTON. Sos el age
 
 2c) CONTROL ANTES DE ENVIAR: los números de los cuadros salen de la misma cuenta en los dos mails (cerrados = movidos a una lista TERMINADOS en la ventana; nuevos = creados en la ventana; en curso = en EN PROCESO con comentarios en la ventana). Ninguna contraseña ni dato sensible. Preguntas solo con signo de cierre. "En producción" solo si un comentario lo confirma. En las alertas de pedidos a Agustín, poné la antigüedad (desde cuándo espera).
 
-3) ARCHIVO. Agregá la semana al final del Google Doc "Newton | Historial de resúmenes semanales" (id 1zr_57QoClJHvNZ9syn2tXRy0QJKRB4nik1gDjIYKX5w), con un título H2 "Semana DD/MM al DD/MM/AAAA" y el contenido del mail de Agustín, sin el diseño (texto con títulos y viñetas). Usá el script respaldos/newton/html2docs.py para armar los pedidos de update_doc. Antes, leé el skill google-workspace (references/docs.md): read_doc, insertar en endIndex-1 con requiredRevisionId y verificar. Si falla la edición del Doc, mandá el mail igual y avisalo en este chat.
+3) ARCHIVO. Agregá la semana al final del Google Doc "Newton | Historial de resúmenes semanales" (id 1zr_57QoClJHvNZ9syn2tXRy0QJKRB4nik1gDjIYKX5w), con un título H2 "Semana DD/MM al DD/MM/AAAA" y el contenido del mail de Agustín, sin el diseño (texto con títulos y viñetas). Antes, leé el skill google-workspace (references/docs.md). Para no leer el Doc entero cada semana:
+- Leé estado/newton/doc-fin.json (proximo_at y revisionId de la última escritura). Armá los pedidos con python3 -I respaldos/newton/html2docs.py RESUMEN.html PROXIMO_AT REVISION_ID SALIDA.json "Semana DD/MM al DD/MM/AAAA" y mandalos con update_doc.
+- Si update_doc sale sin errores, guardá en doc-fin.json el proximo_at que imprime el script, el requiredRevisionId que devuelve update_doc y la semana. Commit y push.
+- Si falla (el Doc cambió desde la última escritura o el índice no corresponde), o falta doc-fin.json, hacé read_doc una sola vez, usá endIndex-1 y el revisionId reales, repetí y guardá los valores nuevos.
+- Mientras doc-fin.json diga "verificado": false, hacé además un read_doc antes de escribir y confirmá que endIndex-1 coincide con proximo_at. Si coincide, guardá "verificado": true. Si no, usá el valor real y avisalo en este chat.
+- Si falla la edición del Doc, mandá el mail igual y avisalo en este chat.
 
 4) En este chat, dejá 3 líneas con lo más importante y la confirmación de que salió el mail a Agustín y quedó el borrador para Alberto. Mandale además a Agustín por ADA (comando de SISTEMA.md, sección Telegram, from "NEWTON PM") una línea: "Resumen de Newton en tu mail. Sale a Alberto a las 18:30, salvo que me digas que no." Si Agustín contesta "no a Alberto" (por chat o por ADA), creá estado/newton/veto-AAAA-MM-DD.md con su cita, commit y push, y confirmale por ADA. Después quedás disponible para las consultas de Agustín, consultando Trello en vivo y el Doc como memoria.
 
