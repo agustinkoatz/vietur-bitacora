@@ -12,3 +12,6 @@ Reglas: decisiones/2026-12-07_1300, _1315, _1345 y _1400_newton-prov.md y domini
 8. **Cierre.** Se le avisa a Agustín por ADA cuántos se mandaron, quiénes quedaron afuera y por qué. Se registra en decisiones/ si hubo cambios y se hace commit y push.
 
 Tarea programada: trig_01ABcwqNS3XsojyaDA6srkZ5, días 10 al 15 a las 16:17 (Buenos Aires), en esta sesión. Prompt en prompts/newton-prov-revision-mensual.md.
+
+Pendiente tras el primer envío real: borrar estado/newton-prov/salida-2026-10 y datos/novedades-prueba-2026-12-09.json, y avisarle a ORQ que salió (decisiones/2026-12-09_1830_orq.md).
+Onvia: proveedor nuevo de circuitos (Agustín, vía NEWTON PM). Ya está en contactos.tsv. Cuando aparezca en el informe, cruza solo por nombre.
