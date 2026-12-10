@@ -18,7 +18,7 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 | PRESUPUESTOS EM | Presupuestos Europamundo (sesión de referencia) | `session_01Pa7M7iZHUiTBACpS1TXn7o` |
 | REPORTE EM | Reporte Ventas Europamundo | `session_01Pa7M7iN7GeaRqEvm1b6nBL` |
 | MINUTADOR | Minutas de reuniones | `session_01Pa7M7g2Na4ZgaoacJGgF67` |
-| LINKEDIN | LinkedIn personal | `session_01Pa7M7gahkkRwgHP3dNYjqz` |
+| LINKEDIN | LinkedIn personal | `session_01Pa7M7f7sSUjKEveLDpG6Ao` |
 | NEWTON PROV | Proveedores Newton: actualización mensual de Newton a cada proveedor | `session_01Pa7M7i97fwxLBfwMHLkSJh` |
 | EDUVIE | Eduvie: inscripción, invitaciones, recordatorios y certificados de las capacitaciones a agencias | `session_01Pa7M7gxaPZPw6rF3DnVNtV` |
 | TELEGRAM | Cartero: lleva los mensajes de Agustín por el bot ADA al agente que corresponde | `session_01Pa7M7gQU6wXdhxxmAizURz` |
@@ -62,7 +62,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
   - "ORQ · Renovación de GMAIL (cada 10 días)" · una sola vez, se reprograma sola · próxima viernes 11/12/2026 07:43 (`trig_01299fivC5bD8k1LcQxuvnb9`).
   - "ORQ · Revisión mensual del sistema de agentes" · `trig_01QDy6ib9X47Hpm12DCGTGNu` · primer día hábil desde el 2 de cada mes, 10:13 (la tarea dispara el 2 y, si no es hábil, se reprograma al siguiente hábil). Consulta a los agentes y le trae a Agustín la lista de cambios para aprobar sí/no. Primera: 04/01/2027.
   - Seguimiento de la reestructuración (una sola vez): 11/12 20:15 viernes (`trig_0181ee18LTusFYV4JaLiLVge`).
-  - Renovaciones aprobadas el 09/12/2026 (una sola vez cada una, `prompts/orq_renovar_sesion.md`): LINKEDIN 10/12 11:25 (`trig_01QDb7Dxzcuvi3BNyAsjWGJY`), ORQ 12/12 10:13 (`trig_01YMWPEnMcD3qFT6zYqPKNta`), NEWTON PM 14/12 09:13 (`trig_01J3p4rJYaPVkFa6FzTKJeGB`), VIE NEWS 21/12 09:13 (`trig_019kv8MbM7gJea91A2D7GPTc`), REPORTE EM y EDUVIE 07/01/2027 10:13 (`trig_01ATZ78hwq3tzkW7aufBevXt`). TELEGRAM y BRIEFING ya renovadas el 10/12/2026.
+  - Renovaciones aprobadas el 09/12/2026 (una sola vez cada una, `prompts/orq_renovar_sesion.md`): ORQ 12/12 10:13 (`trig_01YMWPEnMcD3qFT6zYqPKNta`), NEWTON PM 14/12 09:13 (`trig_01J3p4rJYaPVkFa6FzTKJeGB`), VIE NEWS 21/12 09:13 (`trig_019kv8MbM7gJea91A2D7GPTc`), REPORTE EM y EDUVIE 07/01/2027 10:13 (`trig_01ATZ78hwq3tzkW7aufBevXt`). TELEGRAM, BRIEFING y LINKEDIN ya renovadas el 10/12/2026.
   - Revisión de la pasada de GMAIL de las 14:20 (una sola vez): 16/12 18:41 (`trig_01PNsmg19SbRhjvZyHGoVT5X`). Propone sacar o dejar la pasada de las 14:20. Se borra después de usarse.
 - **Permisos y límites:** presidente del sistema (ver Roles). Escribe en `vietur-bitacora` y cambia horarios, estado y texto de las tareas de todos. Las instrucciones de una tarea atada a otra sesión se las manda al agente para que las aplique desde su sesión.
 
@@ -171,11 +171,11 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 
 ### LINKEDIN · LinkedIn personal
 - **Qué hace:** solo posts del LinkedIn personal de Agustín (ideas, redacción, calendario y publicación por la API oficial). Fuera de alcance: bandeja, comentarios, respuestas e invitaciones.
-- **Dónde corre:** sesión `session_01Pa7M7gahkkRwgHP3dNYjqz` ("LINKEDIN"), repo privado `agustinkoatz/linkedin-agente`, environment propio "linkedin-agente" (`env_01MMkagZjts11LwW2ze1CyvT`).
+- **Dónde corre:** sesión `session_01Pa7M7f7sSUjKEveLDpG6Ao` ("LINKEDIN"), repo privado `agustinkoatz/linkedin-agente`, environment propio "linkedin-agente" (`env_01MMkagZjts11LwW2ze1CyvT`).
 - **Tareas programadas** (todas en su sesión):
-  - "LinkedIn · Plan semanal (lunes)" · `trig_01XVQsJnq14kftkk6sK4cZt7` · lunes 9:47. 3 borradores al chat y aviso por ADA. No publica.
-  - "LinkedIn · Publicación (ma-mi-ju)" · `trig_01G3GLMAf3yK2N6BtiK5QzxN` · ma, mi y ju 11:07. Publica solo lo aprobado; sin OK, avisa por ADA y no publica.
-  - Aviso único de vencimiento del token · `trig_01Fttz4FVnxwEriGg1E41xyA` · 18/01/2027 9:41.
+  - "LinkedIn · Plan semanal (lunes)" · `trig_011yFFNVTGUboEsgKvWo5vqw` · lunes 9:47. 3 borradores al chat y aviso por ADA. No publica.
+  - "LinkedIn · Publicación (ma-mi-ju)" · `trig_013LeGTGdf8X6bMFowZXdMHT` · ma, mi y ju 11:07. Publica solo lo aprobado; sin OK, avisa por ADA y no publica.
+  - Aviso único de vencimiento del token · `trig_01BU1a5KEFsL8ypoKCFpbh13` · 18/01/2027 9:41.
 - **Memoria:** `dominios/LINKEDIN.md` y el repo linkedin-agente. Prompts en `prompts/`.
 - **Bitácora:** conectado desde el 29/11/2026 (lee todo; escribe archivos nuevos en `decisiones/` y su copia de `prompts/`).
 - **Límites:** nada se publica sin OK de Agustín para ese post; solo API oficial; nada confidencial ni inventado; no envía mails. Costo estimado ~USD 6 por mes.

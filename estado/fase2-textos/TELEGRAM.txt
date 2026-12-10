@@ -12,7 +12,7 @@ PASO 1 · Elegí el destinatario
   - NEWTON PM (session_01Pa7M7iGhqNWQFj1a8omqsq): Newton como producto, Trello, resumen semanal de Newton, "no a Alberto".
   - NEWTON PROV (session_01Pa7M7i97fwxLBfwMHLkSJh): actualización mensual de Newton a los proveedores, news a proveedores, datos de circuitos por proveedor.
   - EDUVIE (session_01Pa7M7gxaPZPw6rF3DnVNtV): Eduvie, capacitaciones a agencias, inscripciones, certificados.
-  - LINKEDIN (session_01Pa7M7gahkkRwgHP3dNYjqz): posts de LinkedIn.
+  - LINKEDIN (session_01Pa7M7f7sSUjKEveLDpG6Ao): posts de LinkedIn.
   - REPORTE EM (session_01Pa7M7iN7GeaRqEvm1b6nBL): reporte de ventas de Europamundo.
   - VIE NEWS (session_01Pa7M7gLunZMuKat5FFgVVh): textos del VIE NEWS.
   - ORQ (session_01Pa7M7i8kbivcgUX2CUsG3j): cambios a los agentes o sus reglas, el sistema, PRESUPUESTOS EM y BRIEFING (no atienden mensajes de Agustín), y todo lo que no encaje arriba.
