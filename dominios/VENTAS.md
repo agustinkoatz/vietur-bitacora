@@ -29,6 +29,8 @@ La memoria completa de este agente es el `CLAUDE.md` del repo `agustinkoatz/viet
 - 99% de las ventas son a agencias y por mail; los particulares escriben por WhatsApp.
 
 ## Decisiones que no se reabren
+- Alertas de ventas en tiempo real: no por ahora, por costo (Agustín, 10/12/2026: "no, mucho costo x ahora").
+- Planilla de cotizaciones: Agustín aprobó la recomendación de VENTAS el 10/12/2026 ("si decile que ok").
 - "Cotización para mejorar" semanal por vendedor en el Tu día del viernes: no (Agustín, 09/12/2026).
 - Comparar la planilla "2026" con "2026 IA" y recomendar cuál queda: sí (Agustín, 09/12/2026).
 - No armar plan de acción sobre las hipótesis de Agustín hasta que lo pida.

@@ -166,7 +166,6 @@ VIETUR es mayorista B2B y no le vende al público. Los particulares que cotizan 
 - Crédito de Anthropic de VENTAS (prepago, sin recarga automática): Agustín cargó USD 20 el 03/12/2026. VENTAS lleva el saldo estimado y le avisa en el resumen de las 18:30 cuando se está por acabar.
 - ~21/02/2027: fin de la prueba gratuita de Google Cloud. Avisar antes para "activar cuenta completa".
 - 18/01/2027: aviso del vencimiento del token de LinkedIn (vence ~28/01/2027). Agustín tiene que renovarlo con su login.
-- Planilla COTIZACIONES ("2026" vs "2026 IA"): VENTAS le pasó la recomendación a Agustín el 10/12/2026; falta su sí o no.
 - 18/12/2026 19:00: corte de VIE NEWS. Criterio (Agustín, 04/12/2026): cantidad de correcciones que Producto aceptó.
 - 12/12/2026: renovación de ORQ. 14/12: NEWTON PM (y GMAIL, la de cada 20 días). 21/12: VIE NEWS si sigue. 07/01/2027: REPORTE EM y fecha para EDUVIE. NEWTON PROV: después de su primer envío real.
 - 31/01/2027: decidir la facturación de Google Cloud para VENTAS (la prueba vence ~21/02/2027).
