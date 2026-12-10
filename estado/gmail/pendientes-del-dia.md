@@ -22,3 +22,4 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - Uri: mail a Alberto, Vanesa y vos sobre el Israel Global Travel Summit (29/11 al 03/12) y su charla con Mariela Giezzes (Torremolinos). Informativo, en Recibidos.
 - Add Travel (pauta USD 350): Adriana le pidió a Patricia pagar la factura de Add Travel (vos en copia). Cierra lo que acordaste el 2/12. Informativo.
 - Lula: salió la respuesta aprobada en el chat de VENTAS (11:57 id 1a2603e44c0c9907). Lula repreguntó si se puede marcar un caso como perdido; se lo pasé a VENTAS.
+- Davetur: el envío automático de los jueves salió OK (29 enviados, 0 errores). Hubo una respuesta nueva en el hilo de Uri sobre el Israel Global Travel Summit.
