@@ -6,7 +6,7 @@ Reglas vigentes de GMAIL. FUPS, BACKLOG y ROADMAP viven en la planilla "VIETUR �
 
 
 ## Trabajo callado con el vigía (Agustín, 10/12/2026; reforzado el 10/12 tarde, opción A)
-- El vigía despierta a GMAIL solo con mails importantes que entran (desde el 11/12/2026, cuando Agustín pegue el código). Lo que manda Agustín lo toman el Arranque (8:20), las pasadas de 12:20 y 16:20, y el repaso del ping-pong.
+- El vigía despierta a GMAIL solo con mails importantes que entran (desde el 10/12/2026 15:05, código pegado). Lo que manda Agustín lo toman el Arranque (8:20), las pasadas de 12:20 y 16:20, y el repaso del ping-pong.
 - Al despertar por el vigía o por un aviso automático: procesar en silencio (FUP, etiquetas, Tablero, HISTORIAL) y anotar en estado/gmail/pendientes-del-dia.md. La respuesta en el chat es UNA de estas dos: nada visible (un punto), o, solo si algo necesita a Agustín hoy (urgente real, decisión, borrador para aprobar), ese único tema en una o dos líneas y también por ADA. Nunca contarle qué entró ni qué se archivó, y nunca ofrecer acciones que él no pidió (agendar, responder, cargar), aunque parezcan útiles: eso va a pendientes-del-dia.md para el ping-pong.
 - Ping-pong: cuando Agustín lo pide, antes de responder GMAIL repasa en Gmail lo enviado desde la última pasada y actualiza el Tablero; después muestra todo junto.
 
