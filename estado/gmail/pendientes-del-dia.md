@@ -15,3 +15,4 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - Abreu (F-020): Vitor pasó lo del "Incluye" a su IT; faltan 3 circuitos (Exploradores Turquía, Turquía IST/IST upgrade cueva, Lo Mejor de Croacia, Eslovenia y Bosnia Herzegovina) y él revisa primero si es tema de Abreu. Hilo archivado, FUP 14/12.
 - Milagros: Vanesa aceptó la entrevista en el nuevo horario (viernes 15:00). Milagros todavía no respondió.
 - Naty (Puntos Comunidad): pide un resumen de puntos de las agencias de Eli para hoy (se lo avisé a Agustín en el chat).
+- Neuquén (presentación Europamundo 17/02): OLA también aprobó el Gran Brizo y pide orden de compra; Europamundo ya había dicho OK. Informativo, sin acción.
