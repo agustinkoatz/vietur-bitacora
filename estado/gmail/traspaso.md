@@ -17,7 +17,7 @@ Estado al 10/12/2026 ~14:10. Leer junto con REGLAS_VIGENTES.md, dominios/GMAIL.m
   3. Reunión Agustín + Mati + Cinthia la semana del 22/12 (no es mensaje).
   4. Joaquín Navasal (Starlings, B-094): no se continúa hasta nuevo aviso, cuenta inactiva, no se pagan los 1.500 mientras tanto (moneda no dicha, preguntar). Se reserva por Amadeus y NDC propios mientras se define el sistema.
   5. Gustavo Cabral (B-075): propuesta 2027, mitad de horas por EUR 500 (período no dicho, preguntar). La situación está complicada, es lo que se puede.
-  6. FUP a "Vanessa" por The Jury Experience: MINUTADOR preguntó quién es; esperar su aviso.
+  6. FUP a Vanesa Crupnicoff por The Jury Experience, 11/12, en FUPS (confirmado por Agustín a MINUTADOR). Si va por mail, nunca nombrarla ni "Vane": "Hola" a secas.
   Contexto: con Hummus se deja de trabajar desde el 01/01/2027.
 
 ## Forma de trabajo con Agustín

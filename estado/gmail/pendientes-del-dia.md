@@ -39,3 +39,4 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - 13:52 · F-048 Cele: pidió a Conatus y Artemis un informe sobre las repercusiones del Mini Brunch, lo comparte cuando llegue. Sigue Esperando, FUP 14/12. Archivado.
 - 14:01 · F-066 Taiar: Federico confirmó que el logo quedó OK. Borrador a Angélica (todo OK y gracias) creado en Gmail, espera tu OK. Pasado al chat.
 - 14:07 · MINUTADOR pasó los accionables de la reunión de las 11 (MINUTA-15). Mensajes para mañana 11/12: Lara (Benteveo, estimación web nueva), Mati Yaskowiak (prueba diseño y redes ene-mar), Joaquín (Starlings, se frena hasta nuevo aviso), Gustavo Cabral (propuesta 2027). Ofrecer redactarlos si van por mail. Faltan datos: moneda de los 1.500 de Starlings y período de los EUR 500 de Gustavo.
+- 14:08 · MINUTA-15 accionable 6: la "Vanessa" es Vanesa. FUP a Vanesa por The Jury Experience para mañana 11/12 (en FUPS).
