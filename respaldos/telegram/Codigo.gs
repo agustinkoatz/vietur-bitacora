@@ -12,9 +12,15 @@
  * Si entró un mail importante o Agustín mandó algo (desde el 10/12/2026), deja los ID de los hilos (sin asunto
  * ni contenido) en el PR buzón #2, que despierta a la sesión GMAIL. Como mucho un aviso cada 5 minutos y 60 por día.
  * Lista de ignorados: la descripción del PR #2, debajo de "IGNORAR:", una línea "- texto" por regla (la edita ORQ).
+ * Desde el 10/12/2026: lo enviado por Agustín y los cambios de su Calendar despiertan a GMAIL como mucho cada 20 minutos
+ * (los mails importantes entrantes, cada 5). Detector de Tactiq: cuando aparece una transcripción nueva en la carpeta
+ * "Tactiq Transcription" de Drive, deja el ID del Doc en el PR buzón #3, que despierta a la sesión MINUTADOR.
+ * ADA: si el mensaje empieza con el nombre de un agente o contesta un mensaje de un agente, va con "DESTINO:";
+ * si no tiene destinatario, ADA pregunta para quién es y lo manda con la respuesta.
  *
- * Permisos (appsscript.json -> oauthScopes): script.external_request, script.scriptapp, gmail.readonly.
- * Servicio avanzado: Gmail API (identificador "Gmail"), agregado desde Editor > Servicios.
+ * Permisos (appsscript.json -> oauthScopes): script.external_request, script.scriptapp, gmail.readonly,
+ * calendar.readonly y drive.readonly.
+ * Servicios avanzados: Gmail API (identificador "Gmail") y Google Calendar API (identificador "Calendar"), desde Editor > Servicios.
  *
  * Propiedades del script (Configuración del proyecto > Propiedades del script). Las carga Agustín:
  *   TELEGRAM_TOKEN  clave del bot (BotFather)
@@ -34,6 +40,7 @@
 const REPO = 'agustinkoatz/vietur-bitacora';
 const PR_BUZON = 1;       // despierta a TELEGRAM
 const PR_VIGIA = 2;       // despierta a GMAIL
+const PR_MINUTADOR = 3;   // despierta a MINUTADOR
 const TZ = 'America/Argentina/Buenos_Aires';
 // Modelos de respaldo si no se puede leer la lista de Gemini. Si uno está saturado o no existe, prueba el siguiente.
 const GEMINI_RESPALDO = ['gemini-flash-latest', 'gemini-flash-lite-latest', 'gemini-pro-latest'];
@@ -50,6 +57,33 @@ const VIGIA_HASTA_HHMM = 1900;
 const VIGIA_SOLAPE_MS = 600000;     // vuelve a mirar 10 minutos para atrás (Gmail indexa con atraso); los ya vistos se saltean
 const VIGIA_EXCLUIR = /no-?reply|mailer-daemon|postmaster|notificaci|notification|newsletter/i;
 const YO = 'agustin@vietur.com.ar';
+const VIGIA_ENVIADOS_MIN = 20;      // lo enviado por Agustín y los cambios de Calendar, solos, despiertan a GMAIL como mucho cada 20 minutos
+
+// Detector de Tactiq
+const TACTIQ_CARPETA = 'Tactiq Transcription';
+const TACTIQ_CADA_MIN = 5;          // mira la carpeta cada 5 minutos
+const TACTIQ_QUIETO_MIN = 10;       // avisa cuando el Doc lleva 10 minutos sin cambios (la reunión terminó)
+const TACTIQ_DESDE_HHMM = 800;      // lunes a viernes
+const TACTIQ_HASTA_HHMM = 2200;
+
+// ADA: destinatarios. Clave = nombre del agente; valores = cómo puede venir escrito o transcrito (sin tildes, en minúscula).
+const AGENTES = {
+  'ORQ': ['orq', 'orc', 'ork', 'orco'],
+  'GMAIL': ['gmail', 'g mail', 'ge mail', 'yimeil', 'gimeil', 'gime'],
+  'MINUTADOR': ['minutador'],
+  'VENTAS': ['ventas'],
+  'NEWTON PM': ['newton pm', 'newton p m', 'pm de newton', 'pm newton'],
+  'NEWTON PROV': ['newton prov', 'newton proveedores', 'newton prove'],
+  'LINKEDIN': ['linkedin', 'linked in', 'linkedín'],
+  'EDUVIE': ['eduvie', 'edu vie'],
+  'VIE NEWS': ['vie news', 'vienews', 'vi news'],
+  'REPORTE EM': ['reporte em', 'reporte europamundo'],
+  'PRESUPUESTOS EM': ['presupuestos em', 'presupuestos europamundo'],
+  'BRIEFING': ['briefing'],
+  'TELEGRAM': ['telegram']
+};
+const GMAIL_ATAJOS = ['backlog', 'anota', 'anotá'];  // "BACKLOG: ..." o "anotá: ..." van a GMAIL
+const SIN_DESTINO_MIN = 30;         // si Agustín no dice para quién en 30 minutos, el mensaje va igual a TELEGRAM
 
 function props_() { return PropertiesService.getScriptProperties(); }
 
@@ -191,6 +225,17 @@ function revisar() {
       p.setProperty('VIGIA_ERRORES', String(n));
       if (n === 3) avisar_('VIGÍA: no puedo mirar la casilla (' + e.message + '). Las pasadas de GMAIL siguen igual. Avisale a ORQ.');
     }
+    // 4) Detector de Tactiq. Si falla, no toca lo demás.
+    try {
+      tactiq_();
+      p.deleteProperty('TACTIQ_ERRORES');
+    } catch (e) {
+      const n = Number(p.getProperty('TACTIQ_ERRORES') || 0) + 1;
+      p.setProperty('TACTIQ_ERRORES', String(n));
+      if (n === 3) avisar_('TACTIQ: no puedo mirar la carpeta de Tactiq (' + e.message + '). Avisale a ORQ.');
+    }
+    // 5) Un mensaje sin destinatario que quedó esperando: pasado el plazo, va igual a TELEGRAM.
+    try { vencerSinDestino_(p); } catch (e) {}
   } finally {
     lock.releaseLock();
   }
@@ -248,15 +293,94 @@ function procesar_(m) {
   }
 
   const fecha = Utilities.formatDate(new Date(m.date * 1000), TZ, 'dd/MM/yyyy HH:mm');
-  let cuerpo = 'ORIGEN: telegram-agustin\nTIPO: ' + tipo + '\nFECHA: ' + fecha + '\n';
-  if (m.reply_to_message && m.reply_to_message.text) {
-    cuerpo += 'EN RESPUESTA A: ' + m.reply_to_message.text.slice(0, 1500) + '\n';
-  }
-  cuerpo += 'MENSAJE:\n' + texto;
+  const eco = audio ? ', entendí esto\n«' + texto + '»' : '.';
 
-  revision_(PR_BUZON, cuerpo);
+  // ¿Para quién es?
+  let destino = '';
+  let respuesta = '';
+  if (m.reply_to_message && m.reply_to_message.text) {
+    const r = m.reply_to_message.text;
+    destino = agenteDeFirma_(r);
+    respuesta = (destino || 'mensaje de ADA') + ' · ' + r.slice(0, 300);
+  }
+  if (!destino) destino = agenteAlPrincipio_(texto, !!audio);
+
+  // Un mensaje anterior esperaba destinatario: si este es solo un nombre, se le asigna.
+  const esperando = p.getProperty('SIN_DESTINO');
+  if (esperando) {
+    const x = JSON.parse(esperando);
+    p.deleteProperty('SIN_DESTINO');
+    const solo = destino && normalizar_(texto).split(' ').length <= 3;
+    if (solo) {
+      mandarABuzon_(x.tipo, x.fecha, destino, x.respuesta, x.texto);
+      tg_('sendMessage', { chat_id: permitido, text: 'TELEGRAM: listo, se lo paso a ' + destino + '.' });
+      return;
+    }
+    mandarABuzon_(x.tipo, x.fecha, '', x.respuesta, x.texto); // el anterior va sin destino: decide TELEGRAM
+  }
+
+  if (!destino) {
+    p.setProperty('SIN_DESTINO', JSON.stringify({ tipo: tipo, fecha: fecha, respuesta: respuesta, texto: texto.slice(0, 3500), desde: Date.now() }));
+    tg_('sendMessage', { chat_id: permitido, text: 'TELEGRAM: recibido' + eco + '\nPara quién? Contestá con el nombre: GMAIL, MINUTADOR, ORQ, VENTAS, NEWTON PM, NEWTON PROV, LINKEDIN, EDUVIE, VIE NEWS, REPORTE EM o PRESUPUESTOS EM.' });
+    return;
+  }
+  mandarABuzon_(tipo, fecha, destino, respuesta, texto);
   // Acuse inmediato: Agustín sabe que llegó antes de que lo reparta TELEGRAM.
-  tg_('sendMessage', { chat_id: permitido, text: audio ? 'TELEGRAM: recibido, entendí esto\n«' + texto + '»' : 'TELEGRAM: recibido.' });
+  tg_('sendMessage', { chat_id: permitido, text: 'TELEGRAM: recibido para ' + destino + eco });
+}
+
+function mandarABuzon_(tipo, fecha, destino, respuesta, texto) {
+  let cuerpo = 'ORIGEN: telegram-agustin\nTIPO: ' + tipo + '\nFECHA: ' + fecha + '\n';
+  if (destino) cuerpo += 'DESTINO: ' + destino + '\n';
+  if (respuesta) cuerpo += 'EN RESPUESTA A: ' + respuesta + '\n';
+  cuerpo += 'MENSAJE:\n' + texto;
+  revision_(PR_BUZON, cuerpo);
+}
+
+function vencerSinDestino_(p) {
+  const esperando = p.getProperty('SIN_DESTINO');
+  if (!esperando) return;
+  const x = JSON.parse(esperando);
+  if (Date.now() - x.desde < SIN_DESTINO_MIN * 60000) return;
+  p.deleteProperty('SIN_DESTINO');
+  mandarABuzon_(x.tipo, x.fecha, '', x.respuesta, x.texto);
+}
+
+function normalizar_(t) {
+  return String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9ñ ]+/g, ' ').replace(/\s+/g, ' ').trim();
+}
+
+// Nombre de agente al principio del mensaje ("GMAIL: ...", "Minutador, ...", "BACKLOG: ..."). Devuelve '' si no hay.
+function agenteAlPrincipio_(texto, esAudio) {
+  const crudo = String(texto).trim();
+  const t = normalizar_(crudo);
+  let mejor = '', largo = 0;
+  Object.keys(AGENTES).forEach(nombre => AGENTES[nombre].forEach(alias => {
+    const a = normalizar_(alias);
+    if ((t === a || t.indexOf(a + ' ') === 0) && a.length > largo) { mejor = nombre; largo = a.length; }
+  }));
+  if (!mejor) {
+    GMAIL_ATAJOS.forEach(a => { const n = normalizar_(a); if (t === n || t.indexOf(n + ' ') === 0) mejor = 'GMAIL'; });
+    if (!mejor) return '';
+  }
+  // El nombre tiene que estar separado del resto con signo (":", ",", ".", "-") o ser casi todo el mensaje.
+  const pal = t.split(' ').length;
+  const corte = crudo.slice(0, 40).search(/[:,.\-—]/);
+  if (pal <= 3 || (corte > 0 && corte <= 25)) return mejor;
+  // En audio la transcripción a veces no pone la coma después del nombre ("Minutador minutá la de recién").
+  if (esAudio && mejor !== 'VENTAS') return mejor;
+  return '';
+}
+
+// Los avisos de los agentes llegan como "AGENTE: texto" (doPost). Devuelve el agente que firmó, o ''.
+function agenteDeFirma_(t) {
+  const m = String(t).match(/^\s*([A-ZÁÉÍÓÚÑ ]{3,30}?)\s*:/);
+  if (!m) return '';
+  const firma = normalizar_(m[1]);
+  let hallado = '';
+  Object.keys(AGENTES).forEach(nombre => { if (normalizar_(nombre) === firma) hallado = nombre; });
+  if (!hallado && (firma === 'vigia' || firma === 'tactiq')) hallado = 'ORQ'; // avisos de falla del script
+  return hallado;
 }
 
 // Comentario de revisión en un PR buzón (los comentarios comunes no despiertan a la sesión; probado 03/12/2026).
@@ -403,26 +527,99 @@ function vigiar_() {
     if (coincide_(ignorar, para + ' | ' + cabecera_(meta, 'Subject'))) return;
     if (pend.r.indexOf(m.threadId) < 0) pend.r.push(m.threadId);
   });
+  // Cambios del Calendar de Agustín (eventos creados, movidos o cancelados), en solo lectura.
+  pend.c = pend.c || [];
+  const calVistos = JSON.parse(p.getProperty('VIGIA_CAL_VISTOS') || '[]');
+  calendarCambios_(new Date(desde - VIGIA_SOLAPE_MS)).forEach(ev => {
+    const k = ev.id + '@' + ev.updated;
+    if (calVistos.indexOf(k) >= 0) return;
+    calVistos.push(k);
+    if (pend.c.indexOf(ev.id) < 0) pend.c.push(ev.id);
+  });
+  p.setProperty('VIGIA_CAL_VISTOS', JSON.stringify(calVistos.slice(-200)));
   pend.n = pend.n.slice(-100);
   pend.r = pend.r.slice(-100);
+  pend.c = pend.c.slice(-50);
   p.setProperty('VIGIA_VISTOS', JSON.stringify(vistos.slice(-250)));
   p.setProperty('VIGIA_DESDE', String(ahora));
 
   const avisosHoy = p.getProperty('VIGIA_DIA') === hoy ? Number(p.getProperty('VIGIA_AVISOS') || 0) : 0;
-  const espera = ahora - Number(p.getProperty('VIGIA_ULTIMO_AVISO') || 0) < VIGIA_ENTRE_AVISOS_MIN * 60000;
-  if ((!pend.n.length && !pend.r.length) || espera || avisosHoy >= VIGIA_MAX_DIA) {
+  const desdeUltimo = ahora - Number(p.getProperty('VIGIA_ULTIMO_AVISO') || 0);
+  // Mails importantes entrantes: aviso cada 5 minutos como mucho. Lo enviado y el Calendar, solos: cada 20.
+  const toca = pend.n.length ? desdeUltimo >= VIGIA_ENTRE_AVISOS_MIN * 60000
+    : (pend.r.length || pend.c.length) ? desdeUltimo >= VIGIA_ENVIADOS_MIN * 60000 : false;
+  if (!toca || avisosHoy >= VIGIA_MAX_DIA) {
     p.setProperty('VIGIA_PEND', JSON.stringify(pend));
     return;
   }
   let cuerpo = 'ORIGEN: vigia-gmail\nFECHA: ' + Utilities.formatDate(d, TZ, 'dd/MM/yyyy HH:mm') + '\n' +
     'NUEVOS (ID de hilos con mail importante entrado): ' + (pend.n.join(', ') || 'ninguno') + '\n' +
-    'ENVIADOS POR AGUSTÍN (ID de hilos donde respondió o delegó): ' + (pend.r.join(', ') || 'ninguno');
+    'ENVIADOS POR AGUSTÍN (ID de hilos donde respondió o delegó): ' + (pend.r.join(', ') || 'ninguno') + '\n' +
+    'CALENDAR (ID de eventos cambiados): ' + (pend.c.join(', ') || 'ninguno');
   if (avisosHoy + 1 === VIGIA_MAX_DIA) cuerpo += '\nTOPE DEL DÍA: es el último aviso de hoy; lo que siga entra en la pasada siguiente.';
   revision_(PR_VIGIA, cuerpo);
   p.setProperty('VIGIA_ULTIMO_AVISO', String(ahora));
   p.setProperty('VIGIA_DIA', hoy);
   p.setProperty('VIGIA_AVISOS', String(avisosHoy + 1));
   p.deleteProperty('VIGIA_PEND');
+}
+
+// Usa el servicio avanzado "Calendar" (Editor > Servicios > Google Calendar API), en solo lectura.
+function calendarCambios_(desde) {
+  const r = Calendar.Events.list('primary', { updatedMin: desde.toISOString(), showDeleted: true, maxResults: 50, orderBy: 'updated' });
+  return (r.items || []).map(e => ({ id: e.id, updated: e.updated }));
+}
+
+// ---------- Detector de Tactiq: Drive -> MINUTADOR ----------
+function tactiq_() {
+  const p = props_();
+  const ahora = Date.now();
+  const d = new Date(ahora);
+  const dia = Number(Utilities.formatDate(d, TZ, 'u'));
+  const hhmm = Number(Utilities.formatDate(d, TZ, 'HHmm'));
+  if (dia > 5 || hhmm < TACTIQ_DESDE_HHMM || hhmm >= TACTIQ_HASTA_HHMM) return;
+  if (ahora - Number(p.getProperty('TACTIQ_ULTIMA') || 0) < TACTIQ_CADA_MIN * 60000 - 5000) return;
+  p.setProperty('TACTIQ_ULTIMA', String(ahora));
+
+  let carpeta = p.getProperty('TACTIQ_CARPETA_ID');
+  if (!carpeta) {
+    const it = DriveApp.getFoldersByName(TACTIQ_CARPETA);
+    if (!it.hasNext()) throw new Error('no encuentro la carpeta "' + TACTIQ_CARPETA + '" en Drive');
+    carpeta = it.next().getId();
+    p.setProperty('TACTIQ_CARPETA_ID', carpeta);
+  }
+  const vistos = JSON.parse(p.getProperty('TACTIQ_VISTOS') || '[]');
+  // Primera vez: marca como vistos los Docs que ya están, para no despertar a MINUTADOR por reuniones viejas.
+  const primera = !p.getProperty('TACTIQ_LISTO');
+  const desde = new Date(ahora - (primera ? 30 * 86400000 : 12 * 3600000)).toISOString();
+  const it = DriveApp.searchFiles("'" + carpeta + "' in parents and trashed = false and modifiedDate > '" + desde + "'");
+  const nuevos = [];
+  while (it.hasNext()) {
+    const f = it.next();
+    const id = f.getId();
+    if (vistos.indexOf(id) >= 0) continue;
+    if (primera) { vistos.push(id); continue; }
+    if (ahora - f.getLastUpdated().getTime() < TACTIQ_QUIETO_MIN * 60000) continue; // todavía se está escribiendo
+    vistos.push(id);
+    nuevos.push(id);
+  }
+  p.setProperty('TACTIQ_VISTOS', JSON.stringify(vistos.slice(-300)));
+  if (primera) { p.setProperty('TACTIQ_LISTO', '1'); return; }
+  if (!nuevos.length) return;
+  revision_(PR_MINUTADOR, 'ORIGEN: tactiq\nFECHA: ' + Utilities.formatDate(d, TZ, 'dd/MM/yyyy HH:mm') + '\n' +
+    'DOCS (ID de transcripciones nuevas de Tactiq): ' + nuevos.join(', '));
+}
+
+// Para probar a mano (Ejecutar > probarTactiq): dice si encuentra la carpeta y cuántos Docs hay de los últimos 7 días.
+function probarTactiq() {
+  const it = DriveApp.getFoldersByName(TACTIQ_CARPETA);
+  if (!it.hasNext()) { Logger.log('No encuentro la carpeta "' + TACTIQ_CARPETA + '".'); return; }
+  const c = it.next();
+  const desde = new Date(Date.now() - 7 * 86400000).toISOString();
+  let n = 0;
+  const f = DriveApp.searchFiles("'" + c.getId() + "' in parents and trashed = false and modifiedDate > '" + desde + "'");
+  while (f.hasNext()) { f.next(); n++; }
+  Logger.log('Carpeta encontrada. Transcripciones de los últimos 7 días: ' + n + '. Calendar: ' + calendarCambios_(new Date(Date.now() - 86400000)).length + ' eventos cambiados en 24 h.');
 }
 
 // Usa el servicio avanzado "Gmail" (Editor > Servicios > Gmail API), en solo lectura.
