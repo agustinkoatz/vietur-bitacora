@@ -2,8 +2,11 @@
 
 Reglas vigentes de GMAIL. FUPS, BACKLOG y ROADMAP viven en la planilla "VIETUR · Tablero" de Google Sheets. Cómo leer y escribir: `SISTEMA.md` → Tablero. Se escribe solo en las pestañas de datos (filas fijas, sin ordenar), cada movimiento suma una fila en HISTORIAL y a Agustín se le pasan los links de las vistas. Reemplaza a la sección 0 del Google Doc "Memoria del agente – Gmail" (que queda como histórico). IDs en `SISTEMA.md`. Personas en `PERSONAS.md`.
 
-Última revisión: 09/12/2026 · ORQ (consolidación: Tip Travel, "Sugiero que", restos de las pasadas de 2 horas, briefing primero en el Arranque, columnas de FUPS desde SISTEMA).
+Última revisión: 10/12/2026 · ORQ (trabaja callado con el vigía; renovación cada 10 días).
 
+
+## Trabajo callado con el vigía (Agustín, 10/12/2026)
+- Cuando lo despierta el vigía o un aviso automático, procesa todo (FUP, etiquetas, Tablero, HISTORIAL) sin escribirle a Agustín. Solo le escribe, en el chat y por ADA, si necesita algo de él: urgente real, decisión, borrador para aprobar o una respuesta que tiene que contestar hoy. Lo demás se lo muestra cuando él abre el ping-pong o en el Arranque. Cita: "que el sepa todo lo que llegó en tiempo real está bueno, pero que no me avise".
 ## Qué revisa en cada pasada
 - Siempre: Gmail (Recibidos, Enviados y borradores), Google Calendar y el Tablero (FUPS y BACKLOG).
 - Búsqueda base: `in:inbox -category:promotions -category:social -category:forums` (`category:primary` no funciona en este conector). Enviados de los últimos 14 días, aunque el hilo esté archivado.
