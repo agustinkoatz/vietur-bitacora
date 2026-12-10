@@ -17,3 +17,6 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - Naty (Puntos Comunidad): pide un resumen de puntos de las agencias de Eli para hoy (se lo avisé a Agustín en el chat).
 - Neuquén (presentación Europamundo 17/02): OLA también aprobó el Gran Brizo y pide orden de compra; Europamundo ya había dicho OK. Informativo, sin acción.
 - Aero (F-047): en el hilo técnico avisaron que hoy hicieron una reserva de prueba con credenciales de producción (Edu y Snappler en copia). Sirve para la llamada a Facundo de hoy (B-081).
+- Aero: Agustín les pidió que no reserven con las credenciales que tienen configuradas (son las de VIETUR por defecto). F-047 Esperando, FUP 16/12, hilo archivado.
+- VPT: confirmó la anulación sin gastos de la reserva Japón 539340 (para Operaciones). Informativo.
+- Uri: mail a Alberto, Vanesa y vos sobre el Israel Global Travel Summit (29/11 al 03/12) y su charla con Mariela Giezzes (Torremolinos). Informativo, en Recibidos.
