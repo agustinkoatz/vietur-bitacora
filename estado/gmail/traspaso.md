@@ -8,7 +8,7 @@ Estado al 10/12/2026 ~14:10. Leer junto con REGLAS_VIGENTES.md, dominios/GMAIL.m
 - Paso 12 "trabajar callado" ya aplicado en la Pasada con OK de Agustín (decisiones/2026-12-10_1005_gmail.md). El Arranque queda como está (ORQ).
 
 ## Esperas abiertas que dependen de GMAIL
-- F-066 Taiar: Federico confirmó OK (10/12 14:00). Borrador a Angélica en Gmail (draft r1676099238447187808, hilo 19f0491afcb9ad4b, cc scabrera@) mostrado en el chat; esperando OK de Agustín para mandarlo. Al enviar, cerrar F-066 + HISTORIAL.
+- F-066 Taiar: cerrado 10/12 14:21 (mail a Angélica enviado con OK de Agustín).
 - Milagros Talbot: confirmó la entrevista del viernes 11/12 15:00 (aceptó en Calendar). Nada pendiente.
 - F-067 canje ISC: confirmar con Agustín si se cierra.
 - MINUTA-15 (reunión 10/12 11:00 con Alberto y Vanesa, https://docs.google.com/document/d/1JIF1ZRskON7rvmPHv9CIgp0pAqogvPQmvW3gzDoPKu8/edit). MINUTADOR pasó el contexto; los mensajes son para el 11/12 y, si van por mail, los redacta GMAIL con OK de Agustín. Ofrecerlos en el Arranque/ping pong:

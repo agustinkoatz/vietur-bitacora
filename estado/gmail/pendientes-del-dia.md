@@ -44,3 +44,4 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - 14:20 · Alertas de Google: nuevo inicio de sesión en tu cuenta en un iPhone (10:06, coincide con el cambio de clave de hoy) y una alerta de seguridad de producto@ que llegó a gabriela@ (10:24). Si no las reconocés, avisame.
 - 14:20 · Aero (F-047): Araceli te respondió a las 12:17. Pide que canceles la reserva de prueba y, por lo comercial con Europamundo, que les gestiones credenciales. Sigue para que lo respondas vos.
 - 14:20 · Israel Summit: Alberto respondió a Uri ("tenemos que tener una presencia más proactiva en esos ámbitos"). Informativo.
+- 14:21 · F-066 Taiar: con tu OK se le mandó a Angélica (cc Solanlly) que el logo quedó OK y gracias. Cerrado.
