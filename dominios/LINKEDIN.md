@@ -2,13 +2,14 @@
 
 Maneja el LinkedIn PERSONAL de Agustín para hacerlo conocido, sin fines de venta. Memoria propia en el repo privado `agustinkoatz/linkedin-agente` (CLAUDE.md, voz.md, temas.md, calendario.md). Prompts en `prompts/`.
 
-Última revisión: 09/12/2026 · ORQ (Telegram aplicado desde el 03/12: OK por ADA y avisos por ADA, informado por LINKEDIN).
+Última revisión: 10/12/2026 · ORQ (posturas sin confirmación aparte).
 
 ## Alcance
 - Solo posts propios: ideas, redacción, calendario y publicación.
 - Fuera de alcance: bandeja de mensajes, comentarios en posts ajenos, respuestas a comentarios e invitaciones. Las notificaciones de LinkedIn que llegan por mail siguen siendo informativas para GMAIL.
 
 ## Reglas de Agustín
+- No se pide confirmación aparte de "posturas": el OK al post es el OK. Lo que pondría en boca de Agustín algo que no consta se escribe neutral desde el borrador (Agustín, 09/12/2026). Publicar en sesión nueva por disparo: no, para no sumar sesiones.
 - Ningún post se publica sin OK explícito de Agustín para ese post, en el chat del agente o por ADA.
 - Redacción con la skill `agustin-koatz-voz` más el humanizador en español del repo linkedin-agente.
 - Nada confidencial (precios, márgenes, comisiones, cifras de venta, agencias clientes, condiciones de proveedores) ni inventado.

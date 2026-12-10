@@ -2,7 +2,7 @@
 
 La memoria completa de este agente es el `CLAUDE.md` del repo `agustinkoatz/vietur-gerente-ventas` y el documento de definición https://claude.ai/artifact/DHpYeCTN2KMU7A24h8fATs. Acá va solo el resumen que otros agentes necesitan.
 
-Última revisión: 03/12/2026 · ORQ (revisión del sistema y consolidación 19:37).
+Última revisión: 10/12/2026 · ORQ (relevamiento del 09/12).
 
 ## Qué hace
 - Lee en solo lectura las casillas ventas@, ventas1@, ventas3@ y ventas5@, clasifica cada mail con IA y manda el "Resumen de ventas" diario a agustin@ a las 18:30 (L-V, sin feriados). Viernes: diario + semanal.
@@ -29,6 +29,8 @@ La memoria completa de este agente es el `CLAUDE.md` del repo `agustinkoatz/viet
 - 99% de las ventas son a agencias y por mail; los particulares escriben por WhatsApp.
 
 ## Decisiones que no se reabren
+- "Cotización para mejorar" semanal por vendedor en el Tu día del viernes: no (Agustín, 09/12/2026).
+- Comparar la planilla "2026" con "2026 IA" y recomendar cuál queda: sí (Agustín, 09/12/2026).
 - No armar plan de acción sobre las hipótesis de Agustín hasta que lo pida.
 - No hacer política escrita para los vendedores. No volver a proponerla.
 - WhatsApp en pausa hasta el final del proyecto, por costo.

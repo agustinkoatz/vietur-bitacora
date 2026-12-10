@@ -2,7 +2,7 @@
 
 El prompt completo está en la tarea programada `trig_01BdeB1BBNDq74y9gjv2sA9V` (sesión fija BRIEFING desde el 07/12/2026). Acá van las reglas que no están en el prompt.
 
-Última revisión: 09/12/2026 · ORQ (el briefing va primero en el mail de GMAIL, con la plantilla original).
+Última revisión: 10/12/2026 · ORQ (criterio de notas confirmado).
 
 - Modelo Sonnet, no Opus, para bajar el consumo. Cambios que suban el costo piden OK. Referencia: USD 1,00 por corrida (25/11).
 - Las notas se leen completas, no solo el comienzo (Agustín rechazó el recorte de lectura).
@@ -17,6 +17,7 @@ El prompt completo está en la tarea programada `trig_01BdeB1BBNDq74y9gjv2sA9V` 
 - El envío automático necesita que la herramienta de envío del conector de Gmail esté en "permitido", no en "pedir aprobación". El 27/11 estaba en aprobación y el briefing quedó en borrador hasta que Agustín lo habilitó.
 
 ## Revisión del 03/12/2026 (Agustín)
+- 09/12/2026: el criterio de notas queda como está ("me gustan"). Prioridad a operadores mayoristas competidores; si no hay, está bien.
 - 8 notas es un máximo, no una meta. Nada de notas previas a un hecho sin datos propios (formaciones probables, coberturas en vivo sin resultado).
 - Cada dato del radar sale de una nota leída hoy, nunca de un briefing anterior.
 - Si el briefing le llega a GMAIL después del Arranque, GMAIL lo manda en un mail aparte. En feriado, si el envío falla por el permiso de Gmail, BRIEFING deja borrador y avisa por ADA "BRIEFING EN BORRADOR".

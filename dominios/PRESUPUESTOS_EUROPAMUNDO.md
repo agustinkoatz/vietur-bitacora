@@ -2,7 +2,7 @@
 
 Carga semanal de los presupuestos de PARTICULARES del portal de Europamundo en el Sheet de Davetur, que después los contacta por mail. IDs en `SISTEMA.md`. Prompt vigente en `prompts/trig_01HRnXfeumK9A7XtuggHyYtd_presupuestos_europamundo.md` (con credenciales redactadas).
 
-Última revisión: 03/12/2026 · ORQ (revisión del sistema y consolidación 19:37).
+Última revisión: 10/12/2026 · ORQ (criterios confirmados y respuestas a cargo de Uri).
 
 ## Contexto de negocio
 - VIETUR es distribuidor oficial de Europamundo. Europamundo comparte con sus mayoristas oficiales (4, VIETUR es uno) los presupuestos que se arman en su web, de particulares y de agencias. Los otros 3 reciben los mismos datos: la velocidad importa.
@@ -32,6 +32,8 @@ Carga semanal de los presupuestos de PARTICULARES del portal de Europamundo en e
 - Ventana: del día siguiente al último presupuesto cargado hasta ayer.
 - Topes: la carga no pega con 0 o más de 80; el Apps Script no envía con más de 80 pendientes. Siempre hay resumen a agustin@vietur.com.ar.
 - Los mails salen antes de las 12.
+- Confirmado por Agustín el 09/12/2026: no se mandan los de dominio de empresa ni los de viajes que ya salieron.
+- Las respuestas de los particulares a ventas@davetur las atiende Uri Rajsfus (Agustín, 09/12/2026).
 
 ## Credenciales
 - Usuario y clave del portal: viven solo en el prompt real de la tarea `trig_01HRnXfeumK9A7XtuggHyYtd`. Es un usuario dedicado a esto, autorizado por Agustín. No se copian a la bitácora ni a memorias. Si cambia la clave, el agente actualiza ese prompt con OK de Agustín en su chat.

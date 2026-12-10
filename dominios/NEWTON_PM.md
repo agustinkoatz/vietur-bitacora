@@ -2,7 +2,7 @@
 
 El prompt completo está en la tarea programada `trig_016aycM1ajNRYeRc9SQyrvBU`. La memoria del agente es el Google Doc "Newton | Historial de resúmenes semanales" (`1zr_57QoClJHvNZ9syn2tXRy0QJKRB4nik1gDjIYKX5w`). Acá van las reglas que no están en el prompt o que conviene tener a mano.
 
-Última revisión: 07/12/2026 · ORQ (renombre, novedades para NEWTON PROV y riesgo aceptado del envío a Alberto).
+Última revisión: 10/12/2026 · ORQ (horas no vuelven, ONVIA proveedor nuevo).
 
 - Objetivo de Agustín: enterarse de cómo viene el desarrollo sin entrar a Trello ni consultarle a Eduardo.
 - Resumen semanal los viernes. Programado a las 17:30, el disparo real cae entre las 17:35 y las 17:40 y el mail llega unos minutos después (antes era jueves). Solo semanal, sin mensual. Mail a agustin@vietur.com.ar.
@@ -39,6 +39,6 @@ El prompt completo está en la tarea programada `trig_016aycM1ajNRYeRc9SQyrvBU`.
 - Solo lo general: afuera lo de un proveedor o cliente puntual y las categorías de hotel ("sacalas también, solo lo general"). Los circuitos en portugués no van, fue un desarrollo a pedido de un cliente. decisiones/2026-12-07_1301 y _1302_newton.md.
 - La aprobación final de las novedades la da Agustín por ADA, en el circuito de NEWTON PROV.
 
-## Pendiente de respuesta de Agustín (07/12/2026)
-- Volver a mostrar horas en los cuadros del resumen de los viernes (Eduardo ahora carga horas en los títulos, "[2.5h]"). Rige "sin horas" (30/11).
-- ONVIA como "nuevo proveedor" en las novedades: quedó afuera por el criterio de solo lo general.
+## Respondido por Agustín (09/12/2026)
+- Sin horas en los cuadros del resumen, definitivo. No se vuelve a preguntar.
+- ONVIA es un proveedor nuevo de circuitos: entra como "nuevo proveedor" en las novedades.

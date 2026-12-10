@@ -2,7 +2,7 @@
 
 Quién es quién y cómo los trata Agustín. Antes de redactar a alguien, copiar cómo lo saluda Agustín en sus enviados reales a esa persona. Para escribir en su nombre: skill `agustin-koatz-voz`.
 
-Última revisión: 07/12/2026 · ORQ (Uri: grupos@ y alias urajsfus@).
+Última revisión: 10/12/2026 · ORQ (Uri atiende respuestas de particulares de Davetur).
 
 ## Agustín
 - Agustín Koatz, 24 años, Gerente Comercial de VIETUR. Casilla de trabajo: agustin@vietur.com.ar. Administra el Google Workspace vietur.com.ar.
@@ -34,7 +34,7 @@ Quién es quién y cómo los trata Agustín. Antes de redactar a alguien, copiar
 | Victoria Luciani | comercial2@ | Comercial, ingresa el 01/12/2026 | |
 | Abril Riccori | comercial4@ | Comercial (rol a confirmar) | |
 | Elisabet Schachenmayr | comercialbhi@ | Comercial de Bahía Blanca. No es la Eli de UA: ante "Eli" sin contexto, preguntar cuál | Eli |
-| Uri Rajsfus | grupos@ | Grupos y Turismo Religioso. Viaja el 30/11. Su casilla es grupos@; urajsfus@ es solo un alias (Agustín, 07/12/2026) | Uri |
+| Uri Rajsfus | grupos@ | Grupos y Turismo Religioso. Viaja el 30/11. Su casilla es grupos@; urajsfus@ es solo un alias (Agustín, 07/12/2026). Atiende las respuestas de los particulares a ventas@davetur (Agustín, 09/12/2026) | Uri |
 
 - Operaciones (operaciones@, operaciones2@, 3@, 4@): un pase a ellos = venta ganada.
 - info@vietur.com.ar la gestiona Agustín. taglit@: Agustín no sigue nada de Taglit.
