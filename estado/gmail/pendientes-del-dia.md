@@ -31,3 +31,5 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - Calendar: la reunión con Alberto y Vanesa (Página VIE, Starlings, honorarios Gustavo) se estiró hasta las 13:00, se pisa con la Reunión Planificación de las 12.
 - 12:50 · Sudameria (F-007): Damián acusó recibo, quedan a la espera del acceso de prueba de Edu. Nada que hacer. Archivado.
 - 12:50 · Naty mandó al equipo el video del EDUVIE de Onvia de ayer (youtu.be/KcAbRH32ZDc). Informativo. Archivado.
+- 13:00 · DigitalOcean: el incidente de AMS3 quedó resuelto (normal desde las 11:05 ART). Archivado.
+- 13:00 · Recordatorio: le dijiste a Pato que le mandás la FC en un rato (hilo "FC AK").
