@@ -72,3 +72,4 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - 16:58 · ORQ: VIFTransfer y GranadaGo sumados a IGNORAR. El envío a Vanesa (The Jury) de mañana 15:00 lo crea ORQ en la renovación (prompts/gmail_cambios_2026-12-11.md).
 - 16:55 · UA: respuesta automática de Jessica, de licencia hasta el lunes 14/12 (urgencias a comercialescaba@universal-assistance.com). Tu mail igual le llegó; la CEO quedó en copia.
 - 16:55 · Splendid (B-087): Amal respondió agradeciendo y explica que avisaron con tiempo para que se busquen tarifas aéreas del fam trip a Egipto (18-29/04/2027). Sigue la tarea del 11/01. Queda en Recibidos.
+- 17:00 · Agustín marcó el error del mail a Jessica ("nuestra CEO", enviado sin mostrar). Registrado en decisiones/2026-12-10_1700_gmail.md. Mail a Vanesa por Starlings enviado con su OK. Borrador a Joaquín reescrito con más contexto, para aprobar.
