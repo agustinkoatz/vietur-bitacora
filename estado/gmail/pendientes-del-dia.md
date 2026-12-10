@@ -12,3 +12,6 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - File 23016 (Lazo Europeo, Ricky Viñas): Uri reclamó de nuevo el pago de EUR 8000 vencido el 20/11 (vos en copia oculta). Informativo, lo maneja Uri.
 - Lula respondió el 'Tu día' con cosas que ve mal y que al abrir el mail lo ve en blanco. Se lo pasé a VENTAS.
 - VENTAS sobre el feedback de Lula (hilo 1a25ff9062efaa8c): le da la razón en casi todo y ya armó el arreglo (link que abría en blanco; promesas ya respondidas en otro hilo; trámites de reservas hechas que no son ventas; lo resuelto por teléfono o WhatsApp lo sigue viendo). Espera el OK de Agustín por ADA para activarlo. Si Agustín quiere contestarle a Lula, usar este contexto.
+- Abreu (F-020): Vitor pasó lo del "Incluye" a su IT; faltan 3 circuitos (Exploradores Turquía, Turquía IST/IST upgrade cueva, Lo Mejor de Croacia, Eslovenia y Bosnia Herzegovina) y él revisa primero si es tema de Abreu. Hilo archivado, FUP 14/12.
+- Milagros: Vanesa aceptó la entrevista en el nuevo horario (viernes 15:00). Milagros todavía no respondió.
+- Naty (Puntos Comunidad): pide un resumen de puntos de las agencias de Eli para hoy (se lo avisé a Agustín en el chat).
