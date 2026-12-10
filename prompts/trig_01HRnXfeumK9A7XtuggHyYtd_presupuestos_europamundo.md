@@ -1,7 +1,7 @@
 # trig_01HRnXfeumK9A7XtuggHyYtd · Presupuestos Europamundo (jueves)
 
-Versión VIGENTE (aplicada y verificada con get_trigger el 03/12/2026, suma el paso 9 de aviso por ADA). Agente dueño: Presupuestos Europamundo (session_01Pa7M7iZHUiTBACpS1TXn7o).
-Cron: `CRON_TZ=America/Argentina/Buenos_Aires 12 10 * * 4` (jueves 10:12 ART). Corre en sesión nueva por disparo, con el conector Google Sheets configurado en la tarea. Notificación push al terminar.
+Versión VIGENTE (aplicada y verificada con get_trigger el 10/12/2026: paso 3 lee solo columnas A y H; paso 9 de aviso por ADA, sin push). Agente dueño: PRESUPUESTOS EM (session_01Pa7M7iZHUiTBACpS1TXn7o).
+Cron: `CRON_TZ=America/Argentina/Buenos_Aires 12 10 * * 4` (jueves 10:12 ART). Corre en sesión nueva por disparo, con el conector Google Sheets configurado en la tarea. Push apagada (el único aviso es ADA). Los scripts siguen dentro del prompt: no está confirmado que una sesión nueva pueda clonar la bitácora privada.
 Usuario y clave del portal REDACTADOS en esta copia: viven solo en el prompt de la tarea.
 
 ---
@@ -15,13 +15,13 @@ DATOS
 PASOS
 1. Creá una carpeta de trabajo en tu scratchpad y escribí ahí, TEXTUALES, los dos archivos de abajo (con heredoc 'EOF').
 2. Descarga: EMU=<usuario> EMP=<clave> NODE_PATH=$(npm root -g) node em_download.js <carpeta>/dl  (crear dl antes; timeout largo, 10 min). Si falla, reintentá 2 veces con 1 min de espera. Si sigue fallando, NO pegues nada y terminá informando el error.
-3. Leé el Sheet con get_values rango 'Listado de Presupuestos (1)'!A1:L5000. Si el resultado es grande y queda guardado en un archivo, copiá ese archivo como sheet.json; si vuelve inline, guardalo como sheet.json (formato {"values": [...]}).
+3. Leé del Sheet SOLO dos columnas con get_values: 'Listado de Presupuestos (1)'!A1:A20000 (presupuesto) y 'Listado de Presupuestos (1)'!H1:H20000 (fecha presupuesto). Guardá cada resultado en la carpeta de trabajo como a.json y h.json (formato {"values": [...]}; si alguno vuelve guardado en un archivo, copiá ese archivo). Después armá sheet.json con: python3 -I -c 'import json;a=json.load(open("a.json"))["values"];h=json.load(open("h.json"))["values"];g=lambda L,i:(L[i][0] if i<len(L) and L[i] else "");json.dump({"values":[[g(a,i),"","","","","","",g(h,i)] for i in range(max(len(a),len(h)))]},open("sheet.json","w"))'
 4. Corré: python3 -I em_semana.py sheet.json dl/raw*.xls  (desde la carpeta de trabajo). Genera append.json y reporte.txt.
 5. Controles antes de pegar: si el reporte tiene "ALERTA", o append.json está vacío, o tiene más de 80 filas, NO pegues y terminá informando. 
 6. Pegá con append_values (range 'Listado de Presupuestos (1)'!A1) exactamente las filas de append.json, sin cambiar nada. Las filas tienen 12 columnas; la J NO debe decir ENVIADO.
 7. Verificá con get_values que las filas nuevas quedaron al final y que la cantidad coincide.
 8. Cerrá con un resumen corto: cuántos se pegaron, cuántos se descartaron y por qué (lista breve del reporte), y cualquier anomalía. No toques ninguna otra fila, no borres nada, no mandes mails.
-9. Al final, también si la corrida falló o frenó en un control, avisale a Agustín por Telegram (bot ADA) con el resumen del paso 8, corto y sin mails ni nombres de particulares. Armá msg.json con python3 y json.dumps: {"from":"PRESUPUESTOS EM","text":"<resumen>"}. Mandalo con: curl -sL "https://script.google.com/macros/s/AKfycbyjyuXC2Q7KEi7V9buG2I57kVjcCvWAbnmNHfCEQpVfq-HX5p6vqVgaLy9r9mXmyw42SQ/exec" -H "Content-Type: application/json" --data @msg.json  (sin -X POST). Si la respuesta no es {"ok":true}, reintentá una vez y decilo en el resumen.
+9. Al final, también si la corrida falló o frenó en un control, avisale a Agustín por Telegram (bot ADA) con el resumen del paso 8, corto y sin mails ni nombres de particulares. El aviso dice cuántos presupuestos cargó y cualquier cosa rara que viste: filas duplicadas (el mismo presupuesto o el mismo mail más de una vez), datos vacíos (sin mail, viaje o fecha) y las alertas del reporte. Es el único aviso de la corrida: no uses push. Armá msg.json con python3 y json.dumps: {"from":"PRESUPUESTOS EM","text":"<resumen>"}. Mandalo con: curl -sL "<URL de SISTEMA.md → Telegram>" -H "Content-Type: application/json" --data @msg.json  (sin -X POST). Si la respuesta no es {"ok":true}, reintentá una vez y decilo en el resumen.
 
 === em_download.js ===
 // Uso: EMU=usuario EMP=clave NODE_PATH=$(npm root -g) node em_download.js <carpeta>
