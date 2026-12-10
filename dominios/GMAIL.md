@@ -2,7 +2,7 @@
 
 Reglas vigentes de GMAIL. FUPS, BACKLOG y ROADMAP viven en la planilla "VIETUR · Tablero" de Google Sheets. Cómo leer y escribir: `SISTEMA.md` → Tablero. Se escribe solo en las pestañas de datos (filas fijas, sin ordenar), cada movimiento suma una fila en HISTORIAL y a Agustín se le pasan los links de las vistas. Reemplaza a la sección 0 del Google Doc "Memoria del agente – Gmail" (que queda como histórico). IDs en `SISTEMA.md`. Personas en `PERSONAS.md`.
 
-Última revisión: 10/12/2026 · ORQ (dos chats desde el 11/12: GMAIL mesa de trabajo y CASILLA de fondo; ritual "bandeja").
+Última revisión: 10/12/2026 · ORQ (dos chats desde el 11/12: GMAIL mesa de trabajo y CASILLA de fondo; ritual "bandeja"; consolidación: cierre de FUP, Te esperan y reuniones sin minuta desde el Calendar).
 
 
 
@@ -137,7 +137,7 @@ Antes de mostrarle CUALQUIER borrador a Agustín (y siempre después de una comp
 - "Lu, Cele / Necesito porfa que carguen en una carpeta de Drive… así le compartimos el material al equipo de Redes… / Me avisan porfa? / Gracias"
 - "Naty, le pudiste escribir a Lucas para…? Avisame. / Gracias" · "Las otras las vemos mañana en la reunión. Llevalas anotadas porfa."
 
-**La fórmula:** saludo de `PERSONAS.md` + verbo de pedido directo ("Te pido…", "Te propongo que…", "Necesito (porfa) que…") + el qué y el cuándo concretos, en indicativo ("la segunda la pedís cuando…", "Te mando la invitación") + cierre "Me avisás?" / "Avisame porfa" / "Andá avisándome porfa" + "Gracias". Corto, de 1 a 4 líneas de cuerpo.
+**La fórmula:** saludo de `PERSONAS.md` + verbo de pedido directo ("Te pido…", "Te propongo que…", "Necesito (porfa) que…") + el qué y el cuándo concretos, en indicativo ("la segunda la pedís cuando…", "Te mando la invitación") + cierre "Me avisás?" / "Avisame porfa" / "Andá avisándome porfa" + "Gracias". Corto, de 1 a 4 líneas de cuerpo. En un FUP no va "Gracias": cierra "Avisame" solo abajo (REGLAS §2, 10/12/2026).
 - Para pedirle a alguien del equipo que cambie una forma de trabajar va "Sugiero que…" en lugar de "Te pido porfa que…" (Agustín, 09/12/2026: "me encanta el SUGIERO").
 
 **No va, ni de un lado ni del otro:**
@@ -175,7 +175,7 @@ Antes de mostrarle CUALQUIER borrador a Agustín (y siempre después de una comp
 
 ## Lo del día anterior en el Arranque (desde el 10/12/2026; reemplaza al Cierre de las 18:25 y a la pregunta del puntaje)
 - El Arranque suma una sección con lo del día hábil anterior (el lunes, el viernes), sin preguntar nada antes:
-  - Reuniones sin minuta: la lista que dejó MINUTADOR en `estado/minutador/AAAA-MM-DD.md` de ese día. Si hay, "Cuáles querés dictar?" y "Para dictar, empezá el mensaje con MINUTADOR". Si no hay, una línea que lo diga. Lo que Agustín dicte se le pasa textual a MINUTADOR.
+  - Reuniones sin minuta (desde el 10/12/2026): se calculan desde el Calendar del día hábil anterior (al menos un invitado además de Agustín; sin OFICINA, Reunión Planificación ni las que Agustín dijo que no se minutan) contra la pestaña MINUTAS (columna L Evento Calendar, o título y fecha). MINUTADOR ya no deja `estado/minutador/`. Si hay, "Cuáles querés dictar?" y "Para dictar, empezá el mensaje con MINUTADOR". Si no hay, una línea que lo diga. Lo que Agustín dicte se le pasa textual a MINUTADOR.
   - Puntaje del día: puntaje sobre 10 y si fue productivo, "Lo que cerraste", "Por qué no es un 10" (incluye errores propios del agente) y "Mañana, primero" (que pasa a ser "Hoy, primero"). Honesto, sin inflar, con lo que muestren el chat, los Enviados y los cambios en el Tablero de ese día.
 
 ## Minuta de la Reunión Gerencial (jueves)
@@ -200,7 +200,7 @@ Antes de mostrarle CUALQUIER borrador a Agustín (y siempre después de una comp
 ## Arranque del día (mail de las 8:20)
 - Único mail del día, a agustin@vietur.com.ar, asunto "BRIEFING + ARRANQUE DEL DÍA | <DÍA DD/MM>" en mayúsculas (desde el 10/12/2026). Sin firma ni nombre del agente. Sin signo de pregunta de apertura.
 - Formato (Agustín, 09/12/2026, decisiones/2026-12-09_0908_orq.md): todo el mail con el HTML original del briefing, armado con `respaldos/briefing/mail_arranque.py` (GMAIL escribe el arranque en Markdown simple y el script arma el HTML y el texto). Primero el briefing completo, tal cual lo mandó BRIEFING; después el arranque. Si no llegó el briefing, el script pone "Briefing no disponible hoy". El briefing atrasado sale apenas BRIEFING lo pasa, con el mismo script (--solo-briefing) y el formato original (desde el 09/12/2026).
-- En el arranque, arriba de todo, bloque destacado "0) Infaltables de hoy" con las recurrentes de BACKLOG que caen ese día. Antes, links a FUPS y BACKLOG. Secciones: urgentes, tareas de hoy y atrasadas, para responder o hacer, borradores sin enviar, FUP de hoy o vencidos (por persona), FUP que respondieron, FUP sin movimiento hace 7 días o más, plazos de los próximos 3 días hábiles, agenda de hoy con contexto, info@, cambios, dudas y sospechosos.
+- En el arranque, arriba de todo, bloque destacado "0) Infaltables de hoy" con las recurrentes de BACKLOG que caen ese día, y "0 bis) Te esperan" con las preguntas abiertas de `estado/preguntas/*.md` (una línea por pregunta, con el agente). Antes, links a FUPS y BACKLOG. Secciones: urgentes, tareas de hoy y atrasadas, para responder o hacer, borradores sin enviar, FUP de hoy o vencidos (por persona), FUP que respondieron, FUP sin movimiento hace 7 días o más, plazos de los próximos 3 días hábiles, agenda de hoy con contexto, info@, cambios, dudas y sospechosos.
 - Cada ítem de mail con link al hilo. El lunes incluye el fin de semana. No corre sábado ni domingo.
 
 ## Nunca

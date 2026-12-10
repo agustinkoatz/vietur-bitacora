@@ -2,7 +2,7 @@
 
 Control interno de ORQ. No lo editan los demás agentes.
 
-- Última consolidación: 09/12/2026 19:37, hasta decisiones/2026-12-09_2115_eduvie.md inclusive (marca en decisiones/_consolidado_hasta.txt). Hash previo a la consolidación: 9aa3f01. Pendiente: 1830_orq (respuestas al relevamiento) se aplica cuando Agustín pegue prompts/orq_aplicar_relevamiento_2026-12-09.md. Consulta abierta por ADA: Tip Travel (la pasada le saca INBOX).
+- Última consolidación: 10/12/2026 19:37, hasta decisiones/2026-12-10_2045_orq.md inclusive (marca en decisiones/_consolidado_hasta.txt). Hash previo a la consolidación: 3dc617d. Pendiente: el split GMAIL + CASILLA del 11/12 07:43 (prompts/orq_split_gmail_casilla_2026-12-11.md). Ojo: la skill agustin-koatz-voz no tiene todavía el cierre de FUP "Avisame" sin "Gracias" (REGLAS §2, 10/12); vive en la cuenta de Agustín y en el repo de VENTAS, no la edita ORQ.
 - Riesgos aceptados por Agustín (04/12/2026, decisiones/2026-12-04_2041_orq.md), no volver a proponerlos salvo error real: GMAIL concentrando tareas, la cadena BRIEFING → GMAIL, el envío automático a Alberto de los viernes y la demora de MINUTADOR sin despertadores.
 - La consolidación diaria (L-V 19:37) toma los archivos de decisiones/ posteriores a esa marca. DECISIONES.md está congelado desde el 04/12/2026.
 

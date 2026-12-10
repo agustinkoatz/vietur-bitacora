@@ -2,7 +2,7 @@
 
 El prompt completo está en la tarea programada `trig_016aycM1ajNRYeRc9SQyrvBU`. La memoria del agente es el Google Doc "Newton | Historial de resúmenes semanales" (`1zr_57QoClJHvNZ9syn2tXRy0QJKRB4nik1gDjIYKX5w`). Acá van las reglas que no están en el prompt o que conviene tener a mano.
 
-Última revisión: 10/12/2026 · ORQ (horas no vuelven, ONVIA proveedor nuevo).
+Última revisión: 10/12/2026 · ORQ (horas no vuelven, ONVIA proveedor nuevo; consolidación: menciones en Trello, doc-fin.json, mails puntuales por GMAIL).
 
 - Objetivo de Agustín: enterarse de cómo viene el desarrollo sin entrar a Trello ni consultarle a Eduardo.
 - Resumen semanal los viernes. Programado a las 17:30, el disparo real cae entre las 17:35 y las 17:40 y el mail llega unos minutos después (antes era jueves). Solo semanal, sin mensual. Mail a agustin@vietur.com.ar.
@@ -42,3 +42,8 @@ El prompt completo está en la tarea programada `trig_016aycM1ajNRYeRc9SQyrvBU`.
 ## Respondido por Agustín (09/12/2026)
 - Sin horas en los cuadros del resumen, definitivo. No se vuelve a preguntar.
 - ONVIA es un proveedor nuevo de circuitos: entra como "nuevo proveedor" en las novedades.
+
+## Desde el 10/12/2026 (relevamiento, decisiones/2026-12-10_0905_newton-pm.md)
+- Menciones en Trello: tarea L-V 10:41 (AGENTES.md). Avisa una sola vez por ADA cada pregunta a Agustín en Trello con más de 48 h hábiles sin respuesta allí. Lo que Agustín contesta por WhatsApp se da por resuelto si él lo dice.
+- Resumen de los viernes: el Doc histórico no se relee entero; se usa `estado/newton/doc-fin.json` (próximo índice y revisión) y solo se lee el Doc si cambió o falta el dato.
+- Mails puntuales que surgen de tickets: los redacta GMAIL; NEWTON PM le pasa el contexto por send_message.

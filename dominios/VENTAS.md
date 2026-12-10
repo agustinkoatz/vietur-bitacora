@@ -2,15 +2,17 @@
 
 La memoria completa de este agente es el `CLAUDE.md` del repo `agustinkoatz/vietur-gerente-ventas` y el documento de definición https://claude.ai/artifact/DHpYeCTN2KMU7A24h8fATs. Acá va solo el resumen que otros agentes necesitan.
 
-Última revisión: 10/12/2026 · ORQ (relevamiento del 09/12).
+Última revisión: 10/12/2026 · ORQ (relevamiento del 09/12; consolidación: planilla solo IA, arreglos del Tu día por Lula, etiqueta Perdida no).
 
 ## Qué hace
 - Lee en solo lectura las casillas ventas@, ventas1@, ventas3@ y ventas5@, clasifica cada mail con IA y manda el "Resumen de ventas" diario a agustin@ a las 18:30 (L-V, sin feriados). Viernes: diario + semanal.
 - Corre en Google Cloud (Cloud Scheduler + Cloud Run), no como tarea programada de Claude. Ver `SISTEMA.md`.
 
-- Desde el 30/11/2026 el resumen de las 18:30 también llena la PLANILLA COTIZACIONES, solo en la pestaña "2026 IA". Semana de prueba hasta el 4/12, en paralelo con la carga de los vendedores. Ver `SISTEMA.md`.
+- El resumen de las 18:30 llena la PLANILLA COTIZACIONES, pestaña "2026 IA". Desde el 10/12/2026 es la única: los vendedores no cargan la pestaña "2026", VENTAS completa los campos vacíos y VENDIDA solo va con pase a Operaciones o señal fuerte de la agencia. Ver `SISTEMA.md`.
 
 - Desde el 1/12/2026, L-V hábiles a las ~9:28, cada vendedor recibe "Tu día · <nombre>" con sus pendientes: Nicolás (ventas5@), Maribel (ventas1@), Aixa (ventas3@) y Lula (ventas@). En "lo que prometiste" va solo lo comercial, sin promesas administrativas. Se muestran todos los casos de cada bloque, seguimientos incluidos, cada uno con su link de Gmail en el formato que abre siempre, sin cortar con "y N más". El resumen de la tarde aclara que el detalle completo está en ese mail.
+- Tu día, desde el 11/12/2026 (respuesta de Lula verificada caso a caso, decisiones/2026-12-10_1100_ventas.md): link con el formato de la API de Gmail; una promesa queda cumplida si el vendedor le escribió después a la misma agencia, en cualquier conversación; lo de post-venta (file, localizador, RVA, liquidación, voucher, seña, factura, emisión, prerreserva, rooming en el asunto) no va, salvo una aprobación que espera.
+- Descartes a mano: una conversación que Agustín manda sacar va a config.DESCARTADOS (queda PERDIDA en la planilla). Etiqueta "Perdida" para que los vendedores lo hagan solos: no por ahora, Agustín lo retoma más adelante (10/12/2026).
 - Desde el 02/12/2026 el resumen de las 18:30 vuelve a ser solo para agustin@ y el párrafo arranca otra vez con "Mirá Agustín,". Lula sigue con su mail de las 9:28.
 
 ## Criterios de Agustín sobre ventas
@@ -30,9 +32,8 @@ La memoria completa de este agente es el `CLAUDE.md` del repo `agustinkoatz/viet
 
 ## Decisiones que no se reabren
 - Alertas de ventas en tiempo real: no por ahora, por costo (Agustín, 10/12/2026: "no, mucho costo x ahora").
-- Planilla de cotizaciones: Agustín aprobó la recomendación de VENTAS el 10/12/2026 ("si decile que ok").
+- Planilla de cotizaciones: queda solo "2026 IA" (Agustín, 10/12/2026: "si decile que ok").
 - "Cotización para mejorar" semanal por vendedor en el Tu día del viernes: no (Agustín, 09/12/2026).
-- Comparar la planilla "2026" con "2026 IA" y recomendar cuál queda: sí (Agustín, 09/12/2026).
 - No armar plan de acción sobre las hipótesis de Agustín hasta que lo pida.
 - No hacer política escrita para los vendedores. No volver a proponerla.
 - WhatsApp en pausa hasta el final del proyecto, por costo.

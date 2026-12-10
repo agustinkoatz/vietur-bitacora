@@ -2,7 +2,7 @@
 
 Carga semanal de los presupuestos de PARTICULARES del portal de Europamundo en el Sheet de Davetur, que después los contacta por mail. IDs en `SISTEMA.md`. Prompt vigente en `prompts/trig_01HRnXfeumK9A7XtuggHyYtd_presupuestos_europamundo.md` (con credenciales redactadas).
 
-Última revisión: 10/12/2026 · ORQ (criterios confirmados, respuestas a cargo de Uri, limpieza de push).
+Última revisión: 10/12/2026 · ORQ (criterios confirmados, respuestas a cargo de Uri, limpieza de push; lee solo dos columnas).
 
 ## Contexto de negocio
 - VIETUR es distribuidor oficial de Europamundo. Europamundo comparte con sus mayoristas oficiales (4, VIETUR es uno) los presupuestos que se arman en su web, de particulares y de agencias. Los otros 3 reciben los mismos datos: la velocidad importa.
@@ -11,7 +11,7 @@ Carga semanal de los presupuestos de PARTICULARES del portal de Europamundo en e
 
 ## Proceso de los jueves
 1. **10:12** · tarea `trig_01HRnXfeumK9A7XtuggHyYtd` en sesión nueva (conector Google Sheets de la tarea). Entra al portal europamundo-online.com con Playwright, busca presupuestos con "Buscar por: Todos" y baja el Excel de la temporada actual y la siguiente (de enero a abril, también la anterior).
-2. Lee el Sheet: el último presupuesto cargado (columna H) marca el inicio de la ventana; excluye los números ya cargados.
+2. Lee del Sheet solo las columnas A (presupuesto) y H (fecha) (desde el 10/12/2026): el último presupuesto cargado marca el inicio de la ventana; excluye los números ya cargados.
 3. Filtra particulares de la ventana, deduplica por mail y aplica las reglas de abajo.
 4. Controles: con 0 o más de 80 mails no pega y avisa.
 5. Pega al final del Sheet con la columna J vacía y verifica. Resumen por ADA al terminar.
