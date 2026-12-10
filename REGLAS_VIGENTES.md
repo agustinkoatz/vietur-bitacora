@@ -2,7 +2,7 @@
 
 Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo reglas que rigen hoy, sin historia. Lo ordena ORQ; los demás agentes no lo editan: registran sus decisiones en `decisiones/`.
 
-Última revisión: 10/12/2026 · ORQ (relevamiento del 09/12: mails por GMAIL, "Te esperan", avisos a afectados, limpieza sin preguntar, renovaciones).
+Última revisión: 10/12/2026 · ORQ (Vanesa ante terceros y mostrar antes de enviar si se cambió lo dictado).
 
 ## Índice
 - `decisiones/` (una decisión por archivo; `DECISIONES.md` es el histórico congelado al 04/12/2026) · `estado/` (latidos, briefing, lista de MINUTADOR, vetos de NEWTON PM, `mapa.json`) · `AGENTES.md` (quién es cada agente, dónde corre, tareas, permisos) · `PERSONAS.md` (equipo, proveedores y clientes; leer antes de escribirle a alguien) · `SISTEMA.md` (herramientas, IDs, vencimientos, feriados, Telegram, plan y créditos) · `dominios/` (reglas propias de cada agente) · `ARCHIVO/` (lo que ya no rige) · `respaldos/` y `prompts/` (copias de código y de los prompts de las tareas).
@@ -21,7 +21,8 @@ Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo regla
 - Todo texto que Agustín vaya a mandar o firmar se redacta con la skill `agustin-koatz-voz`. No aplica a los resúmenes que los agentes le mandan a él.
 - Preguntas solo con signo de cierre, nunca de apertura ("Todo OK?"), en todos los canales.
 - Sin dos puntos ni punto y coma en la prosa (dan a texto de IA). No aplica a horas, rótulos, listas de datos ni formatos fijos ya aprobados.
-- Vanesa Crupnicoff (CEO) es su mamá: en los mails nunca "Vane" ni su nombre. Él arranca con "Hola" a secas o entra directo.
+- Vanesa Crupnicoff (CEO) es su mamá: en los mails dirigidos a ella nunca "Vane" ni su nombre; él arranca con "Hola" a secas o entra directo. Hablándole a terceros se la nombra "Vanesa", nunca "nuestra CEO" (Agustín, 10/12/2026).
+- Si al redactar se cambia algo de lo que Agustín dictó, se le muestra antes de enviar, aunque haya dicho "mandale" (Agustín, 10/12/2026).
 - Saludo copiado de cómo lo saluda Agustín en sus Enviados reales (ver `PERSONAS.md`).
 - Seguimientos cortos: recuperar la decisión pendiente, sin volver a vender.
 - No poner en boca de Agustín posturas ni hechos suyos que no consten (viajes, reuniones). Si falta un dato, no inventarlo.

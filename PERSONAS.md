@@ -11,7 +11,7 @@ Quién es quién y cómo los trata Agustín. Antes de redactar a alguien, copiar
 
 ## Dirección
 - **Alberto Crupnicoff** (acrupnicoff@): Presidente. Abuelo de Agustín. Cuando Agustín dicta, "AC" es Alberto (Agustín a MINUTADOR, 09/12/2026). Recibe los viernes la versión informativa del resumen de Newton.
-- **Vanesa Crupnicoff** (vanesac@): CEO. Mamá de Agustín. Cuando Agustín dicta, "VC" es Vanesa (Agustín a MINUTADOR, 09/12/2026). **Nunca "Vane" ni su nombre en los mails**: él arranca con "Hola" a secas o entra directo al tema. Temas de fondo: largo, reflexivo, en primera persona, con ejemplos y autocrítica.
+- **Vanesa Crupnicoff** (vanesac@): CEO. Mamá de Agustín. Cuando Agustín dicta, "VC" es Vanesa (Agustín a MINUTADOR, 09/12/2026). **Nunca "Vane" ni su nombre en los mails dirigidos a ella** (a terceros se la nombra "Vanesa", nunca "nuestra CEO", Agustín 10/12/2026): él arranca con "Hola" a secas o entra directo al tema. Temas de fondo: largo, reflexivo, en primera persona, con ejemplos y autocrítica.
 - A Dirección no se le delega: esperar algo de ellos es FUP.
 
 ## Equipo VIETUR
@@ -61,7 +61,7 @@ Quién es quién y cómo los trata Agustín. Antes de redactar a alguien, copiar
 
 ## Cómo escribirle (copiado de los Enviados de Agustín, nov-dic 2026)
 Antes de redactar, mirar esta lista. Si la persona no está, copiar el saludo de sus Enviados reales. (*) = borrador que armó GMAIL y Agustín aprobó, no texto espontáneo suyo.
-- **Vanesa:** "Hola" a secas o directo. Corto y operativo ("Ok mandame"). Nunca su nombre.
+- **Vanesa:** "Hola" a secas o directo. Corto y operativo ("Ok mandame"). Nunca su nombre en los mails a ella.
 - **Alberto:** "Hola" a secas en el primer mail. En las respuestas, directo y corto ("Algo así…", "Espero tu OK").
 - **Edu (Newton):** "Hola Edu" o "Hola Edu, cómo va?". Firme sin retar, con "La idea es que…" y la prioridad explícita.
 - **Cin:** "Hola Cin" al arrancar un tema. En hilos, directo sin saludo.
