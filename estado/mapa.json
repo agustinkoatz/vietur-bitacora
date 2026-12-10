@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-10",
  "roles": {
   "ORQ": "presidente: cambia todo el sistema por orden de Agustín",
   "GMAIL": "CEO: trabajo diario con Agustín, todo menos cambiar el sistema",
@@ -58,23 +58,8 @@
   },
   "MINUTADOR": {
    "sesion": "session_01Pa7M7g2Na4ZgaoacJGgF67",
-   "tareas": [
-    [
-     "trig_012PazVzVcQJu5gBwPhj7tRw",
-     "L-V 12:13, 16:13",
-     "pasadas"
-    ],
-    [
-     "trig_01FDHm4n5zbCxA429dmonsiJ",
-     "L-V 18:10",
-     "pasada + lista para el Arranque"
-    ],
-    [
-     "trig_01TYoP1igoZ8u18MyoSJpvHP",
-     "17/12 18:40",
-     "corte"
-    ]
-   ]
+   "tareas": [],
+   "evento": "Detector de Tactiq (PR #3) y ADA"
   },
   "NEWTON PM": {
    "sesion": "session_01Pa7M7iGhqNWQFj1a8omqsq",
@@ -88,6 +73,11 @@
      "trig_01QgcieEgA7bALfzSVqeLh5e",
      "vie 18:30",
      "envío a Alberto salvo veto"
+    ],
+    [
+     "trig_01QnYAGCrY9zKW3Zhan6fAcJ",
+     "L-V 10:41",
+     "Menciones en Trello sin respuesta"
     ]
    ]
   },
