@@ -21,7 +21,7 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 | LINKEDIN | LinkedIn personal | `session_01Pa7M7gahkkRwgHP3dNYjqz` |
 | NEWTON PROV | Proveedores Newton: actualización mensual de Newton a cada proveedor | `session_01Pa7M7i97fwxLBfwMHLkSJh` |
 | EDUVIE | Eduvie: inscripción, invitaciones, recordatorios y certificados de las capacitaciones a agencias | `session_01Pa7M7gxaPZPw6rF3DnVNtV` |
-| TELEGRAM | Cartero: lleva los mensajes de Agustín por el bot ADA al agente que corresponde | `session_01Pa7M7iQQgT5GEvM6Ln8SBc` |
+| TELEGRAM | Cartero: lleva los mensajes de Agustín por el bot ADA al agente que corresponde | `session_01Pa7M7gQU6wXdhxxmAizURz` |
 
 ## Roles (Agustín, 04/12/2026, chat de ORQ)
 - **ORQ es el presidente.** Todo lo que Agustín le ordena, lo hace, incluida la configuración de tareas de cualquier agente. Con ORQ Agustín cambia el sistema.
@@ -185,7 +185,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 
 ### TELEGRAM · Cartero
 - **Qué hace:** solo lleva y trae. Recibe lo que Agustín le manda al bot ADA (texto o audio ya transcrito), elige el agente por tema o por nombre y se lo pasa con send_message, con sus palabras literales. Le confirma a Agustín por ADA "Se lo pasé a X". No hace tareas ni usa conectores.
-- **Dónde corre:** sesión TELEGRAM `session_01Pa7M7iQQgT5GEvM6Ln8SBc` (Sonnet), suscrita al PR buzón vietur-bitacora#1, donde el script de Google deja cada mensaje de ADA. Tabla de reparto vigente en `estado/fase2-textos/TELEGRAM.txt` (se la pasó ORQ por mensaje el 04/12/2026). La vieja tarea por API "TELEGRAM · Cartero" la borró Agustín el 04/12/2026. Detalle técnico en `SISTEMA.md`, sección Telegram.
+- **Dónde corre:** sesión TELEGRAM `session_01Pa7M7gQU6wXdhxxmAizURz` (Sonnet), suscrita al PR buzón vietur-bitacora#1, donde el script de Google deja cada mensaje de ADA. Tabla de reparto vigente en `estado/fase2-textos/TELEGRAM.txt` (se la pasó ORQ por mensaje el 04/12/2026). La vieja tarea por API "TELEGRAM · Cartero" la borró Agustín el 04/12/2026. Detalle técnico en `SISTEMA.md`, sección Telegram.
 - **Tareas programadas:** ninguna. Lo despierta cada mensaje (1-2 minutos de demora). Entrega con send_message prioridad "next" (desde el 09/12/2026), para que el agente lo lea aunque esté en medio de una tarea.
 - **Límites:** no cambia ni resume el texto, no decide por los agentes; si no está claro a quién va, le pregunta a Agustín por ADA. No mergea ni cierra el PR buzón.
 
