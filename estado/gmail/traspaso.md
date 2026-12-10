@@ -31,3 +31,4 @@ Estado al 10/12/2026 ~14:10. Leer junto con REGLAS_VIGENTES.md, dominios/GMAIL.m
 - Starlings: mails a Joaquín y a Vanesa enviados el 10/12 (B-094 Hecho).
 - B-097 Lara: si no contesta el WhatsApp, va por mail. B-098 Mati y B-075 Gustavo: llamadas. B-099 puntos a Eli: Agustín lo programó 15:24 (hecho).
 - F-069 Eli: 10 agencias BHI, FUP 17/12.
+- Antes de cada ping pong: además de repasar enviados, abrir con get_thread cada hilo de FUP en Recibidos (no fiarse de la vista previa de search_threads, que muestra mensajes viejos). El 10/12 se pasaron Fede y Aero por eso.

@@ -75,3 +75,4 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - 17:00 · Agustín marcó el error del mail a Jessica ("nuestra CEO", enviado sin mostrar). Registrado en decisiones/2026-12-10_1700_gmail.md. Mail a Vanesa por Starlings enviado con su OK. Borrador a Joaquín reescrito con más contexto, para aprobar.
 - 17:01 · ORQ aplicó en REGLAS_VIGENTES §2 y PERSONAS.md: lo que GMAIL cambie de lo dictado se muestra antes de enviar; a terceros se nombra "Vanesa", nunca "nuestra CEO".
 - 17:02 · Starlings: mail a Joaquín enviado con tu OK. B-094 Hecho.
+- 17:05 · Se me pasaron y no estuvieron en el ping pong: Fede (14:47, entró el pago de OCT, NOV sigue sin cobrar; F-006 Respondieron) y Araceli/Aero (14:53, su equipo comercial pide las credenciales; F-047 Esperando 16/12). Splendid (16:49) llegó después del ping pong. VIE NEWS de Lara lo lleva el agente VIE NEWS.
