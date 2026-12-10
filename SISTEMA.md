@@ -2,7 +2,7 @@
 
 Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciales: las claves y los datos de facturación no van acá.
 
-Última revisión: 09/12/2026 · ORQ (Tablero con filas fijas, vistas ordenadas, HISTORIAL y validación estricta; bases de Notion borradas).
+Última revisión: 10/12/2026 · ORQ (opción A: vigía solo por entrantes, pasadas de GMAIL 12:20 y 16:20).
 
 ## Mapa visual para Agustín
 - Wiki "Mapa de tus agentes": https://claude.ai/artifact/JbPz9dWW1EKr3bfQKkVagS (privada). La mantiene ORQ: cuando cambia un agente, un horario o un vencimiento, se actualiza en la consolidación de las 19:37. Fuente en `respaldos/mapa-agentes.html`.
@@ -17,7 +17,7 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 | 10:12 jue | Carga de presupuestos de particulares en el Sheet de Davetur, aviso por ADA | PRESUPUESTOS EM |
 | 11:00 a 11:30 jue | Envío de mails desde ventas@davetur.com.ar (Apps Script) | Sheet de Davetur |
 | 11:07 ma, mi, ju | Publicación de LinkedIn (solo posts aprobados) | LINKEDIN |
-| 14:20 L-V | Pasada de barrido (borradores, agenda, BACKLOG, mails no importantes desde las 8:20), sin mails; textos de Producto a VIE NEWS | GMAIL |
+| 12:20 y 16:20 L-V | Pasadas de barrido (lo que mandó Agustín, borradores, agenda, BACKLOG, mails no importantes), sin mails; textos de Producto a VIE NEWS | GMAIL (desde el 11/12/2026; antes una sola a las 14:20) |
 | 8:20 a 19:00 L-V | Vigía de la casilla: despierta a GMAIL por mails importantes, por lo que manda Agustín y por cambios del Calendar | Script TELEGRAM · ADA → GMAIL |
 | 8:00 a 22:00 L-V | Detector de Tactiq: despierta a MINUTADOR cuando hay una transcripción nueva | Script TELEGRAM · ADA → MINUTADOR |
 | 17:30 vie | Resumen de Newton a Agustín y borrador para Alberto | NEWTON PM |
@@ -146,12 +146,12 @@ VIETUR es mayorista B2B y no le vende al público. Los particulares que cotizan 
 - Cuenta como importante: mail en Recibidos (sin Promociones, Social, Notificaciones ni Foros, y sin no-reply ni avisos automáticos) que Gmail marcó importante o destacado, o de un remitente de la lista `VIGIA_VIP` (propiedad del script, opcional, direcciones o dominios separados por coma).
 - Si hay algo, deja un comentario de revisión en el PR buzón `agustinkoatz/vietur-bitacora#2` con "ORIGEN: vigia-gmail", los ID de los hilos nuevos ("NUEVOS") y los de los hilos donde Agustín respondió o delegó ("ENVIADOS POR AGUSTÍN", desde el 09/12/2026; no cuenta lo que se manda solo a sí mismo), sin asuntos ni contenido. Eso despierta a la sesión GMAIL, suscrita a ese PR. Como mucho un aviso cada 5 minutos (junta lo que entre) y 60 por día (desde el 09/12/2026); pasado el tope, lo que siga queda para la pasada siguiente.
 - Ignorados (desde el 09/12/2026): sección "IGNORAR:" de la descripción del PR #2, una línea "- texto" por regla. Si el texto aparece en "remitente | asunto" (sin distinguir mayúsculas), ese mail no despierta a GMAIL. El script la relee cada 15 minutos y guarda la última buena en la propiedad VIGIA_IGNORAR. La mantiene ORQ sin pedir OK a Agustín. Primera lista aprobada por Agustín el 09/12/2026 (`decisiones/2026-12-09_1700_orq.md`): respuestas de Calendar, pedidos de newsletter, el diseñador de newsletter, envíos masivos, reportes internos diarios (ingresos y tipo de cambio) y ventas en frío de software. Las ventas en frío no se pueden detectar en general: GMAIL le pasa a ORQ el dominio de cada una nueva y ORQ lo suma. Los ignorados igual quedan en Recibidos y GMAIL los ve en el Arranque y en la pasada.
-- Desde el 10/12/2026 (relevamiento, `decisiones/2026-12-09_1830_orq.md`), cuando Agustín pegue el código nuevo: lo ENVIADO por Agustín y los cambios de su Calendar (eventos creados, movidos o cancelados, servicio avanzado Calendar en solo lectura) despiertan a GMAIL como mucho cada 20 minutos; los mails importantes entrantes, cada 5. El comentario suma la línea "CALENDAR (ID de eventos cambiados)".
+- Desde el 11/12/2026 (opción A, `decisiones/2026-12-10_1500_orq.md`): solo los mails importantes entrantes despiertan a GMAIL. Lo ENVIADO por Agustín y los cambios de su Calendar viajan en las líneas "ENVIADOS" y "CALENDAR" del próximo aviso por un mail importante; si no hay ninguno, los toman el Arranque y las pasadas de 12:20 y 16:20.
 
 ### Detector de Tactiq (MINUTADOR por evento, desde el 10/12/2026)
 - El mismo script mira la carpeta "Tactiq Transcription" de Drive (solo lectura) L-V de 8:00 a 22:00, cada 5 minutos. Cuando un Doc nuevo lleva 10 minutos sin cambios (la reunión terminó), deja en el PR buzón `agustinkoatz/vietur-bitacora#3` un comentario "ORIGEN: tactiq" con el ID del Doc, sin contenido. La sesión MINUTADOR está suscrita a ese PR y minuta esa reunión. La primera corrida marca como vistos los Docs que ya estaban. Si falla 3 veces seguidas, avisa por ADA ("TACTIQ: ..."). Para probar a mano: función `probarTactiq`.
 - MINUTADOR ya no tiene revisiones programadas (detector probado el 10/12/2026). "minutá la de recién" por ADA sigue igual. La lista de reuniones sin minuta de la sección AYER del Arranque la arma GMAIL desde el Calendar y la pestaña MINUTAS.
-- Lo que el vigía no ve (borradores, agenda, Tablero, mails no importantes) lo barre la pasada de GMAIL de las 14:20. Su salud la controla ORQ en la consolidación de las 19:37.
+- Lo que el vigía no ve (borradores, agenda, Tablero, mails no importantes) lo barren las pasadas de GMAIL de las 12:20 y 16:20 (desde el 11/12/2026). Su salud la controla ORQ en la consolidación de las 19:37.
 - No mira fines de semana ni de noche (lo cubre el Arranque). No sabe de feriados: ese día GMAIL ignora los avisos. Si falla 3 veces seguidas, avisa por ADA ("VIGÍA: ...").
 - Cuando GMAIL se renueva, la sesión vieja se desuscribe del PR #2 y la nueva se suscribe (paso 4 y 5 de la renovación).
 

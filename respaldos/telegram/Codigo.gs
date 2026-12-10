@@ -12,8 +12,8 @@
  * Si entró un mail importante o Agustín mandó algo (desde el 10/12/2026), deja los ID de los hilos (sin asunto
  * ni contenido) en el PR buzón #2, que despierta a la sesión GMAIL. Como mucho un aviso cada 5 minutos y 60 por día.
  * Lista de ignorados: la descripción del PR #2, debajo de "IGNORAR:", una línea "- texto" por regla (la edita ORQ).
- * Desde el 10/12/2026: lo enviado por Agustín y los cambios de su Calendar despiertan a GMAIL como mucho cada 20 minutos
- * (los mails importantes entrantes, cada 5). Detector de Tactiq: cuando aparece una transcripción nueva en la carpeta
+ * Desde el 11/12/2026: solo los mails importantes entrantes despiertan a GMAIL (como mucho cada 5 minutos). Lo enviado
+ * por Agustín y los cambios de su Calendar viajan junto con esos avisos; si no hay, los toman las pasadas de GMAIL. Detector de Tactiq: cuando aparece una transcripción nueva en la carpeta
  * "Tactiq Transcription" de Drive, deja el ID del Doc en el PR buzón #3, que despierta a la sesión MINUTADOR.
  * ADA: si el mensaje empieza con el nombre de un agente o contesta un mensaje de un agente, va con "DESTINO:";
  * si no tiene destinatario, ADA pregunta para quién es y lo manda con la respuesta.
@@ -57,7 +57,8 @@ const VIGIA_HASTA_HHMM = 1900;
 const VIGIA_SOLAPE_MS = 600000;     // vuelve a mirar 10 minutos para atrás (Gmail indexa con atraso); los ya vistos se saltean
 const VIGIA_EXCLUIR = /no-?reply|mailer-daemon|postmaster|notificaci|notification|newsletter/i;
 const YO = 'agustin@vietur.com.ar';
-const VIGIA_ENVIADOS_MIN = 20;      // lo enviado por Agustín y los cambios de Calendar, solos, despiertan a GMAIL como mucho cada 20 minutos
+// Desde el 11/12/2026 lo enviado por Agustín y los cambios de Calendar NO despiertan a GMAIL solos: van juntos con el
+// próximo aviso por un mail importante, y si no hay, los toman las pasadas de GMAIL (8:20, 12:20 y 16:20).
 
 // Detector de Tactiq
 const TACTIQ_CARPETA = 'Tactiq Transcription';
@@ -546,8 +547,7 @@ function vigiar_() {
   const avisosHoy = p.getProperty('VIGIA_DIA') === hoy ? Number(p.getProperty('VIGIA_AVISOS') || 0) : 0;
   const desdeUltimo = ahora - Number(p.getProperty('VIGIA_ULTIMO_AVISO') || 0);
   // Mails importantes entrantes: aviso cada 5 minutos como mucho. Lo enviado y el Calendar, solos: cada 20.
-  const toca = pend.n.length ? desdeUltimo >= VIGIA_ENTRE_AVISOS_MIN * 60000
-    : (pend.r.length || pend.c.length) ? desdeUltimo >= VIGIA_ENVIADOS_MIN * 60000 : false;
+  const toca = pend.n.length > 0 && desdeUltimo >= VIGIA_ENTRE_AVISOS_MIN * 60000;
   if (!toca || avisosHoy >= VIGIA_MAX_DIA) {
     p.setProperty('VIGIA_PEND', JSON.stringify(pend));
     return;

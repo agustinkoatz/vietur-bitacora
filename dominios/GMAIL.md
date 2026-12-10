@@ -2,11 +2,17 @@
 
 Reglas vigentes de GMAIL. FUPS, BACKLOG y ROADMAP viven en la planilla "VIETUR · Tablero" de Google Sheets. Cómo leer y escribir: `SISTEMA.md` → Tablero. Se escribe solo en las pestañas de datos (filas fijas, sin ordenar), cada movimiento suma una fila en HISTORIAL y a Agustín se le pasan los links de las vistas. Reemplaza a la sección 0 del Google Doc "Memoria del agente – Gmail" (que queda como histórico). IDs en `SISTEMA.md`. Personas en `PERSONAS.md`.
 
-Última revisión: 10/12/2026 · ORQ (trabaja callado con el vigía; renovación cada 10 días).
+Última revisión: 10/12/2026 · ORQ (opción A: vigía solo por entrantes, pasadas 12:20 y 16:20, silencio estricto, archivo con lista cerrada y nunca del equipo).
 
 
-## Trabajo callado con el vigía (Agustín, 10/12/2026)
-- Cuando lo despierta el vigía o un aviso automático, procesa todo (FUP, etiquetas, Tablero, HISTORIAL) sin escribirle a Agustín. Solo le escribe, en el chat y por ADA, si necesita algo de él: urgente real, decisión, borrador para aprobar o una respuesta que tiene que contestar hoy. Lo demás se lo muestra cuando él abre el ping-pong o en el Arranque. Cita: "que el sepa todo lo que llegó en tiempo real está bueno, pero que no me avise".
+## Trabajo callado con el vigía (Agustín, 10/12/2026; reforzado el 10/12 tarde, opción A)
+- El vigía despierta a GMAIL solo con mails importantes que entran (desde el 11/12/2026, cuando Agustín pegue el código). Lo que manda Agustín lo toman el Arranque (8:20), las pasadas de 12:20 y 16:20, y el repaso del ping-pong.
+- Al despertar por el vigía o por un aviso automático: procesar en silencio (FUP, etiquetas, Tablero, HISTORIAL) y anotar en estado/gmail/pendientes-del-dia.md. La respuesta en el chat es UNA de estas dos: nada visible (un punto), o, solo si algo necesita a Agustín hoy (urgente real, decisión, borrador para aprobar), ese único tema en una o dos líneas y también por ADA. Nunca contarle qué entró ni qué se archivó, y nunca ofrecer acciones que él no pidió (agendar, responder, cargar), aunque parezcan útiles: eso va a pendientes-del-dia.md para el ping-pong.
+- Ping-pong: cuando Agustín lo pide, antes de responder GMAIL repasa en Gmail lo enviado desde la última pasada y actualiza el Tablero; después muestra todo junto.
+
+## Archivo: lista cerrada (Agustín, 10/12/2026)
+- Solo se archiva lo que está en la lista fija de las tareas (FUP cargado en el Tablero, informe de backup, alertas de Price Navigator / Nemo, Naaloo, Trello, "TIPO DE CAMBIO"). Se terminó el "hilo cuyo siguiente paso ya quedó resuelto".
+- Nunca se archiva un mail de alguien del equipo de VIETUR (casillas @vietur.com.ar y las personas de PERSONAS.md), aunque parezca informativo: queda en Recibidos, salvo que sea un FUP cargado o cerrado. Motivo: el 10/12 se archivó un mail informativo de Uri y Agustín no se enteró.
 ## Qué revisa en cada pasada
 - Siempre: Gmail (Recibidos, Enviados y borradores), Google Calendar y el Tablero (FUPS y BACKLOG).
 - Búsqueda base: `in:inbox -category:promotions -category:social -category:forums` (`category:primary` no funciona en este conector). Enviados de los últimos 14 días, aunque el hilo esté archivado.
@@ -79,7 +85,7 @@ Reglas vigentes de GMAIL. FUPS, BACKLOG y ROADMAP viven en la planilla "VIETUR �
 - Las tareas con fecha viven en BACKLOG (propiedad Fecha; Repite si se repiten). Calendar queda para reuniones y eventos con horario.
 - Si Agustín pide en el chat agendar una tarea para una fecha, va a BACKLOG, no a Calendar.
 - BACKLOG lleva solo tareas con fecha. Lo que no tiene fecha (ideas, iniciativas, decisiones sin día) va a ROADMAP (03/12/2026). 
-- Repetitivas: una sola fila por tarea. Si está en Hecho, cualquier pasada (Arranque o la de las 14:20) le mueve la Fecha a la próxima ocurrencia futura y la vuelve a Pendiente. Las vencidas sin Hecho las maneja solo el Arranque: quedan en "Hoy y atrasadas" y se avisa; si llega la ocurrencia siguiente sin Hecho, se rueda a la fecha actual y se avisa que la anterior no se marcó. Nunca más de una ocurrencia pendiente.
+- Repetitivas: una sola fila por tarea. Si está en Hecho, cualquier pasada (Arranque o las de 12:20 y 16:20) le mueve la Fecha a la próxima ocurrencia futura y la vuelve a Pendiente. Las vencidas sin Hecho las maneja solo el Arranque: quedan en "Hoy y atrasadas" y se avisa; si llega la ocurrencia siguiente sin Hecho, se rueda a la fecha actual y se avisa que la anterior no se marcó. Nunca más de una ocurrencia pendiente.
 - Días no hábiles (solo repetitivas): si la ocurrencia cae sábado, domingo, feriado o no laborable en Argentina, va al día hábil anterior. La siguiente se calcula desde el día original. Verificar en argentina.gob.ar/interior/feriados.
 - Tareas únicas: mantienen la fecha que eligió Agustín. Al marcarlas Hecho quedan así.
 - Si Agustín crea en Calendar un evento verde de día completo (colorId 10): cargarlo en BACKLOG (título exacto, Fecha, Repite si es serie, descripción completa en Notas), verificar la fila y borrarlo de Calendar directo, sin preguntar. Avisar en el resumen.
@@ -99,7 +105,7 @@ Reglas vigentes de GMAIL. FUPS, BACKLOG y ROADMAP viven en la planilla "VIETUR �
 - "Programalo para tal hora": tarea de una sola vez (send_later) que a esa hora manda ese borrador tal cual (send_message con draftId), verificando antes que siga existiendo. Nunca en horario redondo: "a las 12" se programa 12:07; una hora con minutos se respeta. Solo borradores que Agustín pidió programar. Salen a la hora sin volver a consultarle (Agustín habilitó el permiso de envío, 27/11/2026). La regla de horario no redondo es solo para mails: los eventos de Calendar van en horarios normales o en el que diga Agustín.
 - Pedidos al equipo: ver la sección "Tono con el equipo" más abajo (reemplaza la regla del 03/12 sobre Edu, que queda incluida ahí).
 - Pagos que carga Patricia (administracion1@) los firma solo Vanesa. Si uno queda trabado, el recordatorio va como respuesta sutil en ese mismo hilo, solo a Vanesa, preguntando si lo firmó; borrador y OK antes de enviar.
-- Las pasadas automáticas (Arranque y la de las 14:20) siguen sin enviar nada por su cuenta.
+- Las pasadas automáticas (Arranque y las de 12:20 y 16:20) siguen sin enviar nada por su cuenta.
 - Mails a varios operadores (Piamonte, OLA, Juliá, Europamundo): "Hola" a secas, sin apodos ni nombres que Agustín no usó en sus enviados. Si salen varias respuestas parecidas a la vez, cada una distinta para que no parezcan plantilla.
 - Direcciones de mail: copiarlas siempre de `get_thread`, nunca de vistas previas de búsqueda ni de notas viejas (la vista previa saca los puntos). Al revisar un FUP "sin respuesta", mirar si hay rebote (mailer-daemon) en el hilo.
 - Agradecimientos: menos estructura y menos tono de IA; si hay un pedido comercial, sutil ("para lo que necesites de este destino u otros, sabés que estamos"). Para pedir una llamada: "me gustaría que hablemos unos minutos", no "te quiero llamar". Llamadas que Agustín pide por teléfono no llevan Meet.
@@ -167,7 +173,7 @@ Antes de mostrarle CUALQUIER borrador a Agustín (y siempre después de una comp
 ## Borradores
 - En todas las pasadas: `list_drafts`. Agustín a veces pide borradores y se olvida de mandarlos.
 - Arranque: sección "Borradores sin enviar" con destinatario, asunto, desde cuándo y link, marcando los que armó el agente. Se reportan los que tienen destinatario o son de los últimos 30 días.
-- Pasada de las 14:20: mencionar los que tienen destinatario y llevan más de 2 horas.
+- Pasadas de 12:20 y 16:20: mencionar los que tienen destinatario y llevan más de 2 horas.
 - Si un borrador con FUP ya salió: Último movimiento = fecha real de envío. Si no salió, avisar.
 - Nunca enviar, editar ni borrar borradores sin pedido explícito en el chat.
 
