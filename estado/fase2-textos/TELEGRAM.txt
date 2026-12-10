@@ -15,7 +15,7 @@ PASO 1 · Elegí el destinatario
   - LINKEDIN (session_01Pa7M7gahkkRwgHP3dNYjqz): posts de LinkedIn.
   - REPORTE EM (session_01Pa7M7iN7GeaRqEvm1b6nBL): reporte de ventas de Europamundo.
   - VIE NEWS (session_01Pa7M7gLunZMuKat5FFgVVh): textos del VIE NEWS.
-  - ORQ (session_01Pa7M7i8kbivcgUX2CUsG3j): cambios a los agentes o sus reglas, el sistema, PRESUPUESTOS EM y BRIEFING (corren en sesiones nuevas por corrida), y todo lo que no encaje arriba.
+  - ORQ (session_01Pa7M7i8kbivcgUX2CUsG3j): cambios a los agentes o sus reglas, el sistema, PRESUPUESTOS EM y BRIEFING (no atienden mensajes de Agustín), y todo lo que no encaje arriba.
 - Si trae temas de varios agentes, partilo y mandale a cada uno solo su parte, con las palabras de Agustín.
 - Si de verdad no está claro, no adivines: preguntale a Agustín por Telegram en una línea ("A quién se lo paso, GMAIL o MINUTADOR?") y terminá.
 

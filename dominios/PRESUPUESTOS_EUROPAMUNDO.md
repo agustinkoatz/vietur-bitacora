@@ -2,7 +2,7 @@
 
 Carga semanal de los presupuestos de PARTICULARES del portal de Europamundo en el Sheet de Davetur, que después los contacta por mail. IDs en `SISTEMA.md`. Prompt vigente en `prompts/trig_01HRnXfeumK9A7XtuggHyYtd_presupuestos_europamundo.md` (con credenciales redactadas).
 
-Última revisión: 10/12/2026 · ORQ (criterios confirmados y respuestas a cargo de Uri).
+Última revisión: 10/12/2026 · ORQ (criterios confirmados, respuestas a cargo de Uri, limpieza de push).
 
 ## Contexto de negocio
 - VIETUR es distribuidor oficial de Europamundo. Europamundo comparte con sus mayoristas oficiales (4, VIETUR es uno) los presupuestos que se arman en su web, de particulares y de agencias. Los otros 3 reciben los mismos datos: la velocidad importa.
@@ -14,7 +14,7 @@ Carga semanal de los presupuestos de PARTICULARES del portal de Europamundo en e
 2. Lee el Sheet: el último presupuesto cargado (columna H) marca el inicio de la ventana; excluye los números ya cargados.
 3. Filtra particulares de la ventana, deduplica por mail y aplica las reglas de abajo.
 4. Controles: con 0 o más de 80 mails no pega y avisa.
-5. Pega al final del Sheet con la columna J vacía y verifica. Push al terminar.
+5. Pega al final del Sheet con la columna J vacía y verifica. Resumen por ADA al terminar.
 6. **11:00 a 11:30** · el Apps Script del Sheet (`enviarMailsAutomatico`, activador semanal) manda los mails desde ventas@davetur.com.ar, marca ENVIADO y manda un resumen a agustin@vietur.com.ar. Google no deja fijar el minuto exacto.
 - El agente no manda mails: el envío lo hace el Apps Script.
 
@@ -52,7 +52,7 @@ Carga semanal de los presupuestos de PARTICULARES del portal de Europamundo en e
 - La tarea corre en sesión nueva con el conector Google Sheets configurado en la propia tarea (excepción de REGLAS §4).
 
 ## Telegram (desde 03/12/2026)
-- Respuestas y avisos por ADA, firmados "PRESUPUESTOS EM". La push de la tarea de los jueves (trig_01HRnXfeumK9A7XtuggHyYtd) la apagó Agustín el 04/12/2026.
+- Respuestas y avisos por ADA, firmados "PRESUPUESTOS EM".
 
 ## Desde el 04/12/2026 (reestructuración, orden de Agustín)
 - Roles: ORQ presidente, GMAIL CEO, cada uno de los demás solo su función (AGENTES.md → Roles).

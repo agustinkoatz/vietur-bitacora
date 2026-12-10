@@ -2,7 +2,7 @@
 
 Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Tactiq desde el 03/12/2026; antes Fathom), la guarda como Google Doc en la carpeta "Minutas" de Drive, con una fila en la pestaña MINUTAS del Tablero, y le pasa los accionables a GMAIL. IDs en `SISTEMA.md`.
 
-Última revisión: 09/12/2026 · ORQ (Notion borrado; MINUTAS termina en la columna L, filas fijas y vista ordenada aparte).
+Última revisión: 10/12/2026 · ORQ (MINUTADOR por evento, sin tareas programadas).
 
 ## Herramienta (desde el 03/12/2026)
 - Tactiq: extensión de Chrome sin bot, instalada por Agustín, con acceso a Calendar y Drive. Transcribe los subtítulos de Meet y guarda cada transcripción como Google Doc en la carpeta "Tactiq Transcription" de Drive. MINUTADOR lee los Docs desde ahí.
@@ -50,8 +50,8 @@ Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Ta
   5. Avisarle a GMAIL para que marque Hecho la recurrente "Minuta Reunión Gerencial" de BACKLOG y la ruede.
 - No se crea fila en MINUTAS para esta reunión.
 
-## Cuándo minuta (desde el 04/12/2026)
-- Pasadas L-V 12:13 y 16:13 (`trig_012PazVzVcQJu5gBwPhj7tRw`) y 18:10 (`trig_01FDHm4n5zbCxA429dmonsiJ`), que deja `estado/minutador/AAAA-MM-DD.md` con las reuniones sin minuta para el Arranque de GMAIL del día hábil siguiente. Sin despertadores ni pregunta propia de las 18:20 (borrados el 04/12/2026). A pedido por ADA: "minutá la de recién".
+## Cuándo minuta (desde el 10/12/2026, por evento)
+- Solo cuando hay una reunión: lo despierta el detector de Tactiq del script de Google con un comentario "ORIGEN: tactiq" en el PR buzón `vietur-bitacora#3` (SISTEMA.md → Detector de Tactiq), o Agustín por ADA ("minutá la de recién" o un dictado). Sin revisiones programadas (Agustín, 09/12/2026: "me rompe las bolas las revisiones programadas de minutador"). Procedimiento en `prompts/minutador_por_evento.md`. La lista de reuniones sin minuta para el Arranque la arma GMAIL.
 - Las reuniones presenciales que Agustín dicta por chat también van a MINUTAS, con la aclaración "presencial, dictada por Agustín" y sin Grabación. Los accionables pasan igual a GMAIL. La Reunión Gerencial de los jueves sigue yendo a Drive.
 
 ## Pendientes y riesgos

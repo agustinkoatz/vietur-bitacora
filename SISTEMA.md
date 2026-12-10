@@ -20,9 +20,8 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 | 14:20 L-V | Pasada de barrido (borradores, agenda, BACKLOG, mails no importantes desde las 8:20), sin mails; textos de Producto a VIE NEWS | GMAIL |
 | 8:20 a 19:00 L-V | Vigía de la casilla: despierta a GMAIL por mails importantes, por lo que manda Agustín y por cambios del Calendar | Script TELEGRAM · ADA → GMAIL |
 | 8:00 a 22:00 L-V | Detector de Tactiq: despierta a MINUTADOR cuando hay una transcripción nueva | Script TELEGRAM · ADA → MINUTADOR |
-| 12:13 y 16:13 L-V | Minuta todas las reuniones terminadas sin minuta | MINUTADOR |
 | 17:30 vie | Resumen de Newton a Agustín y borrador para Alberto | NEWTON PM |
-| 18:10 L-V | Minuta lo que falte y deja la lista de reuniones sin minuta | MINUTADOR |
+| 10:41 L-V | Avisa por ADA si alguien le preguntó algo a Agustín en Trello y lleva más de 48 h sin respuesta | NEWTON PM |
 | 18:30 vie | Sale el resumen a Alberto, salvo veto | NEWTON PM |
 | 18:30 L-V sin feriados | Mail "Resumen de ventas" a Agustín | VENTAS (Google Cloud) |
 | 16:17, días 10 al 15 de cada mes | Busca el informe de proveedores en Drive; con el informe, novedades a Agustín por ADA y, con su OK, mails a proveedores a la mañana | NEWTON PROV |
@@ -151,7 +150,7 @@ VIETUR es mayorista B2B y no le vende al público. Los particulares que cotizan 
 
 ### Detector de Tactiq (MINUTADOR por evento, desde el 10/12/2026)
 - El mismo script mira la carpeta "Tactiq Transcription" de Drive (solo lectura) L-V de 8:00 a 22:00, cada 5 minutos. Cuando un Doc nuevo lleva 10 minutos sin cambios (la reunión terminó), deja en el PR buzón `agustinkoatz/vietur-bitacora#3` un comentario "ORIGEN: tactiq" con el ID del Doc, sin contenido. La sesión MINUTADOR está suscrita a ese PR y minuta esa reunión. La primera corrida marca como vistos los Docs que ya estaban. Si falla 3 veces seguidas, avisa por ADA ("TACTIQ: ..."). Para probar a mano: función `probarTactiq`.
-- MINUTADOR ya no tiene revisiones programadas (una vez probado el detector). "minutá la de recién" por ADA sigue igual. La lista de reuniones sin minuta de la sección AYER del Arranque la arma GMAIL desde el Calendar y la pestaña MINUTAS.
+- MINUTADOR ya no tiene revisiones programadas (detector probado el 10/12/2026). "minutá la de recién" por ADA sigue igual. La lista de reuniones sin minuta de la sección AYER del Arranque la arma GMAIL desde el Calendar y la pestaña MINUTAS.
 - Lo que el vigía no ve (borradores, agenda, Tablero, mails no importantes) lo barre la pasada de GMAIL de las 14:20. Su salud la controla ORQ en la consolidación de las 19:37.
 - No mira fines de semana ni de noche (lo cubre el Arranque). No sabe de feriados: ese día GMAIL ignora los avisos. Si falla 3 veces seguidas, avisa por ADA ("VIGÍA: ...").
 - Cuando GMAIL se renueva, la sesión vieja se desuscribe del PR #2 y la nueva se suscribe (paso 4 y 5 de la renovación).
@@ -167,9 +166,9 @@ VIETUR es mayorista B2B y no le vende al público. Los particulares que cotizan 
 - Crédito de Anthropic de VENTAS (prepago, sin recarga automática): Agustín cargó USD 20 el 03/12/2026. VENTAS lleva el saldo estimado y le avisa en el resumen de las 18:30 cuando se está por acabar.
 - ~21/02/2027: fin de la prueba gratuita de Google Cloud. Avisar antes para "activar cuenta completa".
 - 18/01/2027: aviso del vencimiento del token de LinkedIn (vence ~28/01/2027). Agustín tiene que renovarlo con su login.
-- 4/12/2026: fin de la semana de prueba de la PLANILLA COTIZACIONES (pestaña "2026 IA"), Agustín decide si sigue.
-- 17/12/2026 18:40: corte de MINUTADOR. Criterio (Agustín, 04/12/2026): si los accionables de las reuniones llegaron a FUPS, BACKLOG o ROADMAP sin que Agustín los cargue.
+- Planilla COTIZACIONES ("2026" vs "2026 IA"): VENTAS le pasó la recomendación a Agustín el 10/12/2026; falta su sí o no.
 - 18/12/2026 19:00: corte de VIE NEWS. Criterio (Agustín, 04/12/2026): cantidad de correcciones que Producto aceptó.
+- 12/12/2026: renovación de ORQ. 14/12: NEWTON PM (y GMAIL, la de cada 20 días). 21/12: VIE NEWS si sigue. 07/01/2027: REPORTE EM y fecha para EDUVIE. NEWTON PROV: después de su primer envío real.
 - 31/01/2027: decidir la facturación de Google Cloud para VENTAS (la prueba vence ~21/02/2027).
 - Enero 2027: confirmar la lista de feriados de 2027 contra argentina.gob.ar.
 - 04/01/2027: primera revisión mensual del sistema (primer día hábil desde el 02/01).

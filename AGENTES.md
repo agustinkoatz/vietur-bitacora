@@ -2,7 +2,7 @@
 
 Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente, una tarea programada o cambiás un horario, avisale a ORQ para que lo registre acá.
 
-Última revisión: 09/12/2026 · ORQ (REPORTE EM lo dispara GMAIL; decisiones en decisiones/, no en DECISIONES.md).
+Última revisión: 10/12/2026 · ORQ (relevamiento aplicado: MINUTADOR por evento, TELEGRAM y BRIEFING renovadas, tarea nueva de NEWTON PM, renovaciones programadas).
 
 ## Nombres (desde el 03/12/2026)
 Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Usar siempre estos nombres. Agustín también dice "Daily Work" o "CEO" (GMAIL), "PM de Newton" (NEWTON PM, así desde el 07/12/2026 para distinguirlo de NEWTON PROV) y "Gerente de Ventas" (VENTAS). Los nombres quedan como están (Agustín, 03/12/2026).
@@ -63,6 +63,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
   - "ORQ · Revisión mensual del sistema de agentes" · `trig_01QDy6ib9X47Hpm12DCGTGNu` · primer día hábil desde el 2 de cada mes, 10:13 (la tarea dispara el 2 y, si no es hábil, se reprograma al siguiente hábil). Consulta a los agentes y le trae a Agustín la lista de cambios para aprobar sí/no. Primera: 04/01/2027.
   - Seguimiento de la reestructuración (una sola vez): 11/12 20:15 viernes (`trig_0181ee18LTusFYV4JaLiLVge`).
   - Control de los ignorados del vigía (una sola vez): 10/12 11:07 (`trig_012f7bUj2LDtj2pv5NPiTbzj`). Se borra después de usarse.
+  - Renovaciones aprobadas el 09/12/2026 (una sola vez cada una, `prompts/orq_renovar_sesion.md`): LINKEDIN 10/12 11:25 (`trig_01QDb7Dxzcuvi3BNyAsjWGJY`), ORQ 12/12 10:13 (`trig_01YMWPEnMcD3qFT6zYqPKNta`), NEWTON PM 14/12 09:13 (`trig_01J3p4rJYaPVkFa6FzTKJeGB`), VIE NEWS 21/12 09:13 (`trig_019kv8MbM7gJea91A2D7GPTc`), REPORTE EM y EDUVIE 07/01/2027 10:13 (`trig_01ATZ78hwq3tzkW7aufBevXt`). TELEGRAM y BRIEFING ya renovadas el 10/12/2026.
   - Revisión de la pasada de GMAIL de las 14:20 (una sola vez): 16/12 18:41 (`trig_01PNsmg19SbRhjvZyHGoVT5X`). Propone sacar o dejar la pasada de las 14:20. Se borra después de usarse.
 - **Permisos y límites:** presidente del sistema (ver Roles). Escribe en `vietur-bitacora` y cambia horarios, estado y texto de las tareas de todos. Las instrucciones de una tarea atada a otra sesión se las manda al agente para que las aplique desde su sesión.
 
@@ -98,6 +99,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 - **Dónde corre:** sesión `session_01Pa7M7iGhqNWQFj1a8omqsq` ("NEWTON PM").
 - **Tareas programadas** (en su sesión):
   - "Newton PM - Resumen semanal viernes" · `trig_016aycM1ajNRYeRc9SQyrvBU` · viernes 17:30. Manda el resumen a Agustín y deja la versión para Alberto como borrador en Gmail. Termina con "Sale a Alberto a las 18:30, salvo que me digas que no".
+  - "NEWTON PM · Menciones en Trello sin respuesta" · `trig_01QnYAGCrY9zKW3Zhan6fAcJ` · L-V 10:41 (desde el 10/12/2026). Avisa por ADA solo si alguien del equipo de Newton le preguntó algo a Agustín en Trello y lleva más de 48 h hábiles sin respuesta. Latido en `estado/latidos/newton-menciones.md`.
   - "Newton PM - Envío a Alberto viernes 18:30" · `trig_01QgcieEgA7bALfzSVqeLh5e` · viernes 18:30. Manda el borrador salvo que exista `estado/newton/veto-AAAA-MM-DD.md`, que NEWTON PM crea si Agustín le dice "no a Alberto" (chat o ADA).
 - **Memoria:** Google Doc "Newton | Historial de resúmenes semanales" (`1zr_57QoClJHvNZ9syn2tXRy0QJKRB4nik1gDjIYKX5w`).
 - **Bitácora:** conectado desde el 25/11/2026 (lee todo; escribe solo archivos nuevos en `decisiones/`).
@@ -162,11 +164,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 ### MINUTADOR
 - **Qué hace:** minuta las Google Meet de Agustín con la transcripción de Tactiq (desde el 03/12/2026), guarda la minuta como Doc en la carpeta Minutas con su fila en la pestaña MINUTAS del Tablero y le pasa los accionables a GMAIL.
 - **Dónde corre:** sesión `session_01Pa7M7g2Na4ZgaoacJGgF67` ("MINUTADOR").
-- **Tareas programadas** (todas en su sesión):
-  - "MINUTADOR · Revisión de reuniones (12:13 y 16:13)" · `trig_012PazVzVcQJu5gBwPhj7tRw` · L-V 12:13 y 16:13. Pasadas principales desde el 04/12/2026: minutan todas las reuniones terminadas sin minuta.
-  - "MINUTADOR · Pasada 18:10 y lista para el Arranque" · `trig_01FDHm4n5zbCxA429dmonsiJ` · L-V 18:10. Minuta lo que falte y deja en `estado/minutador/AAAA-MM-DD.md` las reuniones sin transcripción para el Arranque de GMAIL del día hábil siguiente (desde el 10/12/2026; antes para el Cierre de las 18:25).
-  - Corte única · `trig_01TYoP1igoZ8u18MyoSJpvHP` · 17/12/2026 18:40. Criterio: si los accionables de las reuniones llegaron a FUPS, BACKLOG o ROADMAP sin que Agustín los cargue.
-  - A pedido por ADA: "minutá la de recién".
+- **Tareas programadas:** ninguna desde el 10/12/2026 (Agustín: sin revisiones programadas). Trabaja por evento: lo despierta el detector de Tactiq del script de Google por el PR buzón `vietur-bitacora#3` (al que está suscrita), o Agustín por ADA ("minutá la de recién" o un dictado). Procedimiento en `prompts/minutador_por_evento.md`. Las tareas de 12:13/16:13 (`trig_012PazVzVcQJu5gBwPhj7tRw`) y 18:10 (`trig_01FDHm4n5zbCxA429dmonsiJ`) quedaron apagadas y se borran con el OK de Agustín (el borrado elimina los chats de sus corridas); el corte del 17/12 ya se borró.
 - **Estado:** en producción desde el 27/11/2026. La única minuta de grabación (MINUTA-2, 30/11) se hizo a pedido por chat, no sola: el circuito automático con Tactiq todavía no armó ninguna minuta sola (al 03/12). Corte el 17/12/2026.
 - **Memoria:** `dominios/MINUTADOR.md`.
 - **Bitácora:** conectado desde el 27/11/2026 (lee todo; escribe archivos nuevos en `decisiones/` y su copia de `prompts/`).
