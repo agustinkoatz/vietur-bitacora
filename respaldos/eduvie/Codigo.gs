@@ -440,6 +440,7 @@ function procesarEduvie_(sh, ev, key, st) {
   if (now >= cierreEnc.getTime()) {
     procesarEncuestas_(st, ev, ss);
     FormApp.openById(st.fEnc).setAcceptingResponses(false);
+    try { enviarResumenEduvie_(st, ev, ss, ini); } catch (e) { avisarError_('resumen ' + ev.edicion, e); }
     st.fin = true;
     guardarEstado_(key, st);
     escribir_(sh, ev.fila, 'ESTADO', 'Terminado ' + ahora_() + ' · ' + resumen_(ss));
@@ -761,7 +762,7 @@ function enviar_(to, asunto, plano, html, adjuntos, interno) {
   const opt = { from: CFG.FROM, name: CFG.FROM_NAME, replyTo: CFG.FROM };
   if (html) {
     opt.htmlBody = html;
-    const logo = logoBlob_();
+    const logo = html.indexOf('cid:logo') >= 0 ? logoBlob_() : null; // solo si el mail usa el logo
     if (logo) opt.inlineImages = { logo: logo };
   }
   if (adjuntos) opt.attachments = adjuntos;
@@ -852,6 +853,47 @@ function fechaDia_(d) {
 function horaTexto_(d) { return Utilities.formatDate(d, CFG.TZ, 'HH:mm'); }
 function ahora_() { return Utilities.formatDate(new Date(), CFG.TZ, 'dd/MM HH:mm'); }
 function textoMinutos_(m) { return m >= 60 ? (m === 60 ? 'una hora' : (m / 60) + ' horas') : m + ' minutos'; }
+
+/** Resumen interno de cada Eduvie a Agustín, al cerrar la encuesta (decisiones/2026-12-09_1830_orq.md). */
+function enviarResumenEduvie_(st, ev, ss, ini) {
+  const seg = ss.getSheetByName('Seguimiento'), cer = ss.getSheetByName('Certificados');
+  const filas = seg.getLastRow() > 1 ? seg.getRange(2, 1, seg.getLastRow() - 1, SEG_HEAD.length).getValues() : [];
+  const insc = filas.filter(r => r[8] !== 'Duplicado' && r[4]);
+  const agencias = new Set(insc.map(r => String(r[6]).trim().toLowerCase()).filter(String)).size;
+  const ciudades = {};
+  insc.forEach(r => { const c = String(r[7]).trim(); if (c) ciudades[c] = (ciudades[c] || 0) + 1; });
+  const topCiudades = Object.keys(ciudades).sort((a, b) => ciudades[b] - ciudades[a]).slice(0, 5).map(c => c + ' (' + ciudades[c] + ')');
+  const certs = cer.getLastRow() > 1 ? cer.getRange(2, 1, cer.getLastRow() - 1, CERT_HEAD.length).getValues() : [];
+  const emitidos = certs.filter(r => /^Enviado/.test(r[6])).length;
+  const claveMal = certs.filter(r => r[5] === 'No').length;
+  const respuestas = FormApp.openById(st.fEnc).getResponses().map(respuestas_);
+  const puntajes = respuestas.map(d => Number(d[P_ENC.PUNTAJE])).filter(n => n > 0);
+  const promedio = puntajes.length ? (puntajes.reduce((a, b) => a + b, 0) / puntajes.length).toFixed(1).replace('.', ',') : 's/d';
+  const textos = k => respuestas.map(d => String(d[k] || '').trim()).filter(String);
+  const conversion = insc.length ? Math.round(emitidos * 100 / insc.length) + '%' : 's/d';
+
+  const datos = [
+    ['Inscriptos', insc.length + ' (' + agencias + ' agencias)'],
+    ['Asistentes con certificado', emitidos + ' · ' + conversion + ' de los inscriptos'],
+    ['Encuestas recibidas', respuestas.length + (claveMal ? ' · ' + claveMal + ' con palabra clave incorrecta' : '')],
+    ['Puntaje promedio', promedio + ' sobre 5 (' + puntajes.length + ' respuestas)'],
+    ['Ciudades con más inscriptos', topCiudades.join(', ') || 's/d']
+  ];
+  const listas = [['Temas pedidos para el próximo', textos(P_ENC.PROXIMO)], ['Lo más útil, según las agencias', textos(P_ENC.UTIL)]];
+
+  const plano = ['Resumen Eduvie ' + ev.edicion + ' · ' + ev.tema, fechaDia_(ini), ''].concat(datos.map(d => d[0] + ' ' + d[1]), [''],
+    listas.map(l => l[0] + '\n' + (l[1].length ? l[1].map(x => '- ' + x).join('\n') : '- sin respuestas')), ['', 'Planilla de inscriptos ' + ss.getUrl()]).join('\n');
+  const esc = x => String(x).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const html = '<div style="font-family:Arial,Helvetica,sans-serif;max-width:620px;color:#1f2937;font-size:14px">' +
+    '<div style="background:' + CFG.COLOR + ';color:#fff;padding:18px 22px;border-radius:8px 8px 0 0"><div style="font-size:12px;letter-spacing:1px;opacity:.85">EDUVIE · RESUMEN</div>' +
+    '<div style="font-size:20px;font-weight:bold;margin-top:4px">' + esc(ev.tema) + '</div><div style="font-size:13px;opacity:.9;margin-top:4px">Eduvie ' + esc(ev.edicion) + ' · ' + esc(fechaDia_(ini)) + (ev.disertante ? ' · ' + esc(ev.disertante) : '') + '</div></div>' +
+    '<div style="border:1px solid #e3e6ee;border-top:0;padding:18px 22px;border-radius:0 0 8px 8px"><table style="border-collapse:collapse;width:100%">' +
+    datos.map(d => '<tr><td style="padding:6px 10px 6px 0;color:#6b7280;white-space:nowrap;vertical-align:top">' + esc(d[0]) + '</td><td style="padding:6px 0;font-weight:bold">' + esc(d[1]) + '</td></tr>').join('') + '</table>' +
+    listas.map(l => '<div style="margin-top:16px;font-size:12px;color:#6b7280;text-transform:uppercase;letter-spacing:.5px">' + esc(l[0]) + '</div><ul style="margin:6px 0 0;padding-left:18px">' +
+      (l[1].length ? l[1].map(x => '<li style="margin-bottom:4px">' + esc(x) + '</li>').join('') : '<li>sin respuestas</li>') + '</ul>').join('') +
+    '<p style="margin-top:18px"><a href="' + ss.getUrl() + '" style="color:' + CFG.COLOR2 + '">Ver planilla de inscriptos</a></p></div></div>';
+  enviar_(CFG.AVISO_ERRORES, 'Resumen Eduvie ' + ev.edicion + ' · ' + ev.tema, plano, html, null, true);
+}
 
 function resumen_(ss) {
   const seg = ss.getSheetByName('Seguimiento'), cer = ss.getSheetByName('Certificados');
