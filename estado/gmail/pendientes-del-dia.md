@@ -13,7 +13,7 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - Lula respondió el 'Tu día' con cosas que ve mal y que al abrir el mail lo ve en blanco. Se lo pasé a VENTAS.
 - VENTAS sobre el feedback de Lula (hilo 1a25ff9062efaa8c): le da la razón en casi todo y ya armó el arreglo (link que abría en blanco; promesas ya respondidas en otro hilo; trámites de reservas hechas que no son ventas; lo resuelto por teléfono o WhatsApp lo sigue viendo). Espera el OK de Agustín por ADA para activarlo. Si Agustín quiere contestarle a Lula, usar este contexto.
 - Abreu (F-020): Vitor pasó lo del "Incluye" a su IT; faltan 3 circuitos (Exploradores Turquía, Turquía IST/IST upgrade cueva, Lo Mejor de Croacia, Eslovenia y Bosnia Herzegovina) y él revisa primero si es tema de Abreu. Hilo archivado, FUP 14/12.
-- Milagros: Vanesa aceptó la entrevista en el nuevo horario (viernes 15:00). Milagros todavía no respondió.
+- Milagros: aceptó la entrevista del viernes 11/12 a las 15:00 (Vanesa también). Confirmada.
 - Naty (Puntos Comunidad): pide un resumen de puntos de las agencias de Eli para hoy (se lo avisé a Agustín en el chat).
 - Neuquén (presentación Europamundo 17/02): OLA también aprobó el Gran Brizo y pide orden de compra; Europamundo ya había dicho OK. Informativo, sin acción.
 - Aero (F-047): en el hilo técnico avisaron que hoy hicieron una reserva de prueba con credenciales de producción (Edu y Snappler en copia). Sirve para la llamada a Facundo de hoy (B-081).

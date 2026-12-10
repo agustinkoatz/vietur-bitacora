@@ -10,7 +10,7 @@ Estado al 10/12/2026 ~10:00. Leer junto con REGLAS_VIGENTES.md, dominios/GMAIL.m
 
 ## Esperas abiertas que dependen de GMAIL
 - F-066 Taiar: si Federico (ventas3@taiar.com, hilo 19ef6084597fd557) confirma que el logo se ve bien, armar borrador para Angélica (comercialoficina@europamundo.com, hilo 19f0491afcb9ad4b) diciendo que todo OK y agradeciendo; mostrarlo a Agustín antes de enviar.
-- Milagros Talbot (hilo 1a24246b696120a8): se le propuso pasar la entrevista al viernes 11/12 15:00 (evento ya movido). Si dice que no puede, avisar a Agustín.
+- Milagros Talbot: confirmó la entrevista del viernes 11/12 15:00 (aceptó en Calendar). Nada pendiente.
 - F-067 canje ISC: confirmar con Agustín si se cierra.
 - Agustín responde hoy a Joaquín (Starlings, B-094) y a Gustavo Cabral (B-075) después de la reunión de las 11 con Alberto y Vanesa.
 
