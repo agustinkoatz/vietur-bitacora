@@ -47,3 +47,5 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - 14:21 · F-066 Taiar: con tu OK se le mandó a Angélica (cc Solanlly) que el logo quedó OK y gracias. Cerrado.
 - 14:29 · VEMSA DMC (Gabriel Costa, Costa Rica): confirmó la reunión en FITUR el miércoles 20/01/2027 17:30 en su stand (Pabellón 3, stand LTN 3D13). Propuesta para el ping pong: la agendo en tu Calendar? Queda en Recibidos.
 - 14:29 · Uri (vos en copia oculta): pidió a Lula y Male bloquear 20 plazas UX para la peregrinación del Padre Cristian (sept 2027, La Agencia de las Chicas). Informativo. Archivado.
+- 14:35 · FC AK: le respondiste a Pato a las 14:29 (se entiende que mandaste la FC). Punto 3 del ping pong resuelto.
+- 14:35 · Uri le escribió a Jorgelina (La Agencia de las Chicas) por la peregrinación sept 2027, vos en copia oculta. Informativo. Archivado.
