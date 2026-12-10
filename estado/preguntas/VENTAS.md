@@ -1,0 +1,2 @@
+- 10/12/2026 · Sin apuro, cuando estés en la notebook de casa (NBK-AK): borrar la tarea de Windows "Vietur - Resumen diario de ventas" (está desactivada) y la carpeta data/ vieja del proyecto. Opciones: "hecho" / "más adelante".
+- 10/12/2026 · Sin apuro, un solo comando en Cloud Shell (shell.cloud.google.com): `gcloud storage rm -r gs://vietur-gerente-ventas_cloudbuild` (depósito sin uso; ninguna cuenta a la que llego puede borrarlo). Opciones: "hecho" / "hacelo vos con un permiso nuevo".
