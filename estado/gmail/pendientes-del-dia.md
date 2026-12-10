@@ -55,3 +55,4 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - 14:42 · ORQ aplicó IGNORAR: Comitel, Arabian Connection, Cabify (tomas.balbiani@) y Chanalai. Grupo AGIL no se agregó (solo sigue la regla vieja del asunto "Novedades GRUPO AGIL", 09/12).
 - 14:55 · Enviados con tu OK: Aero a Araceli (F-047, FUP 16/12), Fede (F-006, FUP 14/12), Edu (F-018, FUP 14/12). Regla nueva registrada: FUP cierran con "Avisame" solo abajo, sin "Gracias". VEMSA: no agendar, queda en Recibidos.
 - 14:49 · Taiar grupo Corea y Japón 28/03/2027 (GR018712, 20-25 plazas, mínimo 12): Sofía tiene 6 pasajeros, no llega al mínimo y pidió esperar para nominar. Uri te lo reenvió sin comentario. Para el ping pong por si querés opinar.
+- 14:55 · VEMSA: le respondiste a Gabriel "Agendado" (FITUR miércoles 20/01 17:30, Pabellón 3, stand LTN 3D13). No creé evento (pediste no agendar). Hilo archivado. Aero: el aviso fue por el mail que mandamos, sin respuesta nueva.
