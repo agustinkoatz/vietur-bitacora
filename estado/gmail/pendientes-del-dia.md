@@ -8,3 +8,4 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - Canje ISC Viajes (F-067): Abril pasó los datos de entrega; Agustín le respondió 9:39 (sin texto visible, posible adjunto). Confirmar si se cierra.
 - Seguimiento a Cele por Propuesta Partners enviado 9:46 (F-013, FUP 14/12). A las 10:32 sale el de Conatus y Artemis (F-048).
 - Federico (Taiar) y Milagros Talbot: mails enviados 9:35; entrevista movida al viernes 11/12 15:00. Si Federico confirma OK, armar respuesta a Angélica (Europamundo) para aprobar.
+- Digital Ocean (F-012): Diego cuestionó el ahorro (recordaba más de USD 100/mes) y qué droplet se reemplaza; aceptó que Nicolás le escriba por WhatsApp. Falta que Agustín le pase el contacto a Nico.
