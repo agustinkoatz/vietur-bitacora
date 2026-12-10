@@ -1,0 +1,1 @@
+- 10/12/2026 · MINUTA-15, accionable 6 · La "Vanessa" del follow-up por The Jury Experience es Vanesa Crupnicoff o es otra persona? Opciones: Vanesa Crupnicoff / otra (nombre y empresa).
