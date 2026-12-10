@@ -10,3 +10,4 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - Federico (Taiar) y Milagros Talbot: mails enviados 9:35; entrevista movida al viernes 11/12 15:00. Si Federico confirma OK, armar respuesta a Angélica (Europamundo) para aprobar.
 - Digital Ocean (F-012): Diego cuestionó el ahorro (recordaba más de USD 100/mes) y qué droplet se reemplaza; aceptó que Nicolás le escriba por WhatsApp. Falta que Agustín le pase el contacto a Nico.
 - File 23016 (Lazo Europeo, Ricky Viñas): Uri reclamó de nuevo el pago de EUR 8000 vencido el 20/11 (vos en copia oculta). Informativo, lo maneja Uri.
+- Lula respondió el 'Tu día' con cosas que ve mal y que al abrir el mail lo ve en blanco. Se lo pasé a VENTAS.
