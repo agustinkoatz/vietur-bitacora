@@ -32,8 +32,7 @@ Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Ta
 - Eventos sin Meet: no se toman solos; se minutan si Agustín los dicta (03/12/2026).
 - Sin transcripción no hay minuta inventada.
 - MINUTADOR no agenda, no invita ni manda mails: los pedidos de agenda van a GMAIL.
-- Reuniones sin minuta (desde 04/12/2026): la pasada de las 18:10 lista las de hoy, con o sin Meet, con al menos un invitado además de Agustín y sin minuta, transcripción ni dictado. Excluye OFICINA, la Reunión Planificación y lo que Agustín ya dijo que no se minuta. La pregunta a Agustín la hace GMAIL en el Arranque del día hábil siguiente (desde el 10/12/2026; antes en el Cierre de las 18:25, que se borró). Si contesta "ninguna", no se repregunta.
-- Corte el 17/12/2026 (`trig_01TYoP1igoZ8u18MyoSJpvHP`, criterio del 04/12/2026): si los accionables de las reuniones llegaron solos a FUPS, BACKLOG o ROADMAP. Le manda el resultado a Agustín por ADA y, si no llegó ninguno, le pregunta si apaga las pasadas de 12:13, 16:13 y 18:10. No cambia tareas sin su orden.
+- Reuniones sin minuta: desde el 10/12/2026 las arma GMAIL para la sección AYER del Arranque (Calendar del día hábil anterior contra la pestaña MINUTAS).
 
 ## Propuesta del agente, sin confirmar por Agustín
 - Avisar a los externos que hay un notetaker.

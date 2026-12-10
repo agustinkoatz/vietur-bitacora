@@ -25,7 +25,7 @@ Preparado por ORQ, sin aplicar. Ordenado por urgencia. Nada de esto se toca sin 
 - Filtros que etiqueten los textos de Producto y el reporte de Europamundo para que GMAIL no tenga que adivinar. Hoy la tabla está solo en SISTEMA.md.
 
 ## 6. GMAIL: pasadas en sesión nueva y renovación semanal del chat
-- Correr las pasadas en sesiones nuevas (como el briefing) para que el chat de GMAIL no se llene, y renovar su chat cada semana en vez de cada 20 días.
+- Hecho en parte el 10/12/2026: la renovación de GMAIL pasó a cada 10 días y GMAIL trabaja callado con el vigía. Lo de pasadas en sesiones nuevas queda descartado (sumaría sesiones).
 
 ## 7. REPORTE EM de Numbers a Sheets
 ## 8. Renombrar los agentes por su función
