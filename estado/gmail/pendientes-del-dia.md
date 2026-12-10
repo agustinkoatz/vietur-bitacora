@@ -45,3 +45,5 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - 14:20 · Aero (F-047): Araceli te respondió a las 12:17. Pide que canceles la reserva de prueba y, por lo comercial con Europamundo, que les gestiones credenciales. Sigue para que lo respondas vos.
 - 14:20 · Israel Summit: Alberto respondió a Uri ("tenemos que tener una presencia más proactiva en esos ámbitos"). Informativo.
 - 14:21 · F-066 Taiar: con tu OK se le mandó a Angélica (cc Solanlly) que el logo quedó OK y gracias. Cerrado.
+- 14:29 · VEMSA DMC (Gabriel Costa, Costa Rica): confirmó la reunión en FITUR el miércoles 20/01/2027 17:30 en su stand (Pabellón 3, stand LTN 3D13). Propuesta para el ping pong: la agendo en tu Calendar? Queda en Recibidos.
+- 14:29 · Uri (vos en copia oculta): pidió a Lula y Male bloquear 20 plazas UX para la peregrinación del Padre Cristian (sept 2027, La Agencia de las Chicas). Informativo. Archivado.
