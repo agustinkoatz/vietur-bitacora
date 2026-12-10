@@ -1,6 +1,6 @@
 # MINUTADOR · Procedimiento por evento
 
-Estado: **vigente desde el 10/12/2026** (detector de Tactiq probado por ORQ). MINUTADOR está suscripto al PR buzón agustinkoatz/vietur-bitacora#3 ("MINUTADOR · Buzón de Tactiq"). La tarea del corte del 17/12 se borró. Las pasadas de 12:13/16:13 y 18:10 están apagadas (enabled=false) hasta que Agustín confirme su borrado. La lista de reuniones sin minuta la arma GMAIL desde el 11/12. Origen: decisiones/2026-12-09_1830_orq.md, punto 5 de Agustín ("quiero que solo tome minutas si tengo una reunión ... me rompe las bolas las revisiones programadas de minutador").
+Estado: **vigente desde el 10/12/2026** (detector de Tactiq probado por ORQ). MINUTADOR está suscripto al PR buzón agustinkoatz/vietur-bitacora#3 ("MINUTADOR · Buzón de Tactiq"). La tarea del corte del 17/12 se borró. Las pasadas de 12:13/16:13 y 18:10 se borraron el 10/12 con OK de Agustín (las borró ORQ). La lista de reuniones sin minuta la arma GMAIL desde el 11/12. Origen: decisiones/2026-12-09_1830_orq.md, punto 5 de Agustín ("quiero que solo tome minutas si tengo una reunión ... me rompe las bolas las revisiones programadas de minutador").
 
 ## Disparadores
 - A. Comentario "ORIGEN: tactiq" en el PR buzón de MINUTADOR, con el ID del Doc de Tactiq. Si un comentario trae varios IDs, se procesa uno por uno.
