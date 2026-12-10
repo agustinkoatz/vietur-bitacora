@@ -64,3 +64,4 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - 16:05 · VIFTransfer (info@airporttaxitransferline.com, Suiza): propuesta B2B de traslados privados en Suiza, Europa y Turquía, a comercial@. Queda en Recibidos.
 - 16:11 · Le pasaste a Pato la FC del envío de Eli a BHI para pagar mañana y pediste el comprobante; Pato reaccionó 👍. Delegación de rutina, sin FUP.
 - 16:11 · Abril te mandó sus viáticos de noviembre ("Fc Noviembre"). Queda en Recibidos, acción tuya.
+- 16:25 · Lara (producto1@) mandó la propuesta de textos para el VIE NEWS de mañana ("PROPUESTA INFO PARA VIE NEWS"). Pasado a VIE NEWS. Queda en Recibidos.
