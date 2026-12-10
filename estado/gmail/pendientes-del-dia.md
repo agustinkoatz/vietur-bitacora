@@ -37,3 +37,4 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - 13:26 · Pato confirmó que cargó la transferencia (hilo "FC AK"). Sigue pendiente que le mandes la FC. Archivado.
 - 13:32 · Milagros Talbot confirmó también por mail el viernes 11/12 a las 15 hs. Archivado.
 - 13:52 · F-048 Cele: pidió a Conatus y Artemis un informe sobre las repercusiones del Mini Brunch, lo comparte cuando llegue. Sigue Esperando, FUP 14/12. Archivado.
+- 14:01 · F-066 Taiar: Federico confirmó que el logo quedó OK. Borrador a Angélica (todo OK y gracias) creado en Gmail, espera tu OK. Pasado al chat.
