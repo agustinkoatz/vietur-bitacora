@@ -50,3 +50,4 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - 14:35 · FC AK: le respondiste a Pato a las 14:29 (se entiende que mandaste la FC). Punto 3 del ping pong resuelto.
 - 14:35 · Uri le escribió a Jorgelina (La Agencia de las Chicas) por la peregrinación sept 2027, vos en copia oculta. Informativo. Archivado.
 - 14:40 · Ping pong respondido (decisiones/2026-12-10_1440_gmail.md). Mail a Vanesa por UA enviado. Borradores para aprobar: Aero (Araceli), Fede (pago Viajes Fama nov), Edu (filtro de ciudades). Sin respuesta todavía: 20 a 26 (Hummus, borradores MINUTA-15, Vanesa Jury, IGNORAR, archivar, alertas, VEMSA).
+- 14:50 · Borradores corregidos (Aero, Fede, Edu), esperan OK. MINUTA-15 cargada en BACKLOG uno por fila (hoy a la tarde). F-068 Vanesa Jury hoy a la tarde. Hummus B-092 hoy a la tarde. IGNORAR pasado a ORQ; Cabify y Chanalai archivados; AGIL queda en Recibidos. Falta respuesta: VEMSA (agendar FITUR 20/01).
