@@ -28,3 +28,4 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - Comitel & Partners: invitación masiva a ITWOW (proveedores italianos, Madrid 19/01/2027), segundo envío. Proponer en el ping-pong sumarlo a IGNORAR.
 - Aero: Araceli pide cancelar la reserva de prueba de Europamundo SC01264636 y pedir credenciales para Aero con Abreu u otro proveedor XML (con Europamundo falta lo comercial). Se lo avisé a Agustín en el chat.
 - Uri a Taiar (vos en copia oculta): Europamundo pide nominar el grupo Corea y Japón del 28/03/2027. Informativo. Etiquetado TAIAR.
+- Calendar: la reunión con Alberto y Vanesa (Página VIE, Starlings, honorarios Gustavo) se estiró hasta las 13:00, se pisa con la Reunión Planificación de las 12.
