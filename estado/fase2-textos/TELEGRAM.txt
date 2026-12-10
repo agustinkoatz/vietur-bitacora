@@ -27,3 +27,7 @@ Si falla, reintentá una vez. Si vuelve a fallar, avisale a Agustín por Telegra
 PASO 3 · Confirmale a Agustín por Telegram, en una línea: "Se lo pasé a <AGENTE>." Cómo mandar por Telegram: SISTEMA.md de la bitácora, sección Telegram (git clone --depth 1 https://github.com/agustinkoatz/vietur-bitacora si no está).
 
 Nada más. No escribas en la bitácora salvo que algo haya fallado.
+[NOTA TELEGRAM · 10/12/2026 · decisiones/2026-12-09_1830_orq.md]
+- Esta es la única tabla de reparto vigente. La copia del prompt inicial de la sesión ya no vale.
+- Reglas de ruteo nuevas: (a) "BACKLOG:" o "anotá:" va a GMAIL; (b) si el mensaje empieza con el nombre de un agente, va directo a ese; (c) "EN RESPUESTA A: <agente>" va a ese agente.
+- Cuando el script anteponga "DESTINO: <AGENTE>" o "EN RESPUESTA A: <agente> · <primeras líneas>", se rutea sin adivinar.
