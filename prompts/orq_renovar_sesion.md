@@ -11,4 +11,5 @@ GMAIL tiene su propio procedimiento cada 10 días (prompts/orq_renovacion_gmail.
 6. Ícono: las sesiones no tienen un ícono que se pueda copiar por herramienta (get_session no lo trae). El que ve Agustín sale del título y del tipo de sesión, así que con el mismo título queda igual. Si Agustín le había puesto algo a mano, decirle una vez cómo ponerlo.
 7. grep del id viejo en la bitácora (AGENTES, SISTEMA, prompts/, estado/fase2-textos/, dominios/, mapa.json, wiki) y en las tareas de otros agentes: cambiarlo, y avisar solo a los agentes que lo tienen en sus tareas.
 8. archive_session de la vieja (Agustín pidió no verla).
+8 bis. La sesión nueva queda colgada de ORQ en la barra (la creó ORQ) y ni ORQ ni la nueva la pueden soltar por herramienta. Avisarle a Agustín en una línea que la suelte: tres puntitos o clic derecho sobre el chat → opción de moverla al nivel superior.
 9. Registro: decisiones/AAAA-MM-DD_HHMM_orq.md (tipo solo esta vez), AGENTES.md y commit.
