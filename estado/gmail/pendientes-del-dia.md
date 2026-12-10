@@ -53,3 +53,4 @@ Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 - 14:50 · Borradores corregidos (Aero, Fede, Edu), esperan OK. MINUTA-15 cargada en BACKLOG uno por fila (hoy a la tarde). F-068 Vanesa Jury hoy a la tarde. Hummus B-092 hoy a la tarde. IGNORAR pasado a ORQ; Cabify y Chanalai archivados; AGIL queda en Recibidos. Falta respuesta: VEMSA (agendar FITUR 20/01).
 - 14:41 · Cláudia Araújo (clauoliveiram@gmail.com) mandó CV espontáneo ("Futura oportunidad laboral/ Vietur"). Queda en Recibidos. Para el ping pong.
 - 14:42 · ORQ aplicó IGNORAR: Comitel, Arabian Connection, Cabify (tomas.balbiani@) y Chanalai. Grupo AGIL no se agregó (solo sigue la regla vieja del asunto "Novedades GRUPO AGIL", 09/12).
+- 14:55 · Enviados con tu OK: Aero a Araceli (F-047, FUP 16/12), Fede (F-006, FUP 14/12), Edu (F-018, FUP 14/12). Regla nueva registrada: FUP cierran con "Avisame" solo abajo, sin "Gracias". VEMSA: no agendar, queda en Recibidos.
