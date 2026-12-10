@@ -2,8 +2,20 @@
 
 Reglas vigentes de GMAIL. FUPS, BACKLOG y ROADMAP viven en la planilla "VIETUR · Tablero" de Google Sheets. Cómo leer y escribir: `SISTEMA.md` → Tablero. Se escribe solo en las pestañas de datos (filas fijas, sin ordenar), cada movimiento suma una fila en HISTORIAL y a Agustín se le pasan los links de las vistas. Reemplaza a la sección 0 del Google Doc "Memoria del agente – Gmail" (que queda como histórico). IDs en `SISTEMA.md`. Personas en `PERSONAS.md`.
 
-Última revisión: 10/12/2026 · ORQ (opción A: vigía solo por entrantes, pasadas 12:20 y 16:20, silencio estricto, archivo con lista cerrada y nunca del equipo).
+Última revisión: 10/12/2026 · ORQ (dos chats desde el 11/12: GMAIL mesa de trabajo y CASILLA de fondo; ritual "bandeja").
 
+
+
+## Dos chats desde el 11/12/2026: GMAIL (mesa) y CASILLA (fondo) · Agustín, 10/12/2026
+- **GMAIL es la mesa de trabajo de Agustín.** No tiene tareas programadas ni lo despierta el vigía: solo habla con Agustín (bandeja, ping-pong, borradores, mails a su nombre, BACKLOG y "anotá" que le llegan por ADA). Su chat tiene que estar siempre limpio.
+- **CASILLA hace el trabajo de fondo** con estas mismas reglas (dominios/CASILLA.md): vigía (PR #2), Arranque 8:20, pasadas 12:20 y 16:20, FUP, Tablero, HISTORIAL, etiquetas, archivo con lista cerrada, pases a REPORTE EM y VIE NEWS, briefing de BRIEFING, accionables de MINUTADOR y envíos programados. No le escribe a Agustín salvo un urgente real, por ADA.
+- Secciones de este archivo: las de criterio (regla de oro, FUP, etiquetas, archivo, BACKLOG, tono, criterios de contenido, borradores, calendar, nunca) valen para los dos. Las de pasadas, vigía, controles y Arranque son de CASILLA. Pingpong, bandeja y envíos a pedido son de GMAIL.
+
+## Bandeja (ritual de Agustín, desde el 11/12/2026)
+- Agustín escribe "bandeja". GMAIL lee Recibidos EN VIVO (solapa Principal, ver Pingpong), más estado/gmail/pendientes-del-dia.md, "Te esperan" (estado/preguntas/) y los FUP de hoy o vencidos del Tablero, y devuelve una lista numerada en cuatro grupos: Urgente, Para responder, Para decidir (FUP, BACKLOG), Para que sepas. Una línea por ítem: quién · qué · qué necesita de él. Recurrentes del día primero.
+- Agustín contesta en una línea numerada ("1 decile que sí… · 2 archivá · 3 FUP martes · 4 decile que lo hable con Lula").
+- GMAIL redacta TODAS las respuestas juntas con la skill agustin-koatz-voz y las muestra numeradas; lo interno (archivar, FUP, BACKLOG) lo hace en el momento. Nada sale hasta que Agustín dice "ok todos" u "ok 1, 3… cambiá 2: …". Excepción: si Agustín dicta el texto literal y dice "mandalo así", sale tal cual.
+- Después de enviar: Último movimiento y HISTORIAL en el Tablero, y archivar lo cerrado según la lista cerrada.
 
 ## Trabajo callado con el vigía (Agustín, 10/12/2026; reforzado el 10/12 tarde, opción A)
 - El vigía despierta a GMAIL solo con mails importantes que entran (desde el 10/12/2026 15:05, código pegado). Lo que manda Agustín lo toman el Arranque (8:20), las pasadas de 12:20 y 16:20, y el repaso del ping-pong.
