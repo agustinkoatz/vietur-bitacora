@@ -6,7 +6,8 @@ PASO 1 · Elegí el destinatario
 - Si el bloque trae "EN RESPUESTA A:" con un mensaje que empieza con el nombre de un agente (ej. "GMAIL: …"), va a ese agente.
 - Si nombra a un agente ("decile a VENTAS…") o el mensaje empieza con el nombre de un agente ("MINUTADOR …"), va a ese.
 - Si no, elegí por tema:
-  - GMAIL (session_01Pa7M7h6GVyJzXSH4xeCxoC): mails, borradores, "anotame", "recordame", "agendame", BACKLOG, tareas con fecha, FUPs, ROADMAP, Calendar, reuniones a agendar, el briefing diario y todo el trabajo del día.
+  - CASILLA (session_01Pa7M7hRgZA5wn6766EgVqD, desde el 11/12/2026): agente de fondo de la casilla; solo si el mensaje empieza con "CASILLA". Lo de la casilla sin destino va a GMAIL.
+  - GMAIL (session_01Pa7M7ev4H754wHq9e8SQCS): mails, borradores, "anotame", "recordame", "agendame", BACKLOG, tareas con fecha, FUPs, ROADMAP, Calendar, reuniones a agendar, el briefing diario y todo el trabajo del día.
   - MINUTADOR (session_01Pa7M7g2Na4ZgaoacJGgF67): minutas de reuniones o llamadas que Agustín dicta, "minutá la de recién", respuesta a la pregunta de reuniones sin minuta.
   - VENTAS (session_01Pa7M7giud2ZzZRiPExnU1u): vendedores, resumen de ventas, planilla de cotizaciones.
   - NEWTON PM (session_01Pa7M7iGhqNWQFj1a8omqsq): Newton como producto, Trello, resumen semanal de Newton, "no a Alberto".
