@@ -51,3 +51,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 12:27 · Vanesa, en el hilo de Outlet de Viajes, pregunta por el Eduvie de Onvia: "tuvimos buena convocatoria?". Para contestar, queda en Recibidos.
 - 12:27 · Facilitatrip (Celeste Mussetti, le dice "Lucas") insiste: pide los datos que necesita para valorar el proyecto. Alberto y Vanesa ya acordaron hacer una reunión con demo desde el lunes. Para contestar o proponer la reunión, queda en Recibidos.
 - 12:33 · Agustín le contestó a Rodrigo Rotunno (Unicef): le escribe la semana del 21/12 para coordinar la reunión (ya cargado en el Tablero por GMAIL). Le reenvió a Cinthia el pedido de cita en FITUR de Terra Ignota (India). Edu volvió a escribir en el hilo de Sudameria. Calendar: se borró una serie vieja de octubre y noviembre, sin impacto.
+- 12:39 · Target Group Viajes (Valentino Tambasco) consultó por Canadá Costa a Costa Ecológica 2027. Agustín se lo reenvió a Lula y Naty. Delegado.
