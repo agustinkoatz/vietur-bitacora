@@ -1,84 +1,16 @@
-# GMAIL · pendientes del día (para el ping-pong y el Arranque)
+# GMAIL · pendientes del día (para la bandeja)
 
-Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
+Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## 10/12/2026
-- VENTAS: falló el envío de "Tu día" de las 9:28; ORQ lo pasó a VENTAS y a las 9:41 salieron los 4 (Lula, Aixa, Maribel, Nico).
-- Feliz Viaje (BHI): Eli explicó que es una agencia nueva de egresados de turismo que ella visitó; mandó los datos para liquidar. Naty comentó en el hilo. Sin acción pendiente (tema para la reunión BHI de las 15).
-- Canje ISC Viajes (F-067): Abril pasó los datos de entrega; Agustín le respondió 9:39 (sin texto visible, posible adjunto). Confirmar si se cierra.
-- Seguimiento a Cele por Propuesta Partners enviado 9:46 (F-013, FUP 14/12). A las 10:32 sale el de Conatus y Artemis (F-048).
-- Federico (Taiar) y Milagros Talbot: mails enviados 9:35; entrevista movida al viernes 11/12 15:00. Si Federico confirma OK, armar respuesta a Angélica (Europamundo) para aprobar.
-- Digital Ocean (F-012): Diego cuestionó el ahorro (recordaba más de USD 100/mes) y qué droplet se reemplaza; aceptó que Nicolás le escriba por WhatsApp. Falta que Agustín le pase el contacto a Nico.
-- File 23016 (Lazo Europeo, Ricky Viñas): Uri reclamó de nuevo el pago de EUR 8000 vencido el 20/11 (vos en copia oculta). Informativo, lo maneja Uri.
-- Lula respondió el 'Tu día' con cosas que ve mal y que al abrir el mail lo ve en blanco. Se lo pasé a VENTAS.
-- VENTAS sobre el feedback de Lula (hilo 1a25ff9062efaa8c): le da la razón en casi todo y ya armó el arreglo (link que abría en blanco; promesas ya respondidas en otro hilo; trámites de reservas hechas que no son ventas; lo resuelto por teléfono o WhatsApp lo sigue viendo). Espera el OK de Agustín por ADA para activarlo. Si Agustín quiere contestarle a Lula, usar este contexto.
-- Abreu (F-020): Vitor pasó lo del "Incluye" a su IT; faltan 3 circuitos (Exploradores Turquía, Turquía IST/IST upgrade cueva, Lo Mejor de Croacia, Eslovenia y Bosnia Herzegovina) y él revisa primero si es tema de Abreu. Hilo archivado, FUP 14/12.
-- Milagros: aceptó la entrevista del viernes 11/12 a las 15:00 (Vanesa también). Confirmada.
-- Naty (Puntos Comunidad): pide un resumen de puntos de las agencias de Eli para hoy (se lo avisé a Agustín en el chat).
-- Neuquén (presentación Europamundo 17/02): OLA también aprobó el Gran Brizo y pide orden de compra; Europamundo ya había dicho OK. Informativo, sin acción.
-- Aero (F-047): en el hilo técnico avisaron que hoy hicieron una reserva de prueba con credenciales de producción (Edu y Snappler en copia). Sirve para la llamada a Facundo de hoy (B-081).
-- Aero: Agustín les pidió que no reserven con las credenciales que tienen configuradas (son las de VIETUR por defecto). F-047 Esperando, FUP 16/12, hilo archivado.
-- VPT: confirmó la anulación sin gastos de la reserva Japón 539340 (para Operaciones). Informativo.
-- Uri: mail a Alberto, Vanesa y vos sobre el Israel Global Travel Summit (29/11 al 03/12) y su charla con Mariela Giezzes (Torremolinos). Informativo, en Recibidos.
-- Add Travel (pauta USD 350): Adriana le pidió a Patricia pagar la factura de Add Travel (vos en copia). Cierra lo que acordaste el 2/12. Informativo.
-- Lula: salió la respuesta aprobada en el chat de VENTAS (11:57 id 1a2603e44c0c9907). Lula repreguntó si se puede marcar un caso como perdido; se lo pasé a VENTAS.
-- Davetur: el envío automático de los jueves salió OK (29 enviados, 0 errores). Hubo una respuesta nueva en el hilo de Uri sobre el Israel Global Travel Summit.
-- CABA (presentación Europamundo 4/2 en el Sheraton): Juliá dio OK. Informativo.
-- DigitalOcean: nueva actualización del incidente de red AMS3 (probablemente resuelto). Informativo.
-- Comitel & Partners: invitación masiva a ITWOW (proveedores italianos, Madrid 19/01/2027), segundo envío. Proponer en el ping-pong sumarlo a IGNORAR.
-- Aero: Araceli pide cancelar la reserva de prueba de Europamundo SC01264636 y pedir credenciales para Aero con Abreu u otro proveedor XML (con Europamundo falta lo comercial). Se lo avisé a Agustín en el chat.
-- Uri a Taiar (vos en copia oculta): Europamundo pide nominar el grupo Corea y Japón del 28/03/2027. Informativo. Etiquetado TAIAR.
-- Calendar: la reunión con Alberto y Vanesa (Página VIE, Starlings, honorarios Gustavo) se estiró hasta las 13:00, se pisa con la Reunión Planificación de las 12.
-- 12:50 · Sudameria (F-007): Damián acusó recibo, quedan a la espera del acceso de prueba de Edu. Nada que hacer. Archivado.
-- 12:50 · Naty mandó al equipo el video del EDUVIE de Onvia de ayer (youtu.be/KcAbRH32ZDc). Informativo. Archivado.
-- 13:00 · DigitalOcean: el incidente de AMS3 quedó resuelto (normal desde las 11:05 ART). Archivado.
-- 13:00 · Recordatorio: le dijiste a Pato que le mandás la FC en un rato (hilo "FC AK").
-- 13:20 · Arabian Connection (comercial2@arabianconnections.com) mandó una promo de Año Nuevo en Dubai. Archivado. Propuesta para el ping pong: sumarla a IGNORAR?
-- 13:26 · Pato confirmó que cargó la transferencia (hilo "FC AK"). Sigue pendiente que le mandes la FC. Archivado.
-- 13:32 · Milagros Talbot confirmó también por mail el viernes 11/12 a las 15 hs. Archivado.
-- 13:52 · F-048 Cele: pidió a Conatus y Artemis un informe sobre las repercusiones del Mini Brunch, lo comparte cuando llegue. Sigue Esperando, FUP 14/12. Archivado.
-- 14:01 · F-066 Taiar: Federico confirmó que el logo quedó OK. Borrador a Angélica (todo OK y gracias) creado en Gmail, espera tu OK. Pasado al chat.
-- 14:07 · MINUTADOR pasó los accionables de la reunión de las 11 (MINUTA-15). Mensajes para mañana 11/12: Lara (Benteveo, estimación web nueva), Mati Yaskowiak (prueba diseño y redes ene-mar), Joaquín (Starlings, se frena hasta nuevo aviso), Gustavo Cabral (propuesta 2027). Ofrecer redactarlos si van por mail. Faltan datos: moneda de los 1.500 de Starlings y período de los EUR 500 de Gustavo.
-- 14:08 · MINUTA-15 accionable 6: la "Vanessa" es Vanesa. FUP a Vanesa por The Jury Experience para mañana 11/12 (en FUPS).
-- 14:20 · PASADA. Sin hilos nuevos fuera de lo que ya procesó el vigía. Borradores: solo el de Angélica (F-066), esperando tu OK. BACKLOG: ninguna repetitiva marcada Hecho para rodar. Calendar: sin eventos verdes nuevos. Tip Travel: nada en Principal. 5 hilos archivados por filtros marcados como leídos.
-- 14:20 · Alertas de Google: nuevo inicio de sesión en tu cuenta en un iPhone (10:06, coincide con el cambio de clave de hoy) y una alerta de seguridad de producto@ que llegó a gabriela@ (10:24). Si no las reconocés, avisame.
-- 14:20 · Aero (F-047): Araceli te respondió a las 12:17. Pide que canceles la reserva de prueba y, por lo comercial con Europamundo, que les gestiones credenciales. Sigue para que lo respondas vos.
-- 14:20 · Israel Summit: Alberto respondió a Uri ("tenemos que tener una presencia más proactiva en esos ámbitos"). Informativo.
-- 14:21 · F-066 Taiar: con tu OK se le mandó a Angélica (cc Solanlly) que el logo quedó OK y gracias. Cerrado.
-- 14:29 · VEMSA DMC (Gabriel Costa, Costa Rica): confirmó la reunión en FITUR el miércoles 20/01/2027 17:30 en su stand (Pabellón 3, stand LTN 3D13). Propuesta para el ping pong: la agendo en tu Calendar? Queda en Recibidos.
-- 14:29 · Uri (vos en copia oculta): pidió a Lula y Male bloquear 20 plazas UX para la peregrinación del Padre Cristian (sept 2027, La Agencia de las Chicas). Informativo. Archivado.
-- 14:35 · FC AK: le respondiste a Pato a las 14:29 (se entiende que mandaste la FC). Punto 3 del ping pong resuelto.
-- 14:35 · Uri le escribió a Jorgelina (La Agencia de las Chicas) por la peregrinación sept 2027, vos en copia oculta. Informativo. Archivado.
-- 14:40 · Ping pong respondido (decisiones/2026-12-10_1440_gmail.md). Mail a Vanesa por UA enviado. Borradores para aprobar: Aero (Araceli), Fede (pago Viajes Fama nov), Edu (filtro de ciudades). Sin respuesta todavía: 20 a 26 (Hummus, borradores MINUTA-15, Vanesa Jury, IGNORAR, archivar, alertas, VEMSA).
-- 14:50 · Borradores corregidos (Aero, Fede, Edu), esperan OK. MINUTA-15 cargada en BACKLOG uno por fila (hoy a la tarde). F-068 Vanesa Jury hoy a la tarde. Hummus B-092 hoy a la tarde. IGNORAR pasado a ORQ; Cabify y Chanalai archivados; AGIL queda en Recibidos. Falta respuesta: VEMSA (agendar FITUR 20/01).
-- 14:41 · Cláudia Araújo (clauoliveiram@gmail.com) mandó CV espontáneo ("Futura oportunidad laboral/ Vietur"). Queda en Recibidos. Para el ping pong.
-- 14:42 · ORQ aplicó IGNORAR: Comitel, Arabian Connection, Cabify (tomas.balbiani@) y Chanalai. Grupo AGIL no se agregó (solo sigue la regla vieja del asunto "Novedades GRUPO AGIL", 09/12).
-- 14:55 · Enviados con tu OK: Aero a Araceli (F-047, FUP 16/12), Fede (F-006, FUP 14/12), Edu (F-018, FUP 14/12). Regla nueva registrada: FUP cierran con "Avisame" solo abajo, sin "Gracias". VEMSA: no agendar, queda en Recibidos.
-- 14:49 · Taiar grupo Corea y Japón 28/03/2027 (GR018712, 20-25 plazas, mínimo 12): Sofía tiene 6 pasajeros, no llega al mínimo y pidió esperar para nominar. Uri te lo reenvió sin comentario. Para el ping pong por si querés opinar.
-- 14:55 · VEMSA: le respondiste a Gabriel "Agendado" (FITUR miércoles 20/01 17:30, Pabellón 3, stand LTN 3D13). No creé evento (pediste no agendar). Hilo archivado. Aero: el aviso fue por el mail que mandamos, sin respuesta nueva.
-- 15:00 · Por orden de ORQ (decisiones/2026-12-10_1500_orq.md) volvieron a Recibidos los hilos del equipo que archivé hoy sin FUP: Uri peregrinación sept 2027 (bloqueo 20 lugares UX con Lula y Male, y mail a Jorgelina), video EDUVIE Onvia de Naty, "FC AK" con Pato y "Puntos Comunidad" de Naty.
-- 15:01 · GranadaGo (info@granadago.com): oferta masiva de visitas guiadas en Granada. Queda en Recibidos. Calendar: la reunión zona BHI sumó el link de transcripción de Tactiq (está en curso).
-- 15:07 · F-018 Edu respondió el filtro de ciudades: lo vio con Gustavo, prefiere la primera opción (filtro macro y después ajustar por ciudades de fin y recorre). En pre quedó un botón deslizable en el inicio que a él no le gusta (buscador simple). Lo revisan en la agenda de mañana; hoy prioriza la carga masiva (incluye free sales que pasó Gus). F-018 en Respondieron, queda en Recibidos.
-- 15:39 · Puntos Comunidad: le respondiste a Naty "Dale, yo le paso" (le pasás vos el resumen de puntos a Eli). Hilo 1a2613fa6c1c2ad9: Gmail no me deja leerlo (lo marca sensible o sospechoso). Revisalo vos cuando puedas; queda en Recibidos.
-- 15:51 · F-063 UA: Vanesa respondió "si 12" (avanzar con UA a 12 meses). Paso siguiente tuyo: confirmarle a Jessica la de 12 meses y pedir por escrito la comisión de folleto del 45%. F-063 en Respondieron, queda en Recibidos.
-- 16:05 · VIFTransfer (info@airporttaxitransferline.com, Suiza): propuesta B2B de traslados privados en Suiza, Europa y Turquía, a comercial@. Queda en Recibidos.
-- 16:11 · Le pasaste a Pato la FC del envío de Eli a BHI para pagar mañana y pediste el comprobante; Pato reaccionó 👍. Delegación de rutina, sin FUP.
-- 16:11 · Abril te mandó sus viáticos de noviembre ("Fc Noviembre"). Queda en Recibidos, acción tuya.
-- 16:25 · Lara (producto1@) mandó la propuesta de textos para el VIE NEWS de mañana ("PROPUESTA INFO PARA VIE NEWS"). Pasado a VIE NEWS. Queda en Recibidos.
-- 16:33 · Outlet de Viajes (F-042): Lula coordina con Cele y Naty cómo llegan mañana a la visita (vos en copia). Informativo, sin cambio en el FUP.
-- 16:39 · Le mandaste a Eli (Naty en copia) las 10 agencias prioritarias de BHI para reuniones virtuales (al menos 4 antes de fin de año). Cargado F-069 (FUP 17/12). Prometiste pasarle mañana los puntos de Comunidad: B-099 para el 11/12. Outlet: sin novedad nueva.
-- 16:45 · Repaso de enviados antes del ping pong: F-018 Edu, le mandaste 2 opciones de filtro para que elijan e implementen; vuelve a Esperando (FUP 14/12). Resto de los enviados ya estaba registrado.
-- 16:55 · Ping pong: enviados mail a Jessica (UA 12 meses, F-063 cerrado) y a Abril (números de file). Borradores para aprobar: Joaquín (apagar Starlings) y Vanesa (avisar al equipo); FUP a Vanesa por The Jury programado mañana 15:00 (vía ORQ). Archivados: Taiar Corea/Japón, CV Cláudia, hilo sensible, VIFTransfer, GranadaGo (los dos últimos a IGNORAR vía ORQ). Hummus hecho; Lara, Mati y Gustavo a mañana; puntos Eli hecho (programado por Agustín).
-- 16:58 · ORQ: VIFTransfer y GranadaGo sumados a IGNORAR. El envío a Vanesa (The Jury) de mañana 15:00 lo crea ORQ en la renovación (prompts/gmail_cambios_2026-12-11.md).
-- 16:55 · UA: respuesta automática de Jessica, de licencia hasta el lunes 14/12 (urgencias a comercialescaba@universal-assistance.com). Tu mail igual le llegó; la CEO quedó en copia.
-- 16:55 · Splendid (B-087): Amal respondió agradeciendo y explica que avisaron con tiempo para que se busquen tarifas aéreas del fam trip a Egipto (18-29/04/2027). Sigue la tarea del 11/01. Queda en Recibidos.
-- 17:00 · Agustín marcó el error del mail a Jessica ("nuestra CEO", enviado sin mostrar). Registrado en decisiones/2026-12-10_1700_gmail.md. Mail a Vanesa por Starlings enviado con su OK. Borrador a Joaquín reescrito con más contexto, para aprobar.
-- 17:01 · ORQ aplicó en REGLAS_VIGENTES §2 y PERSONAS.md: lo que GMAIL cambie de lo dictado se muestra antes de enviar; a terceros se nombra "Vanesa", nunca "nuestra CEO".
-- 17:02 · Starlings: mail a Joaquín enviado con tu OK. B-094 Hecho.
-- 17:05 · Se me pasaron y no estuvieron en el ping pong: Fede (14:47, entró el pago de OCT, NOV sigue sin cobrar; F-006 Respondieron) y Araceli/Aero (14:53, su equipo comercial pide las credenciales; F-047 Esperando 16/12). Splendid (16:49) llegó después del ping pong. VIE NEWS de Lara lo lleva el agente VIE NEWS.
-- 17:23 · Starlings: Vanesa respondió "ok". F-006: le pediste a Fede que mañana le pregunte a Guglielmi por el pago de NOV; Esperando, FUP 14/12. Joaquín: sin respuesta todavía.
-- 17:29 · Abril respondió los files de sus comisiones de Juntas a Perú: 23683 (Posso), 23684 y 23686 (Lugo Zulma y Lugo Rosa). Queda en Recibidos, acción tuya.
-- 17:29 · Vanesa te reenvió el informe de I Need Tours (2026: EUR 74.579 en 147 reservas, +304,7% vs 2025; 2027 ya EUR 9.015). Ya le pidió que los copie mensual. Gabriel Genovesi pide pasar el jueves 17/12 desde las 15 a dejar un regalo (se lo pidió a Cin y Lula). Queda en Recibidos.
-- 17:41 · F-006 Fede: Guglielmi le pidió todas las facturas del año y de paso le informa la de NOV pendiente. Sigue Esperando, FUP 14/12. I Need Tours: reaccionaste 👍 al mail de Vanesa.
-- 17:47 · Starlings: Joaquín respondió "Dale Agus, perfecto, abrazo". Tema cerrado (B-094 hecho). Queda en Recibidos.
-- Cierre de esta sesión (11/12, renovación ORQ): traspaso completo en estado/gmail/traspaso.md. Sigue GMAIL session_01Pa7M7ev4H754wHq9e8SQCS.
+## 11/12/2026
+- 8:25 · Arranque enviado (briefing + arranque).
+- Vanesa (hilo 1a264b376a11bc11): quiere el lunes 14/12 reunión con todo el equipo comercial, Abril y Eli por zoom, antes o después de las 12 (a las 12 tiene con ventas). El lunes ya están comerciales BA 10:30 y Abril 17:00. Le toca a Agustín armarla y responder.
+- Facilitatrip F-064 (hilo 1a25a486c1a03d13): Alberto mandó un Word con comentarios a la respuesta de Celeste y propone reunión desde el lunes con demo breve; Vanesa de acuerdo. Le toca a Agustín organizarla.
+- B-081 Facundo (Aero) pasado a Hecho: el 10/12 Agustín le confirmó por mail el incentivo Newton 2027 (acordado por teléfono) y la operatoria Europamundo.
+- B-071 (filtro por región, idea de Alberto): ¿es lo mismo que F-018 (opciones de filtro de ciudades mandadas a Edu el 10/12)? Si sí, cerrar.
+- Borrador vacío sin destinatario (10/12 18:21, solo firma, r-8573413266951883975): preguntar si se borra.
+- Comunidad: canje de LUCIABUDA, 183.000 puntos por reloj inteligente (09/12, sigue en Recibidos).
+- I Need Tours (Gabriel Genovesi, vía Lula y Vanesa): quiere visitar el jueves 17/12 desde las 15 con un regalo; Vanesa ya le pidió el informe mensual. Informativo.
+- Google Workspace (a gabriela@): revisar configuración de privacidad de Google Search antes del 12/01/2027. Informativo.
+- Reuniones del 10/12 sin minuta: 15:00 zona BHI (Eli y Naty, con Tactiq) y 16:00 Gustavo Hamui (de Naty).
+- Archivados: informe de backup y Naaloo (cumpleaños de Patricia). Etiqueta SPLENDID al fam trip Egipto (B-087, 11/01).
