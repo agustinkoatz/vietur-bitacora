@@ -48,3 +48,5 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 12:22 · Victoria mandó su informe de la primera semana (Naty en copia). Informativo, queda en Recibidos.
 - 12:22 · Agustín le mandó a Eli el Excel de vendedores con saldo de puntos en la Comunidad. Informativo.
 - 12:22 · GMAIL dejó 6 borradores listos (Fc Noviembre x2, Victoria, Rotunno/Unicef, Lucas Klenk). Sigue el de Vanesa para las 15:00. Calendar: la reunión con LADEVI de hoy sumó el link de la transcripción; sin cambios de agenda nuevos.
+- 12:27 · Vanesa, en el hilo de Outlet de Viajes, pregunta por el Eduvie de Onvia: "tuvimos buena convocatoria?". Para contestar, queda en Recibidos.
+- 12:27 · Facilitatrip (Celeste Mussetti, le dice "Lucas") insiste: pide los datos que necesita para valorar el proyecto. Alberto y Vanesa ya acordaron hacer una reunión con demo desde el lunes. Para contestar o proponer la reunión, queda en Recibidos.
