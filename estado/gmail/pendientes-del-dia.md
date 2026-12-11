@@ -42,3 +42,9 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 11:49 · Comunidad: dos canjes nuevos de margaritaluquedelcerro (parlante bluetooth 128.000 pts y set matero 88.000 pts). Se suma al de LUCIABUDA de ayer.
 - 11:49 · Clientify (Viviana Manrique), venta en frío de CRM/WhatsApp, 3er mail "cierro por aquí". Dominio pasado a ORQ para IGNORAR.
 - 11:55 · Erkitech reclama el cobro del abono de diciembre 2026 (ticket #56682, factura del 16/11): "cuándo podríamos contar con este cobro". Le toca a Agustín pasarlo a Administración o contestar. Queda en Recibidos, etiqueta ERKITECH.
+- 12:22 · Pasada 12:20 · Seguridad: Google avisó a las 10:31 un inicio de sesión nuevo en Mac OS en gabriela@ (cuenta de Cloudflare y DigitalOcean). Avisado a Agustín por ADA para que confirme si fue alguien del equipo.
+- 12:22 · GitHub: se autorizó la app de Supabase en la cuenta de Agustín (él creó cuenta en Supabase). Informativo.
+- 12:22 · Uri contestó el seguimiento de Turismo Religioso: volvió a escribirle a la base y espera respuesta esta semana. Ya queda en espera con seguimiento el 15/12.
+- 12:22 · Victoria mandó su informe de la primera semana (Naty en copia). Informativo, queda en Recibidos.
+- 12:22 · Agustín le mandó a Eli el Excel de vendedores con saldo de puntos en la Comunidad. Informativo.
+- 12:22 · GMAIL dejó 6 borradores listos (Fc Noviembre x2, Victoria, Rotunno/Unicef, Lucas Klenk). Sigue el de Vanesa para las 15:00. Calendar: la reunión con LADEVI de hoy sumó el link de la transcripción; sin cambios de agenda nuevos.
