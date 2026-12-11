@@ -2,7 +2,7 @@
 
 Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo reglas que rigen hoy, sin historia. Lo ordena ORQ; los demás agentes no lo editan: registran sus decisiones en `decisiones/`.
 
-Última revisión: 11/12/2026 · ORQ (CASILLA en la lista de nombres).
+Última revisión: 11/12/2026 · ORQ (sin IDs del Tablero ante Agustín).
 
 ## Índice
 - `decisiones/` (una por archivo; `DECISIONES.md` es el histórico hasta el 04/12/2026) · `estado/` (latidos, preguntas, briefing, `mapa.json`) · `AGENTES.md` (cada agente, dónde corre, tareas, permisos) · `PERSONAS.md` (leer antes de escribirle a alguien) · `SISTEMA.md` (herramientas, IDs, vencimientos, feriados, Telegram, plan) · `dominios/` (reglas de cada agente) · `ARCHIVO/` (lo que ya no rige) · `respaldos/` y `prompts/` (copias de código y de prompts).
@@ -16,6 +16,7 @@ Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo regla
 - Lo que Claude puede hacer solo, lo hace: Agustín solo carga claves, pagos y aprobaciones.
 - Si algo queda corriendo, avisar apenas termina. Sin reportes no pedidos, salvo los envíos programados de cada agente.
 - Agustín no lee el Tablero (FUPS, BACKLOG, ROADMAP, MINUTAS, en la planilla "VIETUR · Tablero"; Notion ya no se usa): lo que tenga que saber o decidir se le dice en el chat, por ADA o en un mail; no alcanza con dejarlo anotado.
+- Los IDs del Tablero (F-, B-, R-, MINUTA-) son de uso interno de los agentes: nunca se le muestran a Agustín (mails, Arranque, bandeja, chat, ADA). Se nombra el tema y la persona (Agustín, 11/12/2026).
 
 ## 2. Escribir en nombre de Agustín
 - Todo texto que Agustín vaya a mandar o firmar se redacta con la skill `agustin-koatz-voz`. No aplica a los resúmenes que los agentes le mandan a él.
