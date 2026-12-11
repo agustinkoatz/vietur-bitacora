@@ -27,8 +27,13 @@
     ],
     [
      "trig_01299fivC5bD8k1LcQxuvnb9",
-     "21/12 07:43 (cada 10 días)",
-     "renovación de GMAIL y CASILLA"
+     "21/12 07:13 (cada 10 días)",
+     "renovación de GMAIL"
+    ],
+    [
+     "trig_012EwYuYuzpZiFy35Gfsbuot",
+     "L-V 07:43",
+     "renovación diaria de CASILLA"
     ]
    ]
   },
@@ -37,27 +42,22 @@
    "tareas": []
   },
   "CASILLA": {
-   "sesion": "session_01Pa7M7hRgZA5wn6766EgVqD",
+   "sesion": "ver estado/sesiones.json (renovación diaria)",
    "tareas": [
     [
-     "trig_01HAEQHGkDQkUCWj64DDAucE",
+     "trig_01FyoS6MboMn95jYdp5wrFGD",
      "L-V 8:20",
-     "BRIEFING + ARRANQUE DEL DÍA (briefing primero, HTML original)"
+     "BRIEFING + ARRANQUE DEL DÍA (prompts/casilla_arranque.md)"
     ],
     [
-     "trig_01SmnX1sChqM3QmEjcEwtKaK",
+     "trig_018c2hvRDKkWLTpUQDS6NXNH",
      "L-V 12:20",
-     "pasada de barrido"
+     "pasada (prompts/casilla_pasada.md)"
     ],
     [
-     "trig_01BeDqDELDAKzYSqXxdnqUDF",
+     "trig_01LEgooTAYJLtN72bppv691F",
      "L-V 16:20",
-     "pasada de barrido"
-    ],
-    [
-     "trig_01TEEUH9NFJfdCNQM8dZiysn",
-     "11/12 15:00",
-     "envío programado a Vanesa (The Jury Experience)"
+     "pasada (prompts/casilla_pasada.md)"
     ]
    ],
    "pr": "#2 vigía"
@@ -66,9 +66,9 @@
    "sesion": "session_01Pa7M7gHiJ319EMBtzSQ75M",
    "tareas": [
     [
-     "trig_015dKD8NrgTrAzVbpdxiVgic",
+     "trig_01KQDA3VS4g83PTqJi3cJhVn",
      "L-V 8:05",
-     "briefing → CASILLA; feriado mail"
+     "briefing → CASILLA (id de estado/sesiones.json); feriado mail"
     ]
    ]
   },

@@ -69,19 +69,19 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 ### GMAIL · mesa de trabajo de Agustín (desde el 11/12/2026)
 - **Qué hace:** es el chat donde Agustín trabaja sus mails: "bandeja" (lista numerada en vivo), ping-pong, borradores y mails a su nombre (con su OK), "anotá"/"BACKLOG:" que llegan por ADA, respuestas a "Te esperan". No tiene tareas programadas ni lo despierta el vigía (decisiones/2026-12-10_1730_orq.md).
 - **Dónde corre:** sesión `session_01Pa7M7ev4H754wHq9e8SQCS` ("GMAIL", desde el 11/12/2026). Reemplazó a `session_01Pa7M7h6GVyJzXSH4xeCxoC` (GMAIL 04/12 al 10/12, archivada el 11/12). Traspaso en `estado/gmail/traspaso.md`.
-- **Renovación:** cada 10 días a las 07:43, junto con CASILLA, la hace ORQ (`trig_01299fivC5bD8k1LcQxuvnb9`, próxima lunes 21/12/2026). Procedimiento en `prompts/orq_renovacion_gmail.md`.
+- **Renovación:** cada 10 días a las 07:13 la hace ORQ (`trig_01299fivC5bD8k1LcQxuvnb9`, próxima lunes 21/12/2026). Procedimiento en `prompts/orq_renovacion_gmail.md`. Id vigente en `estado/sesiones.json`.
 - **Memoria:** `dominios/GMAIL.md` ("Dos chats", "Bandeja", "Pingpong", "Envíos a pedido" y las secciones de criterio). Repo `vietur-bitacora` (lee todo; escribe en `decisiones/` y `estado/`).
 - **Nunca:** mandar un mail sin el OK de Agustín (salvo texto dictado literal con "mandalo así"), archivar mails del equipo, tocar Google Tasks.
 
 ### CASILLA · agente de fondo de la casilla (desde el 11/12/2026)
 - **Qué hace:** procesa Recibidos y Enviados de agustin@vietur.com.ar, carga y sigue FUP en el Tablero, rueda recurrentes de BACKLOG, cruza Calendar, revisa borradores, manda el mail "BRIEFING + ARRANQUE DEL DÍA", recibe el briefing de BRIEFING y los accionables de MINUTADOR, pasa el reporte de Europamundo a REPORTE EM y los textos de Producto a VIE NEWS, y ejecuta los envíos programados que Agustín aprobó. Deja en `estado/gmail/pendientes-del-dia.md` lo que GMAIL muestra en la "bandeja". No le habla a Agustín: solo un urgente real por ADA, firmado CASILLA.
-- **Dónde corre:** sesión `session_01Pa7M7hRgZA5wn6766EgVqD` ("CASILLA", Opus), suscrita al PR buzón `vietur-bitacora#2` (vigía).
-- **Renovación:** cada 10 días junto con GMAIL (ver arriba).
+- **Dónde corre:** sesión "CASILLA" (Opus), suscrita al PR buzón `vietur-bitacora#2` (vigía). Se renueva cada día hábil, así que su id vigente está siempre en `estado/sesiones.json` (11/12/2026: `session_01Pa7M7hRgZA5wn6766EgVqD`).
+- **Renovación:** cada día hábil a las 07:43, sola, con la tarea de ORQ "ORQ · Renovación diaria de CASILLA" (`trig_012EwYuYuzpZiFy35Gfsbuot`; Agustín, 11/12/2026, decisiones/2026-12-11_2100_orq.md). Las tareas de CASILLA son cortas y apuntan a `prompts/casilla_arranque.md` y `prompts/casilla_pasada.md`, así se recrean igual cada día; sus ids cambian con cada renovación.
 - **Tareas programadas** (todas en la sesión CASILLA, creadas por ORQ el 11/12/2026):
-  - "CASILLA · Arranque del día" · `trig_01HAEQHGkDQkUCWj64DDAucE` · L-V 8:20. Único mail del día ("BRIEFING + ARRANQUE DEL DÍA"), con `respaldos/briefing/mail_arranque.py`. Latido `gmail-arranque`.
-  - "CASILLA · Pasada 12:20" · `trig_01SmnX1sChqM3QmEjcEwtKaK` y "CASILLA · Pasada 16:20" · `trig_01BeDqDELDAKzYSqXxdnqUDF` · L-V. Barrido desde la pasada anterior (lo que mandó Agustín, borradores, agenda, recurrentes de BACKLOG, mails no importantes). Sin mails. Latido `gmail-pasada` (una línea por pasada).
-  - Envíos de una sola vez: "FUP a Vanesa: The Jury Experience" · `trig_01TEEUH9NFJfdCNQM8dZiysn` · 11/12/2026 15:00.
-- **Vigía de la casilla:** lo despierta el script de Google por los mails importantes que entran (L-V 8:20 a 19:00, como mucho cada 5 minutos y 60 por día), por el PR buzón `vietur-bitacora#2`. Detalle en `SISTEMA.md` → Vigía de la casilla.
+  - "CASILLA · Arranque del día" · L-V 8:20 (11/12: `trig_01FyoS6MboMn95jYdp5wrFGD`). Único mail del día ("BRIEFING + ARRANQUE DEL DÍA"), con `respaldos/briefing/mail_arranque.py`. Latido `gmail-arranque`.
+  - "CASILLA · Pasada 12:20" (11/12: `trig_018c2hvRDKkWLTpUQDS6NXNH`) y "CASILLA · Pasada 16:20" (11/12: `trig_01LEgooTAYJLtN72bppv691F`) · L-V. Barrido desde la pasada anterior (lo que mandó Agustín, borradores, agenda, recurrentes de BACKLOG, mails no importantes). Sin mails. Latido `gmail-pasada` (una línea por pasada).
+  - Envíos de una sola vez: los que Agustín programa con GMAIL; la renovación diaria los pasa a la CASILLA nueva.
+- **Vigía de la casilla:** lo despierta el script de Google por los mails importantes que entran (L-V 8:20 a 19:00, como mucho cada 30 minutos desde el 11/12/2026, antes 5), por el PR buzón `vietur-bitacora#2`. Detalle en `SISTEMA.md` → Vigía de la casilla.
 - **Memoria:** `dominios/CASILLA.md` y las secciones de criterio, pasadas, vigía, controles y Arranque de `dominios/GMAIL.md`. Prompts vigentes en `prompts/`.
 - **Permisos:** etiquetar (sin crear etiquetas), archivar solo la lista cerrada (FUP cargados, informe de backup, Price Navigator / Nemo, Naaloo, Trello y "TIPO DE CAMBIO"), nunca mails del equipo; escribir en FUPS, BACKLOG y HISTORIAL según reglas; borrar eventos verdes ya pasados a BACKLOG.
 - **Nunca:** enviar (salvo el Arranque, el briefing atrasado y los envíos programados aprobados), reenviar, responder, crear/editar/borrar borradores, invitar, tocar Google Tasks ni ROADMAP.
@@ -113,7 +113,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 - **Qué hace:** arma el briefing de noticias e inteligencia competitiva y se lo pasa a GMAIL para el Arranque.
 - **Dónde corre:** sesión fija `session_01Pa7M7gHiJ319EMBtzSQ75M` ("BRIEFING", Sonnet), desde el 07/12/2026. Antes cada corrida abría una sesión nueva, que no tenía permiso para mandarle mensajes a GMAIL. La sesión BRIEFING vieja `session_01Pa7M7gDtccV2jDxkGqR5R7` (Opus) quedó archivada el 07/12/2026 a pedido de Agustín ("no quiero sesiones duplicadas").
 - **Tareas programadas:**
-  - "Briefing diario | Infobae + Ladevi" · `trig_01GsdWzuDzdsteuTEMfDfCWo` · L-V 8:05 (desde el 04/12/2026; antes todos los días 8:32; en la sesión fija desde el 07/12/2026). En día hábil no manda mail: le pasa el briefing a GMAIL por send_message. En feriado manda su mail como antes.
+  - "Briefing diario | Infobae + Ladevi" · `trig_01KQDA3VS4g83PTqJi3cJhVn` · L-V 8:05 (desde el 04/12/2026; antes todos los días 8:32; en la sesión fija desde el 07/12/2026). En día hábil no manda mail: le pasa el briefing a GMAIL por send_message. En feriado manda su mail como antes.
 - **Bitácora:** la sesión tiene el repo, pero las corridas diarias no lo leen, para no subir el costo. Su prompt lo mantiene ORQ (copia en `prompts/`).
 - **Límites:** solo manda mail en feriados (o si no pudo pasárselo a GMAIL), con control de duplicados. Sábados y domingos no corre (Agustín, 04/12/2026).
 
