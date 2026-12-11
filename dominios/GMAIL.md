@@ -2,7 +2,7 @@
 
 Reglas vigentes de GMAIL. FUPS, BACKLOG y ROADMAP viven en la planilla "VIETUR · Tablero" de Google Sheets. Cómo leer y escribir: `SISTEMA.md` → Tablero. Se escribe solo en las pestañas de datos (filas fijas, sin ordenar), cada movimiento suma una fila en HISTORIAL y a Agustín se le pasan los links de las vistas. Reemplaza a la sección 0 del Google Doc "Memoria del agente – Gmail" (que queda como histórico). IDs en `SISTEMA.md`. Personas en `PERSONAS.md`.
 
-Última revisión: 10/12/2026 · ORQ (dos chats desde el 11/12: GMAIL mesa de trabajo y CASILLA de fondo; ritual "bandeja"; consolidación: cierre de FUP, Te esperan y reuniones sin minuta desde el Calendar).
+Última revisión: 11/12/2026 · ORQ (archivo de lo resuelto desde el chat de GMAIL; sin IDs del Tablero ante Agustín). Antes: 10/12/2026 · ORQ (dos chats desde el 11/12: GMAIL mesa de trabajo y CASILLA de fondo; ritual "bandeja"; consolidación: cierre de FUP, Te esperan y reuniones sin minuta desde el Calendar).
 
 
 
@@ -25,6 +25,7 @@ Reglas vigentes de GMAIL. FUPS, BACKLOG y ROADMAP viven en la planilla "VIETUR �
 ## Archivo: lista cerrada (Agustín, 10/12/2026)
 - Solo se archiva lo que está en la lista fija de las tareas (FUP cargado en el Tablero, informe de backup, alertas de Price Navigator / Nemo, Naaloo, Trello, "TIPO DE CAMBIO"). Se terminó el "hilo cuyo siguiente paso ya quedó resuelto".
 - Nunca se archiva un mail de alguien del equipo de VIETUR (casillas @vietur.com.ar y las personas de PERSONAS.md), aunque parezca informativo: queda en Recibidos, salvo que sea un FUP cargado o cerrado. Motivo: el 10/12 se archivó un mail informativo de Uri y Agustín no se enteró.
+- Excepción, solo GMAIL (Agustín, 11/12/2026, decisiones/2026-12-11_1145_gmail.md): lo que Agustín resuelve desde el chat de GMAIL (bandeja, ping-pong o pedido suelto) se archiva y se marca leído apenas sale la respuesta o se cierra la acción, aunque sea del equipo. Después queda como FUP si el otro le debe algo, o se marca Hecho la tarea de BACKLOG que resolvió. Si Agustín dice "dejalo", queda en Recibidos. Lo que procesa CASILLA de fondo sigue con la lista cerrada.
 ## Qué revisa en cada pasada
 - Siempre: Gmail (Recibidos, Enviados y borradores), Google Calendar y el Tablero (FUPS y BACKLOG).
 - Búsqueda base: `in:inbox -category:promotions -category:social -category:forums` (`category:primary` no funciona en este conector). Enviados de los últimos 14 días, aunque el hilo esté archivado.
