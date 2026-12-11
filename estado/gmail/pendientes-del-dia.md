@@ -24,4 +24,5 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 9:50 · Lula respondió el "Tu día": "siguen los errores" (las 3 promesas ya estaban resueltas ayer). Pasado a VENTAS. Queda en Recibidos.
 - 9:50 · Cele, Lula y Naty coordinan cómo llegar a Outlet de Viajes (12:30). Informativo.
 - 10:09 · Agustín mandó seguimiento a Naty (propuestas a oficinas de turismo, calendarios 2027) y a Uri (base de Turismo Religioso). Naty: "estoy en eso, antes de irme a Zona Norte". Lucas Klenk (Viajes Fama): Agustín le confirmó que Abreu quedó configurado. Outlet: Agustín les dijo que compren desayuno con la tarjeta de VIE.
-- 10:09 · VENTAS mandó a agustin@ "Mails de la mañana · ERROR 11/12" aunque los 4 "Tu día" salieron. Pasado a VENTAS para revisar.
+- 10:09 · VENTAS mandó a agustin@ "Mails de la mañana · ERROR 11/12" aunque los 4 "Tu día" salieron. VENTAS: fue una corrida de prueba suya (error 502 pasajero), nada que hacer.
+- 10:15 · Agustín le contestó a Lula por los 3 avisos del "Tu día"; Lula: "listo, joya". Cerrado. Eli confirmó la reunión comercial del lunes. Informativo.
