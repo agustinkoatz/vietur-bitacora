@@ -16,3 +16,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - Archivados: informe de backup y Naaloo (cumpleaños de Patricia). Etiqueta SPLENDID al fam trip Egipto (B-087, 11/01).
 - 9:00 · Sudameria F-007: Edu le escribió a Antonella que IT arma un entorno seguro de pruebas y avisa cuando esté. Sigue Esperando, FUP 14/12. Hilo archivado.
 - 9:12 · Aero: Facundo confirmó por escrito el incentivo Newton 2027 ("Quedamos así"). Informativo, queda en Recibidos con etiqueta AERO. F-047 sigue, FUP 16/12.
+- 9:18 · Aero (hilo 1a261d89cddafbce, Operatoria Europamundo): Facundo OK. Hablan primero con Piamonte y avisan para pedir las credenciales; quieren arrancar el 01/01/2027. Presentó a Alejandra Cassulo (administración Aero) para el alta como proveedor y la modalidad de pagos. Le toca a Agustín coordinar con ella (y con nuestra administración). Queda en Recibidos, etiqueta AERO.
