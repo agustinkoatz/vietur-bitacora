@@ -41,3 +41,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 11:49 · Abril mandó su factura de noviembre a Patricia (vos en copia). Informativo.
 - 11:49 · Comunidad: dos canjes nuevos de margaritaluquedelcerro (parlante bluetooth 128.000 pts y set matero 88.000 pts). Se suma al de LUCIABUDA de ayer.
 - 11:49 · Clientify (Viviana Manrique), venta en frío de CRM/WhatsApp, 3er mail "cierro por aquí". Dominio pasado a ORQ para IGNORAR.
+- 11:55 · Erkitech reclama el cobro del abono de diciembre 2026 (ticket #56682, factura del 16/11): "cuándo podríamos contar con este cobro". Le toca a Agustín pasarlo a Administración o contestar. Queda en Recibidos, etiqueta ERKITECH.
