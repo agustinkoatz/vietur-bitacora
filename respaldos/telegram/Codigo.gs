@@ -71,6 +71,7 @@ const TACTIQ_HASTA_HHMM = 2200;
 const AGENTES = {
   'ORQ': ['orq', 'orc', 'ork', 'orco'],
   'GMAIL': ['gmail', 'g mail', 'ge mail', 'yimeil', 'gimeil', 'gime'],
+  'CASILLA': ['casilla'],
   'MINUTADOR': ['minutador'],
   'VENTAS': ['ventas'],
   'NEWTON PM': ['newton pm', 'newton p m', 'pm de newton', 'pm newton'],
@@ -84,6 +85,8 @@ const AGENTES = {
   'TELEGRAM': ['telegram']
 };
 const GMAIL_ATAJOS = ['backlog', 'anota', 'anotá'];  // "BACKLOG: ..." o "anotá: ..." van a GMAIL
+// Nombres que también son palabras comunes: sin signo después, solo cuentan escritos en MAYÚSCULAS o con @ (11/12/2026).
+const NOMBRES_COMUNES = ['VENTAS', 'CASILLA', 'TELEGRAM'];
 const SIN_DESTINO_MIN = 30;         // si Agustín no dice para quién en 30 minutos, el mensaje va igual a TELEGRAM
 
 function props_() { return PropertiesService.getScriptProperties(); }
@@ -322,7 +325,7 @@ function procesar_(m) {
 
   if (!destino) {
     p.setProperty('SIN_DESTINO', JSON.stringify({ tipo: tipo, fecha: fecha, respuesta: respuesta, texto: texto.slice(0, 3500), desde: Date.now() }));
-    tg_('sendMessage', { chat_id: permitido, text: 'TELEGRAM: recibido' + eco + '\nPara quién? Contestá con el nombre: GMAIL, MINUTADOR, ORQ, VENTAS, NEWTON PM, NEWTON PROV, LINKEDIN, EDUVIE, VIE NEWS, REPORTE EM o PRESUPUESTOS EM.' });
+    tg_('sendMessage', { chat_id: permitido, text: 'TELEGRAM: recibido' + eco + '\nPara quién? Contestá con el nombre: GMAIL, CASILLA, MINUTADOR, ORQ, VENTAS, NEWTON PM, NEWTON PROV, LINKEDIN, EDUVIE, VIE NEWS, REPORTE EM o PRESUPUESTOS EM.' });
     return;
   }
   mandarABuzon_(tipo, fecha, destino, respuesta, texto);
@@ -368,6 +371,12 @@ function agenteAlPrincipio_(texto, esAudio) {
   const pal = t.split(' ').length;
   const corte = crudo.slice(0, 40).search(/[:,.\-—]/);
   if (pal <= 3 || (corte > 0 && corte <= 25)) return mejor;
+  // Desde el 11/12/2026: "GMAIL backlog ..." o "@gmail ..." ya alcanzan, sin signo. Los nombres únicos (GMAIL, ORQ, MINUTADOR...)
+  // cuentan siempre al principio; los que son palabras comunes (ventas, casilla, telegram) solo en MAYÚSCULAS o con @.
+  const primera = crudo.replace(/^@/, '').split(/\s+/)[0];
+  if (crudo.charAt(0) === '@') return mejor;
+  if (primera.length >= 3 && primera === primera.toUpperCase() && /[A-ZÁÉÍÓÚÑ]/.test(primera)) return mejor;
+  if (NOMBRES_COMUNES.indexOf(mejor) < 0) return mejor;
   // En audio la transcripción a veces no pone la coma después del nombre ("Minutador minutá la de recién").
   if (esAudio && mejor !== 'VENTAS') return mejor;
   return '';
