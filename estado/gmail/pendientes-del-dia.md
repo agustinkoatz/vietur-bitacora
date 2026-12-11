@@ -15,3 +15,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - Reuniones del 10/12 sin minuta: 15:00 zona BHI (Eli y Naty, con Tactiq) y 16:00 Gustavo Hamui (de Naty).
 - Archivados: informe de backup y Naaloo (cumpleaños de Patricia). Etiqueta SPLENDID al fam trip Egipto (B-087, 11/01).
 - 9:00 · Sudameria F-007: Edu le escribió a Antonella que IT arma un entorno seguro de pruebas y avisa cuando esté. Sigue Esperando, FUP 14/12. Hilo archivado.
+- 9:12 · Aero: Facundo confirmó por escrito el incentivo Newton 2027 ("Quedamos así"). Informativo, queda en Recibidos con etiqueta AERO. F-047 sigue, FUP 16/12.
