@@ -60,3 +60,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 14:08 · Comunidad: canje nuevo de VFRETTE44, cafetera eléctrica por 120.000 pts. Ya van 4 canjes pendientes (LUCIABUDA de ayer, los dos de margaritaluquedelcerro y este).
 - 14:45 · Naty propone llevar incentivos preparados a las visitas a agencias desde la semana que viene (Romina de Outlet lo comentó en la visita de hoy). Para responder o decidir, queda en Recibidos (hilo "Incentivos agencias"). Alta nueva en Newton/VIETUR: Valeria Inés Barreiro (Valeva), mail automático de bienvenida. Informativo; el nombre sale con acentos rotos en el asunto (problema de codificación del mail de alta).
 - 14:51 · Producto (Lara): el cupo confirmado a Punta Cana con salida el 16/1 se completó con 10 pax. Informativo, para todo el equipo.
+- 15:00 · FUP a Vanesa (The Jury Experience) salió 15:00. Queda esperando respuesta, próximo seguimiento 15/12.
