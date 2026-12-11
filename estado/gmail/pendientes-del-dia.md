@@ -5,17 +5,17 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 ## 11/12/2026
 - 8:25 · Arranque enviado (briefing + arranque).
 - Vanesa (hilo 1a264b376a11bc11): quiere el lunes 14/12 reunión con todo el equipo comercial, Abril y Eli por zoom, antes o después de las 12 (a las 12 tiene con ventas). El lunes ya están comerciales BA 10:30 y Abril 17:00. Le toca a Agustín armarla y responder.
-- Facilitatrip F-064 (hilo 1a25a486c1a03d13): Alberto mandó un Word con comentarios a la respuesta de Celeste y propone reunión desde el lunes con demo breve; Vanesa de acuerdo. Le toca a Agustín organizarla.
-- B-081 Facundo (Aero) pasado a Hecho: el 10/12 Agustín le confirmó por mail el incentivo Newton 2027 (acordado por teléfono) y la operatoria Europamundo.
-- B-071 (filtro por región, idea de Alberto): ¿es lo mismo que F-018 (opciones de filtro de ciudades mandadas a Edu el 10/12)? Si sí, cerrar.
+- Facilitatrip (hilo 1a25a486c1a03d13): Alberto mandó un Word con comentarios a la respuesta de Celeste y propone reunión desde el lunes con demo breve; Vanesa de acuerdo. Le toca a Agustín organizarla.
+- Tarea "llamar a Facundo (Aero)" marcada hecha: el 10/12 Agustín le confirmó por mail el incentivo Newton 2027 (acordado por teléfono) y la operatoria Europamundo.
+- Tarea "filtro por región en Newton" (idea de Alberto): es lo mismo que el seguimiento a Edu por el filtro de ciudades (opciones mandadas el 10/12)? Si sí, cerrar.
 - Borrador vacío sin destinatario (10/12 18:21, solo firma, r-8573413266951883975): preguntar si se borra.
 - Comunidad: canje de LUCIABUDA, 183.000 puntos por reloj inteligente (09/12, sigue en Recibidos).
 - I Need Tours (Gabriel Genovesi, vía Lula y Vanesa): quiere visitar el jueves 17/12 desde las 15 con un regalo; Vanesa ya le pidió el informe mensual. Informativo.
 - Google Workspace (a gabriela@): revisar configuración de privacidad de Google Search antes del 12/01/2027. Informativo.
 - Reuniones del 10/12 sin minuta: 15:00 zona BHI (Eli y Naty, con Tactiq) y 16:00 Gustavo Hamui (de Naty).
-- Archivados: informe de backup y Naaloo (cumpleaños de Patricia). Etiqueta SPLENDID al fam trip Egipto (B-087, 11/01).
-- 9:00 · Sudameria F-007: Edu le escribió a Antonella que IT arma un entorno seguro de pruebas y avisa cuando esté. Sigue Esperando, FUP 14/12. Hilo archivado.
-- 9:12 · Aero: Facundo confirmó por escrito el incentivo Newton 2027 ("Quedamos así"). Informativo, queda en Recibidos con etiqueta AERO. F-047 sigue, FUP 16/12.
+- Archivados: informe de backup y Naaloo (cumpleaños de Patricia). Etiqueta SPLENDID al fam trip Egipto (tarea para el 11/01).
+- 9:00 · Sudameria: Edu le escribió a Antonella que IT arma un entorno seguro de pruebas y avisa cuando esté. Sigue Esperando, FUP 14/12. Hilo archivado.
+- 9:12 · Aero: Facundo confirmó por escrito el incentivo Newton 2027 ("Quedamos así"). Informativo, queda en Recibidos con etiqueta AERO. El seguimiento de la integración Aero sigue, próximo FUP 16/12.
 - 9:18 · Aero (hilo 1a261d89cddafbce, Operatoria Europamundo): Facundo OK. Hablan primero con Piamonte y avisan para pedir las credenciales; quieren arrancar el 01/01/2027. Presentó a Alejandra Cassulo (administración Aero) para el alta como proveedor y la modalidad de pagos. Le toca a Agustín coordinar con ella (y con nuestra administración). Queda en Recibidos, etiqueta AERO.
 - 9:32 · Lara (VIE NEWS): hace los cambios de títulos que pidió Agustín y se lo pasa a Mati. Informativo, queda en Recibidos. VENTAS mandó los 4 "Tu día" (9:27). Calendar: se borró una instancia vieja (11/11) de un evento recurrente, sin impacto.
 - 9:38 · Reunión comercial del lunes (Vanesa): Agustín le contestó "Ok ahora mando" y archivó el hilo. En Calendar desapareció la reunión semanal comerciales BA (10:30) del lunes 14/12 en adelante (la serie se cambió); falta ver que esté creada la reunión con todo el equipo comercial. Queda solo Abril 17:00.
