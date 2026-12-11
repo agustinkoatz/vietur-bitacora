@@ -37,3 +37,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 11:15 · Erkitech mandó la factura del abono de mantenimiento informático de enero 2027 (ticket #57111). Habitualmente va a Administración. Queda en Recibidos, etiqueta ERKITECH.
 - 11:21 · Lucas Klenk (Viajes Fama): Abreu ya anda, pero al cliente también le aparece ONVIA en la marca blanca y pregunta qué es y si hay que sacarlo. Le toca a Agustín contestar o pasárselo a Edu. Queda en Recibidos.
 - 11:27 · YouHodler (Vincent Pache) ofrece pagos con cripto para Newton: venta en frío. Queda en Recibidos; dominio pasado a ORQ para IGNORAR.
+- 11:43 · Abril agradeció la liquidación de noviembre (hilo "Fc Noviembre"). Informativo, queda en Recibidos. Calendar: cambió el evento de LADEVI de hoy 11:30.
