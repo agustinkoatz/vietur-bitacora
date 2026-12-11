@@ -50,7 +50,7 @@ const WEBHOOK_TARDE_S = 150; // si con el aviso instantáneo un mensaje llega co
 
 // Vigía
 const VIGIA_CADA_MIN = 2;           // mira la casilla cada 2 minutos
-const VIGIA_ENTRE_AVISOS_MIN = 5;   // como mucho un despertar a GMAIL cada 5 minutos (junta lo que entre)
+const VIGIA_ENTRE_AVISOS_MIN = 30;  // como mucho un despertar a CASILLA cada 30 minutos (junta lo que entre; desde el 11/12/2026, antes 5)
 const VIGIA_MAX_DIA = 60;           // tope de despertares por día; lo que siga queda para la pasada siguiente
 const VIGIA_DESDE_HHMM = 820;       // lunes a viernes, hora de Argentina
 const VIGIA_HASTA_HHMM = 1900;
@@ -555,7 +555,7 @@ function vigiar_() {
 
   const avisosHoy = p.getProperty('VIGIA_DIA') === hoy ? Number(p.getProperty('VIGIA_AVISOS') || 0) : 0;
   const desdeUltimo = ahora - Number(p.getProperty('VIGIA_ULTIMO_AVISO') || 0);
-  // Mails importantes entrantes: aviso cada 5 minutos como mucho. Lo enviado y el Calendar, solos: cada 20.
+  // Mails importantes entrantes: aviso cada 30 minutos como mucho (VIGIA_ENTRE_AVISOS_MIN). Lo enviado y el Calendar viajan con ese aviso.
   const toca = pend.n.length > 0 && desdeUltimo >= VIGIA_ENTRE_AVISOS_MIN * 60000;
   if (!toca || avisosHoy >= VIGIA_MAX_DIA) {
     p.setProperty('VIGIA_PEND', JSON.stringify(pend));
