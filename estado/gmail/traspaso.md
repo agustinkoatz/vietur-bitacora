@@ -1,34 +1,44 @@
-# GMAIL · traspaso para la sesión renovada (renovación ORQ 11/12 7:43)
+# GMAIL · traspaso a la sesión nueva (renovación ORQ 11/12)
 
-Estado al 10/12/2026 ~14:10. Leer junto con REGLAS_VIGENTES.md, dominios/GMAIL.md y decisiones/ posteriores a _consolidado_hasta.txt.
+Estado al cierre del 10/12/2026 (último movimiento 17:47 ART). Desde el 11/12: GMAIL nueva (session_01Pa7M7ev4H754wHq9e8SQCS) es la mesa de Agustín y CASILLA (session_01Pa7M7hRgZA5wn6766EgVqD) hace el fondo. Leer junto con REGLAS_VIGENTES.md, dominios/GMAIL.md, decisiones/ posteriores a _consolidado_hasta.txt y estado/gmail/pendientes-del-dia.md (detalle hora por hora del 10/12).
 
-## Tareas programadas de GMAIL
-- Arranque L-V 8:20: trig_01LAPp14Cjj1pdDRngajb7e6 (prompt en prompts/). Incluye 0 bis TE ESPERAN y 9 bis AYER con reuniones sin minuta calculadas desde Calendar contra MINUTAS.
-- Pasada 14:20: trig_01SbR5NhSRei6iNmReGSXpVo (Tip Travel a Promociones sin sacar INBOX).
-- Paso 12 "trabajar callado" ya aplicado en la Pasada con OK de Agustín (decisiones/2026-12-10_1005_gmail.md). El Arranque queda como está (ORQ).
+## Envíos programados del 11/12
+- 15:00 · FUP a Vanesa por The Jury Experience (F-068): borrador en Gmail r5008101238831623321, asunto "The Jury Experience", texto "Hola / Cómo te fue con The Jury Experience? / Avisame". Lo programa ORQ (prompts/gmail_cambios_2026-12-11.md). Vanesa tiene la reunión a las 14.
+- 15:24 · Mail de Agustín a Eli con los puntos de Comunidad: lo programó él (B-099 Hecho).
 
-## Esperas abiertas que dependen de GMAIL
-- F-066 Taiar: cerrado 10/12 14:21 (mail a Angélica enviado con OK de Agustín).
-- Milagros Talbot: confirmó la entrevista del viernes 11/12 15:00 (aceptó en Calendar). Nada pendiente.
-- F-067 canje ISC: confirmar con Agustín si se cierra.
-- MINUTA-15 (reunión 10/12 11:00 con Alberto y Vanesa, https://docs.google.com/document/d/1JIF1ZRskON7rvmPHv9CIgp0pAqogvPQmvW3gzDoPKu8/edit). MINUTADOR pasó el contexto; los mensajes son para el 11/12 y, si van por mail, los redacta GMAIL con OK de Agustín. Ofrecerlos en el Arranque/ping pong:
-  1. Lara (Benteveo): estimación de horas y plazo para la web nueva con Newton, Nemo/Hotel Express y el nuevo Mi Gestión, más marcas blancas Disney, Civitatis y Europcar. Newton y Nemo OK, falta Mi Gestión.
-  2. Mati Yaskowiak: prueba de diseño y redes, mismo precio que hoy de enero a marzo 2027, evaluación en abril; contarle las necesidades de VIETUR.
-  3. Reunión Agustín + Mati + Cinthia la semana del 22/12 (no es mensaje).
-  4. Joaquín Navasal (Starlings, B-094): no se continúa hasta nuevo aviso, cuenta inactiva, no se pagan los 1.500 mientras tanto (moneda no dicha, preguntar). Se reserva por Amadeus y NDC propios mientras se define el sistema.
-  5. Gustavo Cabral (B-075): propuesta 2027, mitad de horas por EUR 500 (período no dicho, preguntar). La situación está complicada, es lo que se puede.
-  6. FUP a Vanesa Crupnicoff por The Jury Experience, 11/12, en FUPS (confirmado por Agustín a MINUTADOR). Si va por mail, nunca nombrarla ni "Vane": "Hola" a secas.
-  Contexto: con Hummus se deja de trabajar desde el 01/01/2027.
+## Borradores para aprobar
+- Ninguno abierto. Los del 10/12 (Angélica, Aero, Fede, Edu, Joaquín, Vanesa Starlings) ya salieron.
 
-## Forma de trabajo con Agustín
-- Ping-pong: lista numerada, él contesta "1. hacer x". Borradores siempre se muestran antes de enviar salvo que diga "mandalo".
-- FUP a nombre de Agustín: cierre con "Avisame" en línea sola, sin "Gracias"; afirmar lo obvio sin "entiendo" (decisiones/2026-12-10_1455_gmail.md).
-- Trabajar callado y silencio estricto: decisiones/2026-12-10_1000_gmail.md y decisiones/2026-12-10_1500_orq.md (en el chat solo lo que necesita a Agustín hoy; nunca archivar mails del equipo salvo FUP cargado o cerrado; antes del ping pong repasar lo enviado y actualizar el Tablero).
-- Vigía: comentarios del PR #2 con ORIGEN: vigia-gmail; líneas NUEVOS, ENVIADOS POR AGUSTÍN y CALENDAR. IGNORAR lo mantiene ORQ.
+## Tareas de Agustín para el 11/12 (BACKLOG)
+- B-097 Lara (Benteveo): estimación de horas y plazo de la web nueva. Le mandó WhatsApp el 10/12 al mediodía sin respuesta; si sigue sin contestar, va por mail (redacta GMAIL, se muestra antes).
+- B-098 Mati Yaskowiak: lo llama por teléfono (prueba diseño y redes ene-mar 2027, evaluación en abril). Tema sensible.
+- B-075 Gustavo Cabral: lo llama (propuesta 2027, mitad de horas por EUR 500).
+- B-081 Facundo (Aero): le iba a mandar WhatsApp el 10/12 para hablar; sin confirmación de que hablaron.
+- B-086 Martín Ponce (Freeway): llamar.
+- B-057 Semanal con Eli: queda quincenal; se iba a acordar en la reunión BHI del 10/12; confirmar si quedó agendada.
+- B-096 (23/12): coordinar reunión con Cinthia y Mati por el esquema nuevo.
 
-## Para el 11/12 (ping pong 10/12 16:55)
-- 15:00: mandar a Vanesa el borrador r5008101238831623321 ("The Jury Experience"), F-068. Lo programa ORQ en la renovación (prompts/gmail_cambios_2026-12-11.md).
-- Starlings: mails a Joaquín y a Vanesa enviados el 10/12 (B-094 Hecho).
-- B-097 Lara: si no contesta el WhatsApp, va por mail. B-098 Mati y B-075 Gustavo: llamadas. B-099 puntos a Eli: Agustín lo programó 15:24 (hecho).
-- F-069 Eli: 10 agencias BHI, FUP 17/12.
-- Antes de cada ping pong: además de repasar enviados, abrir con get_thread cada hilo de FUP en Recibidos (no fiarse de la vista previa de search_threads, que muestra mensajes viejos). El 10/12 se pasaron Fede y Aero por eso.
+## FUPS que vencen o se movieron
+- F-049 Naty (planilla Calendarios 2027) y F-030 Uri (lista Turismo Religioso): FUP 11/12.
+- F-006 Fede (cobro Newton Viajes Fama NOV): entró OCT, NOV pendiente; Fede se lo informa a Guglielmi. FUP 14/12.
+- F-018 Edu (filtro de ciudades): Agustín le mandó 2 opciones para que elijan e implementen. FUP 14/12.
+- F-047 Aero: Araceli dice que su comercial pide las credenciales WS a cada proveedor XML; Europamundo lo gestiona VIETUR después de la llamada con Facundo. FUP 16/12.
+- F-041 Turismocity: FUP 16/12. B-068 TIF: 14/12.
+- F-063 UA: cerrado (mail a Jessica 12 meses; Jessica de licencia hasta el 14/12).
+- F-069 Eli: 10 agencias BHI, al menos 4 reuniones antes de fin de año. FUP 17/12.
+
+## En Recibidos, acción de Agustín
+- Abril: files de sus comisiones de Juntas a Perú (23683 Posso, 23684 y 23686 Lugo). Revisar por qué no figuran facturadas.
+- I Need Tours: Gabriel Genovesi pide pasar el jueves 17/12 desde las 15 (pedido a Cin y Lula). Vanesa ya pidió el informe mensual.
+- Splendid (Amal): respondió agradeciendo; tarea B-087 sigue para el 11/01.
+- Lara (producto1@) propuesta VIE NEWS: la lleva VIE NEWS; hay un borrador de Agustín en ese hilo.
+- Facilitatrip y canje LUCIABUDA: Agustín dijo "dejalo ahí". Grupo AGIL: queda en Recibidos.
+
+## Forma de trabajo con Agustín (reglas que nacieron el 10/12)
+- Silencio estricto: con el vigía se procesa y se anota en pendientes-del-dia.md; en el chat nada salvo lo que lo necesita hoy (decisiones/2026-12-10_1500_orq.md). Nunca ofrecer acciones que no pidió.
+- Nunca archivar mails del equipo (@vietur.com.ar o PERSONAS.md) salvo FUP cargado o cerrado, o que él lo pida.
+- Ping pong: lista numerada, él contesta "1. hacer x". Antes de armarlo: repasar enviados desde la última pasada y abrir con get_thread completo cada hilo de FUP en Recibidos (la vista previa de search_threads muestra mensajes viejos; el 10/12 se pasaron Fede y Aero por eso).
+- FUP a su nombre: cierre con "Avisame" en línea sola, sin "Gracias"; afirmar lo obvio sin "entiendo" (decisiones/2026-12-10_1455_gmail.md).
+- Si se cambia algo de lo dictado, se muestra antes de enviar aunque diga "mandale". A terceros se nombra "Vanesa", nunca "nuestra CEO" (decisiones/2026-12-10_1700_gmail.md, ya en REGLAS §2).
+- Cuando manda algo donde espera respuesta de otro, cargar FUP; lo que promete él, BACKLOG. Accionables de minutas: una fila por accionable.
+- Saludos: Joaquín = "Hola Joaco"; Jessica (UA) = "Hola Jessy"; Abril = "Hola Abril".
