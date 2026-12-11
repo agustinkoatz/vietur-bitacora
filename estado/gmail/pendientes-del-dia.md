@@ -62,3 +62,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 14:51 · Producto (Lara): el cupo confirmado a Punta Cana con salida el 16/1 se completó con 10 pax. Informativo, para todo el equipo.
 - 15:00 · FUP a Vanesa (The Jury Experience) salió 15:00. Queda esperando respuesta, próximo seguimiento 15/12.
 - 15:09 · Incentivos agencias: Agustín le contestó a Naty que lo vean en la semana, pensado específicamente para cada agencia (los de antes no funcionaron); Naty lo anota como tema de la semana. Punta Cana 16/1: Agustín felicitó a Nico y Lara. Cerrados.
+- 15:15 · Reserva Europamundo SC01252989 (Tutta Italia con Sorrento): Agustín le contestó a Sheila que, si alguien le escribe, se lo pasa a los 2 o 3 días. Maribel (Ventas) pregunta, por el file 23655 Ferreira (doble a compartir, misma salida), si Europamundo respondió: la agencia Excellent está esperando. Para contestar a Maribel, queda en Recibidos.
