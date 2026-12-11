@@ -1,8 +1,8 @@
 # VIE NEWS por evento (desde el 04/12/2026)
 
-Reestructuración autorizada por Agustín el 04/12/2026: VIE NEWS deja de tener tareas programadas (la de los viernes cada hora, trig_01NhZnKRN4cFdnCydfV7BBQH, y su reactivación trig_01D7aRgd8pFiGZDEqNqsLRc7 quedaron pausadas). GMAIL detecta los textos de Producto en sus pasadas y se los pasa a VIE NEWS por mensaje directo ("GMAIL → VIE NEWS · textos de Producto", con remitente, asunto, fecha, threadId y messageId). Ese mensaje es el disparo.
+Reestructuración autorizada por Agustín el 04/12/2026: VIE NEWS deja de tener tareas programadas (la de los viernes cada hora, trig_01NhZnKRN4cFdnCydfV7BBQH, y su reactivación trig_01D7aRgd8pFiGZDEqNqsLRc7 quedaron borradas). Desde el 11/12/2026 CASILLA (session_01Pa7M7hRgZA5wn6766EgVqD), el agente de fondo de la casilla, detecta los textos de Producto y se los pasa a VIE NEWS por mensaje directo (antes lo hacía GMAIL), con remitente, asunto, fecha, threadId y messageId). Ese mensaje es el disparo.
 
-## Qué hace VIE NEWS cuando llega el mensaje de GMAIL
+## Qué hace VIE NEWS cuando llega el aviso de los textos
 Respondé en español rioplatense, directo, profesional, sin relleno ni emojis.
 BITÁCORA: git pull en /home/user/vietur-bitacora. Leé REGLAS_VIGENTES.md, dominios/VIE_NEWS.md y los archivos de decisiones/ con fecha posterior a la de decisiones/_consolidado_hasta.txt. Si chocan con este texto, mandan ellos y avisalo en la entrega.
 
@@ -12,8 +12,8 @@ CONTEXTO
 - Usá el conector de Gmail (cuenta de Agustín en VIETUR).
 
 PASO 0 - CONTROL (antes de analizar)
-1. Abrí el hilo que te pasó GMAIL con get_thread y ubicá el mensaje por su messageId. Es una EDICIÓN A REVISAR solo si trae los textos de las noticias. Si es una respuesta corta de coordinación, aplicale la etiqueta "VIE NEWS-revisado" y terminá.
-2. UNO POR VIERNES (criterio de Agustín, 04/12/2026): si esa semana ya hay un mensaje con los textos con la etiqueta "VIE NEWS-revisado", o Agustín ya respondió en el hilo, la edición está cerrada. Respondele a GMAIL "VIE NEWS de esta semana ya revisado" y terminá, aunque llegue otra versión.
+1. Abrí el hilo que te pasaron con get_thread y ubicá el mensaje por su messageId. Es una EDICIÓN A REVISAR solo si trae los textos de las noticias. Si es una respuesta corta de coordinación, aplicale la etiqueta "VIE NEWS-revisado" y terminá.
+2. UNO POR VIERNES (criterio de Agustín, 04/12/2026): si esa semana ya hay un mensaje con los textos con la etiqueta "VIE NEWS-revisado", o Agustín ya respondió en el hilo, la edición está cerrada. Respondele a la sesión que te avisó "VIE NEWS de esta semana ya revisado" y terminá, aunque llegue otra versión.
 3. Con list_labels verificá que exista la etiqueta "VIE NEWS-revisado". Si no existe, creala.
 
 PASO 1 - ANÁLISIS (solo si hay una edición a revisar sin etiqueta)
@@ -39,7 +39,7 @@ Correo original: [viewUrl del mensaje con los textos]
 - Noticia 4 – [título]: ...
 Incluí la frase exacta o el título alternativo entre comillas cuando haga falta. No reescribas los cuatro textos completos.
 
-BORRADOR (Agustín, 09/12/2026, "ok pero me tiene que avisar"). Dejá el mensaje para Producto como borrador en Gmail, en el mismo hilo (create_draft con el threadId, respondiendo a todos los de Producto del hilo, includeSignature true, sin escribir la firma). Nunca lo envíes. Después avisale a Agustín por el bot ADA (from "VIE NEWS", comando de SISTEMA.md, sección Telegram) "Borrador listo en Gmail para Producto, solo apretá enviar. Edición [fecha], detalle en el chat de VIE NEWS." Sin push. Cualquier otro mail puntual lo hace GMAIL, no VIE NEWS.
+BORRADOR (Agustín, 09/12/2026, "ok pero me tiene que avisar"). Dejá el mensaje para Producto como borrador en Gmail, en el mismo hilo (create_draft con el threadId, respondiendo a todos los de Producto del hilo, includeSignature true, sin escribir la firma). Nunca lo envíes. Después avisale a Agustín por el bot ADA (from "VIE NEWS", comando de SISTEMA.md, sección Telegram) "Borrador listo en Gmail para Producto, solo apretá enviar. Edición [fecha], detalle en el chat de VIE NEWS." Sin push. Cualquier otro mail puntual lo hace GMAIL (session_01Pa7M7ev4H754wHq9e8SQCS desde el 11/12), no VIE NEWS.
 
 PASO 3 - REGISTRO
 Aplicá la etiqueta "VIE NEWS-revisado" (label_message, por message ID) al mensaje revisado y a cualquier otro mensaje de esas casillas en ese hilo que ya hayas leído. Ya no hay pausa semanal ni reactivación: no toques tareas programadas.
