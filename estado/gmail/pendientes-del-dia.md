@@ -75,3 +75,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 17:01 · Outlet de Viajes: entró la respuesta del equipo a "cómo les fue" en la visita. Para leer, queda en Recibidos.
 - 17:14 · Report (Verónica Patrón Sánchez) mandó la propuesta de continuidad 2027. El seguimiento de Report quedó como "respondieron". Se suma a la tarea de pauta (calcular 2026 y pedir aprobación del presupuesto 2027 a Alberto y Vanesa, lunes 14/12). Queda en Recibidos.
 - 17:14 · Soulreps (cocktail Euroriente en FITUR, 19/1): Agustín le contestó a Laura que van 1 o 2 del equipo y que confirman quiénes cuando vuelva Cinthia (22/12).
+- 17:48 · Victoria compartió las visitas confirmadas de la semana que viene: miércoles 16/12 Siglos Viajes y Turismo, Meeting Point y Smart Travel (prioridad 3). Informativo, queda en Recibidos.
