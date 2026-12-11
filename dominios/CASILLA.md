@@ -19,3 +19,4 @@ Agente de fondo de la casilla de Agustín (agustin@vietur.com.ar), desde el 11/1
 ## Renovación diaria (desde el 14/12/2026, Agustín 11/12/2026)
 - ORQ la renueva cada día hábil a las 07:43: la CASILLA vieja deja `estado/gmail/traspaso.md` al día y suelta el PR #2; la nueva lee el traspaso, se suscribe y toma las tareas (textos en `prompts/casilla_arranque.md` y `prompts/casilla_pasada.md`). El id vigente queda en `estado/sesiones.json`.
 - Motivo: el 11/12 CASILLA llegó a 761k tokens de contexto con 59 despertadas y cada aviso salía cada vez más caro. El vigía la despierta como mucho cada 30 minutos.
+- 11/12/2026: Agustín cambió VIGIA_ENTRE_AVISOS_MIN a 30 en el script y guardó.
