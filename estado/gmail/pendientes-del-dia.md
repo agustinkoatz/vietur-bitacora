@@ -28,3 +28,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 10:15 · Agustín le contestó a Lula por los 3 avisos del "Tu día"; Lula: "listo, joya". Cerrado. Eli confirmó la reunión comercial del lunes. Informativo.
 - 10:21 · Rodrigo Rotunno (Eaya Consulting, productora de Unicef en eventos) pide una call para poner un stand de Unicef en el evento de VIETUR de marzo en el Hotel Scala (difusión y donaciones, propuesta paga "win win"). Dice que el contacto se lo pasó su padre, Oscar Rotunno (Viajes Verger, Recale). Para responder o decidir; queda en Recibidos (hilo 1a26540aa28498ef).
 - 10:21 · Agustín le escribió a Victoria (Naty en copia) cómo fue su primera semana. Sin FUP (rutina de equipo).
+- 10:27 · Presentación Europamundo La Plata (4/2/2027, Land Plaza): OLA avanza con la orden de compra. Informativo, queda en Recibidos. Outlet: mensajes de logística de Cele, Lula y Naty.
