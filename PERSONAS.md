@@ -2,7 +2,7 @@
 
 Quién es quién y cómo los trata Agustín. Antes de redactar a alguien, copiar cómo lo saluda Agustín en sus enviados reales a esa persona. Para escribir en su nombre: skill `agustin-koatz-voz`.
 
-Última revisión: 10/12/2026 · ORQ (Uri atiende respuestas de particulares de Davetur).
+Última revisión: 11/12/2026 · ORQ (alias vcrupnicoff@ de Vanesa).
 
 ## Agustín
 - Agustín Koatz, 24 años, Gerente Comercial de VIETUR. Casilla de trabajo: agustin@vietur.com.ar. Administra el Google Workspace vietur.com.ar.
@@ -11,7 +11,7 @@ Quién es quién y cómo los trata Agustín. Antes de redactar a alguien, copiar
 
 ## Dirección
 - **Alberto Crupnicoff** (acrupnicoff@): Presidente. Abuelo de Agustín. Cuando Agustín dicta, "AC" es Alberto (Agustín a MINUTADOR, 09/12/2026). Recibe los viernes la versión informativa del resumen de Newton.
-- **Vanesa Crupnicoff** (vanesac@): CEO. Mamá de Agustín. Cuando Agustín dicta, "VC" es Vanesa (Agustín a MINUTADOR, 09/12/2026). **Nunca "Vane" ni su nombre en los mails dirigidos a ella** (a terceros se la nombra "Vanesa", nunca "nuestra CEO", Agustín 10/12/2026): él arranca con "Hola" a secas o entra directo al tema. Temas de fondo: largo, reflexivo, en primera persona, con ejemplos y autocrítica.
+- **Vanesa Crupnicoff** (vanesac@; vcrupnicoff@ es alias suyo y le llegan las invitaciones, Agustín 11/12/2026): CEO. Mamá de Agustín. Cuando Agustín dicta, "VC" es Vanesa (Agustín a MINUTADOR, 09/12/2026). **Nunca "Vane" ni su nombre en los mails dirigidos a ella** (a terceros se la nombra "Vanesa", nunca "nuestra CEO", Agustín 10/12/2026): él arranca con "Hola" a secas o entra directo al tema. Temas de fondo: largo, reflexivo, en primera persona, con ejemplos y autocrítica.
 - A Dirección no se le delega: esperar algo de ellos es FUP.
 
 ## Equipo VIETUR
