@@ -7,3 +7,5 @@ Formato: fecha · sesión · cost_usd acumulado · diferencia · contexto used_t
 - 2026-12-10 12:46 UTC · sesión xC · 269,65 · +15,26 en 15 h · 564.074 · 3 hasta las 9:17
 - 2026-12-10 22:45 UTC · sesión xC · 330,23 · +60,58 desde las 12:46 UTC (+75,84 en el día) · 711.968 · 50 (09:05 a 17:47)
 - 2026-12-11 07:50 ART · sesión xC (final, archivada) · 336,57 · +6,34 desde anoche (traspaso) · 725.522 · — · desde acá se miden GMAIL nueva (…8SQCS) y CASILLA (…EgVqD)
+- 2026-12-11 · GMAIL · sesión 8SQCS · 31,06 · (sesión nueva, primer día) · 576.036
+- 2026-12-11 · CASILLA · sesión EgVqD · 83,68 · (sesión nueva, primer día) · 761.309 · 59 (09:00 a 18:50)

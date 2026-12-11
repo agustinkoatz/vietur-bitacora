@@ -94,6 +94,7 @@ Cada tipo de mail lo procesa un solo agente. Hoy es solo documentación: los fil
 | Textos de Producto para el newsletter (producto@, producto1@, producto2@, "Textos Resumen Semanal" o "VIE NEWS") | VIE NEWS |
 | Reporte mensual de ventas de Europamundo ("Reporte de Ventas VIETUR (ARGENTINA) del … al …") | REPORTE EM |
 | Lo que hoy usa NEWTON PM | NEWTON PM |
+| Respuestas de los vendedores al "Tu día" con correcciones (llegan a agustin@) | VENTAS (CASILLA o GMAIL se las pasan, decisiones/2026-12-11_1015_ventas.md) |
 | Todo lo demás | CASILLA (lo procesa) y GMAIL (se lo muestra a Agustín en la bandeja) |
 
 ## Eduvie (desde el 07/12/2026)

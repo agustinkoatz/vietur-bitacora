@@ -2,7 +2,7 @@
 
 Control interno de ORQ. No lo editan los demás agentes.
 
-- Última consolidación: 10/12/2026 19:37, hasta decisiones/2026-12-10_2045_orq.md inclusive (marca en decisiones/_consolidado_hasta.txt). Hash previo a la consolidación: 3dc617d. Pendiente: el split GMAIL + CASILLA del 11/12 07:43 (prompts/orq_split_gmail_casilla_2026-12-11.md). Ojo: la skill agustin-koatz-voz no tiene todavía el cierre de FUP "Avisame" sin "Gracias" (REGLAS §2, 10/12); vive en la cuenta de Agustín y en el repo de VENTAS, no la edita ORQ.
+- Última consolidación: 11/12/2026 19:37, hasta decisiones/2026-12-11_1200_orq.md inclusive (marca en decisiones/_consolidado_hasta.txt). Hash previo a la consolidación: e8772d6. Alerta de consumo: el primer día de GMAIL + CASILLA sumó ~USD 114,7 de referencia (CASILLA 83,68 con 59 despertadas y 761k de contexto en un día; GMAIL 31,06), más que el GMAIL único del 10/12 (~75,8). Pendiente proponerle a Agustín cómo bajarlo. La skill agustin-koatz-voz no tiene todavía el cierre "Avisame" sin "Gracias" (REGLAS §2); no la edita ORQ.
 - Riesgos aceptados por Agustín (04/12/2026, decisiones/2026-12-04_2041_orq.md), no volver a proponerlos salvo error real: GMAIL concentrando tareas, la cadena BRIEFING → GMAIL, el envío automático a Alberto de los viernes y la demora de MINUTADOR sin despertadores.
 - La consolidación diaria (L-V 19:37) toma los archivos de decisiones/ posteriores a esa marca. DECISIONES.md está congelado desde el 04/12/2026.
 

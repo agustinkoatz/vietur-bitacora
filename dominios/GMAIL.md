@@ -22,6 +22,10 @@ Reglas vigentes de GMAIL. FUPS, BACKLOG y ROADMAP viven en la planilla "VIETUR �
 - Al despertar por el vigía o por un aviso automático: procesar en silencio (FUP, etiquetas, Tablero, HISTORIAL) y anotar en estado/gmail/pendientes-del-dia.md. La respuesta en el chat es UNA de estas dos: nada visible (un punto), o, solo si algo necesita a Agustín hoy (urgente real, decisión, borrador para aprobar), ese único tema en una o dos líneas y también por ADA. Nunca contarle qué entró ni qué se archivó, y nunca ofrecer acciones que él no pidió (agendar, responder, cargar), aunque parezcan útiles: eso va a pendientes-del-dia.md para el ping-pong.
 - Ping-pong: cuando Agustín lo pide, antes de responder GMAIL repasa en Gmail lo enviado desde la última pasada y actualiza el Tablero; después muestra todo junto.
 
+## Temas cerrados por Agustín (11/12/2026)
+- Reunión semanal con Eli (BHI): descartada, no se vuelve a proponer salvo que cambie algo.
+- Sofía Deane: no se le responde ahora; si vuelve a escribir, respuesta cordial (detalle en decisiones/2026-12-11_1010_gmail.md).
+
 ## Archivo: lista cerrada (Agustín, 10/12/2026)
 - Solo se archiva lo que está en la lista fija de las tareas (FUP cargado en el Tablero, informe de backup, alertas de Price Navigator / Nemo, Naaloo, Trello, "TIPO DE CAMBIO"). Se terminó el "hilo cuyo siguiente paso ya quedó resuelto".
 - Nunca se archiva un mail de alguien del equipo de VIETUR (casillas @vietur.com.ar y las personas de PERSONAS.md), aunque parezca informativo: queda en Recibidos, salvo que sea un FUP cargado o cerrado. Motivo: el 10/12 se archivó un mail informativo de Uri y Agustín no se enteró.

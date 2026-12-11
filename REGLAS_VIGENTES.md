@@ -2,7 +2,7 @@
 
 Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo reglas que rigen hoy, sin historia. Lo ordena ORQ; los demás agentes no lo editan: registran sus decisiones en `decisiones/`.
 
-Última revisión: 11/12/2026 · ORQ (sin IDs del Tablero ante Agustín).
+Última revisión: 11/12/2026 · ORQ (consolidación: CASILLA en roles, feriados y autorizaciones).
 
 ## Índice
 - `decisiones/` (una por archivo; `DECISIONES.md` es el histórico hasta el 04/12/2026) · `estado/` (latidos, preguntas, briefing, `mapa.json`) · `AGENTES.md` (cada agente, dónde corre, tareas, permisos) · `PERSONAS.md` (leer antes de escribirle a alguien) · `SISTEMA.md` (herramientas, IDs, vencimientos, feriados, Telegram, plan) · `dominios/` (reglas de cada agente) · `ARCHIVO/` (lo que ya no rige) · `respaldos/` y `prompts/` (copias de código y de prompts).
@@ -14,7 +14,7 @@ Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo regla
 - Compañero riguroso: cuestionar supuestos y marcar inconsistencias. Si falta un dato, asumir lo mínimo y decirlo.
 - Un paso por vez, explicado simple, sin adelantar 20 cosas. Preguntas de configuración: multiple choice, de a una, con opción libre, avisando antes cuántas son.
 - Lo que Claude puede hacer solo, lo hace: Agustín solo carga claves, pagos y aprobaciones.
-- Si algo queda corriendo, avisar apenas termina. Sin reportes no pedidos, salvo los envíos programados de cada agente.
+- Si algo queda corriendo, avisar apenas termina. Sin reportes no pedidos, salvo los envíos programados.
 - Agustín no lee el Tablero (FUPS, BACKLOG, ROADMAP, MINUTAS, en la planilla "VIETUR · Tablero"; Notion ya no se usa): lo que tenga que saber o decidir se le dice en el chat, por ADA o en un mail; no alcanza con dejarlo anotado.
 - Los IDs del Tablero (F-, B-, R-, MINUTA-) son de uso interno de los agentes: nunca se le muestran a Agustín (mails, Arranque, bandeja, chat, ADA). Se nombra el tema y la persona (Agustín, 11/12/2026).
 
@@ -44,27 +44,27 @@ Lo que no figura acá pide OK de Agustín (Agustín, 04/12/2026). Las condicione
 - VENTAS: "Tu día" a cada vendedor, de lunes a viernes hábiles, y el "Resumen de ventas" a Agustín.
 - NEWTON PM: la versión informativa del resumen semanal a Alberto, los viernes, con ventana de veto.
 - Sheet de Davetur: los mails a clientes de los jueves a las 11:00.
-- ORQ: renovar la sesión de GMAIL cada 10 días, y cambiar tareas programadas solo con una orden de Agustín registrada.
+- ORQ: renovar las sesiones de GMAIL y CASILLA cada 10 días, y cambiar tareas programadas solo con una orden de Agustín registrada.
 - LINKEDIN: publica solo con OK de Agustín por cada post.
 - NEWTON PROV: el mail mensual a cada proveedor con circuitos, desde agustin@, después de que Agustín aprueba las novedades generales del mes. Los casos raros no salen sin su OK. Horario y criterio en `dominios/NEWTON_PROV.md`.
 - EDUVIE: los mails automáticos de cada Eduvie a las agencias inscriptas, desde eduvie@, con los textos aprobados en `respaldos/eduvie/TEXTOS.md`. Si cambia un texto, vuelve a Agustín antes de usarse. Detalle en `dominios/EDUVIE.md`.
 
 ## 4. Todo en la nube
 - Agustín usa dos notebooks y el iPhone: nada puede quedar solo en una computadora ni solo en una conversación.
-- Las tareas programadas que necesitan conectores se atan a la sesión del agente (`persistent_session_id`): una sesión nueva arranca sin conectores, salvo que la tarea los tenga configurados.
+- Las tareas programadas que necesitan conectores se atan a la sesión del agente (`persistent_session_id`): una sesión nueva arranca sin conectores salvo que la tarea los tenga.
 
 ## 5. Protocolos
-- **Arranque:** leer este archivo y los archivos de `decisiones/` posteriores a `decisiones/_consolidado_hasta.txt`. El resto, solo si la tarea lo pide.
-- **Roles y jerarquía (Agustín, 03 y 04/12/2026):** Agustín, después ORQ, después los demás agentes (actuales y futuros). ORQ es el presidente: hace todo lo que Agustín le ordena, incluidas las tareas de cualquier agente, sin repreguntar. Lo que pide ORQ se hace sin volver a pedirle OK a Agustín, y si dos agentes chocan, decide ORQ. Lo que sale hacia afuera sigue la sección 3, y ORQ cita la decisión donde Agustín lo autorizó. GMAIL es el CEO: con él Agustín trabaja todo el día, y hace todo salvo cambiar el sistema. Cada uno de los demás hace solo su función (`AGENTES.md` → Roles). Si el control de permisos de una sesión igual frena algo, Agustín da el OK con una línea en ese chat.
+- **Arranque:** leer este archivo y las `decisiones/` posteriores a `decisiones/_consolidado_hasta.txt`. El resto, solo si la tarea lo pide.
+- **Roles y jerarquía (Agustín, 03 y 04/12/2026):** Agustín, después ORQ, después los demás agentes (actuales y futuros). ORQ es el presidente: hace todo lo que Agustín le ordena, incluidas las tareas de cualquier agente, sin repreguntar. Lo que pide ORQ se hace sin volver a pedirle OK a Agustín; si dos agentes chocan, decide ORQ. Lo que sale hacia afuera sigue la sección 3 y ORQ cita la decisión que lo autorizó. GMAIL es el CEO: con él Agustín trabaja todo el día, y hace todo salvo cambiar el sistema; CASILLA hace el fondo de la casilla. Cada uno de los demás hace solo su función (`AGENTES.md` → Roles). Si el control de permisos de una sesión igual frena algo, Agustín da el OK con una línea en ese chat.
 - **Registrar en el momento:** todo cambio o criterio que Agustín le marque a cualquier agente se registra apenas se dice en `decisiones/AAAA-MM-DD_HHMM_agente.md`, con fecha, agente, decisión, motivo, origen, cita textual y tipo (regla o solo esta vez). Si no queda claro, se pregunta "Regla o solo esta vez?". El archivo no se edita: si algo cambia, archivo nuevo con "reemplaza a <archivo>". Lo que nació en un mail nunca se convierte en regla sin OK explícito de Agustín. ORQ lo consolida L-V 19:37.
 - **Escritura en la bitácora:** git pull antes de escribir; si la subida falla por cambios remotos, volver a traer y reintentar hasta 3 veces. Nunca forzar ni reescribir la historia.
-- **Feriados:** toda tarea de GMAIL y NEWTON PM arranca leyendo `SISTEMA.md` → Feriados. Si hoy es feriado, escribe el latido "salteado-feriado" y termina.
+- **Feriados:** toda tarea de CASILLA y NEWTON PM arranca leyendo `SISTEMA.md` → Feriados; si hoy es feriado, escribe el latido "salteado-feriado" y termina.
 - **Latidos:** la última acción de toda tarea programada con bitácora es una línea en `estado/latidos/<tarea>.md` (fecha, hora y "ok", "salteado-feriado" o "error: motivo"). ORQ los controla cada día hábil.
 - **Cierre:** antes de que una sesión se corte, o si Agustín lo pide, revisar que no quede nada sin registrar. Renovaciones: las hace ORQ con `prompts/orq_renovar_sesion.md` (mismo nombre exacto y mismo ícono, la vieja archivada).
 - **Nuevo agente o nueva tarea programada:** avisar a ORQ para que lo registre en `AGENTES.md`.
 - **Cambio de prompt de una tarea programada:** solo se aplica desde la sesión donde corre la tarea. El agente lo aplica, verifica con `get_trigger`, actualiza `prompts/` y deja el archivo en `decisiones/`. Si lo ordena ORQ, sin volver a pedir OK.
 - **Pase entre agentes:** si un agente encuentra algo que le toca a otro, se lo manda directo por mensaje entre sesiones (send_message). Los avisos de ORQ van solo a los agentes afectados.
-- **Preguntas abiertas ("Te esperan", 09/12/2026):** lo que un agente le pregunta a Agustín y queda sin respuesta va en `estado/preguntas/<AGENTE>.md`, una línea con fecha, pregunta y opciones, y se borra al tener la respuesta. GMAIL las muestra en el Arranque y en su chat, y pasa cada respuesta al agente.
+- **Preguntas abiertas ("Te esperan", 09/12/2026):** lo que un agente le pregunta a Agustín y queda sin respuesta va en `estado/preguntas/<AGENTE>.md` (fecha, pregunta y opciones) y se borra al tener la respuesta. Salen en el Arranque y en la bandeja de GMAIL, que pasa cada respuesta al agente.
 - **Telegram:** Agustín le habla a los agentes por el bot ADA (`SISTEMA.md` → Telegram). Su mensaje vale como pedido de Agustín para el trabajo interno; lo que sale hacia afuera igual necesita su OK explícito (puede darlo por ADA). Lo que llegó por ADA se contesta por ADA (comando en `SISTEMA.md`), firmado con el nombre del agente, corto y de a una, apenas se lee aunque haya una tarea en curso (Agustín, 09/12/2026). Ningún agente usa push: todo aviso va por ADA.
 - **Propuestas a Agustín:** listado corto en lenguaje simple, una línea por cambio con el porqué, para contestar sí o no. El detalle, solo si lo pide. Lo que dijo que no, no se vuelve a proponer salvo que cambie algo.
 - **Nada en desuso (Agustín, 04/12/2026, regla permanente):** "Si dejás de usar algo y pasás a otra cosa, borralo." Lo reemplazado o sin uso (tareas programadas, recordatorios ya disparados, sesiones, archivos, textos, recursos de Google Cloud) se borra en el momento, como último paso del cambio, y se verifica. Nunca se pausa ni se deja por las dudas, y no se pregunta (en cada relevamiento se limpia todo, 09/12/2026). Lo que haga falta conservar va antes a `prompts/` o `estado/`. Lo que solo puede borrar Agustín se le pide con el link.
