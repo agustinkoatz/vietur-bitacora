@@ -36,3 +36,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 10:55 · Uri pasó a Operaciones (vos en copia oculta) el grupo Padre Cristian (De las Chicas, Jorgelina), file 24340: Puglia, Sur de Italia y Sicilia, salida 20/09/2027, 20 plazas Air Europa confirmadas. Pase a Operaciones = venta ganada. Informativo.
 - 11:15 · Erkitech mandó la factura del abono de mantenimiento informático de enero 2027 (ticket #57111). Habitualmente va a Administración. Queda en Recibidos, etiqueta ERKITECH.
 - 11:21 · Lucas Klenk (Viajes Fama): Abreu ya anda, pero al cliente también le aparece ONVIA en la marca blanca y pregunta qué es y si hay que sacarlo. Le toca a Agustín contestar o pasárselo a Edu. Queda en Recibidos.
+- 11:27 · YouHodler (Vincent Pache) ofrece pagos con cripto para Newton: venta en frío. Queda en Recibidos; dominio pasado a ORQ para IGNORAR.
