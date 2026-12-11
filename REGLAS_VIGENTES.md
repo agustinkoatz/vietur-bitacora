@@ -2,11 +2,11 @@
 
 Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo reglas que rigen hoy, sin historia. Lo ordena ORQ; los demás agentes no lo editan: registran sus decisiones en `decisiones/`.
 
-Última revisión: 10/12/2026 · ORQ (consolidación: cierre de los FUP).
+Última revisión: 11/12/2026 · ORQ (CASILLA en la lista de nombres).
 
 ## Índice
 - `decisiones/` (una por archivo; `DECISIONES.md` es el histórico hasta el 04/12/2026) · `estado/` (latidos, preguntas, briefing, `mapa.json`) · `AGENTES.md` (cada agente, dónde corre, tareas, permisos) · `PERSONAS.md` (leer antes de escribirle a alguien) · `SISTEMA.md` (herramientas, IDs, vencimientos, feriados, Telegram, plan) · `dominios/` (reglas de cada agente) · `ARCHIVO/` (lo que ya no rige) · `respaldos/` y `prompts/` (copias de código y de prompts).
-- Nombres de los agentes, usados en todos lados: ORQ, GMAIL, VENTAS, NEWTON PM, NEWTON PROV, BRIEFING, VIE NEWS, PRESUPUESTOS EM, REPORTE EM, EDUVIE, MINUTADOR, LINKEDIN, TELEGRAM.
+- Nombres de los agentes, usados en todos lados: ORQ, GMAIL, CASILLA, VENTAS, NEWTON PM, NEWTON PROV, BRIEFING, VIE NEWS, PRESUPUESTOS EM, REPORTE EM, EDUVIE, MINUTADOR, LINKEDIN, TELEGRAM.
 
 ## 1. Quién es Agustín y cómo hablarle
 - Agustín Koatz, 24 años, Gerente Comercial de VIETUR: operador mayorista emisivo B2B (vende a agencias, no al público). VIETUR es dueño de Newton, su buscador de circuitos.

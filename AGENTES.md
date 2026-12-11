@@ -2,7 +2,7 @@
 
 Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente, una tarea programada o cambiás un horario, avisale a ORQ para que lo registre acá.
 
-Última revisión: 10/12/2026 · ORQ (relevamiento aplicado: MINUTADOR por evento, TELEGRAM y BRIEFING renovadas, tarea nueva de NEWTON PM, renovaciones programadas).
+Última revisión: 11/12/2026 · ORQ (GMAIL partido en GMAIL, mesa de trabajo, y CASILLA, fondo).
 
 ## Nombres (desde el 03/12/2026)
 Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Usar siempre estos nombres. Agustín también dice "Daily Work" o "CEO" (GMAIL), "PM de Newton" (NEWTON PM, así desde el 07/12/2026 para distinguirlo de NEWTON PROV) y "Gerente de Ventas" (VENTAS). Los nombres quedan como están (Agustín, 03/12/2026).
@@ -10,7 +10,8 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 | Nombre | Agente | Sesión |
 |---|---|---|
 | ORQ | Orquestador | `session_01Pa7M7i8kbivcgUX2CUsG3j` |
-| GMAIL | Asistente diario: Gmail, Calendar y el Tablero (FUPS, BACKLOG, ROADMAP) | `session_01Pa7M7h6GVyJzXSH4xeCxoC` |
+| GMAIL | Mesa de trabajo de Agustín: bandeja, ping-pong, borradores y mails a su nombre | `session_01Pa7M7ev4H754wHq9e8SQCS` |
+| CASILLA | Fondo de la casilla: vigía, Arranque, pasadas, FUP y Tablero (no habla con Agustín) | `session_01Pa7M7hRgZA5wn6766EgVqD` |
 | VENTAS | Gerente de Ventas IA | `session_01Pa7M7giud2ZzZRiPExnU1u` |
 | NEWTON PM | Newton PM | `session_01Pa7M7iGhqNWQFj1a8omqsq` |
 | BRIEFING | Briefing diario | `session_01Pa7M7gHiJ319EMBtzSQ75M` |
@@ -25,8 +26,8 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 
 ## Roles (Agustín, 04/12/2026, chat de ORQ)
 - **ORQ es el presidente.** Todo lo que Agustín le ordena, lo hace, incluida la configuración de tareas de cualquier agente. Con ORQ Agustín cambia el sistema.
-- **GMAIL es el CEO.** Debajo de ORQ y con más poder que el resto porque habla con casi todos. Con GMAIL Agustín trabaja todo el día (mails, agenda, accionables, BACKLOG, ROADMAP). Lo único que no hace es cambiar el sistema.
-- **Los demás hacen solo su función:** TELEGRAM lleva y trae mensajes. VENTAS lee los mails de ventas y manda los reportes a cada vendedor y a Agustín. MINUTADOR minuta y manda accionables a GMAIL. NEWTON PM lee Trello y manda el resumen de Agustín y el de Alberto. LINKEDIN redacta, pide aprobación y publica. BRIEFING arma las noticias y se las pasa a GMAIL para el Arranque. PRESUPUESTOS EM entra a Europamundo, toma los presupuestos y los deja para que salgan los mails. REPORTE EM busca el reporte de Europamundo y lo carga para GMAIL en la planilla de Numbers. VIE NEWS corrige los textos de Producto con el criterio de Agustín. NEWTON PROV manda cada mes a cada proveedor su actualización de Newton. EDUVIE automatiza los Eduvie (inscripción, invitación, recordatorios y certificado).
+- **GMAIL es el CEO.** Debajo de ORQ y con más poder que el resto porque habla con casi todos. Con GMAIL Agustín trabaja todo el día (mails, agenda, accionables, BACKLOG, ROADMAP). Lo único que no hace es cambiar el sistema. Desde el 11/12/2026 el trabajo de fondo de la casilla lo hace CASILLA, que no le habla a Agustín.
+- **Los demás hacen solo su función:** TELEGRAM lleva y trae mensajes. VENTAS lee los mails de ventas y manda los reportes a cada vendedor y a Agustín. MINUTADOR minuta y manda accionables a CASILLA. NEWTON PM lee Trello y manda el resumen de Agustín y el de Alberto. LINKEDIN redacta, pide aprobación y publica. BRIEFING arma las noticias y se las pasa a CASILLA para el Arranque. PRESUPUESTOS EM entra a Europamundo, toma los presupuestos y los deja para que salgan los mails. REPORTE EM carga en la planilla de Numbers el reporte de Europamundo que le pasa CASILLA. VIE NEWS corrige los textos de Producto con el criterio de Agustín. NEWTON PROV manda cada mes a cada proveedor su actualización de Newton. EDUVIE automatiza los Eduvie (inscripción, invitación, recordatorios y certificado).
 - Lo que ORQ ordena a un agente se hace sin volver a pedirle OK a Agustín.
 
 ## Líneas
@@ -65,21 +66,25 @@ Agrupan a los agentes por área, igual que en el mapa visual.
   - Renovaciones aprobadas el 09/12/2026 (una sola vez cada una, `prompts/orq_renovar_sesion.md`): ORQ 12/12 10:13 (`trig_01YMWPEnMcD3qFT6zYqPKNta`), NEWTON PM 14/12 09:13 (`trig_01J3p4rJYaPVkFa6FzTKJeGB`), VIE NEWS 21/12 09:13 (`trig_019kv8MbM7gJea91A2D7GPTc`), REPORTE EM y EDUVIE 07/01/2027 10:13 (`trig_01ATZ78hwq3tzkW7aufBevXt`). TELEGRAM, BRIEFING y LINKEDIN ya renovadas el 10/12/2026.
 - **Permisos y límites:** presidente del sistema (ver Roles). Escribe en `vietur-bitacora` y cambia horarios, estado y texto de las tareas de todos. Las instrucciones de una tarea atada a otra sesión se las manda al agente para que las aplique desde su sesión.
 
-### GMAIL
-- **Qué hace:** procesa Recibidos y Enviados de agustin@vietur.com.ar, carga y sigue FUP en el Tablero (Google Sheets), rueda tareas repetitivas de BACKLOG, cruza Calendar, revisa borradores y manda el mail "Arranque del día".
-- **Dónde corre:** sesión `session_01Pa7M7h6GVyJzXSH4xeCxoC` ("GMAIL", desde el 04/12/2026). Reemplazó a `session_01Pa7M7gUAcBbeZbqXmQUbpR` ("GMAIL (vieja, no usar)", tareas apagadas, archivada el 04/12 a pedido de Agustín). Traspaso en `estado/TRASPASO_GMAIL_2026-12-04.md`.
-- **Renovación:** cada 10 días, a las 07:43, la hace ORQ completa (sesión nueva, traspaso, tareas, bitácora y aviso a todos los agentes). Próxima: viernes 11/12/2026 (`trig_01299fivC5bD8k1LcQxuvnb9`; se adelantó del 24/12 a pedido de Agustín el 09/12). Procedimiento en `prompts/orq_renovacion_gmail.md`. Pedido de Agustín el 04/12/2026.
-- **Tareas programadas** (todas disparan en la misma sesión):
-  - "GMAIL · Arranque del día" · `trig_01LAPp14Cjj1pdDRngajb7e6` · L-V 8:20 (Buenos Aires). Manda el único mail del día. Desde el 10/12/2026 se llama "BRIEFING + ARRANQUE DEL DÍA": primero el briefing que le pasa BRIEFING y después el arranque, todo con el HTML original del briefing (`respaldos/briefing/mail_arranque.py`) (lo guarda en `estado/briefing/AAAA-MM-DD.json`).
-  - "GMAIL · Pasada 14:20" · `trig_01SbR5NhSRei6iNmReGSXpVo` · L-V 14:20 hasta el 10/12/2026; desde el 11/12/2026, en la renovación, pasa a dos pasadas (12:20 y 16:20) porque el vigía ya no despierta por lo enviado (`prompts/gmail_cambios_2026-12-11.md`). Barrido de lo que cambió desde las 8:20: borradores, agenda, recurrentes de BACKLOG y mails no importantes. Sin mails. El 16/12/2026 ORQ revisa con Agustín si se saca también. Respeta la tabla de dueños de SISTEMA.md y le pasa a VIE NEWS los textos de Producto.
-  - El Cierre de las 18:25 se borró el 09/12/2026: las reuniones sin minuta y el puntaje del día van en el Arranque del día hábil siguiente.
-  - Briefing atrasado: GMAIL lo manda apenas BRIEFING se lo pasa (desde el 09/12/2026).
-  - Los envíos de una sola vez del 02/12 y 04/12 (Victoria, Joaquín, Vanesa, Juliá, Outlet) ya corrieron. El de Vitor se borró y el mail salió a mano el 03/12.
-- **Vigía de la casilla (desde el 09/12/2026):** además de las tareas, lo despierta el script de Google cuando entra un mail importante (L-V 8:20 a 19:00, como mucho cada 5 minutos y 60 por día) y cuando Agustín manda o delega un mail, por el PR buzón `vietur-bitacora#2`, al que está suscrita la sesión. Detalle en `SISTEMA.md` → Vigía de la casilla.
-- **Memoria:** `dominios/GMAIL.md` de esta bitácora (desde el 25/11/2026). El Google Doc "Memoria del agente – Gmail" es histórico y está bloqueado contra edición. Prompts vigentes en `prompts/`.
-- **Repo:** conectado a `vietur-bitacora` (lee todo; escribe en `decisiones/`, `estado/` y su copia de `prompts/`).
-- **Permisos:** etiquetar (sin crear etiquetas), archivar solo FUP cargados y el informe de backup, escribir en FUPS y BACKLOG según reglas, borrar eventos verdes ya pasados a BACKLOG. Archiva sin consultar: Price Navigator / Nemo, Naaloo, Trello y "TIPO DE CAMBIO".
-- **Nunca:** enviar (salvo el Arranque a agustin@), reenviar, responder, crear/editar/borrar borradores sin pedido, invitar, tocar Google Tasks ni ROADMAP.
+### GMAIL · mesa de trabajo de Agustín (desde el 11/12/2026)
+- **Qué hace:** es el chat donde Agustín trabaja sus mails: "bandeja" (lista numerada en vivo), ping-pong, borradores y mails a su nombre (con su OK), "anotá"/"BACKLOG:" que llegan por ADA, respuestas a "Te esperan". No tiene tareas programadas ni lo despierta el vigía (decisiones/2026-12-10_1730_orq.md).
+- **Dónde corre:** sesión `session_01Pa7M7ev4H754wHq9e8SQCS` ("GMAIL", desde el 11/12/2026). Reemplazó a `session_01Pa7M7h6GVyJzXSH4xeCxoC` (GMAIL 04/12 al 10/12, archivada el 11/12). Traspaso en `estado/gmail/traspaso.md`.
+- **Renovación:** cada 10 días a las 07:43, junto con CASILLA, la hace ORQ (`trig_01299fivC5bD8k1LcQxuvnb9`, próxima lunes 21/12/2026). Procedimiento en `prompts/orq_renovacion_gmail.md`.
+- **Memoria:** `dominios/GMAIL.md` ("Dos chats", "Bandeja", "Pingpong", "Envíos a pedido" y las secciones de criterio). Repo `vietur-bitacora` (lee todo; escribe en `decisiones/` y `estado/`).
+- **Nunca:** mandar un mail sin el OK de Agustín (salvo texto dictado literal con "mandalo así"), archivar mails del equipo, tocar Google Tasks.
+
+### CASILLA · agente de fondo de la casilla (desde el 11/12/2026)
+- **Qué hace:** procesa Recibidos y Enviados de agustin@vietur.com.ar, carga y sigue FUP en el Tablero, rueda recurrentes de BACKLOG, cruza Calendar, revisa borradores, manda el mail "BRIEFING + ARRANQUE DEL DÍA", recibe el briefing de BRIEFING y los accionables de MINUTADOR, pasa el reporte de Europamundo a REPORTE EM y los textos de Producto a VIE NEWS, y ejecuta los envíos programados que Agustín aprobó. Deja en `estado/gmail/pendientes-del-dia.md` lo que GMAIL muestra en la "bandeja". No le habla a Agustín: solo un urgente real por ADA, firmado CASILLA.
+- **Dónde corre:** sesión `session_01Pa7M7hRgZA5wn6766EgVqD` ("CASILLA", Opus), suscrita al PR buzón `vietur-bitacora#2` (vigía).
+- **Renovación:** cada 10 días junto con GMAIL (ver arriba).
+- **Tareas programadas** (todas en la sesión CASILLA, creadas por ORQ el 11/12/2026):
+  - "CASILLA · Arranque del día" · `trig_01HAEQHGkDQkUCWj64DDAucE` · L-V 8:20. Único mail del día ("BRIEFING + ARRANQUE DEL DÍA"), con `respaldos/briefing/mail_arranque.py`. Latido `gmail-arranque`.
+  - "CASILLA · Pasada 12:20" · `trig_01SmnX1sChqM3QmEjcEwtKaK` y "CASILLA · Pasada 16:20" · `trig_01BeDqDELDAKzYSqXxdnqUDF` · L-V. Barrido desde la pasada anterior (lo que mandó Agustín, borradores, agenda, recurrentes de BACKLOG, mails no importantes). Sin mails. Latido `gmail-pasada` (una línea por pasada).
+  - Envíos de una sola vez: "FUP a Vanesa: The Jury Experience" · `trig_01TEEUH9NFJfdCNQM8dZiysn` · 11/12/2026 15:00.
+- **Vigía de la casilla:** lo despierta el script de Google por los mails importantes que entran (L-V 8:20 a 19:00, como mucho cada 5 minutos y 60 por día), por el PR buzón `vietur-bitacora#2`. Detalle en `SISTEMA.md` → Vigía de la casilla.
+- **Memoria:** `dominios/CASILLA.md` y las secciones de criterio, pasadas, vigía, controles y Arranque de `dominios/GMAIL.md`. Prompts vigentes en `prompts/`.
+- **Permisos:** etiquetar (sin crear etiquetas), archivar solo la lista cerrada (FUP cargados, informe de backup, Price Navigator / Nemo, Naaloo, Trello y "TIPO DE CAMBIO"), nunca mails del equipo; escribir en FUPS, BACKLOG y HISTORIAL según reglas; borrar eventos verdes ya pasados a BACKLOG.
+- **Nunca:** enviar (salvo el Arranque, el briefing atrasado y los envíos programados aprobados), reenviar, responder, crear/editar/borrar borradores, invitar, tocar Google Tasks ni ROADMAP.
 
 ### VENTAS · Gerente de Ventas IA
 - **Qué hace:** lee (solo lectura) las 4 casillas de ventas, clasifica con IA y manda el resumen diario de gestión comercial. Análisis a pedido.

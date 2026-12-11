@@ -2,7 +2,7 @@
 
 Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciales: las claves y los datos de facturación no van acá.
 
-Última revisión: 10/12/2026 · ORQ (opción A: vigía solo por entrantes, pasadas de GMAIL 12:20 y 16:20).
+Última revisión: 11/12/2026 · ORQ (el fondo de la casilla pasa a CASILLA).
 
 ## Mapa visual para Agustín
 - Wiki "Mapa de tus agentes": https://claude.ai/artifact/JbPz9dWW1EKr3bfQKkVagS (privada). La mantiene ORQ: cuando cambia un agente, un horario o un vencimiento, se actualiza en la consolidación de las 19:37. Fuente en `respaldos/mapa-agentes.html`.
@@ -10,15 +10,15 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 ## Mapa del día (hora de Buenos Aires, desde el 04/12/2026)
 | Hora | Qué | Quién |
 |---|---|---|
-| 8:05 L-V | Arma el briefing y se lo pasa a GMAIL (en feriado, mail aparte) | BRIEFING |
-| 8:20 L-V | Mail "BRIEFING + ARRANQUE DEL DÍA": primero el briefing, después el arranque, todo con el HTML original del briefing (desde el 10/12) | GMAIL |
+| 8:05 L-V | Arma el briefing y se lo pasa a CASILLA (en feriado, mail aparte) | BRIEFING |
+| 8:20 L-V | Mail "BRIEFING + ARRANQUE DEL DÍA": primero el briefing, después el arranque, todo con el HTML original del briefing (desde el 10/12) | CASILLA (desde el 11/12/2026) |
 | 9:25 L-V sin feriados | Mail "Tu día" a cada vendedor (~9:28) | VENTAS (Google Cloud) |
 | 9:47 lun | Plan semanal de LinkedIn (3 borradores al chat) | LINKEDIN |
 | 10:12 jue | Carga de presupuestos de particulares en el Sheet de Davetur, aviso por ADA | PRESUPUESTOS EM |
 | 11:00 a 11:30 jue | Envío de mails desde ventas@davetur.com.ar (Apps Script) | Sheet de Davetur |
 | 11:07 ma, mi, ju | Publicación de LinkedIn (solo posts aprobados) | LINKEDIN |
-| 12:20 y 16:20 L-V | Pasadas de barrido (lo que mandó Agustín, borradores, agenda, BACKLOG, mails no importantes), sin mails; textos de Producto a VIE NEWS | GMAIL (desde el 11/12/2026; antes una sola a las 14:20) |
-| 8:20 a 19:00 L-V | Vigía de la casilla: despierta a GMAIL por mails importantes, por lo que manda Agustín y por cambios del Calendar | Script TELEGRAM · ADA → GMAIL |
+| 12:20 y 16:20 L-V | Pasadas de barrido (lo que mandó Agustín, borradores, agenda, BACKLOG, mails no importantes), sin mails; textos de Producto a VIE NEWS | CASILLA (desde el 11/12/2026; antes una sola de GMAIL a las 14:20) |
+| 8:20 a 19:00 L-V | Vigía de la casilla: despierta a CASILLA por mails importantes (lo enviado y el Calendar viajan con esos avisos) | Script TELEGRAM · ADA → CASILLA |
 | 8:00 a 22:00 L-V | Detector de Tactiq: despierta a MINUTADOR cuando hay una transcripción nueva | Script TELEGRAM · ADA → MINUTADOR |
 | 17:30 vie | Resumen de Newton a Agustín y borrador para Alberto | NEWTON PM |
 | 10:41 L-V | Avisa por ADA si alguien le preguntó algo a Agustín en Trello y lleva más de 48 h sin respuesta | NEWTON PM |
@@ -29,7 +29,7 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 | 19:37 L-V | Control de latidos y consolidación de decisiones/; los viernes, respaldo en Drive | ORQ |
 | 14:53 dom | Control semanal de agentes (tareas reales contra AGENTES.md) | ORQ |
 | Primer día hábil desde el 2 de cada mes, 10:13 | Revisión mensual del sistema (lista sí/no) | ORQ |
-| Por evento | VIE NEWS (cuando GMAIL le pasa los textos de Producto), TELEGRAM (cada mensaje de ADA), REPORTE EM (cuando GMAIL le pasa el reporte) | |
+| Por evento | VIE NEWS (cuando CASILLA le pasa los textos de Producto), TELEGRAM (cada mensaje de ADA), REPORTE EM (cuando CASILLA le pasa el reporte), GMAIL (cuando Agustín le escribe) | |
 
 ## Cuentas
 - Claude: cuenta del Gmail personal de Agustín (en las 2 notebooks y el iPhone). Con la cuenta de VIETUR no se ven las sesiones.
@@ -67,7 +67,7 @@ FUPS, BACKLOG, ROADMAP y MINUTAS viven en la planilla de Google Sheets **"VIETUR
 - Link estándar a un hilo: `https://mail.google.com/mail/?authuser=agustin@vietur.com.ar#all/THREAD_ID`
 - Equivalencias dominio → etiqueta: europamundo.com → Europamundo · tije.travel → TIJE · e2etravelsolutions.com (B2) → TIJE · tauruszone.com → Taurus · abreutours.com → ABREU · nites.travel → Nites · sudameria.com.ar → Sudameria · vemsadmc.com → Vemsa · splendidtravel.info → Splendid (+ "Fam Dubai 20/11/2026") · dubaidet.ae → Of de Turismo Dubai · tucanotours.com.ar → Tucano Tours · reps-group.com → Avis · conexiontravel.com → Conexion Travel · pipeline.es → Orbis · gotravelres.com → Viajes Fama MX · tktravel → TKT Travel · Comunidad VIETUR → Comunidad Vietur · CVs → Curriculums · producto@buscadornewton.com.ar → Eduardo Denuble · pricenavigator/Nemo → Reservas Nemo · Wamos → Wamos · Report → Report · Matías Yaskowiak → su etiqueta · EDUVIE → Eduvie Academia 2026 · erkitech.com.ar → Erkitech.
 - IDs de etiquetas: se sacan con `list_labels` en cada pasada (no se copian acá para que no queden viejos).
-- Permiso de envío del conector de Gmail: queda en "permitido". Lo usan BRIEFING, NEWTON PM, GMAIL y los envíos programados. No se cambia sin avisar a ORQ (el 27/11 un briefing quedó en borrador por esto).
+- Permiso de envío del conector de Gmail: queda en "permitido". Lo usan BRIEFING, NEWTON PM, GMAIL, CASILLA y los envíos programados. No se cambia sin avisar a ORQ (el 27/11 un briefing quedó en borrador por esto).
 - Etiquetas de otros agentes: "VIE NEWS-revisado" (VIE NEWS), "GEA-procesado".
 
 ## Drive
@@ -94,7 +94,7 @@ Cada tipo de mail lo procesa un solo agente. Hoy es solo documentación: los fil
 | Textos de Producto para el newsletter (producto@, producto1@, producto2@, "Textos Resumen Semanal" o "VIE NEWS") | VIE NEWS |
 | Reporte mensual de ventas de Europamundo ("Reporte de Ventas VIETUR (ARGENTINA) del … al …") | REPORTE EM |
 | Lo que hoy usa NEWTON PM | NEWTON PM |
-| Todo lo demás | GMAIL |
+| Todo lo demás | CASILLA (lo procesa) y GMAIL (se lo muestra a Agustín en la bandeja) |
 
 ## Eduvie (desde el 07/12/2026)
 - Apps Script independiente "EDUVIE · Automatización" en la cuenta de Naty (desarrollo@), disparador `tick()` cada 5 min. Mails desde el alias eduvie@ ("Enviar como" de Naty). Código y guía de restauración en `respaldos/eduvie/` (INSTALACION.md). Para editar el script, script.google.com en incógnito con solo la cuenta de Naty.
@@ -144,16 +144,16 @@ VIETUR es mayorista B2B y no le vende al público. Los particulares que cotizan 
 ### Vigía de la casilla (desde el 09/12/2026, opción 1B que eligió Agustín)
 - Corre en el mismo script "TELEGRAM · ADA", con permiso de Gmail solo lectura (`gmail.readonly`, declarado en `appsscript.json`) y el servicio avanzado "Gmail API" (la API REST directa con UrlFetch dio 403 porque el proyecto oculto del script no la tiene habilitada). De lunes a viernes de 8:20 a 19:00 (hora Argentina) mira la casilla de agustin@ cada 2 minutos.
 - Cuenta como importante: mail en Recibidos (sin Promociones, Social, Notificaciones ni Foros, y sin no-reply ni avisos automáticos) que Gmail marcó importante o destacado, o de un remitente de la lista `VIGIA_VIP` (propiedad del script, opcional, direcciones o dominios separados por coma).
-- Si hay algo, deja un comentario de revisión en el PR buzón `agustinkoatz/vietur-bitacora#2` con "ORIGEN: vigia-gmail", los ID de los hilos nuevos ("NUEVOS") y los de los hilos donde Agustín respondió o delegó ("ENVIADOS POR AGUSTÍN", desde el 09/12/2026; no cuenta lo que se manda solo a sí mismo), sin asuntos ni contenido. Eso despierta a la sesión GMAIL, suscrita a ese PR. Como mucho un aviso cada 5 minutos (junta lo que entre) y 60 por día (desde el 09/12/2026); pasado el tope, lo que siga queda para la pasada siguiente.
-- Ignorados (desde el 09/12/2026): sección "IGNORAR:" de la descripción del PR #2, una línea "- texto" por regla. Si el texto aparece en "remitente | asunto" (sin distinguir mayúsculas), ese mail no despierta a GMAIL. El script la relee cada 15 minutos y guarda la última buena en la propiedad VIGIA_IGNORAR. La mantiene ORQ sin pedir OK a Agustín. Primera lista aprobada por Agustín el 09/12/2026 (`decisiones/2026-12-09_1700_orq.md`): respuestas de Calendar, pedidos de newsletter, el diseñador de newsletter, envíos masivos, reportes internos diarios (ingresos y tipo de cambio) y ventas en frío de software. Las ventas en frío no se pueden detectar en general: GMAIL le pasa a ORQ el dominio de cada una nueva y ORQ lo suma. Los ignorados igual quedan en Recibidos y GMAIL los ve en el Arranque y en la pasada.
-- Desde el 10/12/2026 a las 15:05 (opción A, `decisiones/2026-12-10_1500_orq.md`, código pegado por Agustín): solo los mails importantes entrantes despiertan a GMAIL. Lo ENVIADO por Agustín y los cambios de su Calendar viajan en las líneas "ENVIADOS" y "CALENDAR" del próximo aviso por un mail importante; si no hay ninguno, los toman el Arranque y las pasadas de 12:20 y 16:20.
+- Si hay algo, deja un comentario de revisión en el PR buzón `agustinkoatz/vietur-bitacora#2` con "ORIGEN: vigia-gmail", los ID de los hilos nuevos ("NUEVOS") y los de los hilos donde Agustín respondió o delegó ("ENVIADOS POR AGUSTÍN", desde el 09/12/2026; no cuenta lo que se manda solo a sí mismo), sin asuntos ni contenido. Eso despierta a la sesión CASILLA (desde el 11/12/2026; antes GMAIL), suscrita a ese PR. Como mucho un aviso cada 5 minutos (junta lo que entre) y 60 por día (desde el 09/12/2026); pasado el tope, lo que siga queda para la pasada siguiente.
+- Ignorados (desde el 09/12/2026): sección "IGNORAR:" de la descripción del PR #2, una línea "- texto" por regla. Si el texto aparece en "remitente | asunto" (sin distinguir mayúsculas), ese mail no despierta a CASILLA. El script la relee cada 15 minutos y guarda la última buena en la propiedad VIGIA_IGNORAR. La mantiene ORQ sin pedir OK a Agustín. Primera lista aprobada por Agustín el 09/12/2026 (`decisiones/2026-12-09_1700_orq.md`): respuestas de Calendar, pedidos de newsletter, el diseñador de newsletter, envíos masivos, reportes internos diarios (ingresos y tipo de cambio) y ventas en frío de software. Las ventas en frío no se pueden detectar en general: CASILLA (o GMAIL) le pasa a ORQ el dominio de cada una nueva y ORQ lo suma. Los ignorados igual quedan en Recibidos y CASILLA los ve en el Arranque y en las pasadas.
+- Desde el 10/12/2026 a las 15:05 (opción A, `decisiones/2026-12-10_1500_orq.md`, código pegado por Agustín): solo los mails importantes entrantes despiertan a la sesión suscrita (CASILLA desde el 11/12/2026). Lo ENVIADO por Agustín y los cambios de su Calendar viajan en las líneas "ENVIADOS" y "CALENDAR" del próximo aviso por un mail importante; si no hay ninguno, los toman el Arranque y las pasadas de 12:20 y 16:20.
 
 ### Detector de Tactiq (MINUTADOR por evento, desde el 10/12/2026)
 - El mismo script mira la carpeta "Tactiq Transcription" de Drive (solo lectura) L-V de 8:00 a 22:00, cada 5 minutos. Cuando un Doc nuevo lleva 10 minutos sin cambios (la reunión terminó), deja en el PR buzón `agustinkoatz/vietur-bitacora#3` un comentario "ORIGEN: tactiq" con el ID del Doc, sin contenido. La sesión MINUTADOR está suscrita a ese PR y minuta esa reunión. La primera corrida marca como vistos los Docs que ya estaban. Si falla 3 veces seguidas, avisa por ADA ("TACTIQ: ..."). Para probar a mano: función `probarTactiq`.
-- MINUTADOR ya no tiene revisiones programadas (detector probado el 10/12/2026). "minutá la de recién" por ADA sigue igual. La lista de reuniones sin minuta de la sección AYER del Arranque la arma GMAIL desde el Calendar y la pestaña MINUTAS.
-- Lo que el vigía no ve (borradores, agenda, Tablero, mails no importantes) lo barren las pasadas de GMAIL de las 12:20 y 16:20 (desde el 11/12/2026). Su salud la controla ORQ en la consolidación de las 19:37.
-- No mira fines de semana ni de noche (lo cubre el Arranque). No sabe de feriados: ese día GMAIL ignora los avisos. Si falla 3 veces seguidas, avisa por ADA ("VIGÍA: ...").
-- Cuando GMAIL se renueva, la sesión vieja se desuscribe del PR #2 y la nueva se suscribe (paso 4 y 5 de la renovación).
+- MINUTADOR ya no tiene revisiones programadas (detector probado el 10/12/2026). "minutá la de recién" por ADA sigue igual. La lista de reuniones sin minuta de la sección AYER del Arranque la arma CASILLA desde el Calendar y la pestaña MINUTAS.
+- Lo que el vigía no ve (borradores, agenda, Tablero, mails no importantes) lo barren las pasadas de CASILLA de las 12:20 y 16:20 (desde el 11/12/2026). Su salud la controla ORQ en la consolidación de las 19:37.
+- No mira fines de semana ni de noche (lo cubre el Arranque). No sabe de feriados: ese día CASILLA ignora los avisos. Si falla 3 veces seguidas, avisa por ADA ("VIGÍA: ...").
+- Cuando CASILLA se renueva, la sesión vieja se desuscribe del PR #2 y la nueva se suscribe.
 
 ## Gerente de Ventas en Google Cloud
 - Proyecto `vietur-gerente-ventas` (us-central1). Cloud Scheduler `resumen-diario-1830` → Cloud Run job `resumen-diario`. Cloud Scheduler `manana-vendedores-0925` → Cloud Run job `manana-vendedores` (misma imagen, `--manana --enviar`). Datos en `gs://vietur-gerente-ventas-datos` (nunca en GitHub).
@@ -167,12 +167,12 @@ VIETUR es mayorista B2B y no le vende al público. Los particulares que cotizan 
 - ~21/02/2027: fin de la prueba gratuita de Google Cloud. Avisar antes para "activar cuenta completa".
 - 18/01/2027: aviso del vencimiento del token de LinkedIn (vence ~28/01/2027). Agustín tiene que renovarlo con su login.
 - 18/12/2026 19:00: corte de VIE NEWS. Criterio (Agustín, 04/12/2026): cantidad de correcciones que Producto aceptó.
-- 12/12/2026: renovación de ORQ. 11/12: GMAIL (desde ahí cada 10 días). 14/12: NEWTON PM. 21/12: VIE NEWS si sigue. 07/01/2027: REPORTE EM y fecha para EDUVIE. NEWTON PROV: después de su primer envío real.
+- 12/12/2026: renovación de ORQ. 21/12: GMAIL y CASILLA (cada 10 días). 14/12: NEWTON PM. 21/12: VIE NEWS si sigue. 07/01/2027: REPORTE EM y fecha para EDUVIE. NEWTON PROV: después de su primer envío real.
 - 31/01/2027: decidir la facturación de Google Cloud para VENTAS (la prueba vence ~21/02/2027).
 - Enero 2027: confirmar la lista de feriados de 2027 contra argentina.gob.ar.
 - 04/01/2027: primera revisión mensual del sistema (primer día hábil desde el 02/01).
 - ~03/12/2027: vence el token de GitHub "ADA Telegram" (Agustín le puso un año). Avisar en noviembre 2027 para renovarlo y cargarlo en las propiedades del script.
-- Día 1 a 5 de cada mes: llega el reporte de ventas de Europamundo (GMAIL lo detecta y se lo pasa a REPORTE EM).
+- Día 1 a 5 de cada mes: llega el reporte de ventas de Europamundo (CASILLA lo detecta y se lo pasa a REPORTE EM).
 
 ## Feriados
 Días en que VIETUR no trabaja (Agustín, 04/12/2026). Las tareas de días hábiles los leen de acá.

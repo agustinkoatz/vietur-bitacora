@@ -1,9 +1,10 @@
 {
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "roles": {
   "ORQ": "presidente: cambia todo el sistema por orden de Agustín",
-  "GMAIL": "CEO: trabajo diario con Agustín, todo menos cambiar el sistema",
-  "resto": "solo su función"
+  "GMAIL": "CEO y mesa de trabajo de Agustín (bandeja, ping-pong, borradores); sin tareas ni vigía",
+  "resto": "solo su función",
+  "CASILLA": "fondo de la casilla: vigía, Arranque, pasadas, FUP y Tablero; no habla con Agustín"
  },
  "agentes": {
   "ORQ": {
@@ -26,33 +27,48 @@
     ],
     [
      "trig_01299fivC5bD8k1LcQxuvnb9",
-     "24/12 07:43",
-     "renovación de GMAIL"
+     "21/12 07:43 (cada 10 días)",
+     "renovación de GMAIL y CASILLA"
     ]
    ]
   },
   "GMAIL": {
-   "sesion": "session_01Pa7M7h6GVyJzXSH4xeCxoC",
+   "sesion": "session_01Pa7M7ev4H754wHq9e8SQCS",
+   "tareas": []
+  },
+  "CASILLA": {
+   "sesion": "session_01Pa7M7hRgZA5wn6766EgVqD",
    "tareas": [
     [
-     "trig_01LAPp14Cjj1pdDRngajb7e6",
+     "trig_01HAEQHGkDQkUCWj64DDAucE",
      "L-V 8:20",
      "BRIEFING + ARRANQUE DEL DÍA (briefing primero, HTML original)"
     ],
     [
-     "trig_01SbR5NhSRei6iNmReGSXpVo",
-     "L-V 14:20",
+     "trig_01SmnX1sChqM3QmEjcEwtKaK",
+     "L-V 12:20",
      "pasada de barrido"
+    ],
+    [
+     "trig_01BeDqDELDAKzYSqXxdnqUDF",
+     "L-V 16:20",
+     "pasada de barrido"
+    ],
+    [
+     "trig_01TEEUH9NFJfdCNQM8dZiysn",
+     "11/12 15:00",
+     "envío programado a Vanesa (The Jury Experience)"
     ]
-   ]
+   ],
+   "pr": "#2 vigía"
   },
   "BRIEFING": {
    "sesion": "session_01Pa7M7gHiJ319EMBtzSQ75M",
    "tareas": [
     [
-     "trig_01GsdWzuDzdsteuTEMfDfCWo",
+     "trig_015dKD8NrgTrAzVbpdxiVgic",
      "L-V 8:05",
-     "briefing → GMAIL; feriado mail"
+     "briefing → CASILLA; feriado mail"
     ]
    ]
   },
@@ -100,7 +116,7 @@
      "corte"
     ]
    ],
-   "por_evento": "GMAIL le pasa los textos de Producto"
+   "por_evento": "CASILLA le pasa los textos de Producto"
   },
   "LINKEDIN": {
    "sesion": "session_01Pa7M7f7sSUjKEveLDpG6Ao",
@@ -135,7 +151,7 @@
   "REPORTE EM": {
    "sesion": "session_01Pa7M7iN7GeaRqEvm1b6nBL",
    "tareas": [],
-   "por_evento": "GMAIL le pasa el reporte"
+   "por_evento": "CASILLA le pasa el reporte"
   },
   "EDUVIE": {
    "sesion": "session_01Pa7M7gxaPZPw6rF3DnVNtV",
@@ -169,10 +185,10 @@
   }
  },
  "flujos": [
-  "BRIEFING → GMAIL (briefing, 8:05)",
-  "MINUTADOR → GMAIL (accionables; lista 18:10 para el Arranque del día siguiente)",
-  "GMAIL → VIE NEWS (textos de Producto)",
-  "GMAIL → REPORTE EM (reporte de Europamundo)",
+  "BRIEFING → CASILLA (briefing, 8:05)",
+  "MINUTADOR → CASILLA (accionables)",
+  "CASILLA → VIE NEWS (textos de Producto)",
+  "CASILLA → REPORTE EM (reporte de Europamundo)",
   "NEWTON PM → NEWTON PROV (novedades generales del mes)",
   "TELEGRAM → todos (mensajes de Agustín)",
   "todos → Agustín por ADA (sin push)",
