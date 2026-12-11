@@ -38,3 +38,6 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 11:21 · Lucas Klenk (Viajes Fama): Abreu ya anda, pero al cliente también le aparece ONVIA en la marca blanca y pregunta qué es y si hay que sacarlo. Le toca a Agustín contestar o pasárselo a Edu. Queda en Recibidos.
 - 11:27 · YouHodler (Vincent Pache) ofrece pagos con cripto para Newton: venta en frío. Queda en Recibidos; dominio pasado a ORQ para IGNORAR.
 - 11:43 · Abril agradeció la liquidación de noviembre (hilo "Fc Noviembre"). Informativo, queda en Recibidos. Calendar: cambió el evento de LADEVI de hoy 11:30.
+- 11:49 · Abril mandó su factura de noviembre a Patricia (vos en copia). Informativo.
+- 11:49 · Comunidad: dos canjes nuevos de margaritaluquedelcerro (parlante bluetooth 128.000 pts y set matero 88.000 pts). Se suma al de LUCIABUDA de ayer.
+- 11:49 · Clientify (Viviana Manrique), venta en frío de CRM/WhatsApp, 3er mail "cierro por aquí". Dominio pasado a ORQ para IGNORAR.
