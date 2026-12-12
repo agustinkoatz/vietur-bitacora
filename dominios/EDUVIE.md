@@ -2,7 +2,7 @@
 
 Agente creado el 07/12/2026 por orden de Agustín (chat de ORQ). Reglas propias del agente. Lo mantiene ORQ; el agente registra sus decisiones en `decisiones/`.
 
-Última revisión: 10/12/2026 · ORQ (resumen de cada Eduvie a agustin@).
+Última revisión: 12/12/2026 · ORQ (relevamiento de fin de semana: correcciones que marcó el agente).
 
 ## Qué hace
 - Arma y opera la automatización de los Eduvie: las capacitaciones por Zoom a agencias, desde la cuenta de info@, numeradas (van por la N° 1078), con 50 a 90 inscriptos cada una.
@@ -11,7 +11,7 @@ Agente creado el 07/12/2026 por orden de Agustín (chat de ORQ). Reglas propias 
   2. Al inscribirse, invitación automática de Google Calendar con el link de Zoom. Los invitados no se ven entre sí porque son agencias competidoras. Además, recordatorios por mail antes del evento.
   3. Al terminar, encuesta corta. A quien la aprueba le llega por mail el certificado PDF con su nombre y los datos del Eduvie.
   4. Todo sale desde eduvie@vietur.com.ar, alias de la casilla de Natalia Godino (desarrollo@).
-- Plantilla del certificado: PDF con campos "Nombre", "Texto capacitacion" y "Fecha" (562x357 pt), adjunto "Certificado de participación Eduvie.pdf" del mail de Agustín a Naty del 10/08/2026 (messageId 19fec22abaee71c6). El texto fijo dice "De participacion" sin tilde.
+- Plantilla original del certificado (2026, reemplazada por la de Slides con N° de Eduvie, ver más abajo y SISTEMA.md): PDF con campos "Nombre", "Texto capacitacion" y "Fecha" (562x357 pt), adjunto "Certificado de participación Eduvie.pdf" del mail de Agustín a Naty del 10/08/2026 (messageId 19fec22abaee71c6). El texto fijo dice "De participacion" sin tilde.
 - Recomendación de GMAIL, aceptada por Agustín en lo de Forms: script en una planilla de Google, como el de Davetur. Gratis y no depende de Claude.
 
 ## Cómo quedó (en producción desde el 07/12/2026; decisiones/2026-12-07_1754 a _1935_eduvie.md)

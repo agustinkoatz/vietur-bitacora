@@ -2,7 +2,7 @@
 
 Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Tactiq desde el 03/12/2026; antes Fathom), la guarda como Google Doc en la carpeta "Minutas" de Drive, con una fila en la pestaña MINUTAS del Tablero, y le pasa los accionables a CASILLA. IDs en `SISTEMA.md`.
 
-Última revisión: 11/12/2026 · ORQ (accionables a CASILLA).
+Última revisión: 12/12/2026 · ORQ (relevamiento de fin de semana: correcciones que marcó el agente).
 
 ## Herramienta (desde el 03/12/2026)
 - Tactiq: extensión de Chrome sin bot, instalada por Agustín, con acceso a Calendar y Drive. Transcribe los subtítulos de Meet y guarda cada transcripción como Google Doc en la carpeta "Tactiq Transcription" de Drive. MINUTADOR lee los Docs desde ahí.
@@ -50,8 +50,8 @@ Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Ta
 - No se crea fila en MINUTAS para esta reunión.
 
 ## Cuándo minuta (desde el 10/12/2026, por evento)
-- Solo cuando hay una reunión: lo despierta el detector de Tactiq del script de Google con un comentario "ORIGEN: tactiq" en el PR buzón `vietur-bitacora#3` (SISTEMA.md → Detector de Tactiq), o Agustín por ADA ("minutá la de recién" o un dictado). Sin revisiones programadas (Agustín, 09/12/2026: "me rompe las bolas las revisiones programadas de minutador"). Procedimiento en `prompts/minutador_por_evento.md`. La lista de reuniones sin minuta para el Arranque la arma GMAIL.
-- Las reuniones presenciales que Agustín dicta por chat también van a MINUTAS, con la aclaración "presencial, dictada por Agustín" y sin Grabación. Los accionables pasan igual a GMAIL. La Reunión Gerencial de los jueves sigue yendo a Drive.
+- Solo cuando hay una reunión: lo despierta el detector de Tactiq del script de Google con un comentario "ORIGEN: tactiq" en el PR buzón `vietur-bitacora#3` (SISTEMA.md → Detector de Tactiq), o Agustín por ADA ("minutá la de recién" o un dictado). Sin revisiones programadas (Agustín, 09/12/2026: "me rompe las bolas las revisiones programadas de minutador"). Procedimiento en `prompts/minutador_por_evento.md`. La lista de reuniones sin minuta para el Arranque la arma CASILLA.
+- Las reuniones presenciales que Agustín dicta por chat también van a MINUTAS, con la aclaración "presencial, dictada por Agustín" y sin Grabación. Los accionables pasan igual a CASILLA. La Reunión Gerencial de los jueves sigue yendo a Drive.
 
 ## Pendientes y riesgos
 - Sin reportes cuando no hubo reuniones nuevas.
@@ -60,7 +60,7 @@ Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Ta
 - Las minutas dictadas que llegan por TELEGRAM valen como pedido de Agustín.
 
 ## Desde el 04/12/2026 (reestructuración, orden de Agustín)
-- Roles: ORQ presidente, GMAIL CEO, cada uno de los demás solo su función (AGENTES.md → Roles).
+- Roles: ORQ presidente, GMAIL CEO (mesa de Agustín), CASILLA el fondo de la casilla, cada uno de los demás solo su función (AGENTES.md → Roles).
 - Arranque: REGLAS_VIGENTES.md + archivos de decisiones/ posteriores a decisiones/_consolidado_hasta.txt.
 - Decisiones nuevas: un archivo en decisiones/ (AAAA-MM-DD_HHMM_agente.md, con origen, cita textual y tipo). DECISIONES.md quedó congelado.
 - Pases a otro agente: send_message directo. Ningún aviso por push, todo por ADA.
