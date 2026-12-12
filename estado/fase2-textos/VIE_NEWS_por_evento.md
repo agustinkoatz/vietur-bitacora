@@ -1,6 +1,6 @@
 # VIE NEWS por evento (desde el 04/12/2026)
 
-Reestructuración autorizada por Agustín el 04/12/2026: VIE NEWS deja de tener tareas programadas (la de los viernes cada hora, trig_01NhZnKRN4cFdnCydfV7BBQH, y su reactivación trig_01D7aRgd8pFiGZDEqNqsLRc7 quedaron borradas). Desde el 11/12/2026 CASILLA (id vigente en estado/sesiones.json; se renueva cada día hábil), el agente de fondo de la casilla, detecta los textos de Producto y se los pasa a VIE NEWS por mensaje directo (antes lo hacía GMAIL), con remitente, asunto, fecha, threadId y messageId). Ese mensaje es el disparo.
+Reestructuración autorizada por Agustín el 04/12/2026: VIE NEWS deja de tener tareas programadas (la de los viernes cada hora, trig_01NhZnKRN4cFdnCydfV7BBQH, y su reactivación trig_01D7aRgd8pFiGZDEqNqsLRc7 quedaron borradas). Desde el 11/12/2026 CASILLA (id vigente en estado/sesiones.json; se renueva cada día hábil), el agente de fondo de la casilla, detecta los textos de Producto y se los pasa a VIE NEWS por mensaje directo (antes lo hacía GMAIL), con remitente, asunto, fecha, threadId y messageId. Ese mensaje es el disparo.
 
 ## Qué hace VIE NEWS cuando llega el aviso de los textos
 Respondé en español rioplatense, directo, profesional, sin relleno ni emojis.
