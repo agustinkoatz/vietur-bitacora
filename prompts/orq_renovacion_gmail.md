@@ -1,7 +1,7 @@
 # ORQ · Renovación de GMAIL (cada 10 días)
 
-- ID: `trig_01299fivC5bD8k1LcQxuvnb9` · tarea de una sola vez que se reprograma sola cada 10 días a las 07:13 (Buenos Aires) · sesión ORQ. Próxima: lunes 21/12/2026.
-- Desde el 11/12/2026 es solo para GMAIL: CASILLA tiene renovación diaria (`trig_012EwYuYuzpZiFy35Gfsbuot`, copia en prompts/trig_012EwYuYuzpZiFy35Gfsbuot_orq_renovacion_casilla.md).
+- ID: `trig_01V7QxAkgKQHka1KMH1g6uRF` · tarea de una sola vez que se reprograma sola cada 10 días a las 07:13 (Buenos Aires) · sesión ORQ. Próxima: lunes 21/12/2026.
+- Desde el 11/12/2026 es solo para GMAIL: CASILLA tiene renovación diaria (`trig_01NGLGAAacQmcXsWZe77snpL`, copia en prompts/trig_01NGLGAAacQmcXsWZe77snpL_orq_renovacion_casilla.md).
 - Texto vigente (12/12/2026):
 
 [ORQ · RENOVACIÓN DE GMAIL, CADA 10 DÍAS] Aprobado por Agustín (renovación cada 10 días, decisiones/2026-12-10_1000_orq.md; autorización permanente en REGLAS_VIGENTES.md). CASILLA tiene su propia renovación diaria a las 07:43 (decisiones/2026-12-11_2100_orq.md): esta tarea es solo para GMAIL. No se le vuelve a pedir OK.

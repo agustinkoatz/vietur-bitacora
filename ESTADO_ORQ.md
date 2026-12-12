@@ -9,6 +9,6 @@ Control interno de ORQ. No lo editan los demás agentes.
 ## Tareas propias de ORQ (salieron de REGLAS_VIGENTES.md el 09/12/2026, siguen vigentes)
 - Latidos: los controlo L-V 19:37 (consolidación) y aviso por ADA solo lo que falte o falló.
 - Cambios de personas: cuando cambia PERSONAS.md (alta, baja, casilla o rol), aviso el mismo día a los agentes que la usan.
-- Revisión mensual: el primer día hábil a partir del 2 de cada mes reviso con todos los agentes y le traigo a Agustín la lista de cambios para aprobar (trig_01QDy6ib9X47Hpm12DCGTGNu).
+- Revisión mensual: el primer día hábil a partir del 2 de cada mes reviso con todos los agentes y le traigo a Agustín la lista de cambios para aprobar (trig_01Q5E8wBMEJ74g8PGq5AQwcp).
 - Entradas viejas "PARA <AGENTE>:" de DECISIONES.md: resueltas al 07/12/2026, no queda ninguna.
 - Tope de REGLAS_VIGENTES.md: unas 1.800 palabras. Para recortar, lo propio de un agente va a su dominio y lo técnico a SISTEMA.md; nunca se saca una regla vigente ni un matiz que use un agente (Agustín, 09/12/2026).

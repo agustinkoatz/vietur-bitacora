@@ -4,16 +4,16 @@ Escrito por la sesión vieja de ORQ (session_01Pa7M7i8kbivcgUX2CUsG3j) para la n
 
 ## Cómo está el sistema (semana del 07 al 11/12)
 - GMAIL se partió el 11/12 en GMAIL (mesa de Agustín, sin tareas) y CASILLA (fondo: vigía, Arranque 8:20, pasadas 12:20 y 16:20). A Agustín le gustó cómo quedó ("hoy pude trabajar bien con Gmail").
-- CASILLA se renueva cada día hábil a las 07:43 (tarea de ORQ trig_012EwYuYuzpZiFy35Gfsbuot) desde el lunes 14/12; sus tareas son cortas y apuntan a prompts/casilla_arranque.md y prompts/casilla_pasada.md. GMAIL se renueva cada 10 días a las 07:13 (trig_01299fivC5bD8k1LcQxuvnb9, próxima 21/12).
+- CASILLA se renueva cada día hábil a las 07:43 (tarea de ORQ trig_01NGLGAAacQmcXsWZe77snpL) desde el lunes 14/12; sus tareas son cortas y apuntan a prompts/casilla_arranque.md y prompts/casilla_pasada.md. GMAIL se renueva cada 10 días a las 07:13 (trig_01V7QxAkgKQHka1KMH1g6uRF, próxima 21/12).
 - Los ids vigentes de ORQ, GMAIL y CASILLA están en estado/sesiones.json. Todos los agentes los leen de ahí.
 - Vigía: despierta a CASILLA como mucho cada 30 minutos (Agustín cambió la línea del script el 11/12).
 - ADA: el nombre del agente al principio alcanza, sin signo (VENTAS, CASILLA y TELEGRAM sin signo solo en mayúsculas o con @). Probado OK el 11/12.
 
 ## Pendientes con fecha
-- Lunes 14/12: primera renovación diaria de CASILLA (07:43) y renovación de NEWTON PM (09:13, trig_01J3p4rJYaPVkFa6FzTKJeGB). En la consolidación del 14/12, mirar que la renovación de CASILLA haya salido bien (latido orq-renovacion-casilla) y que el vigía despierte como mucho cada 30 minutos.
+- Lunes 14/12: primera renovación diaria de CASILLA (07:43) y renovación de NEWTON PM (09:13, trig_01TrvbZN8ohT6Ht911HaCHAi). En la consolidación del 14/12, mirar que la renovación de CASILLA haya salido bien (latido orq-renovacion-casilla) y que el vigía despierte como mucho cada 30 minutos.
 - Viernes 18/12: la consolidación le pasa a Agustín por ADA el resumen de consumo de GMAIL y CASILLA (paso 9f). Contexto: el 11/12 CASILLA gastó ~USD 84 de referencia con 59 despertadas y 761k de contexto; con renovación diaria y vigía cada 30 se esperaba bajar a 25-35 por día. Si no bajó, proponer pasar CASILLA a Sonnet (Agustín todavía no lo vio; se le mencionó como tercera palanca).
-- 18/12 19:00: corte de VIE NEWS (tarea de VIE NEWS). 21/12: renovación de VIE NEWS si sigue (trig_019kv8MbM7gJea91A2D7GPTc).
-- 02/01/2027: revisión mensual (trig_01QDy6ib9X47Hpm12DCGTGNu). 07/01/2027: renovar REPORTE EM y fecha para EDUVIE (trig_01ATZ78hwq3tzkW7aufBevXt).
+- 18/12 19:00: corte de VIE NEWS (tarea de VIE NEWS). 21/12: renovación de VIE NEWS si sigue (trig_01QCZts6UALT8PH84DeoiRmb).
+- 02/01/2027: revisión mensual (trig_01Q5E8wBMEJ74g8PGq5AQwcp). 07/01/2027: renovar REPORTE EM y fecha para EDUVIE (trig_0125ibAsFqwf1sY9RhR49WPc).
 
 ## Lo que sé y no está escrito en otro lado
 - La wiki (respaldos/mapa-agentes.html, https://claude.ai/artifact/JbPz9dWW1EKr3bfQKkVagS) ahora es un organigrama ilustrado con puestos de empresa y una historieta de 8 viñetas. A Agustín le encantó. El mapa de estaciones y el manual largo no le servían: no volver a eso. Si cambia un agente o un horario, actualizar los arrays P, A y V del script.

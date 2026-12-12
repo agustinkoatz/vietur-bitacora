@@ -1,6 +1,6 @@
 # ORQ · Renovación diaria de CASILLA
 
-- ID: `trig_012EwYuYuzpZiFy35Gfsbuot` · L-V 07:43 (Buenos Aires) · sesión ORQ · desde el 14/12/2026 (Agustín, 11/12/2026, decisiones/2026-12-11_2100_orq.md).
+- ID: `trig_01NGLGAAacQmcXsWZe77snpL` · L-V 07:43 (Buenos Aires) · sesión ORQ · desde el 14/12/2026 (Agustín, 11/12/2026, decisiones/2026-12-11_2100_orq.md).
 - Texto vigente (12/12/2026):
 
 [ORQ · RENOVACIÓN DIARIA DE CASILLA · L-V 07:43] Aprobado por Agustín el 11/12/2026 ("dale, aplicá la renovación diaria y el vigía cada 30", decisiones/2026-12-11_2100_orq.md) para bajar el consumo: CASILLA arranca cada día con el contexto vacío. No se le vuelve a pedir OK. Tiene que quedar listo antes de las 8:05 (briefing).

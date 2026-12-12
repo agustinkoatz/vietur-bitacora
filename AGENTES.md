@@ -9,7 +9,7 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 
 | Nombre | Agente | Sesión |
 |---|---|---|
-| ORQ | Orquestador | `session_01Pa7M7i8kbivcgUX2CUsG3j` |
+| ORQ | Orquestador | `session_01Pa7M7eehZMCAGajqUgpcYP` |
 | GMAIL | Mesa de trabajo de Agustín: bandeja, ping-pong, borradores y mails a su nombre | `session_01Pa7M7ev4H754wHq9e8SQCS` |
 | CASILLA | Fondo de la casilla: vigía, Arranque, pasadas, FUP y Tablero (no habla con Agustín) | `session_01Pa7M7hRgZA5wn6766EgVqD` |
 | VENTAS | Gerente de Ventas IA | `session_01Pa7M7giud2ZzZRiPExnU1u` |
@@ -56,27 +56,27 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 
 ### ORQ · Orquestador
 - **Qué hace:** coordina a los agentes, mantiene la bitácora y este registro. No hace el trabajo de otro agente.
-- **Dónde corre:** sesión `session_01Pa7M7i8kbivcgUX2CUsG3j` ("ORQ").
+- **Dónde corre:** sesión `session_01Pa7M7eehZMCAGajqUgpcYP` ("ORQ", desde el 12/12/2026). Reemplazó a `session_01Pa7M7i8kbivcgUX2CUsG3j` (archivada el 12/12). Traspaso en `estado/TRASPASO_ORQ_2026-12-12.md`.
 - **Tareas programadas** (todas en su sesión):
-  - "ORQ · Consolidación diaria de la bitácora" · `trig_01AR9c6XSL4TvSUBXc2r4LGT` · L-V 19:37. Primero controla los latidos del día (avisa por ADA solo lo que falte o falló) y la salud del vigía de la casilla (desde el 09/12/2026), después pasa las decisiones/ nuevas a reglas y dominios. Los viernes termina con el respaldo en Drive.
-  - "ORQ · Control semanal de agentes (domingo)" · `trig_01HL5aAEiyJuVvLcQLPRUCNJ` · domingos 14:53. Compara las tareas reales contra este archivo y revisa latidos de la semana; resultado por chat y ADA.
-  - "ORQ · Renovación de GMAIL (cada 10 días)" · una sola vez, se reprograma sola · próxima viernes 11/12/2026 07:43 (`trig_01299fivC5bD8k1LcQxuvnb9`).
-  - "ORQ · Revisión mensual del sistema de agentes" · `trig_01QDy6ib9X47Hpm12DCGTGNu` · primer día hábil desde el 2 de cada mes, 10:13 (la tarea dispara el 2 y, si no es hábil, se reprograma al siguiente hábil). Consulta a los agentes y le trae a Agustín la lista de cambios para aprobar sí/no. Primera: 04/01/2027.
-  - Seguimiento de la reestructuración (una sola vez): 11/12 20:15 viernes (`trig_0181ee18LTusFYV4JaLiLVge`).
-  - Renovaciones aprobadas el 09/12/2026 (una sola vez cada una, `prompts/orq_renovar_sesion.md`): ORQ 12/12 10:13 (`trig_01YMWPEnMcD3qFT6zYqPKNta`), NEWTON PM 14/12 09:13 (`trig_01J3p4rJYaPVkFa6FzTKJeGB`), VIE NEWS 21/12 09:13 (`trig_019kv8MbM7gJea91A2D7GPTc`), REPORTE EM y EDUVIE 07/01/2027 10:13 (`trig_01ATZ78hwq3tzkW7aufBevXt`). TELEGRAM, BRIEFING y LINKEDIN ya renovadas el 10/12/2026.
+  - "ORQ · Consolidación diaria de la bitácora" · `trig_01PzreCS4qRyNCJ37FZP17C6` · L-V 19:37. Primero controla los latidos del día (avisa por ADA solo lo que falte o falló) y la salud del vigía de la casilla (desde el 09/12/2026), después pasa las decisiones/ nuevas a reglas y dominios. Los viernes termina con el respaldo en Drive.
+  - "ORQ · Control semanal de agentes (domingo)" · `trig_01Vp9rDQzp9uRQha4H4iE3qp` · domingos 14:53. Compara las tareas reales contra este archivo y revisa latidos de la semana; resultado por chat y ADA.
+  - "ORQ · Renovación de GMAIL (cada 10 días)" · una sola vez, se reprograma sola · próxima lunes 21/12/2026 07:13 (`trig_01V7QxAkgKQHka1KMH1g6uRF`).
+  - "ORQ · Revisión mensual del sistema de agentes" · `trig_01Q5E8wBMEJ74g8PGq5AQwcp` · primer día hábil desde el 2 de cada mes, 10:13 (la tarea dispara el 2 y, si no es hábil, se reprograma al siguiente hábil). Consulta a los agentes y le trae a Agustín la lista de cambios para aprobar sí/no. Primera: 04/01/2027.
+  - "ORQ · Renovación diaria de CASILLA" · `trig_01NGLGAAacQmcXsWZe77snpL` · L-V 07:43 (ver CASILLA).
+  - Renovaciones aprobadas el 09/12/2026 (una sola vez cada una, `prompts/orq_renovar_sesion.md`): NEWTON PM 14/12 09:13 (`trig_01TrvbZN8ohT6Ht911HaCHAi`), VIE NEWS 21/12 09:13 (`trig_01QCZts6UALT8PH84DeoiRmb`), REPORTE EM y EDUVIE 07/01/2027 10:13 (`trig_0125ibAsFqwf1sY9RhR49WPc`). TELEGRAM, BRIEFING y LINKEDIN renovadas el 10/12/2026; ORQ el 12/12/2026.
 - **Permisos y límites:** presidente del sistema (ver Roles). Escribe en `vietur-bitacora` y cambia horarios, estado y texto de las tareas de todos. Las instrucciones de una tarea atada a otra sesión se las manda al agente para que las aplique desde su sesión.
 
 ### GMAIL · mesa de trabajo de Agustín (desde el 11/12/2026)
 - **Qué hace:** es el chat donde Agustín trabaja sus mails: "bandeja" (lista numerada en vivo), ping-pong, borradores y mails a su nombre (con su OK), "anotá"/"BACKLOG:" que llegan por ADA, respuestas a "Te esperan". No tiene tareas programadas ni lo despierta el vigía (decisiones/2026-12-10_1730_orq.md).
 - **Dónde corre:** sesión `session_01Pa7M7ev4H754wHq9e8SQCS` ("GMAIL", desde el 11/12/2026). Reemplazó a `session_01Pa7M7h6GVyJzXSH4xeCxoC` (GMAIL 04/12 al 10/12, archivada el 11/12). Traspaso en `estado/gmail/traspaso.md`.
-- **Renovación:** cada 10 días a las 07:13 la hace ORQ (`trig_01299fivC5bD8k1LcQxuvnb9`, próxima lunes 21/12/2026). Procedimiento en `prompts/orq_renovacion_gmail.md`. Id vigente en `estado/sesiones.json`.
+- **Renovación:** cada 10 días a las 07:13 la hace ORQ (`trig_01V7QxAkgKQHka1KMH1g6uRF`, próxima lunes 21/12/2026). Procedimiento en `prompts/orq_renovacion_gmail.md`. Id vigente en `estado/sesiones.json`.
 - **Memoria:** `dominios/GMAIL.md` ("Dos chats", "Bandeja", "Pingpong", "Envíos a pedido" y las secciones de criterio). Repo `vietur-bitacora` (lee todo; escribe en `decisiones/` y `estado/`).
 - **Nunca:** mandar un mail sin el OK de Agustín (salvo texto dictado literal con "mandalo así"), archivar mails del equipo, tocar Google Tasks.
 
 ### CASILLA · agente de fondo de la casilla (desde el 11/12/2026)
 - **Qué hace:** procesa Recibidos y Enviados de agustin@vietur.com.ar, carga y sigue FUP en el Tablero, rueda recurrentes de BACKLOG, cruza Calendar, revisa borradores, manda el mail "BRIEFING + ARRANQUE DEL DÍA", recibe el briefing de BRIEFING y los accionables de MINUTADOR, pasa el reporte de Europamundo a REPORTE EM y los textos de Producto a VIE NEWS, y ejecuta los envíos programados que Agustín aprobó. Deja en `estado/gmail/pendientes-del-dia.md` lo que GMAIL muestra en la "bandeja". No le habla a Agustín: solo un urgente real por ADA, firmado CASILLA.
 - **Dónde corre:** sesión "CASILLA" (Opus), suscrita al PR buzón `vietur-bitacora#2` (vigía). Se renueva cada día hábil, así que su id vigente está siempre en `estado/sesiones.json` (11/12/2026: `session_01Pa7M7hRgZA5wn6766EgVqD`).
-- **Renovación:** cada día hábil a las 07:43, sola, con la tarea de ORQ "ORQ · Renovación diaria de CASILLA" (`trig_012EwYuYuzpZiFy35Gfsbuot`; Agustín, 11/12/2026, decisiones/2026-12-11_2100_orq.md). Las tareas de CASILLA son cortas y apuntan a `prompts/casilla_arranque.md` y `prompts/casilla_pasada.md`, así se recrean igual cada día; sus ids cambian con cada renovación.
+- **Renovación:** cada día hábil a las 07:43, sola, con la tarea de ORQ "ORQ · Renovación diaria de CASILLA" (`trig_01NGLGAAacQmcXsWZe77snpL`; Agustín, 11/12/2026, decisiones/2026-12-11_2100_orq.md). Las tareas de CASILLA son cortas y apuntan a `prompts/casilla_arranque.md` y `prompts/casilla_pasada.md`, así se recrean igual cada día; sus ids cambian con cada renovación.
 - **Tareas programadas** (todas en la sesión CASILLA, creadas por ORQ el 11/12/2026):
   - "CASILLA · Arranque del día" · L-V 8:20 (11/12: `trig_01FyoS6MboMn95jYdp5wrFGD`). Único mail del día ("BRIEFING + ARRANQUE DEL DÍA"), con `respaldos/briefing/mail_arranque.py`. Latido `gmail-arranque`.
   - "CASILLA · Pasada 12:20" (11/12: `trig_018c2hvRDKkWLTpUQDS6NXNH`) y "CASILLA · Pasada 16:20" (11/12: `trig_01LEgooTAYJLtN72bppv691F`) · L-V. Barrido desde la pasada anterior (lo que mandó Agustín, borradores, agenda, recurrentes de BACKLOG, mails no importantes). Sin mails. Latido `gmail-pasada` (una línea por pasada).
