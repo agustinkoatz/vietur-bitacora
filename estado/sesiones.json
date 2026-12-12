@@ -1,6 +1,7 @@
 {
- "_nota": "Ids vigentes de las sesiones que se renuevan seguido. CASILLA se renueva cada día hábil a las 07:43 (ORQ) y GMAIL cada 10 días. Antes de mandarle un send_message a GMAIL o a CASILLA, leé este archivo (git pull). Lo actualiza solo ORQ.",
+ "_nota": "Ids vigentes de las sesiones que se renuevan. CASILLA se renueva cada día hábil a las 07:43, GMAIL cada 10 días y ORQ cuando le toca. Antes de mandarle un send_message a GMAIL, CASILLA u ORQ, leé este archivo (git pull). Lo actualiza solo ORQ.",
+ "ORQ": "session_01Pa7M7i8kbivcgUX2CUsG3j",
  "GMAIL": "session_01Pa7M7ev4H754wHq9e8SQCS",
  "CASILLA": "session_01Pa7M7hRgZA5wn6766EgVqD",
- "actualizado": "2026-12-11"
+ "actualizado": "2026-12-12"
 }

@@ -1,8 +1,8 @@
 # Dominio · MINUTADOR
 
-Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Tactiq desde el 03/12/2026; antes Fathom), la guarda como Google Doc en la carpeta "Minutas" de Drive, con una fila en la pestaña MINUTAS del Tablero, y le pasa los accionables a GMAIL. IDs en `SISTEMA.md`.
+Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Tactiq desde el 03/12/2026; antes Fathom), la guarda como Google Doc en la carpeta "Minutas" de Drive, con una fila en la pestaña MINUTAS del Tablero, y le pasa los accionables a CASILLA. IDs en `SISTEMA.md`.
 
-Última revisión: 10/12/2026 · ORQ (MINUTADOR por evento, sin tareas programadas).
+Última revisión: 11/12/2026 · ORQ (accionables a CASILLA).
 
 ## Herramienta (desde el 03/12/2026)
 - Tactiq: extensión de Chrome sin bot, instalada por Agustín, con acceso a Calendar y Drive. Transcribe los subtítulos de Meet y guarda cada transcripción como Google Doc en la carpeta "Tactiq Transcription" de Drive. MINUTADOR lee los Docs desde ahí.
@@ -16,23 +16,23 @@ Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Ta
 3. Las cruza con Google Calendar: solo eventos con Google Meet, organizados por Agustín o por otros.
 4. Arma la minuta: fecha, participantes, temática, resumen y accionables (qué, responsable, fecha y si va a FUPS, BACKLOG o ROADMAP).
 5. Crea el Doc de la minuta en la carpeta "Minutas" y la fila en la pestaña MINUTAS del Tablero (formato e IDs en `SISTEMA.md` → MINUTAS y Tablero). El link de la minuta es el del Doc.
-6. Le pasa los accionables a GMAIL con `send_message`, citando la entrada de `DECISIONES.md` del 27/11 sobre ese traspaso. Por cada accionable: qué hacer, responsable, fecha, link a la minuta y si sugiere FUPS, BACKLOG o ROADMAP. El destino final lo decide GMAIL. GMAIL carga directo en FUPS, BACKLOG o ROADMAP, sin pedir OK (Agustín, 27/11/2026). Si la próxima acción la tiene que hacer Agustín, sugiere BACKLOG. FUPS es solo para lo que Agustín espera de otro (Agustín, 04/12/2026).
-- GMAIL los carga en el Tablero. Ningún mail, invitación ni evento sale por un pedido de MINUTADOR sin OK de Agustín.
+6. Le pasa los accionables a CASILLA (id vigente en `estado/sesiones.json`; antes del 11/12/2026, GMAIL) con `send_message`, citando la entrada de `DECISIONES.md` del 27/11 sobre ese traspaso. Por cada accionable: qué hacer, responsable, fecha, link a la minuta y si sugiere FUPS, BACKLOG o ROADMAP. El destino final lo decide CASILLA. CASILLA carga directo en FUPS, BACKLOG o ROADMAP, sin pedir OK (Agustín, 27/11/2026). Si la próxima acción la tiene que hacer Agustín, sugiere BACKLOG. FUPS es solo para lo que Agustín espera de otro (Agustín, 04/12/2026).
+- CASILLA los carga en el Tablero. Ningún mail, invitación ni evento sale por un pedido de MINUTADOR sin OK de Agustín.
 - Detecta reuniones nuevas comparando los Docs de Tactiq con la columna Grabación de la pestaña MINUTAS, que guarda el link del Doc.
 
 ## Reglas de Agustín
 - Minutar todas sus reuniones de Google Meet, propias o de otros.
 - Las reuniones presenciales no se minutan por Tactiq aunque el evento tenga link de Meet. Si hay duda, preguntarle a Agustín.
 - La minuta lleva fecha, participantes, temática, resumen y accionables. Lo más importante son los accionables.
-- Los accionables los carga GMAIL, no MINUTADOR.
+- Los accionables los carga CASILLA, no MINUTADOR.
 - Herramienta gratuita: Tactiq (plan sin costo).
 - Base MINUTAS separada, al lado de FUPS, BACKLOG y ROADMAP.
 - Nombres y roles de participantes: según `PERSONAS.md`.
 
 - Eventos sin Meet: no se toman solos; se minutan si Agustín los dicta (03/12/2026).
 - Sin transcripción no hay minuta inventada.
-- MINUTADOR no agenda, no invita ni manda mails: los pedidos de agenda van a GMAIL.
-- Reuniones sin minuta: desde el 10/12/2026 las arma GMAIL para la sección AYER del Arranque (Calendar del día hábil anterior contra la pestaña MINUTAS).
+- MINUTADOR no agenda, no invita ni manda mails: los pedidos de agenda van a GMAIL (mesa de Agustín).
+- Reuniones sin minuta: desde el 10/12/2026 las arma CASILLA para la sección AYER del Arranque (Calendar del día hábil anterior contra la pestaña MINUTAS).
 
 ## Propuesta del agente, sin confirmar por Agustín
 - Avisar a los externos que hay un notetaker.
@@ -46,7 +46,7 @@ Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Ta
   2. Duplicarla con `copy_file` en la misma carpeta y titularla "N+1. Reunion Gerencial DDMMAAAA" (fecha de la reunión, sin barras ni guiones).
   3. Reemplazar el contenido respetando el formato: **Día y hora** (ej. "Jueves 26 de Noviembre de 2026." y "Horario: 12:00 hs."), **Participantes**, **Temas trabajados**, con un título en negrita por tema y un párrafo debajo. Editar con el skill google-workspace (references/docs.md): leer, editar con `requiredRevisionId` y verificar.
   4. Verificar el resultado y mandarle a Agustín el link.
-  5. Avisarle a GMAIL para que marque Hecho la recurrente "Minuta Reunión Gerencial" de BACKLOG y la ruede.
+  5. Avisarle a CASILLA para que marque Hecho la recurrente "Minuta Reunión Gerencial" de BACKLOG y la ruede.
 - No se crea fila en MINUTAS para esta reunión.
 
 ## Cuándo minuta (desde el 10/12/2026, por evento)

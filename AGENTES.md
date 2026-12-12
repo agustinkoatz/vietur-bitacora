@@ -110,7 +110,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 - **Ojo:** no archivar su sesión: ahí caen el resumen y las consultas ad hoc.
 
 ### BRIEFING · Briefing diario (Infobae + Ladevi)
-- **Qué hace:** arma el briefing de noticias e inteligencia competitiva y se lo pasa a GMAIL para el Arranque.
+- **Qué hace:** arma el briefing de noticias e inteligencia competitiva y se lo pasa a CASILLA para el Arranque.
 - **Dónde corre:** sesión fija `session_01Pa7M7gHiJ319EMBtzSQ75M` ("BRIEFING", Sonnet), desde el 07/12/2026. Antes cada corrida abría una sesión nueva, que no tenía permiso para mandarle mensajes a GMAIL. La sesión BRIEFING vieja `session_01Pa7M7gDtccV2jDxkGqR5R7` (Opus) quedó archivada el 07/12/2026 a pedido de Agustín ("no quiero sesiones duplicadas").
 - **Tareas programadas:**
   - "Briefing diario | Infobae + Ladevi" · `trig_01KQDA3VS4g83PTqJi3cJhVn` · L-V 8:05 (desde el 04/12/2026; antes todos los días 8:32; en la sesión fija desde el 07/12/2026). En día hábil no manda mail: le pasa el briefing a GMAIL por send_message. En feriado manda su mail como antes.
@@ -142,7 +142,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 - **Qué hace:** revisa los textos semanales del VIE NEWS que llegan de producto@, producto1@ o producto2@ y propone correcciones para Agustín y un mensaje listo para quien los mandó.
 - **Dónde corre:** sesión `session_01Pa7M7gLunZMuKat5FFgVVh` ("VIE NEWS").
 - **Corre por evento** desde el 04/12/2026: GMAIL detecta los textos de Producto y se los pasa por send_message. Procedimiento en `estado/fase2-textos/VIE_NEWS_por_evento.md`.
-- **Tareas programadas:** ninguna fija: corre por evento, cuando GMAIL le pasa los textos de Producto (ver `estado/fase2-textos/VIE_NEWS_por_evento.md`). Control de corte única `trig_01XR3ywVRJyag9YSEX5xYfa9` · 18/12/2026 19:00: cuenta las correcciones que Producto aceptó.
+- **Tareas programadas:** ninguna fija: corre por evento, cuando CASILLA le pasa los textos de Producto (ver `estado/fase2-textos/VIE_NEWS_por_evento.md`). Control de corte única `trig_01XR3ywVRJyag9YSEX5xYfa9` · 18/12/2026 19:00: cuenta las correcciones que Producto aceptó.
 - **Bitácora:** conectado desde el 25/11/2026 (lee todo; escribe solo archivos nuevos en `decisiones/`).
 - **Límites:** no envía, no responde, no crea borradores. Solo crea/aplica la etiqueta "VIE NEWS-revisado". Avisa por ADA cuando hay revisión.
 
@@ -159,13 +159,13 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 ### REPORTE EM · Reporte Ventas Europamundo
 - **Qué hace:** carga el reporte mensual de ventas de Europamundo (plazas y pax por Serie) en la solapa VENTA EUROPAMUNDO de la planilla Numbers, con comparación contra el año anterior.
 - **Dónde corre:** sesión `session_01Pa7M7iN7GeaRqEvm1b6nBL` ("REPORTE EM").
-- **Tareas programadas:** ninguna. Arranca cuando GMAIL detecta el reporte (llega entre el 1 y el 5 de cada mes) y le avisa, o a pedido de Agustín.
+- **Tareas programadas:** ninguna. Arranca cuando CASILLA detecta el reporte (llega entre el 1 y el 5 de cada mes) y le avisa, o a pedido de Agustín.
 - **Memoria:** `dominios/REPORTE_VENTAS_EUROPAMUNDO.md`.
 - **Bitácora:** conectado desde el 27/11/2026 (lee todo; escribe solo archivos nuevos en `decisiones/`).
 - **Límites:** Gmail en solo lectura; mails solo con OK de Agustín. Solo toca la solapa VENTA EUROPAMUNDO.
 
 ### MINUTADOR
-- **Qué hace:** minuta las Google Meet de Agustín con la transcripción de Tactiq (desde el 03/12/2026), guarda la minuta como Doc en la carpeta Minutas con su fila en la pestaña MINUTAS del Tablero y le pasa los accionables a GMAIL.
+- **Qué hace:** minuta las Google Meet de Agustín con la transcripción de Tactiq (desde el 03/12/2026), guarda la minuta como Doc en la carpeta Minutas con su fila en la pestaña MINUTAS del Tablero y le pasa los accionables a CASILLA.
 - **Dónde corre:** sesión `session_01Pa7M7g2Na4ZgaoacJGgF67` ("MINUTADOR").
 - **Tareas programadas:** ninguna desde el 10/12/2026 (Agustín: sin revisiones programadas). Trabaja por evento: lo despierta el detector de Tactiq del script de Google por el PR buzón `vietur-bitacora#3` (al que está suscrita), o Agustín por ADA ("minutá la de recién" o un dictado). Procedimiento en `prompts/minutador_por_evento.md`. Sus tareas de 12:13/16:13, 18:10 y el corte del 17/12 se borraron el 10/12/2026 con OK de Agustín.
 - **Estado:** en producción desde el 27/11/2026. La única minuta de grabación (MINUTA-2, 30/11) se hizo a pedido por chat, no sola: el circuito automático con Tactiq todavía no armó ninguna minuta sola (al 03/12). Corte el 17/12/2026.

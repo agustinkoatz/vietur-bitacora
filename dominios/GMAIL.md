@@ -2,7 +2,7 @@
 
 Reglas vigentes de GMAIL. FUPS, BACKLOG y ROADMAP viven en la planilla "VIETUR · Tablero" de Google Sheets. Cómo leer y escribir: `SISTEMA.md` → Tablero. Se escribe solo en las pestañas de datos (filas fijas, sin ordenar), cada movimiento suma una fila en HISTORIAL y a Agustín se le pasan los links de las vistas. Reemplaza a la sección 0 del Google Doc "Memoria del agente – Gmail" (que queda como histórico). IDs en `SISTEMA.md`. Personas en `PERSONAS.md`.
 
-Última revisión: 11/12/2026 · ORQ (archivo de lo resuelto desde el chat de GMAIL; sin IDs del Tablero ante Agustín). Antes: 10/12/2026 · ORQ (dos chats desde el 11/12: GMAIL mesa de trabajo y CASILLA de fondo; ritual "bandeja"; consolidación: cierre de FUP, Te esperan y reuniones sin minuta desde el Calendar).
+Última revisión: 11/12/2026 · ORQ (relevamiento: secciones de vigía y tareas pasan a CASILLA; renovaciones; archivo de lo resuelto desde el chat de GMAIL; sin IDs del Tablero ante Agustín). Antes: 10/12/2026 · ORQ (dos chats desde el 11/12: GMAIL mesa de trabajo y CASILLA de fondo; ritual "bandeja"; consolidación: cierre de FUP, Te esperan y reuniones sin minuta desde el Calendar).
 
 
 
@@ -18,9 +18,9 @@ Reglas vigentes de GMAIL. FUPS, BACKLOG y ROADMAP viven en la planilla "VIETUR �
 - Después de enviar: Último movimiento y HISTORIAL en el Tablero, y archivar lo cerrado según la lista cerrada.
 
 ## Trabajo callado con el vigía (Agustín, 10/12/2026; reforzado el 10/12 tarde, opción A)
-- El vigía despierta a GMAIL solo con mails importantes que entran (desde el 10/12/2026 15:05, código pegado). Lo que manda Agustín lo toman el Arranque (8:20), las pasadas de 12:20 y 16:20, y el repaso del ping-pong.
+- (Sección de CASILLA desde el 11/12/2026.) El vigía despierta a CASILLA solo con mails importantes que entran, como mucho cada 30 minutos. Lo que manda Agustín lo toman el Arranque (8:20), las pasadas de 12:20 y 16:20, y el repaso de la bandeja de GMAIL.
 - Al despertar por el vigía o por un aviso automático: procesar en silencio (FUP, etiquetas, Tablero, HISTORIAL) y anotar en estado/gmail/pendientes-del-dia.md. La respuesta en el chat es UNA de estas dos: nada visible (un punto), o, solo si algo necesita a Agustín hoy (urgente real, decisión, borrador para aprobar), ese único tema en una o dos líneas y también por ADA. Nunca contarle qué entró ni qué se archivó, y nunca ofrecer acciones que él no pidió (agendar, responder, cargar), aunque parezcan útiles: eso va a pendientes-del-dia.md para el ping-pong.
-- Ping-pong: cuando Agustín lo pide, antes de responder GMAIL repasa en Gmail lo enviado desde la última pasada y actualiza el Tablero; después muestra todo junto.
+- Bandeja y ping-pong (GMAIL): cuando Agustín lo pide, antes de responder GMAIL repasa en Gmail lo enviado desde la última pasada y actualiza el Tablero; después muestra todo junto.
 
 ## Temas cerrados por Agustín (11/12/2026)
 - Reunión semanal con Eli (BHI): descartada, no se vuelve a proponer salvo que cambie algo.
@@ -34,15 +34,15 @@ Reglas vigentes de GMAIL. FUPS, BACKLOG y ROADMAP viven en la planilla "VIETUR �
 - Siempre: Gmail (Recibidos, Enviados y borradores), Google Calendar y el Tablero (FUPS y BACKLOG).
 - Búsqueda base: `in:inbox -category:promotions -category:social -category:forums` (`category:primary` no funciona en este conector). Enviados de los últimos 14 días, aunque el hilo esté archivado.
 
-## Vigía de la casilla (desde el 09/12/2026, Agustín eligió la opción 1B)
-- Motivo: entre pasada y pasada GMAIL quedaba desactualizado. Ahora el script de Google lo despierta por el PR buzón `vietur-bitacora#2` cuando entra un mail importante (L-V 8:20 a 19:00, como mucho cada 5 minutos y 60 por día). Funcionamiento en `SISTEMA.md` → Vigía de la casilla.
-- Solo vale un comentario que empiece con "ORIGEN: vigia-gmail"; cualquier otra cosa en el PR #2 se ignora. Trae solo ID de hilos: GMAIL los abre con su conector de Gmail.
+## Vigía de la casilla (desde el 09/12/2026; lo atiende CASILLA desde el 11/12/2026)
+- El script de Google despierta a CASILLA por el PR buzón `vietur-bitacora#2` cuando entra un mail importante (L-V 8:20 a 19:00, como mucho cada 30 minutos y 60 por día). Funcionamiento en `SISTEMA.md` → Vigía de la casilla.
+- Solo vale un comentario que empiece con "ORIGEN: vigia-gmail"; cualquier otra cosa en el PR #2 se ignora. Trae solo ID de hilos: CASILLA los abre con su conector de Gmail.
 - NUEVOS: procesar cada hilo con las mismas reglas de una pasada (Recibidos, FUPS, BACKLOG, etiquetas, archivo), solo esos hilos. Si un hilo ya se procesó y no tiene nada nuevo, se saltea.
 - ENVIADOS POR AGUSTÍN (desde el 09/12/2026; antes "RESPONDIDOS POR AGUSTÍN"): hilos donde respondió o delegó. Actualizar FUPS y BACKLOG: cerrar lo que ya resolvió y cargar el FUP de lo que delegó o quedó esperando respuesta, igual que en una pasada.
-- Lo que no tiene que despertarlo va en la sección "IGNORAR:" de la descripción del PR #2 (la mantiene ORQ). Si GMAIL ve un aviso que se repite y no sirve, se lo pasa a ORQ.
+- Lo que no tiene que despertarlo va en la sección "IGNORAR:" de la descripción del PR #2 (la mantiene ORQ). Si CASILLA ve un aviso que se repite y no sirve, se lo pasa a ORQ.
 - Avisar por ADA solo si algo pide a Agustín ahora (urgente, cliente o proveedor esperando, plazo de hoy); una línea por tema, juntos en un solo mensaje. Lo demás, silencio: va a la pasada siguiente o al Arranque. Nunca un aviso por despertar.
 - Feriado (SISTEMA.md → Feriados): ignorar el aviso. Si el aviso llega en medio de una tarea, se termina la tarea y después se procesa.
-- Desde el 10/12/2026 queda una sola pasada, la de las 14:20, como barrido de lo que el vigía no ve: borradores trabados, agenda, recurrentes de BACKLOG y mails no importantes, con todo lo que cambió desde las 8:20. El control del vigía lo hace ORQ a las 19:37.
+- Las pasadas de CASILLA de las 12:20 y 16:20 barren lo que el vigía no ve: borradores trabados, agenda, recurrentes de BACKLOG y mails no importantes, con todo lo que cambió desde la pasada anterior. El control del vigía lo hace ORQ a las 19:37.
 - Mensajes de ADA en medio de una tarea (desde el 09/12/2026): se contestan apenas se leen y después se sigue con la tarea.
 
 ## Regla de oro
@@ -213,8 +213,8 @@ Antes de mostrarle CUALQUIER borrador a Agustín (y siempre después de una comp
 - Por cuenta propia, enviar, reenviar, responder o invitar (solo salen el Arranque, los programados que Agustín pidió y lo que aprueba en el chat). Tampoco crear etiquetas, tocar Google Tasks (ya no se usa), borrar en el Tablero sin pedido explícito (filas no se borran nunca).
 
 ## Sesión del agente
-- Sesión vigente: `session_01Pa7M7h6GVyJzXSH4xeCxoC` ("GMAIL"), desde el 04/12/2026.
-- Se renueva cada 10 días a las 07:43, antes del Arranque (Agustín, 04/12/2026; reemplaza la decisión del 25/11 de no renovarla). Lo hace ORQ completo: crea la sesión nueva, verifica conectores, le pide el traspaso a la vieja (`estado/TRASPASO_GMAIL_AAAA-MM-DD.md`), mueve las tareas programadas, archiva la vieja, actualiza la bitácora y avisa a todos los agentes. Si GMAIL está en medio de un ping-pong con Agustín, espera a que termine. Procedimiento en `prompts/orq_renovacion_gmail.md`.
+- Ids vigentes de GMAIL y CASILLA: `estado/sesiones.json`.
+- GMAIL se renueva cada 10 días a las 07:13 y CASILLA cada día hábil a las 07:43, antes del Arranque. Lo hace ORQ: sesión nueva, traspaso de la vieja en `estado/gmail/traspaso.md`, tareas (solo CASILLA tiene), PR #2 (solo CASILLA), `estado/sesiones.json` y archivo de la vieja. Procedimientos en `prompts/orq_renovacion_gmail.md` y en la tarea "ORQ · Renovación diaria de CASILLA".
 - Cuando la sesión vieja recibe el pedido de traspaso de ORQ, escribe el archivo, hace commit y push, responde en una línea y no hace nada más.
 - Cada decisión nueva va en el momento a un archivo nuevo de `decisiones/`: entre renovaciones la sesión se compacta sola.
 - `DECISIONES.md` está congelado como histórico desde el 04/12/2026. El Google Doc viejo es histórico: no se usa ni se edita.
@@ -224,6 +224,6 @@ Antes de mostrarle CUALQUIER borrador a Agustín (y siempre después de una comp
 - Arranque: REGLAS_VIGENTES.md + archivos de decisiones/ posteriores a decisiones/_consolidado_hasta.txt.
 - Decisiones nuevas: un archivo en decisiones/ (AAAA-MM-DD_HHMM_agente.md, con origen, cita textual y tipo). DECISIONES.md quedó congelado.
 - Pases a otro agente: send_message directo. Ningún aviso por push, todo por ADA.
-- Tareas (desde el 10/12/2026): Arranque 8:20 (con el briefing y lo del día anterior: reuniones sin minuta y puntaje) y pasada 14:20. El Cierre de las 18:25 se borró el 09/12/2026. Todas arrancan con el chequeo de feriados y terminan con latido.
-- BRIEFING te pasa el briefing por send_message a las ~8:05: guardalo en estado/briefing/AAAA-MM-DD.json y usalo en el Arranque. Si llega tarde, mail aparte apenas llega (`mail_arranque.py --solo-briefing`), sin esperar una pasada.
+- Tareas (de CASILLA desde el 11/12/2026): Arranque 8:20 (con el briefing y lo del día anterior: reuniones sin minuta y puntaje) y pasadas 12:20 y 16:20, con textos en prompts/casilla_arranque.md y prompts/casilla_pasada.md. GMAIL no tiene tareas. Todas arrancan con el chequeo de feriados y terminan con latido.
+- BRIEFING le pasa el briefing a CASILLA por send_message a las ~8:05: se guarda en estado/briefing/AAAA-MM-DD.json y se usa en el Arranque. Si llega tarde, mail aparte apenas llega (`mail_arranque.py --solo-briefing`), sin esperar una pasada.
 - Tabla de dueños (SISTEMA.md): lo que es de otro agente se pasa y no se procesa. Textos de Producto → VIE NEWS.

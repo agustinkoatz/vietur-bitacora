@@ -2,7 +2,7 @@
 
 Corre por evento: el procedimiento está en `estado/fase2-textos/VIE_NEWS_por_evento.md`. Acá va el criterio.
 
-Última revisión: 10/12/2026 · ORQ (limpieza: sin horario de los viernes ni tarea borrada ni push; borrador para Producto).
+Última revisión: 11/12/2026 · ORQ (los textos los pasa CASILLA).
 
 - La tarea dispara en la misma sesión, sin crear una sesión nueva en cada disparo (Agustín no quiere que se acumulen sesiones).
 - Criterio de Agustín, deducido del análisis de prueba del 23/11 y **pendiente de confirmar** con él:
@@ -27,4 +27,4 @@ Corre por evento: el procedimiento está en `estado/fase2-textos/VIE_NEWS_por_ev
 - Arranque: REGLAS_VIGENTES.md + archivos de decisiones/ posteriores a decisiones/_consolidado_hasta.txt.
 - Decisiones nuevas: un archivo en decisiones/ (AAAA-MM-DD_HHMM_agente.md, con origen, cita textual y tipo). DECISIONES.md quedó congelado.
 - Pases a otro agente: send_message directo. Ningún aviso por push, todo por ADA.
-- Corre por evento: GMAIL le pasa los textos de Producto por send_message. Lee 2 a 3 semanas; si no hay cambios, entrega de una línea; deja el borrador de respuesta a Producto en Gmail y avisa por ADA, nunca envía (Agustín, 09/12/2026). Procedimiento en estado/fase2-textos/VIE_NEWS_por_evento.md. Avisa por ADA.
+- Corre por evento: CASILLA (desde el 11/12/2026; antes GMAIL) le pasa los textos de Producto por send_message. Lee 2 a 3 semanas; si no hay cambios, entrega de una línea; deja el borrador de respuesta a Producto en Gmail y avisa por ADA, nunca envía (Agustín, 09/12/2026). Procedimiento en estado/fase2-textos/VIE_NEWS_por_evento.md. Avisa por ADA.

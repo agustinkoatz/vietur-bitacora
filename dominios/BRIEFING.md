@@ -1,8 +1,8 @@
 # Dominio · Briefing diario (Infobae + Ladevi)
 
-El prompt completo está en la tarea programada `trig_01GsdWzuDzdsteuTEMfDfCWo` (sesión fija BRIEFING desde el 07/12/2026). Acá van las reglas que no están en el prompt.
+El prompt completo está en la tarea programada `trig_01KQDA3VS4g83PTqJi3cJhVn` (desde el 11/12/2026; copia en prompts/) (sesión fija BRIEFING desde el 07/12/2026). Acá van las reglas que no están en el prompt.
 
-Última revisión: 10/12/2026 · ORQ (criterio de notas confirmado).
+Última revisión: 11/12/2026 · ORQ (el briefing va a CASILLA, id en estado/sesiones.json).
 
 - Modelo Sonnet, no Opus, para bajar el consumo. Cambios que suban el costo piden OK. Referencia: USD 1,00 por corrida (25/11).
 - Las notas se leen completas, no solo el comienzo (Agustín rechazó el recorte de lectura).
@@ -20,13 +20,13 @@ El prompt completo está en la tarea programada `trig_01GsdWzuDzdsteuTEMfDfCWo` 
 - 09/12/2026: el criterio de notas queda como está ("me gustan"). Prioridad a operadores mayoristas competidores; si no hay, está bien.
 - 8 notas es un máximo, no una meta. Nada de notas previas a un hecho sin datos propios (formaciones probables, coberturas en vivo sin resultado).
 - Cada dato del radar sale de una nota leída hoy, nunca de un briefing anterior.
-- Si el briefing le llega a GMAIL después del Arranque, GMAIL lo manda en un mail aparte. En feriado, si el envío falla por el permiso de Gmail, BRIEFING deja borrador y avisa por ADA "BRIEFING EN BORRADOR".
-- Desde el 10/12/2026 GMAIL arma con el JSON el mail "BRIEFING + ARRANQUE DEL DÍA": el briefing va primero y con la plantilla original (`respaldos/briefing/mail_arranque.py` reusa la de `briefing.py`). Si cambia la plantilla de `/opt/briefing/briefing.py`, hay que actualizar también la copia de `respaldos/briefing/briefing.py`, porque de ahí toma el formato GMAIL.
-- Decidido que no: control propio a las 9:05. El briefing no se pasa a ningún agente salvo a GMAIL para el Arranque (04/12/2026).
+- Si el briefing le llega a CASILLA después del Arranque, CASILLA lo manda en un mail aparte. En feriado, si el envío falla por el permiso de Gmail, BRIEFING deja borrador y avisa por ADA "BRIEFING EN BORRADOR".
+- CASILLA (antes GMAIL) arma con el JSON el mail "BRIEFING + ARRANQUE DEL DÍA": el briefing va primero y con la plantilla original (`respaldos/briefing/mail_arranque.py` reusa la de `briefing.py`). Si cambia la plantilla de `/opt/briefing/briefing.py`, hay que actualizar también la copia de `respaldos/briefing/briefing.py`, porque de ahí toma el formato CASILLA.
+- Decidido que no: control propio a las 9:05. El briefing no se pasa a ningún agente salvo a CASILLA para el Arranque (04/12/2026; CASILLA desde el 11/12).
 
 ## Desde el 04/12/2026 (reestructuración, orden de Agustín)
 - Roles: ORQ presidente, GMAIL CEO, cada uno de los demás solo su función (AGENTES.md → Roles).
 - Arranque: REGLAS_VIGENTES.md + archivos de decisiones/ posteriores a decisiones/_consolidado_hasta.txt.
 - Decisiones nuevas: un archivo en decisiones/ (AAAA-MM-DD_HHMM_agente.md, con origen, cita textual y tipo). DECISIONES.md quedó congelado.
 - Pases a otro agente: send_message directo. Ningún aviso por push, todo por ADA.
-- L-V 8:05, sin sábados ni domingos. En día hábil no manda mail: le pasa el JSON del briefing a GMAIL por send_message para el Arranque. En feriado (lista copiada en su texto) manda el mail como antes.
+- L-V 8:05, sin sábados ni domingos. En día hábil no manda mail: le pasa el JSON del briefing a CASILLA por send_message para el Arranque (id vigente en estado/sesiones.json, porque CASILLA se renueva cada día hábil). En feriado (lista copiada en su texto) manda el mail como antes.

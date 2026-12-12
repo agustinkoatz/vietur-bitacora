@@ -2,7 +2,7 @@
 
 Carga mensual del reporte de ventas que Europamundo le manda a VIETUR en la solapa VENTA EUROPAMUNDO de la planilla Numbers. IDs en `SISTEMA.md`.
 
-Última revisión: 09/12/2026 · ORQ (registro en decisiones/ y disparo por GMAIL, informado por REPORTE EM).
+Última revisión: 11/12/2026 · ORQ (el reporte lo detecta CASILLA).
 
 ## Proceso (sin tarea programada: lo dispara GMAIL cuando llega el reporte, o Agustín a pedido)
 1. En Gmail (agustin@vietur.com.ar), buscar "Reporte de Ventas VIETUR (ARGENTINA) del DD/MM/AAAA al DD/MM/AAAA". Lo manda comercial@europamundo.com a Alberto, Vanesa y Carmen Ramírez; Vanesa se lo reenvía a Agustín (lo habitual); Agustín pidió que Europamundo se lo mande directo, así que puede llegar de las dos formas. GMAIL lo detecta y avisa a REPORTE EM con remitente, asunto y mes. Una versión por mes.
@@ -35,7 +35,7 @@ Carga mensual del reporte de ventas que Europamundo le manda a VIETUR en la sola
 - Se le pidió a Vanesa (26/11) que Europamundo sume a Agustín al envío directo. Sin respuesta. Hoy los reportes dependen de que Vanesa los reenvíe.
 - Europamundo corrige meses anteriores (diferencias de 1 a 7 plazas): se usa el cierre original.
 - Si cambia el locale de la planilla, revisar las fórmulas.
-- Sin tarea programada propia: desde el 03/12/2026 la carga arranca cuando GMAIL detecta el reporte y le avisa a REPORTE EM (paso 1).
+- Sin tarea programada propia: desde el 03/12/2026 la carga arranca cuando CASILLA (desde el 11/12/2026; antes GMAIL) detecta el reporte y le avisa a REPORTE EM (paso 1).
 
 ## Desde el 04/12/2026 (reestructuración, orden de Agustín)
 - Roles: ORQ presidente, GMAIL CEO, cada uno de los demás solo su función (AGENTES.md → Roles).
