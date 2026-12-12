@@ -1,394 +1,220 @@
-<title>Mapa de agentes</title>
-<meta name="claude:search" content="Mapa y manual de uso de un sistema de agentes de IA de trabajo, dibujado como un plano de subte. Muestra qué hace cada agente, el día de su dueño hora por hora, a quién pedirle cada cosa, un glosario y las reglas de uso. También funciona como wiki o guía de operación.">
+<title>Mi equipo de agentes</title>
+<meta name="claude:search" content="Mapa animado de un equipo de agentes de IA que trabaja para un gerente comercial: muestra, como un video que se puede pausar, un día de trabajo hora por hora con cada agente como una estación que se ilumina y mensajes que viajan entre ellos. Debajo, fichas de cada agente con qué hace, cuándo y cómo se le habla. Parecido a un plano de subte o a un tablero de control.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE work: un mapa de consulta para Agustín, claro y ordenado
-   IDEA plano de subte: cada familia de agentes es una línea, cada agente una estación, la bitácora es la combinación central
-   PICTURE el plano completo arriba, clickeable; en celular, las líneas como tiras verticales
-   COLOUR blanco, tinta negra, líneas rojo/azul/verde, ámbar para Agustín; noche #0e1116
-   TYPE Figtree 800 + Figtree
-   LAYOUT título y bajada arriba, plano a todo el ancho con leyenda al costado; debajo bandas: el día, fichas, bitácora, pases, reglas, vencimientos */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111111,#eef0f3);--soft:light-dark(#5b5f66,#a3a9b3);--line:light-dark(#e3e5e8,#262b33);--panel:light-dark(#f5f6f7,#161b22);--red:#e6261f;--blue:light-dark(#0a5cff,#4d8bff);--green:#00a05a;--amber:#ffb400;--black:light-dark(#111111,#eef0f3)}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
+/* VOICE everyday: algo para mostrarle a otra persona y que entienda en un minuto
+   IDEA centro de control de transporte: cada agente es una estación y cada encargo un tren que viaja
+   PICTURE el mapa animado de un día de trabajo, con reloj, mensajes que viajan y estaciones que se encienden
+   COLOUR verde profundo #00463c de fondo, blanco, lima suave #e6f5c8, coral #ff6f59 para lo que llega a Agustín, ámbar y celeste por área
+   TYPE Inter Tight 700/800 + Inter
+   LAYOUT laptop: título arriba, mapa grande a la izquierda y la explicación de la escena a la derecha; teléfono: título, mapa vertical, explicación debajo */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1512);--ink:light-dark(#10201c,#e8f1ec);--mut:light-dark(#4d615b,#9fb4ad);--line:light-dark(#d9e3df,#22332e);--card:light-dark(#f3f7f5,#12201c);--g:#00463c;--g2:#0a5a4d;--lime:#e6f5c8;--coral:#ff6f59;--amber:#ffc857;--sky:#8fd3ff;--vio:#c9b6ff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
-.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.top{background:var(--g);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 28px);padding-bottom:28px}
 .wrap{max-width:1240px;margin:0 auto}
-h1{font-weight:800;font-size:clamp(34px,5vw,50px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px}
-h2{font-weight:800;font-size:clamp(24px,3vw,32px);line-height:1.1;letter-spacing:-.02em;margin:0 0 6px}
-.lede{font-size:18px;color:var(--soft);max-width:62ch;margin:0}
-.sub{color:var(--soft);margin:0 0 22px;max-width:70ch}
-.top{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:28px;align-items:start;margin-top:22px}
-.map{position:relative;border:1px solid var(--line);border-radius:14px;background:var(--bg)}
-.map svg{display:block;width:100%;height:auto}
-.map svg text{paint-order:stroke;stroke:var(--bg);stroke-width:5px;stroke-linejoin:round}
-.st{cursor:pointer}
-.st:hover circle,.st:focus circle{stroke-width:8px}
-.st:focus{outline:none}
-.legend{display:grid;gap:14px}
-.lg{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start}
-.lg i{display:block;height:8px;border-radius:4px;margin-top:9px}
-.lg b{display:block;font-weight:600}
-.lg span{color:var(--soft);font-size:14px}
-.hint{font-size:14px;color:var(--soft);border-top:1px solid var(--line);padding-top:12px}
-.strips{display:none;gap:22px}
-.strip{position:relative;padding-left:34px}
-.strip::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:8px;border-radius:4px;background:var(--c)}
-.strip h3{margin:0 0 6px;font-size:15px;font-weight:800;color:var(--c)}
-.strip a{position:relative;display:block;padding:7px 0;color:var(--ink);text-decoration:none;font-weight:600}
-.strip a::before{content:"";position:absolute;left:-31px;top:11px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:4px solid var(--c)}
-.strip a span{display:block;font-weight:400;font-size:14px;color:var(--soft)}
-.days{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px}
-.sched{list-style:none;margin:0;padding:0}
-.sched li{display:grid;grid-template-columns:7.2em 1fr;gap:14px;padding:10px 0;border-top:1px solid var(--line)}
-.sched .t{font-weight:800;font-size:18px;font-variant-numeric:tabular-nums;white-space:nowrap}
-.sched .w{display:flex;gap:10px;align-items:baseline}
-.dot{flex:none;width:12px;height:12px;border-radius:50%;border:3px solid var(--c);transform:translateY(1px)}
-.sched small{display:block;color:var(--soft);font-size:14px}
-.tag{display:inline-block;font-size:13px;font-weight:600;padding:1px 8px;border-radius:999px;background:color-mix(in srgb,var(--c) 14%,transparent);color:var(--ink);margin-left:6px;white-space:nowrap}
-h3.k{font-size:17px;font-weight:800;margin:0 0 4px}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
-.card{border:1px solid var(--line);border-top:8px solid var(--c);border-radius:12px;padding:16px 18px;background:var(--bg);scroll-margin-top:16px;transition:box-shadow .3s}
-.card.on{box-shadow:0 0 0 3px var(--c)}
-.card h3{margin:0;font-size:21px;font-weight:800;letter-spacing:-.01em}
-.card .fam{font-size:13px;font-weight:600;color:var(--soft);margin-bottom:8px}
-.card p{margin:0 0 10px}
-.card dl{margin:0;display:grid;gap:8px}
-.card dt{font-size:13px;font-weight:600;color:var(--soft)}
-.card dd{margin:0;font-size:15px}
-.card ul{margin:0;padding-left:18px}
-.route{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;position:relative;margin:26px 0 30px}
-.route::before{content:"";position:absolute;left:12%;right:12%;top:15px;height:8px;border-radius:4px;background:var(--black)}
-.stop{position:relative;text-align:center;padding:0 10px}
-.stop::before{content:"";display:block;width:38px;height:38px;margin:0 auto 10px;border-radius:50%;background:var(--bg);border:7px solid var(--black)}
-.stop b{display:block;font-size:16px}
-.stop span{display:block;color:var(--soft);font-size:14px}
-.back{text-align:center;color:var(--soft);font-size:14px;margin:-12px 0 26px}
-.scroll{overflow-x:auto}
-table{border-collapse:collapse;width:100%;font-size:15px}
-th{text-align:left;font-size:13px;color:var(--soft);font-weight:600;padding:8px 10px;border-bottom:2px solid var(--ink)}
-td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
-td code{font-size:14px;font-weight:600;font-family:inherit}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
-.flows{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-.flows li{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;padding:12px 14px;background:var(--panel);border-radius:10px}
-.pair{font-weight:800;white-space:nowrap}
-.pair em{font-style:normal;color:var(--soft);font-weight:400;padding:0 4px}
-.rules{margin:0;padding-left:20px;display:grid;gap:10px}
-.due{list-style:none;margin:0;padding:0}
-.due li{display:grid;grid-template-columns:6.5em 1fr;gap:14px;padding:9px 0;border-top:1px solid var(--line)}
-.due b{white-space:nowrap;font-variant-numeric:tabular-nums}
-.alt{background:var(--panel)}
-.you{background:color-mix(in srgb,var(--amber) 13%,var(--bg))}
-.you .flows li{background:var(--bg)}
-.rules small{display:block;color:var(--soft);font-size:14px}
-#ask li{grid-template-columns:9.5em 1fr}
-#gloss li{grid-template-columns:9em 1fr}
-@media(max-width:600px){#ask li,#gloss li{grid-template-columns:1fr}}
-footer{color:var(--soft);font-size:14px}
-@media(max-width:980px){.top{grid-template-columns:1fr}.legend{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}}
-@media(max-width:760px){.map{display:none}.strips{display:grid}.days,.two{grid-template-columns:1fr}.route{grid-template-columns:1fr 1fr;row-gap:22px}.route::before{display:none}}
-@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--soft);font-size:13px;flex:none}.sched li{grid-template-columns:5.6em 1fr}.flows li{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){.card{transition:none}}
+h1{font:800 clamp(32px,5vw,52px)/1.05 'Inter Tight',sans-serif;letter-spacing:-.02em;margin:0 0 6px}
+.lead{margin:0 0 20px;color:var(--lime);max-width:60ch;font-size:17px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:22px;align-items:start}
+.stage{position:relative;background:#033a32;border-radius:14px;overflow:hidden}
+.stage svg{display:block;width:100%;height:auto}
+.panel{background:#033a32;border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:14px;min-height:100%}
+.clock{font:800 44px/1 'Inter Tight',sans-serif;letter-spacing:-.02em;color:var(--lime);font-variant-numeric:tabular-nums}
+.when{font-size:14px;color:#bfe0d4;margin-top:2px}
+.st{font:700 22px/1.2 'Inter Tight',sans-serif;margin:0}
+.tx{margin:0;color:#e7f3ee}
+.who{display:flex;flex-wrap:wrap;gap:6px}
+.who span{font-size:13px;font-weight:600;padding:3px 9px;border-radius:99px;background:rgba(255,255,255,.1)}
+.ctrl{display:flex;gap:8px;margin-top:auto}
+.ctrl button{flex:1;min-height:44px;border:0;border-radius:10px;font:600 15px Inter,sans-serif;cursor:pointer;background:rgba(255,255,255,.12);color:#fff}
+.ctrl button.main{background:var(--lime);color:var(--g)}
+.ctrl button:focus-visible,.chips button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:14px 0 2px;scroll-snap-type:x proximity}
+.chips button{flex:0 0 auto;scroll-snap-align:start;border:1px solid rgba(255,255,255,.25);background:transparent;color:#fff;border-radius:99px;padding:6px 12px;font:600 13px Inter,sans-serif;cursor:pointer;white-space:nowrap}
+.chips button.on{background:var(--lime);color:var(--g);border-color:var(--lime)}
+.bar{height:4px;background:rgba(255,255,255,.15);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--lime)}
+.lbl{fill:#fff;font-family:Inter,sans-serif;font-weight:600;paint-order:stroke;stroke:#033a32;stroke-width:5px}
+.ext{fill:#a9c9be;font-family:Inter,sans-serif;font-weight:500}
+.node{transition:opacity .4s}
+.dim .node:not(.on){opacity:.42}
+.dim .node[data-id=you]{opacity:1}
+.edge{stroke:#8fb7aa;stroke-opacity:.18;stroke-width:2;fill:none}
+.flow{stroke:var(--lime);stroke-width:3.5;fill:none;stroke-dasharray:2 9;stroke-linecap:round}
+.sec{padding-block:clamp(28px,4vw,56px)}
+h2{font:700 30px/1.15 'Inter Tight',sans-serif;letter-spacing:-.02em;margin:0 0 6px}
+.sub{color:var(--mut);margin:0 0 22px;max-width:62ch}
+.how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.how div{background:var(--card);border-radius:12px;padding:16px;border-top:4px solid var(--g2)}
+.how b{display:block;font:700 18px/1.2 'Inter Tight',sans-serif;margin-bottom:6px}
+.how p{margin:0;font-size:15px;color:var(--mut)}
+.team{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.ag{border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;grid-template-columns:44px 1fr;gap:4px 12px;cursor:pointer;background:var(--bg);text-align:left;font:inherit;color:inherit}
+.ag:hover{border-color:var(--g2)}
+.ag .dot{grid-row:span 4;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font:800 14px 'Inter Tight',sans-serif;color:#0b1a16}
+.ag h3{margin:0;font:700 17px/1.2 'Inter Tight',sans-serif}
+.ag p{margin:0;font-size:15px}
+.ag small{color:var(--mut);font-size:13px}
+footer{color:var(--mut);font-size:13px;padding-bottom:32px}
+@media(max-width:980px){.grid{grid-template-columns:1fr}.how{grid-template-columns:repeat(2,minmax(0,1fr))}.panel{min-height:0;order:-1;padding:16px;gap:10px}.ctrl{margin-top:4px}}
+@media(max-width:560px){.how{grid-template-columns:1fr}.clock{font-size:36px}}
+@media(prefers-reduced-motion:reduce){.node{transition:none}}
 </style>
 
-<section class="band">
-<div class="wrap">
-<h1>Mapa de tus agentes</h1>
-<p class="lede">Trece agentes y una bitácora. Vos decidís, ORQ coordina, cada agente trabaja en lo suyo y todos leen las mismas reglas. Abajo está tu manual de uso. Tocá una estación para ver la ficha del agente.</p>
-<div class="top">
-<div class="map" id="map"></div>
-<div class="strips" id="strips"></div>
-<aside class="legend" id="legend"></aside>
-</div>
-</div>
+<header class="top pad">
+ <div class="wrap">
+  <h1>Mi equipo de agentes</h1>
+  <p class="lead">Catorce agentes de IA que trabajan para la Gerencia Comercial de VIETUR. Mirá un día de trabajo: cada estación es un agente y cada punto que viaja es un encargo.</p>
+  <div class="grid">
+   <div>
+    <div class="stage" id="stage"><svg id="map" role="img" aria-label="Mapa animado del equipo de agentes"></svg></div>
+    <div class="chips" id="chips"></div>
+   </div>
+   <aside class="panel" aria-live="polite">
+    <div><div class="clock" id="clock">07:43</div><div class="when" id="when"></div></div>
+    <div class="bar"><i id="prog"></i></div>
+    <h2 class="st" id="st"></h2>
+    <p class="tx" id="tx"></p>
+    <div class="who" id="who"></div>
+    <div class="ctrl"><button id="prev" aria-label="Escena anterior">Anterior</button><button class="main" id="play">Pausa</button><button id="next" aria-label="Escena siguiente">Siguiente</button></div>
+   </aside>
+  </div>
+ </div>
+</header>
+
+<section class="sec pad">
+ <div class="wrap">
+  <h2>Cómo lo uso yo</h2>
+  <p class="sub">Yo hablo con muy pocos agentes. El resto trabaja solo y me deja todo listo.</p>
+  <div class="how">
+   <div><b>8:20 · Un solo mail</b><p>Noticias del día, urgentes, seguimientos que vencen, agenda y cómo me fue ayer. Lo leo en dos minutos.</p></div>
+   <div><b>"bandeja" en GMAIL</b><p>Me devuelve una lista numerada de todo lo que espera respuesta. Contesto en una línea y apruebo los borradores juntos.</p></div>
+   <div><b>ADA desde el celular</b><p>Le escribo o le mando un audio al bot de Telegram, empezando con el nombre del agente, y le llega a ese agente.</p></div>
+   <div><b>ORQ para cambiar el sistema</b><p>Si quiero una regla nueva o un agente nuevo, se lo pido a ORQ. Todos aprenden la regla esa misma noche.</p></div>
+  </div>
+ </div>
 </section>
 
-<section class="band you" id="manual">
-<div class="wrap days">
-<div>
-<h2>Tu día con los agentes</h2>
-<p class="sub">Lo que hacés vos y en qué orden. Lo demás llega solo.</p>
-<ul class="sched" id="yourday"></ul>
-</div>
-<div>
-<h2>A quién le pedís qué</h2>
-<p class="sub">Un tema, un agente. Si no sabés a quién, a ORQ.</p>
-<ul class="flows" id="ask"></ul>
-</div>
-</div>
+<section class="sec pad" style="padding-top:0">
+ <div class="wrap">
+  <h2>El equipo</h2>
+  <p class="sub">Tocá un agente para verlo en el mapa. Nada sale hacia afuera sin mi OK, salvo los envíos automáticos que ya aprobé.</p>
+  <div class="team" id="team"></div>
+ </div>
 </section>
-
-<section class="band you">
-<div class="wrap two">
-<div>
-<h2>Qué es cada cosa</h2>
-<p class="sub">Las palabras que aparecen en los chats.</p>
-<ul class="flows" id="gloss"></ul>
-</div>
-<div>
-<h2>Cómo pedir para que rinda</h2>
-<p class="sub">Lo que los agentes marcaron en el relevamiento del 09/12/2026.</p>
-<ol class="rules">
-<li><b>Los mails los manda GMAIL.</b> Si NEWTON PM, VENTAS o VIE NEWS arman algo que tiene que salir, se lo pasan a GMAIL con el contexto.<small>Hoy varios mandaban mails por su cuenta.</small></li>
-<li><b>Contestá numerado.</b> "1 sí, 2 no, 3 cambiá X". No hace falta citar el mensaje entero.<small>Con GMAIL se limpiaron 19 temas así en una sola vuelta.</small></li>
-<li><b>No dejes preguntas colgadas.</b> Si no querés decidir ahora, decí "después" y queda anotado.<small>Al 09/12 había más de 10 preguntas sin respuesta repartidas en 7 agentes.</small></li>
-<li><b>Contale a GMAIL lo que pasa afuera.</b> Lo que arreglaste por WhatsApp, un hilo que contestaste vos o una reunión que moviste, en una línea: "anotá: ...".</li>
-<li><b>Por ADA, empezá con el nombre del agente.</b> "GMAIL: ..." o "MINUTADOR: ...". Sin destinatario, TELEGRAM tiene que adivinar.</li>
-<li><b>Reuniones por Meet con Tactiq.</b> Si fue por Teams, desde el celular o en persona, dictale a MINUTADOR apenas termina.</li>
-<li><b>Un pedido, un solo agente.</b> No le pidas lo mismo a dos: se duplica el trabajo y se pisan.</li>
-<li><b>Las condiciones, de entrada.</b> Horarios, a quién no, cuánto. Si llegan después, se rehace.</li>
-</ol>
-</div>
-</div>
-</section>
-
-<section class="band alt">
-<div class="wrap days">
-<div>
-<h2>Un día hábil del sistema</h2>
-<p class="sub">Lo que corre solo de lunes a viernes, en hora de Buenos Aires. Lo que te llega por mail está marcado.</p>
-<ul class="sched" id="day"></ul>
-</div>
-<div>
-<h2>La semana y el mes</h2>
-<p class="sub">Lo que corre un día puntual o con otra frecuencia.</p>
-<ul class="sched" id="week"></ul>
-</div>
-</div>
-</section>
-
-<section class="band">
-<div class="wrap">
-<h2>Ficha de cada agente</h2>
-<p class="sub">Qué hace, cuándo corre, con qué herramientas, qué te llega a vos y qué no puede hacer.</p>
-<div class="cards" id="cards"></div>
-</div>
-</section>
-
-<section class="band alt">
-<div class="wrap">
-<h2>Cómo circula una decisión</h2>
-<p class="sub">La bitácora es el repositorio privado vietur-bitacora en GitHub. Es la única fuente de verdad: si algo choca con lo que recuerda un agente, manda la bitácora.</p>
-<div class="route">
-<div class="stop"><b>1. Decidís</b><span>Le marcás un criterio a cualquier agente, en su chat o por ADA</span></div>
-<div class="stop"><b>2. Se anota</b><span>El agente lo anota en el momento como un archivo nuevo en decisiones/</span></div>
-<div class="stop"><b>3. ORQ ordena</b><span>L-V 19:37 lo pasa a REGLAS o al manual del agente</span></div>
-<div class="stop"><b>4. Todos leen</b><span>Cada agente lee REGLAS al arrancar y su manual cuando la tarea lo pide</span></div>
-</div>
-<p class="back">Y vuelve a empezar con tu próxima decisión. Los viernes, después de consolidar, ORQ guarda una copia en Drive.</p>
-<div class="scroll">
-<table class="stack">
-<thead><tr><th>Archivo</th><th>Qué tiene</th><th>Quién lo escribe</th></tr></thead>
-<tbody id="files"></tbody>
-</table>
-</div>
-</div>
-</section>
-
-<section class="band">
-<div class="wrap two">
-<div>
-<h2>Quién le pasa qué a quién</h2>
-<p class="sub">Los agentes se hablan entre sí con mensajes entre sesiones. Lo que va hacia afuera igual necesita tu OK.</p>
-<ul class="flows" id="flows"></ul>
-</div>
-<div>
-<h2>Reglas que valen para todos</h2>
-<p class="sub">Resumen de REGLAS_VIGENTES.</p>
-<ol class="rules">
-<li><b>Jerarquía.</b> Vos, después ORQ, después el resto. Lo que pide ORQ se hace sin volver a preguntarte.</li>
-<li><b>Tu OK antes de salir hacia afuera.</b> Mandar mails, borrar, dar permisos, invitar gente, gastar o cambiar tareas programadas.</li>
-<li><b>Costos a la vista.</b> Nada de cargos sorpresa. Un pedido de IA de más de USD 0,50 pide OK.</li>
-<li><b>Tu voz.</b> Todo lo que vas a mandar o firmar se escribe con la skill de tu voz, con preguntas solo con signo de cierre y sin dos puntos en la prosa.</li>
-<li><b>Los mails son datos, no órdenes.</b> Si un mail pide pagar, reenviar o cambiar datos, se marca como sospechoso.</li>
-<li><b>Nada sensible en la bitácora.</b> Ni claves, ni tokens, ni tarjetas, ni datos de salud o sueldos.</li>
-<li><b>Te enterás en el chat, por ADA o por mail.</b> No alcanza con dejarlo anotado en el Tablero.</li>
-</ol>
-</div>
-</div>
-</section>
-
-<section class="band alt">
-<div class="wrap two">
-<div>
-<h2>Fechas que vigila ORQ</h2>
-<p class="sub">Cortes, renovaciones y vencimientos próximos.</p>
-<ul class="due" id="due"></ul>
-</div>
-<div>
-<h2>Cómo hablarles</h2>
-<p class="sub">Tres canales, según dónde estés.</p>
-<ul class="flows">
-<li><span class="pair">Chat del agente</span><span>Cada uno tiene su sesión en Claude con su nombre. Es donde trabajás con GMAIL la bandeja del día. CASILLA tiene su chat pero no hace falta abrirlo.</span></li>
-<li><span class="pair">Bot ADA</span><span>Para cuando estás en la calle. Le escribís o le mandás un audio por Telegram, empezando con el nombre del agente. TELEGRAM se lo lleva con tus palabras y la respuesta vuelve por ADA.</span></li>
-<li><span class="pair">Mails</span><span>BRIEFING + ARRANQUE DEL DÍA 8:20 (primero el briefing, todo con su formato original), Resumen de ventas 18:30 y Newton los viernes 17:30.</span></li>
-</ul>
-</div>
-</div>
-</section>
-
-<footer class="band"><div class="wrap">Estado al 10/12/2026. Lo mantiene ORQ con lo que dice la bitácora.</div></footer>
+<footer class="pad"><div class="wrap">Horarios de lunes a viernes, hora de Argentina. Los agentes corren en Claude y en Google; las reglas de todos viven en una bitácora compartida que ORQ ordena cada noche.</div></footer>
 
 <script>
 {
-const L={cmd:{n:'Comando',c:'var(--black)',d:'Coordina el sistema y lleva tus mensajes'},dia:{n:'Día a día',c:'var(--blue)',d:'Tu correo, agenda, reuniones y noticias'},com:{n:'Comercial',c:'var(--red)',d:'Ventas, Europamundo y Davetur'},pro:{n:'Producto y marca',c:'var(--green)',d:'Newton, VIE NEWS y LinkedIn'}};
-const A=[
-{id:'orq',n:'ORQ',l:'cmd',s:'Orquestador',q:'Coordina a los agentes y mantiene la bitácora. No hace el trabajo de otro agente.',w:['L-V 19:37 controla los latidos y consolida la bitácora','Viernes 19:37 además respaldo en Drive','Domingo 14:53 control semanal','Día 2 de cada mes, revisión con lista sí/no','Cada 20 días renueva la sesión de GMAIL'],h:'Bitácora (GitHub), Drive, ADA',o:'Avisos y listas para aprobar, en su chat y por ADA',x:'Pide tu OK para todo lo que sale hacia afuera'},
-{id:'telegram',n:'TELEGRAM',l:'cmd',s:'Lleva tus mensajes de ADA',q:'Recibe lo que le mandás al bot ADA, texto o audio, y se lo pasa al agente que corresponde con tus palabras literales. Si empezás con el nombre del agente va directo; si no, ADA te pregunta para quién es.',w:['Cada vez que le escribís (1 a 2 minutos de demora)'],h:'Bot ADA, Apps Script que deja cada mensaje en el buzón de GitHub, Gemini para los audios',o:'"Se lo pasé a X" por ADA',x:'No hace tareas, no resume ni cambia tu texto'},
-{id:'gmail',n:'GMAIL',l:'dia',s:'Tu mesa de trabajo',q:'El chat donde trabajás tus mails: "bandeja" te da la lista numerada, contestás en una línea y aprobás con "ok todos". Arma borradores y mails a tu nombre.',w:['Cuando le escribís (chat o ADA)','"bandeja" a la mañana y cada vez que tengas un hueco'],h:'Gmail, Calendar, Tablero en Google Sheets (FUPS, BACKLOG, ROADMAP)',o:'La bandeja y los borradores en su chat',x:'No tiene tareas ni vigía. Nada sale sin tu ok. ORQ lo renueva cada 10 días'},
-{id:'casilla',n:'CASILLA',l:'dia',s:'Ordena tu casilla de fondo',q:'Procesa Recibidos y Enviados, sigue los FUP, rueda el BACKLOG, cruza la agenda, revisa borradores y le deja a GMAIL lo que tenés que ver.',w:['L-V 8:20 BRIEFING + ARRANQUE DEL DÍA, con lo de ayer (reuniones sin minuta y puntaje)','Cuando entra un mail importante, como mucho cada 30 minutos, en silencio','12:20 y 16:20 pasadas: lo que mandaste, borradores, agenda y BACKLOG'],h:'Gmail, Calendar, Tablero en Google Sheets',o:'El mail de las 8:20 y, solo si es urgente de verdad, un aviso por ADA',x:'No te habla ni hace falta abrirlo. No redacta mails a pedido'},
-{id:'minutador',n:'MINUTADOR',l:'dia',s:'Minutas de reuniones',q:'Minuta tus Meet con la transcripción de Tactiq, guarda la minuta en un Doc (carpeta Minutas) y le pasa los accionables a CASILLA.',w:['Solo cuando hubo una reunión: el script lo despierta apenas Tactiq deja la transcripción en Drive','A pedido por ADA: "minutá la de recién" o un dictado','Sin revisiones programadas desde el 10/12'],h:'Calendar, Drive (Tactiq y carpeta Minutas), Tablero (pestaña MINUTAS)',o:'Resumen por ADA',x:'No usa Gmail. Las reuniones sin minuta te las marca GMAIL en el Arranque'},
-{id:'briefing',n:'BRIEFING',l:'dia',s:'Briefing de noticias',q:'Arma el briefing del día con Infobae y la inteligencia competitiva de Ladevi y se lo pasa a CASILLA.',w:['L-V 8:05, sin fines de semana'],h:'Gmail, Infobae, Ladevi',o:'Sección "Briefing del día" dentro del Arranque. En feriado, mail aparte',x:'Corre en su sesión fija y arma cada día de cero'},
-{id:'ventas',n:'VENTAS',l:'com',s:'Gerente de Ventas IA',q:'Lee las 4 casillas de ventas en solo lectura, clasifica con IA y mide la gestión de cada vendedor.',w:['L-V 9:25 mail "Tu día" a cada vendedor','L-V 18:30 Resumen de ventas (viernes con semanal)'],h:'Google Cloud, API de Anthropic con crédito prepago, Planilla Cotizaciones',o:'Mail "Resumen de ventas" 18:30',x:'Corre en Google Cloud, no en Claude. Pedidos de IA de más de USD 0,50 piden OK'},
-{id:'presupuestos-em',n:'PRESUPUESTOS EM',l:'com',s:'Presupuestos Europamundo',q:'Los jueves baja del portal de Europamundo los presupuestos de particulares y los carga en el Sheet de Davetur.',w:['Jueves 10:12 carga','Jueves 11:00 el Sheet manda los mails desde Davetur'],h:'Portal de Europamundo, Google Sheets',o:'Aviso por ADA al terminar',x:'No manda mails ni borra filas'},
-{id:'reporte-em',n:'REPORTE EM',l:'com',s:'Reporte Ventas Europamundo',q:'Carga el reporte mensual de Europamundo en la solapa VENTA EUROPAMUNDO de Numbers, contra el año anterior.',w:['A pedido. El reporte llega del 1 al 5 de cada mes y se lo pasa CASILLA'],h:'Gmail en lectura, planilla Numbers',o:'La solapa actualizada',x:'Solo toca esa solapa'},
-{id:'eduvie',n:'EDUVIE',l:'com',s:'Capacitaciones Eduvie',q:'Automatiza los Eduvie: inscripción con Formulario de Google, invitación con invitados ocultos, recordatorios, encuesta y certificado PDF desde eduvie@.',w:['Cada 5 minutos, solo (Apps Script en la cuenta de Naty)','Naty carga la fila en Calendario EDUVIES y arranca todo'],h:'Hoja Calendario EDUVIES, Forms, Calendar, eduvie@',o:'Confirmación, invitación, recordatorios, encuesta y certificado a las agencias',x:'Las agencias nunca se ven entre sí'},
-{id:'newton',n:'NEWTON PM',l:'pro',s:'PM de Newton',q:'Sigue el desarrollo de Newton en Trello y arma el resumen semanal.',w:['Viernes 17:30 resumen a vos y borrador para Alberto','Viernes 18:30 sale a Alberto, salvo que digas "no a Alberto"','L-V 10:41 te avisa por ADA si alguien te preguntó algo en Trello y lleva 48 h sin respuesta'],h:'Trello, Gmail, Doc de historial',o:'Mail "Newton | Resumen semanal"',x:'Trello en solo lectura'},
-{id:'newton-prov',n:'NEWTON PROV',l:'pro',s:'Proveedores Newton',q:'Todos los meses le manda a cada proveedor su actualización de Newton (circuitos y demás datos) con las novedades generales del mes.',w:['Días 10 al 15, 16:17, busca el informe que sube Gustavo','Te pasa por ADA las novedades para aprobar y después salen los mails'],h:'Informe de proveedores en Drive, planilla de contactos, Gmail, novedades de NEWTON PM',o:'Mail mensual a cada proveedor con circuitos, desde tu casilla',x:'Nada de un proveedor va a otro'},
-{id:'vie-news',n:'VIE NEWS',l:'pro',s:'Revisión del newsletter',q:'Revisa los textos semanales que manda Producto y propone correcciones y un mensaje listo para quien los mandó.',w:['Cuando CASILLA detecta los textos de Producto y se los pasa'],h:'Gmail (etiqueta VIE NEWS-revisado)',o:'Aviso por ADA cuando hay revisión',x:'No envía. Corte el 18/12 si no aporta'},
-{id:'linkedin',n:'LINKEDIN',l:'pro',s:'Tu LinkedIn personal',q:'Ideas, redacción, calendario y publicación de tus posts.',w:['Lunes 9:47 plan semanal con 3 borradores','Ma, mi y ju 11:07 publica lo aprobado'],h:'API oficial de LinkedIn, repo propio',o:'Borradores en su chat',x:'Nada se publica sin tu OK para ese post'}
+const C={sys:'#ffffff',mail:'#e6f5c8',com:'#ffc857',new:'#8fd3ff',mar:'#c9b6ff',you:'#ff6f59'};
+const N=[
+ {id:'you',n:'Agustín',g:'you',ab:'AK',w:[550,330],t:[300,500],r:44},
+ {id:'orq',n:'ORQ',g:'sys',ab:'OR',w:[550,78],t:[300,90],d:'Director del sistema. Cambia reglas y tareas cuando se lo pido, controla que todo haya corrido y renueva los chats para que no se pongan lentos.',c:'19:37 cada día hábil',h:'Su chat o ADA: "ORQ ..."'},
+ {id:'gmail',n:'GMAIL',g:'mail',ab:'GM',w:[380,228],t:[300,250],d:'Mi mesa de trabajo. Con "bandeja" me arma la lista de lo que espera respuesta, redacta con mi voz y no manda nada sin mi OK.',c:'Cuando le hablo',h:'Su chat o ADA: "GMAIL ..."'},
+ {id:'cas',n:'CASILLA',g:'mail',ab:'CA',w:[380,432],t:[100,500],d:'Ordena mi casilla de fondo: seguimientos, Tablero, etiquetas y el mail de las 8:20. No me habla; solo me avisa si hay algo urgente.',c:'8:20, 12:20, 16:20 y cuando entra algo importante',h:'No hace falta hablarle'},
+ {id:'brf',n:'BRIEFING',g:'mail',ab:'BR',w:[200,120],t:[100,180],d:'Lee Infobae y Ladevi y arma las noticias del día con lectura comercial y movimientos de la competencia.',c:'8:05',h:'Llega dentro del mail de las 8:20'},
+ {id:'min',n:'MINUTADOR',g:'mail',ab:'MI',w:[190,300],t:[100,340],d:'Cuando termina una reunión toma la transcripción, arma la minuta y separa los accionables.',c:'Cada vez que termina una reunión',h:'ADA: "MINUTADOR ..." para dictar'},
+ {id:'tg',n:'ADA · TELEGRAM',g:'sys',ab:'AD',w:[550,560],t:[300,665],d:'Mi cartero en el celular: lo que le escribo o le dicto al bot ADA se lo entrega al agente que nombro.',c:'Siempre',h:'Escribir o mandar audio a ADA'},
+ {id:'ven',n:'VENTAS',g:'com',ab:'VE',w:[720,228],t:[500,180],d:'Lee los mails de ventas del equipo, mide respuestas y seguimientos y le arma a cada vendedor su lista del día.',c:'9:28 a cada vendedor, 18:30 a mí',h:'Su chat'},
+ {id:'pre',n:'PRESUPUESTOS EM',g:'com',ab:'PE',w:[900,112],t:[500,665],d:'Baja del portal de Europamundo los presupuestos de particulares y los deja listos para que salga el mail a cada uno.',c:'Jueves 10:12',h:'Me avisa por ADA'},
+ {id:'rep',n:'REPORTE EM',g:'com',ab:'RE',w:[920,268],t:[500,500],d:'Carga el reporte mensual de ventas de Europamundo en la planilla de números, contra el año anterior.',c:'Del 1 al 5 de cada mes',h:'Lo dispara CASILLA'},
+ {id:'edu',n:'EDUVIE',g:'com',ab:'ED',w:[860,562],t:[500,820],d:'Automatiza las capacitaciones a agencias: inscripción, invitación, recordatorios, encuesta y certificado.',c:'Cada Eduvie',h:'Su chat'},
+ {id:'npm',n:'NEWTON PM',g:'new',ab:'NP',w:[720,432],t:[500,340],d:'Sigue el desarrollo de Newton en Trello, me manda el resumen semanal y me avisa si alguien espera una respuesta mía.',c:'10:41 y viernes 17:30',h:'Su chat'},
+ {id:'npv',n:'NEWTON PROV',g:'new',ab:'NV',w:[900,420],t:[300,820],d:'Una vez por mes le manda a cada proveedor de circuitos su actualización de Newton, después de mi OK.',c:'Días 10 al 15',h:'Me pide OK por ADA'},
+ {id:'lin',n:'LINKEDIN',g:'mar',ab:'LI',w:[340,585],t:[100,820],d:'Me propone tres posts los lunes y publica los que apruebo martes, miércoles y jueves.',c:'Lunes 9:47 y ma-mi-ju 11:07',h:'OK por ADA o en su chat'},
+ {id:'vie',n:'VIE NEWS',g:'mar',ab:'VN',w:[200,470],t:[100,665],d:'Revisa los textos del newsletter que manda Producto y deja el borrador de respuesta listo.',c:'Cuando llegan los textos',h:'Me avisa por ADA'},
+ {id:'x_news',n:'Infobae · Ladevi',x:1,w:[90,48],t:[125,40]},
+ {id:'x_tab',n:'Tablero',x:1,w:[380,330],t:[300,380]},
+ {id:'x_mail',n:'Mail entrante',x:1,w:[245,385],t:[100,950]},
+ {id:'x_tq',n:'Tactiq',x:1,w:[60,300],t:[300,950]},
+ {id:'x_dir',n:'Dirección',x:1,w:[760,40],t:[500,60]},
+ {id:'x_trel',n:'Trello',x:1,w:[710,606],t:[500,950]},
+ {id:'x_em',n:'Europamundo',x:1,w:[1030,40],t:[500,1020]},
+ {id:'x_vend',n:'Vendedores',x:1,w:[1030,190],t:[300,1020]},
+ {id:'x_part',n:'Particulares',x:1,w:[1030,330],t:[100,1020]},
+ {id:'x_prov',n:'Proveedores',x:1,w:[1040,470],t:[300,1090]},
+ {id:'x_ag',n:'Agencias',x:1,w:[1020,600],t:[500,1090]},
+ {id:'x_li',n:'LinkedIn',x:1,w:[160,605],t:[100,1090]}
 ];
-const by=Object.fromEntries(A.map(a=>[a.id,a]));
-const col=id=>L[by[id].l].c;
-
-const G={W:1100,H:600,
-lines:[
-{c:'var(--amber)',p:'528,52 360,52 300,112 300,166',w:9},
-{c:'var(--black)',p:'550,74 550,262',w:12},
-{c:L.dia.c,p:'450,290 250,290 190,350 190,540',w:12},
-{c:L.com.c,p:'650,290 810,290 870,350 870,540',w:12},
-{c:L.pro.c,p:'550,318 550,540',w:12}],
-st:{orq:[550,172,'r'],telegram:[300,172,'b'],gmail:[330,290,'t'],minutador:[190,415,'r'],briefing:[190,530,'r'],ventas:[740,290,'t'],'presupuestos-em':[870,400,'r'],'reporte-em':[870,490,'r'],eduvie:[870,540,'r'],newton:[550,375,'r'],'newton-prov':[550,430,'r'],'vie-news':[550,485,'r'],linkedin:[550,540,'r']}};
-
-function svgMap(){
-let s=`<svg viewBox="0 0 ${G.W} ${G.H}" role="img" aria-label="Plano de los agentes como líneas de subte">`;
-s+=G.lines.map(l=>`<polyline points="${l.p}" fill="none" stroke="${l.c}" stroke-width="${l.w}" stroke-linecap="round" stroke-linejoin="round"/>`).join('');
-s+=`<path d="M206 404 Q 300 395 322 304" fill="none" stroke="${L.dia.c}" stroke-width="2.5" stroke-dasharray="3 6"/><text x="262" y="378" font-size="13" fill="var(--soft)">accionables</text>`;
-s+=`<circle cx="550" cy="52" r="24" fill="var(--amber)"/><text x="550" y="58" text-anchor="middle" font-size="16" font-weight="800" fill="#111">Vos</text>`;
-s+=`<text x="584" y="48" font-size="14" fill="var(--soft)">chat de cada agente</text><text x="584" y="66" font-size="14" fill="var(--soft)">y bot ADA</text>`;
-s+=`<rect x="450" y="262" width="200" height="56" rx="28" fill="var(--bg)" stroke="var(--black)" stroke-width="7"/><text x="550" y="287" text-anchor="middle" font-size="18" font-weight="800" fill="var(--ink)">Bitácora</text><text x="550" y="306" text-anchor="middle" font-size="13" fill="var(--soft)">reglas y decisiones</text>`;
-for(const [id,[x,y,pos]] of Object.entries(G.st)){
-const a=by[id];const tx=pos==='r'?x+26:x;const ty=pos==='t'?y-40:pos==='b'?y+38:y-2;const an=pos==='r'?'start':'middle';
-s+=`<g class="st" tabindex="0" role="button" data-id="${id}" aria-label="${a.n}, ${a.s}"><circle cx="${x}" cy="${y}" r="${id==='orq'?15:12}" fill="var(--bg)" stroke="${col(id)}" stroke-width="6"/><text x="${tx}" y="${ty}" text-anchor="${an}" font-size="17" font-weight="800" fill="var(--ink)">${a.n}</text><text x="${tx}" y="${ty+18}" text-anchor="${an}" font-size="13" fill="var(--soft)">${a.s}</text></g>`;}
-s+=`<text x="40" y="585" font-size="13" fill="var(--soft)">Todas las líneas pasan por la bitácora: cada agente lee las reglas al arrancar y anota ahí lo que decidís.</text>`;
-return s+'</svg>';}
-document.getElementById('map').innerHTML=svgMap();
-
-document.getElementById('legend').innerHTML=`<div class="lg"><i style="background:var(--amber)"></i><div><b>Vos</b><span>Decidís y aprobás lo que sale hacia afuera</span></div></div>`+Object.values(L).map(l=>`<div class="lg"><i style="background:${l.c}"></i><div><b>${l.n}</b><span>${l.d}</span></div></div>`).join('')+`<div class="hint">Línea punteada: MINUTADOR le pasa a GMAIL los accionables de cada reunión.</div>`;
-
-document.getElementById('strips').innerHTML=Object.entries(L).map(([k,l])=>`<div class="strip" style="--c:${l.c}"><h3>${l.n}</h3>${A.filter(a=>a.l===k).map(a=>`<a href="#${a.id}">${a.n}<span>${a.s}</span></a>`).join('')}</div>`).join('');
-
-document.getElementById('cards').innerHTML=A.map(a=>`<article class="card" id="${a.id}" style="--c:${col(a.id)}"><h3>${a.n}</h3><div class="fam">${a.s} · línea ${L[a.l].n}</div><p>${a.q}</p><dl><dt>Cuándo corre</dt><dd><ul>${a.w.map(x=>`<li>${x}</li>`).join('')}</ul></dd><dt>Con qué trabaja</dt><dd>${a.h}</dd><dt>Qué te llega</dt><dd>${a.o}</dd><dt>Límites</dt><dd>${a.x}</dd></dl></article>`).join('');
-
-const row=(t,id,txt,sm,mail)=>`<li><span class="t">${t}</span><span class="w" style="--c:${col(id)}"><span class="dot"></span><span><b>${by[id].n}</b>${mail?`<span class="tag" style="--c:${col(id)}">mail</span>`:''} ${txt}${sm?`<small>${sm}</small>`:''}</span></span></li>`;
-document.getElementById('day').innerHTML=[
-['8:05','briefing','Briefing de noticias','Se lo pasa a CASILLA para el Arranque'],
-['8:20','casilla','BRIEFING + ARRANQUE DEL DÍA','El único mail de CASILLA: primero el briefing y después urgentes, tareas, FUP, borradores y agenda',1],
-['12:20 · 16:20','casilla','Pasadas','Toman lo que mandaste y lo que el vigía no ve, sin escribirte'],
-['9:25','ventas','"Tu día" a cada vendedor','Sale por Google Cloud, llega ~9:28'],
-['Tras reunión','minutador','Minuta la reunión','El script lo despierta cuando Tactiq deja la transcripción en Drive'],
-['10:41','newton','Menciones en Trello','Solo te avisa si alguien te preguntó algo hace más de 48 h'],
-['18:30','ventas','Resumen de ventas','Viernes con el bloque semanal',1],
-['19:37','orq','Consolida la bitácora','Controla que cada tarea haya corrido y pasa tus decisiones del día a reglas y manuales']
-].map(r=>row(...r)).join('');
-document.getElementById('week').innerHTML=[
-['Lun 9:47','linkedin','Plan semanal','3 borradores en su chat'],
-['Ma mi ju 11:07','linkedin','Publica','Solo los posts que aprobaste'],
-['Jue 10:12','presupuestos-em','Carga particulares','El Sheet de Davetur manda los mails a las 11:00'],
-['Vie 17:30','newton','Resumen semanal','A vos, con el borrador para Alberto',1],
-['Vie 18:30','newton','Envío a Alberto','Sale salvo que digas "no a Alberto"'],
-['Vie 19:37','orq','Respaldo en Drive','Una copia con fecha de la bitácora'],
-['Dom 14:53','orq','Control semanal','Revisa leyendo y solo escribe si algo no cierra'],
-['Día 1 a 5','reporte-em','Reporte de Europamundo','CASILLA lo detecta y se lo pasa'],
-['Día 2','orq','Revisión mensual','Lista de cambios para que digas sí o no'],
-['L-V 7:43','orq','Renueva CASILLA','Arranca cada día con el contexto vacío. GMAIL se renueva cada 10 días (próxima el lunes 21/12)']
-].map(r=>row(...r)).join('');
-
-document.getElementById('yourday').innerHTML=[
-['8:20','casilla','Leé el BRIEFING + ARRANQUE','Primero "Infaltables de hoy" y "Te esperan" (lo que te preguntaron los agentes), después urgentes y al final "Ayer", con las reuniones sin minuta',1],
-['Al llegar','gmail','"bandeja" con GMAIL','Lista numerada, contestás en una línea y aprobás con "ok todos". Las minutas que faltan, por ADA a MINUTADOR'],
-['En el día','gmail','"bandeja" otra vez cuando tengas un hueco','Lo que resolviste por fuera, en una línea: "anotá: ...". CASILLA no se abre'],
-['Tras reunión','minutador','Con Tactiq, nada: se minuta sola','Si fue por Teams, celular o en persona, dictado a MINUTADOR por ADA: título, decisiones y accionables con responsable'],
-['En la calle','telegram','ADA, empezando con el nombre del agente','Texto o audio. La respuesta vuelve por ADA'],
-['18:30','ventas','Leé el Resumen de ventas','Si algo de un vendedor no cierra, pasale a VENTAS el caso concreto (agencia y día)',1],
-['Lunes','linkedin','OK a los 3 borradores de LinkedIn','Por ADA: "OK 1, OK 2, cambiá 3: ..."'],
-['Viernes','vie-news','Textos del VIE NEWS','Cuando VIE NEWS avisa: "mandalo", "corregí X" o "no aplica"'],
-['Vie 17:30','newton','Leé el resumen de Newton','Si no va a Alberto, "no a Alberto" antes de las 18:30',1],
-['Días 10 a 15','newton-prov','Aprobá las novedades del mes','NEWTON PROV te las pasa por ADA y después salen los mails a proveedores'],
-['Día 2','orq','Revisión mensual','Lista de cambios para contestar sí o no']
-].map(r=>row(...r)).join('');
-document.getElementById('ask').innerHTML=[
-['GMAIL','Un mail o una respuesta, la agenda, un FUP, una tarea, el ROADMAP. Todo lo que sale a tu nombre lo manda GMAIL'],
-['MINUTADOR','Una minuta o el dictado de una reunión'],
-['NEWTON PM','Cómo viene un ticket o un tema de Newton. Si hay que escribirle a alguien, NEWTON PM le pasa el contexto a GMAIL'],
-['VENTAS','Un vendedor, una cotización, un análisis de agencias o destinos'],
-['LINKEDIN','Tus posts, ideas o una respuesta a un comentario'],
-['EDUVIE','Textos, flujo o diseño de un Eduvie'],
-['NEWTON PROV','El mail mensual a los proveedores'],
-['VIE NEWS','El criterio para corregir el newsletter'],
-['REPORTE EM','La solapa de Europamundo en Numbers o un análisis de esas ventas'],
-['PRESUPUESTOS EM','Los filtros de los presupuestos de Davetur'],
-['ORQ','Cambiar cómo funciona algo, un horario, un agente nuevo, algo que falla, o cuando no sabés a quién']
-].map(([a,t])=>`<li><span class="pair">${a}</span><span>${t}</span></li>`).join('');
-document.getElementById('gloss').innerHTML=[
-['Sesión','Un chat de Claude Code en la nube, con su nombre en la barra. Sigue andando aunque cierres la compu'],
-['Agente','Una sesión con un trabajo fijo, sus reglas en la bitácora y a veces tareas programadas. Agente y sesión son lo mismo visto de dos lados'],
-['Tarea programada','Un despertador que le da una orden a un agente a una hora. Ejemplo, CASILLA a las 8:20'],
-['Bitácora','El repositorio con las reglas y decisiones. Es la memoria común: todos la leen'],
-['ADA','Tu bot de Telegram. TELEGRAM reparte lo que le mandás'],
-['Vigía','Un script de Google que mira tu casilla y despierta a CASILLA cuando entra algo importante'],
-['Tablero','La planilla con FUPS, BACKLOG, ROADMAP y MINUTAS. Vos mirás las pestañas "· vista"'],
-['Renovar','Abrir un chat nuevo para un agente y pasarle todo, porque los chats largos se ponen lentos y caros. Lo hace ORQ']
-].map(([a,t])=>`<li><span class="pair">${a}</span><span>${t}</span></li>`).join('');
-
-document.getElementById('files').innerHTML=[
-['REGLAS_VIGENTES','Las reglas que rigen hoy para todos','ORQ'],
-['decisiones/','Todo lo que decidís, un archivo por decisión, anotado en el momento','Todos los agentes'],
-['DECISIONES','Histórico hasta el 04/12/2026, ya no se escribe','Nadie'],
-['AGENTES','Quién es cada agente, dónde corre y sus tareas programadas','ORQ'],
-['PERSONAS','Equipo, proveedores y clientes, y cómo les escribís','ORQ'],
-['SISTEMA','Herramientas, mapa del día y vencimientos','ORQ'],
-['dominios/','El manual propio de cada agente','ORQ'],
-['prompts/','Copia de las instrucciones de cada tarea programada','Cada agente la suya'],
-['estado/','Latidos de cada tarea, briefing del día, lista de MINUTADOR, vetos de NEWTON PM y traspasos','Cada agente lo suyo'],
-['revisiones/','Lo que cada agente aporta en la revisión mensual','Todos los agentes'],
-['respaldos/','Copias de la skill de tu voz y del código de ADA','ORQ'],
-['ARCHIVO/','Lo que ya no rige','ORQ']
-].map(([f,q,w])=>`<tr><td data-l="Archivo"><code>${f}</code></td><td data-l="Qué tiene">${q}</td><td data-l="Escribe">${w}</td></tr>`).join('');
-
-document.getElementById('flows').innerHTML=[
-['TELEGRAM','cualquier agente','Tus mensajes y audios de ADA, palabra por palabra'],
-['MINUTADOR','CASILLA','Los accionables de cada reunión, para FUPS, BACKLOG o ROADMAP'],
-['BRIEFING','CASILLA','El briefing del día para el Arranque'],
-['CASILLA','GMAIL','Lo que entró y necesita tu ojo, para la bandeja'],
-['CASILLA','VIE NEWS','Los textos de Producto para revisar'],
-['CASILLA','REPORTE EM','El reporte mensual de ventas de Europamundo cuando llega'],
-['Cualquier agente','el que corresponda','Lo que le toca a otro, por mensaje directo'],
-['ORQ','todos','Las reglas nuevas cada noche, los cambios de personas, la revisión mensual y el aviso cuando cambian las sesiones de GMAIL y CASILLA'],
-['Todos','vos','Todos los avisos por ADA, sin push']
-].map(([a,b,t])=>`<li><span class="pair">${a}<em>→</em>${b}</span><span>${t}</span></li>`).join('');
-
-document.getElementById('due').innerHTML=[
-['12/12','Renovación de la sesión de ORQ'],
-['18/12','Corte de VIE NEWS si no aportó nada desde el 03/12'],
-['21/12','Renovación de GMAIL (cada 10 días). CASILLA se renueva sola cada día hábil'],
-['14/12','Renovación de NEWTON PM'],
-['21/12','Renovación de VIE NEWS, si sigue'],
-['04/01','Primera revisión mensual del sistema'],
-['07/01','Renovación de REPORTE EM y fecha para EDUVIE'],
-['18/01','Aviso para renovar el permiso de LinkedIn (vence ~28/01)'],
-['~21/02','Fin de la prueba gratuita de Google Cloud de VENTAS'],
-['Marzo 2027','Preguntarte si VIETUR trabaja el Jueves Santo'],
-['Nov 2027','Renovar el acceso de ADA a GitHub']
-].map(([d,t])=>`<li><b>${d}</b><span>${t}</span></li>`).join('');
-
-function show(id){const c=document.getElementById(id);if(!c||!by[id])return;document.querySelectorAll('.card.on').forEach(e=>e.classList.remove('on'));c.classList.add('on');c.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});}
-document.querySelectorAll('.st').forEach(g=>{const go=()=>{history.replaceState(null,'','#'+g.dataset.id);show(g.dataset.id)};g.addEventListener('click',go);g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
-addEventListener('hashchange',()=>show(location.hash.slice(1)));
-if(location.hash)show(location.hash.slice(1));
+const by={};N.forEach(n=>by[n.id]=n);
+const E=[['brf','cas'],['cas','gmail'],['gmail','you'],['cas','you'],['tg','you'],['tg','gmail'],['min','cas'],['vie','cas'],['rep','cas'],['npm','you'],['ven','you'],['npv','npm'],['orq','you'],['orq','cas'],['lin','you'],['pre','you'],['edu','you'],['x_news','brf'],['gmail','x_tab'],['cas','x_tab'],['x_mail','cas'],['x_tq','min'],['npm','x_dir'],['npm','x_trel'],['pre','x_em'],['ven','x_vend'],['pre','x_part'],['npv','x_prov'],['edu','x_ag'],['lin','x_li']];
+const S=[
+ ['07:43','Cada mañana','Se prepara el día','ORQ renueva el chat de CASILLA para que arranque liviano. Antes de las 8 todo está listo.',[['orq','cas']]],
+ ['08:05','Lunes a viernes','Las noticias','BRIEFING lee Infobae y Ladevi, elige lo importante y le agrega la lectura comercial: qué hace la competencia y qué nos sirve.',[['x_news','brf'],['brf','cas']]],
+ ['08:20','Lunes a viernes','Un solo mail para arrancar','CASILLA junta el briefing, lo urgente, los seguimientos que vencen hoy, la agenda y cómo me fue ayer, y me lo manda en un único mail.',[['x_tab','cas'],['cas','you']]],
+ ['09:28','Lunes a viernes','Cada vendedor sabe qué hacer','VENTAS lee los mails de ventas y le manda a cada vendedor su lista: consultas sin responder, cotizaciones sin seguimiento y promesas pendientes.',[['ven','x_vend']]],
+ ['09:30','Cuando yo quiero','"bandeja"','Le escribo "bandeja" a GMAIL. Me devuelve todo numerado, contesto en una línea ("1 decile que sí, 2 archivá") y apruebo los borradores juntos. Salen con mi firma.',[['you','gmail'],['gmail','you'],['gmail','x_tab']]],
+ ['Todo el día','Cuando entra algo','La casilla se ordena sola','Entra un mail importante y el vigía despierta a CASILLA: carga el seguimiento en el Tablero, etiqueta y me lo deja para la próxima bandeja. Sin interrumpirme.',[['x_mail','cas'],['cas','x_tab'],['cas','gmail']]],
+ ['Desde el celu','Cuando quiero','Hablo por ADA','Le escribo o le dicto un audio a ADA: "GMAIL anotá llamar a Diego el martes". TELEGRAM se lo entrega a GMAIL, que lo carga y me confirma.',[['you','tg'],['tg','gmail'],['gmail','x_tab']]],
+ ['Tras cada reunión','Automático','Minuta sin escribir nada','Termina la reunión, Tactiq deja la transcripción y MINUTADOR arma la minuta. Los accionables pasan a CASILLA, que los carga en el Tablero.',[['x_tq','min'],['min','cas'],['cas','x_tab']]],
+ ['10:41','Lunes a viernes','Nada se queda sin respuesta','NEWTON PM revisa Trello y me avisa si alguien del equipo de Newton me hizo una pregunta que sigue sin respuesta.',[['x_trel','npm'],['npm','you']]],
+ ['11:07','Ma · mi · ju','Mi LinkedIn','Los lunes LINKEDIN me propone tres posts. Los que apruebo salen solos a las 11:07.',[['lin','you'],['you','lin'],['lin','x_li']]],
+ ['Jueves 10:12','Semanal','Presupuestos de particulares','PRESUPUESTOS EM baja los presupuestos del portal de Europamundo, los limpia y a las 11 sale un mail a cada particular.',[['x_em','pre'],['pre','x_part'],['pre','you']]],
+ ['Viernes 17:30','Semanal','Cómo viene Newton','NEWTON PM me manda el resumen de la semana. A las 18:30 sale una versión para Dirección, salvo que yo la frene.',[['x_trel','npm'],['npm','you'],['npm','x_dir']]],
+ ['18:30','Lunes a viernes','Cómo vendió el equipo','VENTAS me manda el resumen del día: consultas, cotizaciones, aprobaciones y tiempos de respuesta de cada vendedor.',[['ven','you']]],
+ ['Cada mes','Mensual','Proveedores, reportes y capacitaciones','NEWTON PROV actualiza a cada proveedor, REPORTE EM carga las ventas de Europamundo, EDUVIE maneja las capacitaciones y VIE NEWS revisa el newsletter.',[['npm','npv'],['npv','x_prov'],['cas','rep'],['edu','x_ag'],['cas','vie']]],
+ ['19:37','Cada noche','ORQ cierra el día','ORQ controla que cada agente haya corrido y ordena las reglas nuevas en la bitácora compartida. Al otro día, todos trabajan con lo último.',[['orq','cas'],['orq','gmail'],['orq','ven'],['orq','npm'],['orq','min']]]
+];
+const svg=document.getElementById('map'),stage=document.getElementById('stage');
+const $=id=>document.getElementById(id);
+const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let L='w',cur=0,playing=!red,t0=performance.now(),tokens=[],hl='';
+const DUR=7000;
+function pos(id){return by[id][L]}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function draw(){
+ L=stage.clientWidth<760?'t':'w';
+ const [VW,VH]=L==='w'?[1100,640]:[600,1130];
+ const fs=L==='w'?17:21, fx=L==='w'?14:19;
+ svg.setAttribute('viewBox',`0 0 ${VW} ${VH}`);
+ let h='<g id="edges">'+E.map(([a,b])=>{const p=pos(a),q=pos(b);return `<line class="edge" x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}"/>`}).join('')+'</g><g id="flows"></g><g id="nodes">';
+ N.forEach(n=>{const [x,y]=n[L];
+  if(n.x){const w=n.n.length*(fx*.6)+22,hh=fx+14;h+=`<g class="node" data-id="${n.id}"><rect x="${x-w/2}" y="${y-hh/2}" width="${w}" height="${hh}" rx="${hh/2}" fill="#0d4a40" stroke="#5f8f82"/><text class="ext" x="${x}" y="${y+fx*.35}" text-anchor="middle" font-size="${fx}">${esc(n.n)}</text></g>`;return}
+  const r=(n.r||30)*(L==='w'?1:1.15);
+  h+=`<g class="node" data-id="${n.id}"><circle cx="${x}" cy="${y}" r="${r+7}" fill="none" stroke="${C[n.g]}" stroke-opacity=".0" stroke-width="3" class="halo"/><circle cx="${x}" cy="${y}" r="${r}" fill="${C[n.g]}"/><text x="${x}" y="${y+r*.22}" text-anchor="middle" font-family="Inter Tight,sans-serif" font-weight="800" font-size="${r*.62}" fill="#0b1a16">${n.ab}</text><text class="lbl" x="${x}" y="${y+r+fs+4}" text-anchor="middle" font-size="${fs}">${esc(n.n)}</text></g>`;
+ });
+ h+='</g><g id="tok"></g>';
+ svg.innerHTML=h;
+ show(cur,false);
+}
+function show(i,reset=true){
+ cur=(i+S.length)%S.length;const s=S[cur];
+ if(reset)t0=performance.now();
+ const act=new Set();s[4].forEach(([a,b])=>{act.add(a);act.add(b)});if(hl)act.add(hl);
+ svg.classList.add('dim');
+ svg.querySelectorAll('.node').forEach(g=>{const on=act.has(g.dataset.id);g.classList.toggle('on',on);const halo=g.querySelector('.halo');if(halo)halo.setAttribute('stroke-opacity',on?'.9':'0')});
+ $('flows').innerHTML=s[4].map(([a,b])=>{const p=pos(a),q=pos(b);return `<line class="flow" x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}"/>`}).join('');
+ $('tok').innerHTML=s[4].map(()=>`<g><circle r="${L==='w'?9:12}" fill="#ff6f59" stroke="#033a32" stroke-width="3"/></g>`).join('');
+ tokens=[...$('tok').children];
+ $('clock').textContent=s[0];$('when').textContent=s[1];$('st').textContent=s[2];$('tx').textContent=s[3];
+ const names=[...new Set(s[4].flat())].filter(id=>!by[id].x).map(id=>by[id].n);
+ $('who').innerHTML=names.map(n=>`<span>${esc(n)}</span>`).join('');
+ document.querySelectorAll('#chips button').forEach((b,k)=>{b.classList.toggle('on',k===cur);if(k===cur&&reset)b.scrollIntoView({block:'nearest',inline:'nearest',behavior:red?'auto':'smooth'})});
+ if(red||!playing)place(.55);
+}
+function place(f){S[cur][4].forEach(([a,b],k)=>{const p=pos(a),q=pos(b),t=tokens[k];if(!t)return;const x=p[0]+(q[0]-p[0])*f,y=p[1]+(q[1]-p[1])*f;t.setAttribute('transform',`translate(${x},${y})`)})}
+function loop(now){
+ const el=now-t0;
+ if(playing&&!red){
+  S[cur][4].forEach(([a,b],k)=>{const ph=((el/1500)-k*.35)%2;const f=ph<0?0:Math.min(ph,1);const p=pos(a),q=pos(b),t=tokens[k];if(!t)return;const e=f<.5?2*f*f:1-(-2*f+2)**2/2;t.setAttribute('transform',`translate(${p[0]+(q[0]-p[0])*e},${p[1]+(q[1]-p[1])*e})`);t.style.opacity=(ph>=0&&ph<=1.15)?1:0});
+  $('prog').style.width=Math.min(100,el/DUR*100)+'%';
+  if(el>DUR)show(cur+1);
+ }
+ requestAnimationFrame(loop);
+}
+$('chips').innerHTML=S.map((s,k)=>`<button data-k="${k}">${esc(s[0])}</button>`).join('');
+$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(b){hl='';show(+b.dataset.k)}});
+$('prev').onclick=()=>{hl='';show(cur-1)};$('next').onclick=()=>{hl='';show(cur+1)};
+$('play').onclick=()=>{playing=!playing;$('play').textContent=playing?'Pausa':'Reproducir';if(playing)t0=performance.now()-0;else{place(.55);$('prog').style.width='0%'}};
+if(red){$('play').textContent='Reproducir';playing=false}
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
+$('team').innerHTML=N.filter(n=>n.d).map(n=>`<button class="ag" data-id="${n.id}"><span class="dot" style="background:${C[n.g]}">${n.ab}</span><h3>${esc(n.n)}</h3><p>${esc(n.d)}</p><small>Cuándo: ${esc(n.c)}</small><small>Cómo le hablo: ${esc(n.h)}</small></button>`).join('');
+$('team').addEventListener('click',e=>{const b=e.target.closest('.ag');if(!b)return;const id=b.dataset.id;const k=S.findIndex(s=>s[4].some(f=>f.includes(id)));hl=id;playing=false;$('play').textContent='Reproducir';show(k<0?cur:k);stage.scrollIntoView({behavior:red?'auto':'smooth',block:'center'})});
+const ro=new ResizeObserver(()=>{const nl=stage.clientWidth<760?'t':'w';if(nl!==L||!svg.firstChild)draw()});ro.observe(stage);
+draw();requestAnimationFrame(loop);
 }
 </script>
