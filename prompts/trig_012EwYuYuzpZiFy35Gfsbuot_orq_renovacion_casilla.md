@@ -1,0 +1,17 @@
+# ORQ · Renovación diaria de CASILLA
+
+- ID: `trig_012EwYuYuzpZiFy35Gfsbuot` · L-V 07:43 (Buenos Aires) · sesión ORQ · desde el 14/12/2026 (Agustín, 11/12/2026, decisiones/2026-12-11_2100_orq.md).
+- Texto vigente (12/12/2026):
+
+[ORQ · RENOVACIÓN DIARIA DE CASILLA · L-V 07:43] Aprobado por Agustín el 11/12/2026 ("dale, aplicá la renovación diaria y el vigía cada 30", decisiones/2026-12-11_2100_orq.md) para bajar el consumo: CASILLA arranca cada día con el contexto vacío. No se le vuelve a pedir OK. Tiene que quedar listo antes de las 8:05 (briefing).
+
+0. git pull en /home/user/vietur-bitacora. Si hoy figura en SISTEMA.md → Feriados, no hagas nada: latido "salteado-feriado" y terminá.
+1. Leé estado/sesiones.json: CASILLA vieja = campo "CASILLA"; ORQ = campo "ORQ" (esta sesión). get_session de la vieja y anotá en estado/consumo-gmail.md una línea "AAAA-MM-DD · CASILLA (cierre) · sesión <últimos 5> · cost_usd final · used_tokens".
+2. A la CASILLA vieja (send_message): "ORQ → CASILLA · renovación diaria. Dejá estado/gmail/traspaso.md al día con lo que siga abierto (dudas, envíos pendientes, avisos que no procesaste), commit y push, unsubscribe_pr_activity de agustinkoatz/vietur-bitacora#2 y contestame en una línea." Esperá su respuesta hasta 8 minutos (ReadNotifications). Si no contesta, seguí igual.
+3. create_session: título "CASILLA" (exacto), repo https://github.com/agustinkoatz/vietur-bitacora, modelo opus, environment env_01Nsza3Uv6Gkb1kr1aumtVw4, tags ["agente","casilla"]. Prompt: "Sos CASILLA, el agente de fondo de la casilla de Agustín (no habla con él; nadie lee este chat). Leé REGLAS_VIGENTES.md, dominios/CASILLA.md, dominios/GMAIL.md, PERSONAS.md, SISTEMA.md, estado/gmail/traspaso.md y estado/gmail/pendientes-del-dia.md. Suscribite al PR agustinkoatz/vietur-bitacora#2 (subscribe_pr_activity): cada aviso del vigía lo procesás en silencio y respondés un punto. Contestale a ORQ (id en estado/sesiones.json, campo ORQ) con send_message en una línea: 'CASILLA lista, PR #2 suscripto' o qué falta."
+4. Tareas de CASILLA: con list_triggers buscá las que tienen persistent_session_id de la CASILLA vieja ("CASILLA · Arranque del día", "CASILLA · Pasada 12:20", "CASILLA · Pasada 16:20" y cualquier envío de una sola vez pendiente). Recreá cada una con create_trigger, mismo nombre, cron (o run_once_at) y prompt EXACTO (get_trigger), persistent_session_id de la nueva e initiation human_request. Verificá con get_trigger y recién ahí borrá las viejas (delete_trigger: lo autorizó Agustín para esta renovación).
+5. Actualizá estado/sesiones.json ("CASILLA" = id nuevo, "actualizado" = hoy) y en AGENTES.md la línea de la sesión de CASILLA y los ids de sus tareas. Commit y push. Los demás agentes leen el id de CASILLA de estado/sesiones.json: no hace falta avisarles.
+6. Esperá hasta 8 minutos la confirmación de la nueva ("PR #2 suscripto"). Después archivá la CASILLA vieja (archive_session). Si la nueva no confirmó, no archives la vieja y avisale a Agustín por ADA (comando de SISTEMA.md, from "ORQ") en una línea.
+7. No le avises nada a Agustín si salió bien. Respondé acá en una línea.
+
+ÚLTIMO PASO · LATIDO (siempre). Agregá al final de estado/latidos/orq-renovacion-casilla.md una línea "AAAA-MM-DD HH:MM · ok" o "AAAA-MM-DD HH:MM · error: <motivo>" (hora Argentina). Commit y push con el protocolo de escritura: git pull antes; si la subida falla por cambios remotos, volvé a traer y reintentá hasta 3 veces; nunca forzar ni reescribir la historia.
