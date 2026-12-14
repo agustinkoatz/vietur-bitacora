@@ -2,16 +2,15 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 15:41)
+## Para la bandeja (juntos, actualizado 16:20)
 ### Recibidos importantes que le tocan a Agustín
 1. LADEVI (Patricia): propuesta de pauta 2027 de marzo a diciembre. Agustín le contestó que arma el presupuesto. Ella ofrece un valor especial por pago adelantado y otra opción con 10 cheques. Se cruza con el número que confirme Dirección.
-2. Eli (BHI): puntos de Turmalina. Pregunta cómo queda la suma, qué premios puede elegir el vendedor y si ya ve el saldo sumado.
-3. Erkitech: reclamo del abono de diciembre (ticket #56682), para pasar a Administración.
-4. Comunidad: canjes pendientes de GPALACIOS31 (52.000 puntos) y AIdiart61 (76.000, el pedido llegó dos veces).
-5. Europamundo: contacto del pasajero de la reserva MI075959 (sale el 26/12). En principio lo carga Top Dest.
-6. Black Ice Travel: oferta en frío como operador en Islandia para grupos 2027.
-7. Mil23: bolsita de Tyvek como alternativa a la tote, sin apuro.
-8. Dudas de archivo: "NUEVO TRAZA" y "Dejá a la IA tranquila".
+2. Erkitech: reclamo del abono de diciembre (ticket #56682), para pasar a Administración.
+3. Comunidad: canjes pendientes de GPALACIOS31 (52.000 puntos) y AIdiart61 (76.000, el pedido llegó dos veces).
+4. Europamundo: contacto del pasajero de la reserva MI075959 (sale el 26/12). En principio lo carga Top Dest.
+5. Black Ice Travel: oferta en frío como operador en Islandia para grupos 2027.
+6. Mil23: bolsita de Tyvek como alternativa a la tote, sin apuro.
+7. Dudas de archivo: "NUEVO TRAZA" y "Dejá a la IA tranquila".
 ### BACKLOG del día y atrasado
 - Nada pendiente con fecha de hoy o anterior. Para mañana 15/12 quedan las propuestas 2027 a Vale Kusnier, los aportes de Europamundo, la factura a VIE por el aguinaldo y la producción de AGIL para Claudio.
 ### FUP de hoy o vencidos
@@ -48,3 +47,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 15:11 · Abreu: Vitor pide logs y Edu corre los circuitos a mano. El seguimiento pasa a Edu. LADEVI mandó la propuesta de pauta 2027 y queda en Recibidos (ese seguimiento se cierra y sigue en la pauta 2027 con Dirección). Special Tours: pre noche resuelta por Edu, Sheila da de baja. Pauta 2027 a Dirección y Eduvie Onvia a Naty ya cargados por GMAIL.
 - 15:41 · LADEVI: Patricia contestó "miralo y decime" y ofrece un valor por pago adelantado o 10 cheques (queda en Recibidos). Eduvie de Onvia: Naty pasó entre 35 y 38 conectados y 56 anotados, con Vanesa en copia, así que la tarea queda cumplida. AVIS: Lara actualizó la planilla de condiciones (informativo). GSA del interior: Agustín les reenvió el tema a Jessi y Majo (UA). Savona: Uri mandó la cotización del grupo a Roma (informativo).
 - 16:13 · Male: Agustín le pasó el contacto del pasajero del grupo AR 13JAN FLN y ella acusó recibo, así que esa deuda queda saldada. Adriana: Agustín le explicó cómo ver los mails de los vendedores de agencias en el admin de Newton (rutina). Canje de NASA: Agustín le pidió a Abril que le avise a Mónica y consiga la dirección, con seguimiento a Abril el 16/12.
+- 16:20 · Pasada: no hay borradores, no hay eventos verdes y no hay repetitivas para rodar. Eli: Agustín le contestó a las 14:26 que los puntos de Turmalina ya están acreditados, así que sale de pendientes. Corrección: la reunión semanal con Abril sigue en el Calendar desde el 21/12 y solo se cayó la de hoy. Lo de la serie borrada de las 13:39 y 14:39 estaba mal. Abreu: la sync de las 15:52 da 68 circuitos mostrados de 70 (antes 61). Archivado y leído: Trello. Etiqueta Curriculums: una postulación nueva, que queda en Recibidos. Ventas: una agencia le consulta a Nico el precio single de la grupal Puglia (informativo). Uri mandó la cotización del grupo Varsovia (informativo).
