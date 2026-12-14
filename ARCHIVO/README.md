@@ -20,3 +20,4 @@ Reglas y sistemas que ya no rigen. Solo para consulta: ningún agente debe aplic
 - **Gmail + Notion, 26/11/2026:** armaba la minuta de la Reunión Gerencial de los jueves en Drive. Desde el 27/11/2026 la arma MINUTADOR a pedido de Agustín.
 - **SESIÓN 60'** (bloques de foco en Calendar, L-V 10-11; Ma, Mi y Vi 14:30-15:30; Ju 15-16; grafito, series en el historial de `SISTEMA.md`) y la regla de Gabriela Curto que las ajustaba por feriados o modalidad: Agustín dejó de usarlas el 02/12/2026 ("no me resultó").
 - **Fathom** (bot "Fathom Notetaker", API api.fathom.ai) como fuente de transcripciones de MINUTADOR: dado de baja el 03/12/2026 porque falló al entrar a las reuniones. Reemplazado por Tactiq.
+- **Resumen de ventas diario con párrafo "Mirá Agustín," y bloque semanal de los viernes con tablitas** (VENTAS, 02/12 y 04/12/2026): reemplazado el 14/12/2026 por el diario solo con casos y el semanal del primer día hábil (decisiones/2026-12-14_1300_ventas.md).

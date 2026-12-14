@@ -174,7 +174,12 @@
     [
      "Cloud Scheduler",
      "L-V 18:30",
-     "Resumen de ventas"
+     "Resumen de ventas (solo si hay casos)"
+    ],
+    [
+     "Cloud Scheduler",
+     "1er día hábil 9:28",
+     "Resumen semanal de ventas"
     ]
    ]
   },

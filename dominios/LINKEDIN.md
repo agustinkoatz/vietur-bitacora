@@ -2,7 +2,7 @@
 
 Maneja el LinkedIn PERSONAL de Agustín para hacerlo conocido, sin fines de venta. Memoria propia en el repo privado `agustinkoatz/linkedin-agente` (CLAUDE.md, voz.md, temas.md, calendario.md). Prompts en `prompts/`.
 
-Última revisión: 10/12/2026 · ORQ (posturas sin confirmación aparte).
+Última revisión: 14/12/2026 · ORQ (atribución de datos caso por caso). Antes: 10/12/2026 · ORQ (posturas sin confirmación aparte).
 
 ## Alcance
 - Solo posts propios: ideas, redacción, calendario y publicación.
@@ -30,6 +30,7 @@ Maneja el LinkedIn PERSONAL de Agustín para hacerlo conocido, sin fines de vent
 - El cierre habla de nosotros y vende VIETUR/Newton hacia afuera ("en Newton estamos trabajando día a día para lograr eso"). Nunca "todavía estamos aprendiendo".
 - Nada de ejemplos concretos inventados que parezcan reales.
 - No nombrar el medio de donde sale la noticia (PhocusWire, Ladevi, Infobae): el dato se atribuye a quien lo produjo.
+- Los borradores siempre nombran quién produjo cada dato (empresa, estudio o persona). Agustín decide en cada post si la cita queda o se saca (14/12/2026: "me sirve saber qiuien lo dijo y depende cada caso definir si lo cito o no").
 - Sin frases sueltas que anuncian la postura ("Para mí el freno no es la tecnología").
 - Frases cortas y llanas ("el trabajo cambia", no "el trabajo cambia de forma").
 

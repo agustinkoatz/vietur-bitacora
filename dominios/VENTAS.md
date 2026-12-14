@@ -2,10 +2,13 @@
 
 La memoria completa de este agente es el `CLAUDE.md` del repo `agustinkoatz/vietur-gerente-ventas` y el documento de definición https://claude.ai/artifact/DHpYeCTN2KMU7A24h8fATs. Acá va solo el resumen que otros agentes necesitan.
 
-Última revisión: 11/12/2026 · ORQ (canal de correcciones del Tu día).
+Última revisión: 14/12/2026 · ORQ (resumen nuevo: diario solo con casos y semanal del primer día hábil; WhatsApp descartado). Antes: 11/12/2026 · ORQ (canal de correcciones del Tu día).
 
 ## Qué hace
-- Lee en solo lectura las casillas ventas@, ventas1@, ventas3@ y ventas5@, clasifica cada mail con IA y manda el "Resumen de ventas" diario a agustin@ a las 18:30 (L-V, sin feriados). Viernes: diario + semanal.
+- Lee en solo lectura las casillas ventas@, ventas1@, ventas3@ y ventas5@, clasifica cada mail con IA y le manda a agustin@ el "Resumen de ventas" (desde el 14/12/2026, decisiones/2026-12-14_1300_ventas.md):
+  - Diario, L-V 18:30 sin feriados, SOLO si hay algo para que intervenga Agustín: cotización de USD 4.000 o más rechazada sin reacción del vendedor o esperando respuesta más de 1 día hábil, queja de agencia sin respuesta, o aprobación trabada más de 1 día hábil. Sin casos no hay mail (no es falla). Si se acaba el crédito de Anthropic, sale igual con el aviso.
+  - Semanal, el primer día hábil de cada semana a las 9:28, después de los "Tu día": la semana anterior comparada por día hábil contra las 4 previas, ventas, dónde se escapa y 3 acciones para Agustín. Sin "monto vendido". Primero: 21/12/2026.
+  - En HTML prolijo. La autorización permanente del "Resumen de ventas" cubre los dos.
 - Corre en Google Cloud (Cloud Scheduler + Cloud Run), no como tarea programada de Claude. Ver `SISTEMA.md`.
 
 - El resumen de las 18:30 llena la PLANILLA COTIZACIONES, pestaña "2026 IA". Desde el 10/12/2026 es la única: los vendedores no cargan la pestaña "2026", VENTAS completa los campos vacíos y VENDIDA solo va con pase a Operaciones o señal fuerte de la agencia. Ver `SISTEMA.md`.
@@ -14,10 +17,9 @@ La memoria completa de este agente es el `CLAUDE.md` del repo `agustinkoatz/viet
 - Tu día, desde el 11/12/2026 (respuesta de Lula verificada caso a caso, decisiones/2026-12-10_1100_ventas.md): link con el formato de la API de Gmail; una promesa queda cumplida si el vendedor le escribió después a la misma agencia, en cualquier conversación; lo de post-venta (file, localizador, RVA, liquidación, voucher, seña, factura, emisión, prerreserva, rooming en el asunto) no va, salvo una aprobación que espera.
 - Correcciones al Tu día (Agustín, 11/12/2026): el vendedor responde ese mismo mail aclarando el error en cada caso. CASILLA o GMAIL se lo pasan a VENTAS, que verifica caso a caso y, si el vendedor tiene razón, propone una regla dura; Agustín da el OK y GMAIL manda la respuesta. Desde el 14/12: una promesa que depende de que la agencia conteste ("si la agencia confirma") no es pendiente del vendedor.
 - Descartes a mano: una conversación que Agustín manda sacar va a config.DESCARTADOS (queda PERDIDA en la planilla). Etiqueta "Perdida" para que los vendedores lo hagan solos: no por ahora, Agustín lo retoma más adelante (10/12/2026).
-- Desde el 02/12/2026 el resumen de las 18:30 vuelve a ser solo para agustin@ y el párrafo arranca otra vez con "Mirá Agustín,". Lula sigue con su mail de las 9:28.
+- El resumen es solo para agustin@. Lula sigue con su "Tu día" de las 9:28.
 
 ## Criterios de Agustín sobre ventas
-- Viernes, bloque semanal: los destinos y los meses de viaje van en tablitas (desde el 4/12/2026).
 - No exigir la comisión de la agencia en las cotizaciones: las agencias ya la conocen.
 - Reenviar el PDF del operador con 1 o 2 líneas, sin resumen (total, salida, qué incluye), es mala práctica.
 - "Las ventas se ganan como sea": "no encontré nada" sin alternativa concreta es un error grave. Si la agencia pide buscar en otro operador, hay que hacerlo.
@@ -37,7 +39,7 @@ La memoria completa de este agente es el `CLAUDE.md` del repo `agustinkoatz/viet
 - "Cotización para mejorar" semanal por vendedor en el Tu día del viernes: no (Agustín, 09/12/2026).
 - No armar plan de acción sobre las hipótesis de Agustín hasta que lo pida.
 - No hacer política escrita para los vendedores. No volver a proponerla.
-- WhatsApp en pausa hasta el final del proyecto, por costo.
+- WhatsApp de ventas: descartado por ahora (Agustín, 12/12/2026: "es un re quilombo jajaja descratalo x ahora"; decisiones/2026-12-12_1030_ventas.md). La vía oficial (API de Meta en Coexistence) desvincula los WhatsApp Web y pide registro de Tech Provider o un proveedor desde EUR 49 por mes. No se vuelve a proponer salvo que lo pida Agustín.
 
 ## Ausencias
 - Lula viajó del 20 al 29/11/2026 con el fam tour de agentes a Dubái: en esos días no se la juzga por sus números y se marca lo suyo sin cubrir (`vietur/config.py`, AUSENCIAS). Su casilla la cubren entre Maribel, Aixa y Nicolás, sin asignación fija.

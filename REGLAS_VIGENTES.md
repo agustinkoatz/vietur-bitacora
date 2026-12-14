@@ -2,7 +2,7 @@
 
 Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo reglas que rigen hoy, sin historia. Lo ordena ORQ; los demás agentes no lo editan: registran sus decisiones en `decisiones/`.
 
-Última revisión: 14/12/2026 · ORQ ("Gracias" solo cuando se agradece algo).
+Última revisión: 14/12/2026 · ORQ (consolidación: "Te cargué FUP/backlog/roadmap"; resumen de ventas nuevo).
 
 ## Índice
 - `decisiones/` (una por archivo; `DECISIONES.md` es el histórico hasta el 04/12/2026) · `estado/` (latidos, preguntas, briefing, `mapa.json`) · `AGENTES.md` (cada agente, dónde corre, tareas, permisos) · `PERSONAS.md` (leer antes de escribirle a alguien) · `SISTEMA.md` (herramientas, IDs, vencimientos, feriados, Telegram, plan) · `dominios/` (reglas de cada agente) · `ARCHIVO/` (lo que ya no rige) · `respaldos/` y `prompts/` (copias de código y de prompts).
@@ -17,6 +17,7 @@ Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo regla
 - Si algo queda corriendo, avisar apenas termina. Sin reportes no pedidos, salvo los envíos programados.
 - Agustín no lee el Tablero (FUPS, BACKLOG, ROADMAP, MINUTAS, en la planilla "VIETUR · Tablero"; Notion ya no se usa): lo que tenga que saber o decidir se le dice en el chat, por ADA o en un mail; no alcanza con dejarlo anotado.
 - Los IDs del Tablero (F-, B-, R-, MINUTA-) son de uso interno de los agentes: nunca se le muestran a Agustín (mails, Arranque, bandeja, chat, ADA). Se nombra el tema y la persona (Agustín, 11/12/2026).
+- Al cargar algo en el Tablero, el agente se lo dice con la fórmula exacta "Te cargué FUP", "Te cargué backlog" o "Te cargué roadmap", más el tema y la fecha. Nada de frases indirectas ("te lo traigo el miércoles") (Agustín, 14/12/2026).
 
 ## 2. Escribir en nombre de Agustín
 - Todo texto que Agustín vaya a mandar o firmar se redacta con la skill `agustin-koatz-voz`. No aplica a los resúmenes que los agentes le mandan a él.
@@ -42,7 +43,7 @@ Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo regla
 
 ## Autorizaciones permanentes
 Lo que no figura acá pide OK de Agustín (Agustín, 04/12/2026). Las condiciones completas de cada una están en el dominio del agente y se cumplen todas.
-- VENTAS: "Tu día" a cada vendedor, de lunes a viernes hábiles, y el "Resumen de ventas" a Agustín.
+- VENTAS: "Tu día" a cada vendedor, de lunes a viernes hábiles, y el "Resumen de ventas" a Agustín (diario solo con casos y semanal del primer día hábil).
 - NEWTON PM: la versión informativa del resumen semanal a Alberto, los viernes, con ventana de veto.
 - Sheet de Davetur: los mails a clientes de los jueves a las 11:00.
 - ORQ: renovar las sesiones de GMAIL y CASILLA cada 10 días, y cambiar tareas programadas solo con una orden de Agustín registrada.

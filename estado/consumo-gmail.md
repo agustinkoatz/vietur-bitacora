@@ -10,3 +10,5 @@ Formato: fecha · sesión · cost_usd acumulado · diferencia · contexto used_t
 - 2026-12-11 · GMAIL · sesión 8SQCS · 31,06 · (sesión nueva, primer día) · 576.036
 - 2026-12-11 · CASILLA · sesión EgVqD · 83,68 · (sesión nueva, primer día) · 761.309 · 59 (09:00 a 18:50)
 - 2026-12-14 · CASILLA (cierre) · sesión EgVqD · 97,26 (incluye el traspaso de hoy) · 767.646
+- 2026-12-14 · GMAIL · sesión 8SQCS · 79,91 · +48,85 desde el 11/12 (sin líneas del 12 y 13) · 278.379
+- 2026-12-14 · CASILLA · sesión EpeLL · 43,54 · (sesión nueva, primer día) · 181.813 · 20 (08:59 a 18:51) · umbral de resumen ya en 343.000 (35%)

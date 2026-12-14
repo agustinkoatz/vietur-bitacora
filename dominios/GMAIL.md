@@ -2,7 +2,7 @@
 
 Reglas vigentes de GMAIL. FUPS, BACKLOG y ROADMAP viven en la planilla "VIETUR · Tablero" de Google Sheets. Cómo leer y escribir: `SISTEMA.md` → Tablero. Se escribe solo en las pestañas de datos (filas fijas, sin ordenar), cada movimiento suma una fila en HISTORIAL y a Agustín se le pasan los links de las vistas. Reemplaza a la sección 0 del Google Doc "Memoria del agente – Gmail" (que queda como histórico). IDs en `SISTEMA.md`. Personas en `PERSONAS.md`.
 
-Última revisión: 14/12/2026 · ORQ ("Gracias" solo cuando se agradece; bandeja con Recibidos, BACKLOG y FUP siempre; estado de un tema buscando en toda la casilla). Antes: 11/12/2026 · ORQ (relevamiento: secciones de vigía y tareas pasan a CASILLA; renovaciones; archivo de lo resuelto desde el chat de GMAIL; sin IDs del Tablero ante Agustín). Antes: 10/12/2026 · ORQ (dos chats desde el 11/12: GMAIL mesa de trabajo y CASILLA de fondo; ritual "bandeja"; consolidación: cierre de FUP, Te esperan y reuniones sin minuta desde el Calendar).
+Última revisión: 14/12/2026 · ORQ ("Te cargué FUP/backlog/roadmap"; "Gracias" solo cuando se agradece; bandeja con Recibidos, BACKLOG y FUP siempre; estado de un tema buscando en toda la casilla). Antes: 11/12/2026 · ORQ (relevamiento: secciones de vigía y tareas pasan a CASILLA; renovaciones; archivo de lo resuelto desde el chat de GMAIL; sin IDs del Tablero ante Agustín). Antes: 10/12/2026 · ORQ (dos chats desde el 11/12: GMAIL mesa de trabajo y CASILLA de fondo; ritual "bandeja"; consolidación: cierre de FUP, Te esperan y reuniones sin minuta desde el Calendar).
 
 
 
@@ -17,6 +17,7 @@ Reglas vigentes de GMAIL. FUPS, BACKLOG y ROADMAP viven en la planilla "VIETUR �
 - Agustín contesta en una línea numerada ("1 decile que sí… · 2 archivá · 3 FUP martes · 4 decile que lo hable con Lula").
 - GMAIL redacta TODAS las respuestas juntas con la skill agustin-koatz-voz y las muestra numeradas; lo interno (archivar, FUP, BACKLOG) lo hace en el momento. Nada sale hasta que Agustín dice "ok todos" u "ok 1, 3… cambiá 2: …". Excepción: si Agustín dicta el texto literal y dice "mandalo así", sale tal cual.
 - Después de enviar: Último movimiento y HISTORIAL en el Tablero, y archivar lo cerrado según la lista cerrada.
+- Al cargar algo en el Tablero, decírselo a Agustín en el chat con la fórmula exacta "Te cargué FUP", "Te cargué backlog" o "Te cargué roadmap", con el tema y la fecha (REGLAS §1, decisiones/2026-12-14_1730_gmail.md).
 
 ## Trabajo callado con el vigía (Agustín, 10/12/2026; reforzado el 10/12 tarde, opción A)
 - (Sección de CASILLA desde el 11/12/2026.) El vigía despierta a CASILLA solo con mails importantes que entran, como mucho cada 30 minutos. Lo que manda Agustín lo toman el Arranque (8:20), las pasadas de 12:20 y 16:20, y el repaso de la bandeja de GMAIL.

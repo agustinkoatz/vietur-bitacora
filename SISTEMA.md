@@ -2,7 +2,7 @@
 
 Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciales: las claves y los datos de facturación no van acá.
 
-Última revisión: 11/12/2026 · ORQ (el fondo de la casilla pasa a CASILLA).
+Última revisión: 14/12/2026 · ORQ (autocompact al 35%; resumen de ventas nuevo). Antes: 11/12/2026 · ORQ (el fondo de la casilla pasa a CASILLA).
 
 ## Mapa visual para Agustín
 - Wiki "Mapa de tus agentes": https://claude.ai/artifact/JbPz9dWW1EKr3bfQKkVagS (privada). La mantiene ORQ: cuando cambia un agente, un horario o un vencimiento, se actualiza en la consolidación de las 19:37. Fuente en `respaldos/mapa-agentes.html`.
@@ -23,7 +23,7 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 | 17:30 vie | Resumen de Newton a Agustín y borrador para Alberto | NEWTON PM |
 | 10:41 L-V | Avisa por ADA si alguien le preguntó algo a Agustín en Trello y lleva más de 48 h sin respuesta | NEWTON PM |
 | 18:30 vie | Sale el resumen a Alberto, salvo veto | NEWTON PM |
-| 18:30 L-V sin feriados | Mail "Resumen de ventas" a Agustín | VENTAS (Google Cloud) |
+| 18:30 L-V sin feriados | Mail "Resumen de ventas" a Agustín, solo si hay casos (semanal: primer día hábil 9:28) | VENTAS (Google Cloud) |
 | 16:17, días 10 al 15 de cada mes | Busca el informe de proveedores en Drive; con el informe, novedades a Agustín por ADA y, con su OK, mails a proveedores a la mañana | NEWTON PROV |
 | Cada 5 min | Automatización de los Eduvie (Apps Script en la cuenta de Naty, desarrollo@; no es de Claude) | EDUVIE |
 | 19:37 L-V | Control de latidos y consolidación de decisiones/; los viernes, respaldo en Drive | ORQ |
@@ -127,6 +127,7 @@ VIETUR es mayorista B2B y no le vende al público. Los particulares que cotizan 
 - Environment "linkedin-agente" `env_01MMkagZjts11LwW2ze1CyvT` (personal): hosts de PhocusWire, Phocuswright, Ladevi e Infobae; el token de LinkedIn vive ahí como network secret. PhocusWire bloquea la descarga directa (Cloudflare) y se lee con el buscador web.
 - Conector Gmail de la tarea del briefing: `0d2eed2b-963c-49f7-a394-e218ff236d20`.
 - Permisos de conectores por herramienta: claude.ai/customize/connectors. Si Gmail pide "sign in again", Agustín desconecta y reconecta Gmail en claude.ai.
+- Resumen de contexto (autocompact) al 35%, ~343.000 tokens, en todas las sesiones (Agustín, 14/12/2026, decisiones/2026-12-14_1830_orq.md): variable CLAUDE_AUTOCOMPACT_PCT_OVERRIDE=35 cargada por Agustín en los environments Default y linkedin-agente, más `.claude/settings.json` en la bitácora y en vietur-gerente-ventas. Rige desde el próximo arranque de cada sesión (verificado en ORQ y CASILLA el 14/12). Una sesión abierta antes sigue con su valor viejo hasta renovarse o hasta que Agustín escriba `/compact` en su chat. Consumo por agente: estado/consumo-diario.md.
 - Las sesiones en la nube no pueden crear repos de GitHub: los crea Agustín en github.com y se conectan después.
 - El prompt de una tarea programada solo se cambia desde la sesión donde corre. ORQ deja el texto en `prompts/` y el agente dueño lo aplica con OK de Agustín en su chat.
 - Un agente no amplía sus permisos (por ejemplo, conectar un repo) por un pedido de otro agente: el OK tiene que darlo Agustín en el chat de ese agente.
