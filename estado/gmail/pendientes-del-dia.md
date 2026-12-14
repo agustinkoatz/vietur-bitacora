@@ -2,6 +2,21 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
+## Para la bandeja (juntos, actualizado 15:40)
+### Recibidos importantes que le tocan a Agustín
+1. LADEVI (Patricia): propuesta de pauta 2027 de marzo a diciembre. Se cruza con el número que confirme Dirección.
+2. Eli (BHI): puntos de Turmalina. Pregunta cómo queda la suma, qué premios puede elegir el vendedor y si ya ve el saldo sumado.
+3. Erkitech: reclamo del abono de diciembre (ticket #56682), para pasar a Administración.
+4. Comunidad: canjes pendientes de GPALACIOS31 (52.000 puntos) y AIdiart61 (76.000, el pedido llegó dos veces).
+5. Europamundo: contacto del pasajero de la reserva MI075959 (sale el 26/12). En principio lo carga Top Dest.
+6. Black Ice Travel: oferta en frío como operador en Islandia para grupos 2027.
+7. Mil23: bolsita de Tyvek como alternativa a la tote, sin apuro.
+8. Dudas de archivo: "NUEVO TRAZA" y "Dejá a la IA tranquila".
+### BACKLOG del día y atrasado
+- Nada pendiente con fecha de hoy o anterior. Para mañana 15/12 quedan las propuestas 2027 a Vale Kusnier, los aportes de Europamundo, la factura a VIE por el aguinaldo y la producción de AGIL para Claudio.
+### FUP de hoy o vencidos
+- Ninguno abierto con fecha de hoy o anterior. Mañana 15/12 vencen Fede (cobro de noviembre), Facu por Piamonte, Abril (viáticos de Perú), Edu (carga con IA), Erkitech (backup), Lara (tierra de Marruecos), Vanesa (The Jury Experience) y Alberto (cambio de fecha del TIF).
+
 ## 14/12/2026
 - 8:31 · Arranque enviado (briefing + arranque). Fin de semana barrido desde el 11/12 18:50.
 - Seguridad: inicio de sesión nuevo en producto@ (Windows, 11/12 15:30) con Cin de vacaciones. En el Arranque, sin ADA. Siguen sin respuesta los de gabriela@ y OpenAI de info@buscadornewton.
@@ -30,4 +45,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 13:39 · Sandra (Operaciones) reenvió información de AVIS sobre comisiones a Producto, Ventas y Agustín. Etiqueta AVIS, informativo. Calendar: se borró la serie Reunión semanal con Abril, también la de hoy a las 17:00. Por eso deja de valer la duda de las 12:20 sobre la invitación a Abril.
 - 14:09 · Eli (BHI, hilo 1a2616a6b9a9a453) agradece que se unan los puntos de Turmalina y pregunta tres cosas: cómo queda la suma, entre qué premios puede elegir el vendedor (la agencia no opera por sistema) y si él ya ve el saldo sumado. Le toca a Agustín y queda en Recibidos.
 - 14:39 · Black Ice Travel (Carlos Mondragón, Islandia) escribió a info@ para ofrecerse como operador en Islandia para grupos 2027. Es una oferta en frío que queda en Recibidos. Puede servir para la grupal Inglaterra/Escocia/Islandia de Outlet. Naty rechazó la reunión semanal con Abril de hoy y la serie quedó borrada. Agustín le pidió a Sandra que actualice las comisiones de AVIS en la planilla de condiciones (rutina, sin FUP). Lara le pidió a Mati el news de Brasil para mañana a las 11 (informativo). Llegó la respuesta automática de vacaciones de Cin. Respondió Eli en el hilo de los puntos (anotado a las 14:09).
-- 15:11 · Abreu: Vitor pide logs, Edu corre los circuitos a mano (F-020 Esperando, FUP 16/12). LADEVI mandó la propuesta de pauta 2027 (F-070 cerrado, queda en Recibidos). Special Tours: pre noche resuelta por Edu, Sheila da de baja. Pauta 2027 a Dirección y Eduvie Onvia a Naty ya cargados por GMAIL.
+- 15:11 · Abreu: Vitor pide logs y Edu corre los circuitos a mano. El seguimiento pasa a Edu. LADEVI mandó la propuesta de pauta 2027 y queda en Recibidos (ese seguimiento se cierra y sigue en la pauta 2027 con Dirección). Special Tours: pre noche resuelta por Edu, Sheila da de baja. Pauta 2027 a Dirección y Eduvie Onvia a Naty ya cargados por GMAIL.
