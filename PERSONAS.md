@@ -2,7 +2,7 @@
 
 Quién es quién y cómo los trata Agustín. Antes de redactar a alguien, copiar cómo lo saluda Agustín en sus enviados reales a esa persona. Para escribir en su nombre: skill `agustin-koatz-voz`.
 
-Última revisión: 14/12/2026 · ORQ (cierres sin "Gracias"). Antes: 11/12/2026 · ORQ (alias vcrupnicoff@ de Vanesa).
+Última revisión: 14/12/2026 · ORQ ("Gracias" solo cuando se agradece algo). Antes: 11/12/2026 · ORQ (alias vcrupnicoff@ de Vanesa).
 
 ## Agustín
 - Agustín Koatz, 24 años, Gerente Comercial de VIETUR. Casilla de trabajo: agustin@vietur.com.ar. Administra el Google Workspace vietur.com.ar.
@@ -68,11 +68,12 @@ Antes de redactar, mirar esta lista. Si la persona no está, copiar el saludo de
 - **Lula:** "Hola Lu". Una línea ("Cotizamos nosotros").
 - **Naty:** "Naty," o "Naty" sin "Hola", directo. Pide con "porfa".
 - **Cele:** "Hola Cele" (*).
-- **Male (Malena Zinni, pasajes2@):** "Hola Male" o "Hola Male, buen día". Pide con "Te pido…" y cierra "Me avisás…?" o "Andá avisándome porfa". En respuestas cortas, "Dale…".
+- **Male (Malena Zinni, pasajes2@):** "Hola Male" o "Hola Male, buen día". Pide con "Te pido…" y cierra "Me avisás…?" o "Andá avisándome porfa". En respuestas cortas, "Dale…" y, si agradece algo, "Gracias Male!".
 - **Elisabet Schachenmayr (comercialbhi@):** "Hola Eli" o "Hola Eli, cómo estás?". Cierra "Saludos". Para convocar: "Te propongo que nos juntemos…" (aprobado 04/12).
 - **Abril Riccori (comercial4@):** "Hola Abril", pide con "necesito que…" y cierra "Avisame porfa".
 - **Victoria Luciani:** "Hola Victoria, buen día" (es nueva, más formal). En respuestas, "Listo".
 - **Patricia:** "Hola" a secas. Las facturas van sin texto, solo el adjunto.
+- **Adriana:** "Gracias Adri" cuando agradece algo.
 - **Maribel:** "Hola Mari".
 - **Sheila:** "Shei b día" o "Shei" y directo, informal y con humor.
 - **Lucas Ozuna (Europamundo):** "Hola Lucas, cómo estás?" o "Hola Lucas". Cierra "Un abzo".

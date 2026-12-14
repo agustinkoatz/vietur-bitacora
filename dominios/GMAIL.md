@@ -2,7 +2,7 @@
 
 Reglas vigentes de GMAIL. FUPS, BACKLOG y ROADMAP viven en la planilla "VIETUR · Tablero" de Google Sheets. Cómo leer y escribir: `SISTEMA.md` → Tablero. Se escribe solo en las pestañas de datos (filas fijas, sin ordenar), cada movimiento suma una fila en HISTORIAL y a Agustín se le pasan los links de las vistas. Reemplaza a la sección 0 del Google Doc "Memoria del agente – Gmail" (que queda como histórico). IDs en `SISTEMA.md`. Personas en `PERSONAS.md`.
 
-Última revisión: 14/12/2026 · ORQ (sin "Gracias" al cierre). Antes: 11/12/2026 · ORQ (relevamiento: secciones de vigía y tareas pasan a CASILLA; renovaciones; archivo de lo resuelto desde el chat de GMAIL; sin IDs del Tablero ante Agustín). Antes: 10/12/2026 · ORQ (dos chats desde el 11/12: GMAIL mesa de trabajo y CASILLA de fondo; ritual "bandeja"; consolidación: cierre de FUP, Te esperan y reuniones sin minuta desde el Calendar).
+Última revisión: 14/12/2026 · ORQ ("Gracias" solo cuando se agradece; bandeja con Recibidos, BACKLOG y FUP siempre; estado de un tema buscando en toda la casilla). Antes: 11/12/2026 · ORQ (relevamiento: secciones de vigía y tareas pasan a CASILLA; renovaciones; archivo de lo resuelto desde el chat de GMAIL; sin IDs del Tablero ante Agustín). Antes: 10/12/2026 · ORQ (dos chats desde el 11/12: GMAIL mesa de trabajo y CASILLA de fondo; ritual "bandeja"; consolidación: cierre de FUP, Te esperan y reuniones sin minuta desde el Calendar).
 
 
 
@@ -13,6 +13,7 @@ Reglas vigentes de GMAIL. FUPS, BACKLOG y ROADMAP viven en la planilla "VIETUR �
 
 ## Bandeja (ritual de Agustín, desde el 11/12/2026)
 - Agustín escribe "bandeja". GMAIL lee Recibidos EN VIVO (solapa Principal, ver Pingpong), más estado/gmail/pendientes-del-dia.md, "Te esperan" (estado/preguntas/) y los FUP de hoy o vencidos del Tablero, y devuelve una lista numerada en cuatro grupos: Urgente, Para responder, Para decidir (FUP, BACKLOG), Para que sepas. Una línea por ítem: quién · qué · qué necesita de él. Recurrentes del día primero.
+- Siempre juntos y en la misma lista numerada (Agustín, 14/12/2026, decisiones/2026-12-14_1530_gmail.md): Recibidos, tareas de BACKLOG del día y atrasadas, y FUP de hoy o vencidos. Vale igual para "ping pong". Si la lista se arma desde una captura de Gmail o en otro orden que pida Agustín, las tareas y los FUP del día se agregan igual al final. Nunca falta ninguno de los tres.
 - Agustín contesta en una línea numerada ("1 decile que sí… · 2 archivá · 3 FUP martes · 4 decile que lo hable con Lula").
 - GMAIL redacta TODAS las respuestas juntas con la skill agustin-koatz-voz y las muestra numeradas; lo interno (archivar, FUP, BACKLOG) lo hace en el momento. Nada sale hasta que Agustín dice "ok todos" u "ok 1, 3… cambiá 2: …". Excepción: si Agustín dicta el texto literal y dice "mandalo así", sale tal cual.
 - Después de enviar: Último movimiento y HISTORIAL en el Tablero, y archivar lo cerrado según la lista cerrada.
@@ -44,6 +45,9 @@ Reglas vigentes de GMAIL. FUPS, BACKLOG y ROADMAP viven en la planilla "VIETUR �
 - Feriado (SISTEMA.md → Feriados): ignorar el aviso. Si el aviso llega en medio de una tarea, se termina la tarea y después se procesa.
 - Las pasadas de CASILLA de las 12:20 y 16:20 barren lo que el vigía no ve: borradores trabados, agenda, recurrentes de BACKLOG y mails no importantes, con todo lo que cambió desde la pasada anterior. El control del vigía lo hace ORQ a las 19:37.
 - Mensajes de ADA en medio de una tarea (desde el 09/12/2026): se contestan apenas se leen y después se sigue con la tarea.
+
+## Estado de un tema: buscar en toda la casilla (Agustín, 14/12/2026, decisiones/2026-12-14_1600_gmail.md)
+- Antes de decirle a Agustín en qué quedó un FUP o un tema, buscar en Gmail por la persona, el dominio y el tema con fecha reciente (por ejemplo `from:dominio OR to:dominio newer_than:7d`), no solo el hilo del link del Tablero: las conversaciones siguen en hilos nuevos. Vale para GMAIL y CASILLA (bandeja, ping-pong, Arranque y pasadas). Si no se buscó así, no se dice "no hay novedades".
 
 ## Regla de oro
 - Agustín no lee el Tablero: todo lo que tenga que saber o decidir se lo trae el agente en el chat o en el Arranque.
@@ -133,7 +137,7 @@ Reglas vigentes de GMAIL. FUPS, BACKLOG y ROADMAP viven en la planilla "VIETUR �
 ## Tono con el equipo (04/12/2026, sacado de los Enviados reales de Agustín)
 Antes de mostrarle CUALQUIER borrador a Agustín (y siempre después de una compactación de la sesión): releer esta sección, `PERSONAS.md` ("Cómo escribirle") y la skill `agustin-koatz-voz`. Dos errores del 04/12 (Eli/BHI y Male/Marruecos) salieron de no hacerlo.
 
-**Cómo pide Agustín de verdad** (copiado de sus Enviados; el "Gracias" final que tenían se sacó el 14/12/2026 por orden suya):
+**Cómo pide Agustín de verdad** (copiado de sus Enviados; el "Gracias" final que tenían se sacó el 14/12/2026 porque son pedidos, no agradecimientos):
 - "Hola Male / Te pido coti de grupo a Iberia para el siguiente itinerario: (datos) / Me avisás cuando te respondan?"
 - "Hola Male / Te pido que la semana que viene tomes las cotizaciones de la primera fecha, y la segunda la pedís cuando se liberen las tarifas de noviembre. / Andá avisándome porfa" (aprobado 04/12)
 - "Hola Eli, cómo estás? / Te propongo que nos juntemos con Naty el jueves 10 a las 15 hs para ver juntos cómo viene la zona. Te mando la invitación con Meet." (aprobado 04/12)
@@ -142,7 +146,7 @@ Antes de mostrarle CUALQUIER borrador a Agustín (y siempre después de una comp
 - "Lu, Cele / Necesito porfa que carguen en una carpeta de Drive… así le compartimos el material al equipo de Redes… / Me avisan porfa?"
 - "Naty, le pudiste escribir a Lucas para…? Avisame." · "Las otras las vemos mañana en la reunión. Llevalas anotadas porfa."
 
-**La fórmula:** saludo de `PERSONAS.md` + verbo de pedido directo ("Te pido…", "Te propongo que…", "Necesito (porfa) que…") + el qué y el cuándo concretos, en indicativo ("la segunda la pedís cuando…", "Te mando la invitación") + cierre "Me avisás?" / "Avisame porfa" / "Andá avisándome porfa". Nunca "Gracias" al cierre salvo que Agustín lo dicte (14/12/2026, decisiones/2026-12-14_1545_gmail.md). Corto, de 1 a 4 líneas de cuerpo. En un FUP no va "Gracias": cierra "Avisame" solo abajo (REGLAS §2, 10/12/2026).
+**La fórmula:** saludo de `PERSONAS.md` + verbo de pedido directo ("Te pido…", "Te propongo que…", "Necesito (porfa) que…") + el qué y el cuándo concretos, en indicativo ("la segunda la pedís cuando…", "Te mando la invitación") + cierre "Me avisás?" / "Avisame porfa" / "Andá avisándome porfa". Sin "Gracias": en un pedido o una pregunta no va; solo cierra con "Gracias" un mail que de verdad agradece algo (REGLAS §2, decisiones/2026-12-14_1600_gmail.md). Antes de cerrar, pensar si el mail agradece algo; no copiar la fórmula a ciegas. Corto, de 1 a 4 líneas de cuerpo. En un FUP no va "Gracias": cierra "Avisame" solo abajo (REGLAS §2, 10/12/2026).
 - Para pedirle a alguien del equipo que cambie una forma de trabajar va "Sugiero que…" en lugar de "Te pido porfa que…" (Agustín, 09/12/2026: "me encanta el SUGIERO").
 
 **No va, ni de un lado ni del otro:**
@@ -163,6 +167,7 @@ Antes de mostrarle CUALQUIER borrador a Agustín (y siempre después de una comp
 - Consultas operativas y técnicas a Nemo (Hotel Express / Price Navigator): a Alejandra Restrepo y Gabriela Schroder, no a José de Oca. Ver `PERSONAS.md`.
 
 ## Pingpong
+- Mismo contenido que la bandeja: Recibidos, BACKLOG del día y atrasado, y FUP de hoy o vencidos, numerados (decisiones/2026-12-14_1530_gmail.md).
 - "Mis recibidos" (limpiar o pingpongear) = solo la solapa Principal (`in:inbox -category:promotions -category:social -category:forums -category:updates`; `category:primary` no funciona en este conector). Promociones, Social y avisos no cuentan: él no los ve. "De abajo para arriba" = del más viejo al más nuevo de lo que tiene a la vista.
 - Las recurrentes que caen ese día van primero.
 - No preguntar por un FUP de alguien de viaje o ausente si el Próximo FUP ya cae después de su vuelta; cruzar antes con lo que Agustín ya dijo.
