@@ -13,7 +13,7 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 | GMAIL | Mesa de trabajo de Agustín: bandeja, ping-pong, borradores y mails a su nombre | `session_01Pa7M7ev4H754wHq9e8SQCS` |
 | CASILLA | Fondo de la casilla: vigía, Arranque, pasadas, FUP y Tablero (no habla con Agustín) | `session_01Pa7M7ghU479JQeUepm9eLL` |
 | VENTAS | Gerente de Ventas IA | `session_01Pa7M7giud2ZzZRiPExnU1u` |
-| NEWTON PM | Newton PM | `session_01Pa7M7iGhqNWQFj1a8omqsq` |
+| NEWTON PM | Newton PM | `session_01Pa7M7gfKom8CBfvmXzybCv` |
 | BRIEFING | Briefing diario | `session_01Pa7M7gHiJ319EMBtzSQ75M` |
 | VIE NEWS | VIE NEWS | `session_01Pa7M7gLunZMuKat5FFgVVh` |
 | PRESUPUESTOS EM | Presupuestos Europamundo (sesión de referencia) | `session_01Pa7M7iZHUiTBACpS1TXn7o` |
@@ -99,11 +99,11 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 
 ### NEWTON · Newton PM
 - **Qué hace:** sigue el desarrollo de Newton en Trello y manda el resumen semanal. Una vez por mes, cuando NEWTON PROV se lo pide, releva el mes anterior completo y le pasa las novedades generales para proveedores (`estado/newton-prov/novedades-AAAA-MM.md`, AAAA-MM = mes relevado).
-- **Dónde corre:** sesión `session_01Pa7M7iGhqNWQFj1a8omqsq` ("NEWTON PM").
+- **Dónde corre:** sesión `session_01Pa7M7gfKom8CBfvmXzybCv` ("NEWTON PM").
 - **Tareas programadas** (en su sesión):
-  - "Newton PM - Resumen semanal viernes" · `trig_016aycM1ajNRYeRc9SQyrvBU` · viernes 17:30. Manda el resumen a Agustín y deja la versión para Alberto como borrador en Gmail. Termina con "Sale a Alberto a las 18:30, salvo que me digas que no".
-  - "NEWTON PM · Menciones en Trello sin respuesta" · `trig_01QnYAGCrY9zKW3Zhan6fAcJ` · L-V 10:41 (desde el 10/12/2026). Avisa por ADA solo si alguien del equipo de Newton le preguntó algo a Agustín en Trello y lleva más de 48 h hábiles sin respuesta. Latido en `estado/latidos/newton-menciones.md`.
-  - "Newton PM - Envío a Alberto viernes 18:30" · `trig_01QgcieEgA7bALfzSVqeLh5e` · viernes 18:30. Manda el borrador salvo que exista `estado/newton/veto-AAAA-MM-DD.md`, que NEWTON PM crea si Agustín le dice "no a Alberto" (chat o ADA).
+  - "Newton PM - Resumen semanal viernes" · `trig_01XbFgB57oBhGm7JgNMcDtVK` · viernes 17:30. Manda el resumen a Agustín y deja la versión para Alberto como borrador en Gmail. Termina con "Sale a Alberto a las 18:30, salvo que me digas que no".
+  - "NEWTON PM · Menciones en Trello sin respuesta" · `trig_01VPyBWcRnT2MWVEstU9METF` · L-V 10:41 (desde el 10/12/2026). Avisa por ADA solo si alguien del equipo de Newton le preguntó algo a Agustín en Trello y lleva más de 48 h hábiles sin respuesta. Latido en `estado/latidos/newton-menciones.md`.
+  - "Newton PM - Envío a Alberto viernes 18:30" · `trig_017W5o3QG8JLZ57zGVXaMe4U` · viernes 18:30. Manda el borrador salvo que exista `estado/newton/veto-AAAA-MM-DD.md`, que NEWTON PM crea si Agustín le dice "no a Alberto" (chat o ADA).
 - **Memoria:** Google Doc "Newton | Historial de resúmenes semanales" (`1zr_57QoClJHvNZ9syn2tXRy0QJKRB4nik1gDjIYKX5w`).
 - **Bitácora:** conectado desde el 25/11/2026 (lee todo; escribe solo archivos nuevos en `decisiones/`).
 - **Límites:** el resumen a agustin@ (17:30) y la versión informativa a Alberto (acrupnicoff@, 18:30, con ventana de veto) desde la casilla de Agustín y con su firma. Trello en lectura.

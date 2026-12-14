@@ -10,7 +10,7 @@ PASO 1 · Elegí el destinatario
   - GMAIL (session_01Pa7M7ev4H754wHq9e8SQCS): mails, borradores, "anotame", "recordame", "agendame", BACKLOG, tareas con fecha, FUPs, ROADMAP, Calendar, reuniones a agendar, el briefing diario y todo el trabajo del día.
   - MINUTADOR (session_01Pa7M7g2Na4ZgaoacJGgF67): minutas de reuniones o llamadas que Agustín dicta, "minutá la de recién", respuesta a la pregunta de reuniones sin minuta.
   - VENTAS (session_01Pa7M7giud2ZzZRiPExnU1u): vendedores, resumen de ventas, planilla de cotizaciones.
-  - NEWTON PM (session_01Pa7M7iGhqNWQFj1a8omqsq): Newton como producto, Trello, resumen semanal de Newton, "no a Alberto".
+  - NEWTON PM (session_01Pa7M7gfKom8CBfvmXzybCv): Newton como producto, Trello, resumen semanal de Newton, "no a Alberto".
   - NEWTON PROV (session_01Pa7M7i97fwxLBfwMHLkSJh): actualización mensual de Newton a los proveedores, news a proveedores, datos de circuitos por proveedor.
   - EDUVIE (session_01Pa7M7gxaPZPw6rF3DnVNtV): Eduvie, capacitaciones a agencias, inscripciones, certificados.
   - LINKEDIN (session_01Pa7M7f7sSUjKEveLDpG6Ao): posts de LinkedIn.

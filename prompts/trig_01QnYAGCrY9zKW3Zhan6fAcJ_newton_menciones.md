@@ -1,8 +1,8 @@
 # NEWTON PM · Menciones en Trello sin respuesta
 
-- ID: trig_01QnYAGCrY9zKW3Zhan6fAcJ
+- ID: trig_01VPyBWcRnT2MWVEstU9METF
 - Horario: CRON_TZ=America/Argentina/Buenos_Aires 41 10 * * 1-5 (L-V 10:41)
-- Sesión: la de NEWTON PM (persistent_session_id session_01Pa7M7iGhqNWQFj1a8omqsq), initiation human_request.
+- Sesión: la de NEWTON PM (persistent_session_id session_01Pa7M7gfKom8CBfvmXzybCv), initiation human_request.
 - Estado: VIGENTE desde el 10/12/2026. Creada y verificada con get_trigger. Aprobada por Agustín el 09/12/2026 (decisiones/2026-12-09_1830_orq.md), pedida por ORQ.
 - Archivos: estado/newton/menciones-avisadas.md (lo ya avisado, para no repetir) y estado/latidos/newton-menciones.md.
 

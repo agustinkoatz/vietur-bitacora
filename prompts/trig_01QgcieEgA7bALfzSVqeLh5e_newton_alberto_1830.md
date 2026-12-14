@@ -1,9 +1,9 @@
 # Newton PM - Envío a Alberto viernes 18:30
 
-- ID: `trig_01QgcieEgA7bALfzSVqeLh5e`
+- ID: `trig_017W5o3QG8JLZ57zGVXaMe4U`
 - Horario: viernes 18:30 (`CRON_TZ=America/Argentina/Buenos_Aires 30 18 * * 5`)
-- Sesión: `session_01Pa7M7iGhqNWQFj1a8omqsq` (NEWTON)
-- Estado: VIGENTE desde el 04/12/2026 (creada y verificada con get_trigger). 07/12/2026: avisos por ADA firmados "NEWTON PM" (orden de Agustín vía ORQ), verificado con get_trigger. Manda el borrador que deja trig_016aycM1ajNRYeRc9SQyrvBU, salvo veto de Agustín.
+- Sesión: `session_01Pa7M7gfKom8CBfvmXzybCv` (NEWTON)
+- Estado: VIGENTE desde el 04/12/2026 (creada y verificada con get_trigger). 07/12/2026: avisos por ADA firmados "NEWTON PM" (orden de Agustín vía ORQ), verificado con get_trigger. Manda el borrador que deja trig_01XbFgB57oBhGm7JgNMcDtVK, salvo veto de Agustín.
 
 ## Prompt
 

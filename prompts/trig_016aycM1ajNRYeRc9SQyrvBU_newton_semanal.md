@@ -1,8 +1,8 @@
 # Newton PM - Resumen semanal viernes
 
-- ID: `trig_016aycM1ajNRYeRc9SQyrvBU`
+- ID: `trig_01XbFgB57oBhGm7JgNMcDtVK`
 - Horario: viernes 17:30 (`CRON_TZ=America/Argentina/Buenos_Aires 30 17 * * 5`)
-- Sesión: `session_01Pa7M7iGhqNWQFj1a8omqsq` (NEWTON PRODUCT MANAGER)
+- Sesión: `session_01Pa7M7gfKom8CBfvmXzybCv` (NEWTON PRODUCT MANAGER)
 - Estado: VIGENTE desde el 04/12/2026 (reestructuración fase 2: borrador para Alberto con envío 18:30 y veto; aplicado y verificado con get_trigger).  07/12/2026: aviso por ADA firmado "NEWTON PM" y decisiones como _newton-pm.md (orden de Agustín vía ORQ), verificado con get_trigger. 10/12/2026: paso 3 sin leer el Doc entero (estado/newton/doc-fin.json), pedido de Agustín vía ORQ (decisiones/2026-12-09_1830_orq.md), verificado con get_trigger. Versiones anteriores en el historial de git.
 
 ## Prompt
