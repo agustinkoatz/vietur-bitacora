@@ -2,9 +2,9 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 15:40)
+## Para la bandeja (juntos, actualizado 15:41)
 ### Recibidos importantes que le tocan a Agustín
-1. LADEVI (Patricia): propuesta de pauta 2027 de marzo a diciembre. Se cruza con el número que confirme Dirección.
+1. LADEVI (Patricia): propuesta de pauta 2027 de marzo a diciembre. Agustín le contestó que arma el presupuesto. Ella ofrece un valor especial por pago adelantado y otra opción con 10 cheques. Se cruza con el número que confirme Dirección.
 2. Eli (BHI): puntos de Turmalina. Pregunta cómo queda la suma, qué premios puede elegir el vendedor y si ya ve el saldo sumado.
 3. Erkitech: reclamo del abono de diciembre (ticket #56682), para pasar a Administración.
 4. Comunidad: canjes pendientes de GPALACIOS31 (52.000 puntos) y AIdiart61 (76.000, el pedido llegó dos veces).
@@ -46,3 +46,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 14:09 · Eli (BHI, hilo 1a2616a6b9a9a453) agradece que se unan los puntos de Turmalina y pregunta tres cosas: cómo queda la suma, entre qué premios puede elegir el vendedor (la agencia no opera por sistema) y si él ya ve el saldo sumado. Le toca a Agustín y queda en Recibidos.
 - 14:39 · Black Ice Travel (Carlos Mondragón, Islandia) escribió a info@ para ofrecerse como operador en Islandia para grupos 2027. Es una oferta en frío que queda en Recibidos. Puede servir para la grupal Inglaterra/Escocia/Islandia de Outlet. Naty rechazó la reunión semanal con Abril de hoy y la serie quedó borrada. Agustín le pidió a Sandra que actualice las comisiones de AVIS en la planilla de condiciones (rutina, sin FUP). Lara le pidió a Mati el news de Brasil para mañana a las 11 (informativo). Llegó la respuesta automática de vacaciones de Cin. Respondió Eli en el hilo de los puntos (anotado a las 14:09).
 - 15:11 · Abreu: Vitor pide logs y Edu corre los circuitos a mano. El seguimiento pasa a Edu. LADEVI mandó la propuesta de pauta 2027 y queda en Recibidos (ese seguimiento se cierra y sigue en la pauta 2027 con Dirección). Special Tours: pre noche resuelta por Edu, Sheila da de baja. Pauta 2027 a Dirección y Eduvie Onvia a Naty ya cargados por GMAIL.
+- 15:41 · LADEVI: Patricia contestó "miralo y decime" y ofrece un valor por pago adelantado o 10 cheques (queda en Recibidos). Eduvie de Onvia: Naty pasó entre 35 y 38 conectados y 56 anotados, con Vanesa en copia, así que la tarea queda cumplida. AVIS: Lara actualizó la planilla de condiciones (informativo). GSA del interior: Agustín les reenvió el tema a Jessi y Majo (UA). Savona: Uri mandó la cotización del grupo a Roma (informativo).
