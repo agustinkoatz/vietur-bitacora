@@ -2,79 +2,18 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## 11/12/2026
-- 8:25 · Arranque enviado (briefing + arranque).
-- Vanesa (hilo 1a264b376a11bc11): quiere el lunes 14/12 reunión con todo el equipo comercial, Abril y Eli por zoom, antes o después de las 12 (a las 12 tiene con ventas). El lunes ya están comerciales BA 10:30 y Abril 17:00. Le toca a Agustín armarla y responder.
-- Facilitatrip (hilo 1a25a486c1a03d13): Alberto mandó un Word con comentarios a la respuesta de Celeste y propone reunión desde el lunes con demo breve; Vanesa de acuerdo. Le toca a Agustín organizarla.
-- Tarea "llamar a Facundo (Aero)" marcada hecha: el 10/12 Agustín le confirmó por mail el incentivo Newton 2027 (acordado por teléfono) y la operatoria Europamundo.
-- Tarea "filtro por región en Newton" (idea de Alberto): es lo mismo que el seguimiento a Edu por el filtro de ciudades (opciones mandadas el 10/12)? Si sí, cerrar.
-- Borrador vacío sin destinatario (10/12 18:21, solo firma, r-8573413266951883975): preguntar si se borra.
-- Comunidad: canje de LUCIABUDA, 183.000 puntos por reloj inteligente (09/12, sigue en Recibidos).
-- I Need Tours (Gabriel Genovesi, vía Lula y Vanesa): quiere visitar el jueves 17/12 desde las 15 con un regalo; Vanesa ya le pidió el informe mensual. Informativo.
-- Google Workspace (a gabriela@): revisar configuración de privacidad de Google Search antes del 12/01/2027. Informativo.
-- Reuniones del 10/12 sin minuta: 15:00 zona BHI (Eli y Naty, con Tactiq) y 16:00 Gustavo Hamui (de Naty).
-- Archivados: informe de backup y Naaloo (cumpleaños de Patricia). Etiqueta SPLENDID al fam trip Egipto (tarea para el 11/01).
-- 9:00 · Sudameria: Edu le escribió a Antonella que IT arma un entorno seguro de pruebas y avisa cuando esté. Sigue Esperando, FUP 14/12. Hilo archivado.
-- 9:12 · Aero: Facundo confirmó por escrito el incentivo Newton 2027 ("Quedamos así"). Informativo, queda en Recibidos con etiqueta AERO. El seguimiento de la integración Aero sigue, próximo FUP 16/12.
-- 9:18 · Aero (hilo 1a261d89cddafbce, Operatoria Europamundo): Facundo OK. Hablan primero con Piamonte y avisan para pedir las credenciales; quieren arrancar el 01/01/2027. Presentó a Alejandra Cassulo (administración Aero) para el alta como proveedor y la modalidad de pagos. Le toca a Agustín coordinar con ella (y con nuestra administración). Queda en Recibidos, etiqueta AERO.
-- 9:32 · Lara (VIE NEWS): hace los cambios de títulos que pidió Agustín y se lo pasa a Mati. Informativo, queda en Recibidos. VENTAS mandó los 4 "Tu día" (9:27). Calendar: se borró una instancia vieja (11/11) de un evento recurrente, sin impacto.
-- 9:38 · Reunión comercial del lunes (Vanesa): Agustín le contestó "Ok ahora mando" y archivó el hilo. En Calendar desapareció la reunión semanal comerciales BA (10:30) del lunes 14/12 en adelante (la serie se cambió); falta ver que esté creada la reunión con todo el equipo comercial. Queda solo Abril 17:00.
-- 9:38 · Lucas Klenk (E2E) pide configurar Abreu en la marca blanca de Viajes Fama (API Newton) con credenciales que mandó en el mail (no se copian acá). Le toca a Agustín pasárselo a Edu/Newton. Queda en Recibidos, etiqueta TIJE. Ojo, mandó usuario y clave en texto plano.
-- 9:50 · Agustín armó la "Reunión Equipo Comercial" lun 14/12 10:30-11:15 (Meet) y mandó el mail al equipo y a Vanesa. Cele y Vanesa ya aceptaron. También creó "Ingreso Narella Perez" mar 15/12 9:30.
-- 9:50 · Lula respondió el "Tu día": "siguen los errores" (las 3 promesas ya estaban resueltas ayer). Pasado a VENTAS. Queda en Recibidos.
-- 9:50 · Cele, Lula y Naty coordinan cómo llegar a Outlet de Viajes (12:30). Informativo.
-- 10:09 · Agustín mandó seguimiento a Naty (propuestas a oficinas de turismo, calendarios 2027) y a Uri (base de Turismo Religioso). Naty: "estoy en eso, antes de irme a Zona Norte". Lucas Klenk (Viajes Fama): Agustín le confirmó que Abreu quedó configurado. Outlet: Agustín les dijo que compren desayuno con la tarjeta de VIE.
-- 10:09 · VENTAS mandó a agustin@ "Mails de la mañana · ERROR 11/12" aunque los 4 "Tu día" salieron. VENTAS: fue una corrida de prueba suya (error 502 pasajero), nada que hacer.
-- 10:15 · Agustín le contestó a Lula por los 3 avisos del "Tu día"; Lula: "listo, joya". Cerrado. Eli confirmó la reunión comercial del lunes. Informativo.
-- 10:21 · Rodrigo Rotunno (Eaya Consulting, productora de Unicef en eventos) pide una call para poner un stand de Unicef en el evento de VIETUR de marzo en el Hotel Scala (difusión y donaciones, propuesta paga "win win"). Dice que el contacto se lo pasó su padre, Oscar Rotunno (Viajes Verger, Recale). Para responder o decidir; queda en Recibidos (hilo 1a26540aa28498ef).
-- 10:21 · Agustín le escribió a Victoria (Naty en copia) cómo fue su primera semana. Sin FUP (rutina de equipo).
-- 10:27 · Presentación Europamundo La Plata (4/2/2027, Land Plaza): OLA avanza con la orden de compra. Informativo, queda en Recibidos. Outlet: mensajes de logística de Cele, Lula y Naty.
-- 10:33 · Europamundo (Administración): mandó a Gabi (vos en copia) los Excel de cuentas 2026 y 2027 para aplicar pagos (incluye el de Tucano). Lo maneja Gabi. Informativo, etiqueta EUROPAMUNDO.
-- 10:33 · Naty mandó a la Oficina de Turismo de Dubai (Lucía y Augusto, Imaginadora) la propuesta de comarketing 2027: encuentro con agencias en BA (USD 500), evento Experience Dubai (USD 800), eventos en Mar del Plata y Salta (USD 1.500) y participación en el TIF 9/3 (USD 1.700). Vos en copia. Informativo.
-- 10:39 · File 23016 Lazo Europeo (Ricky Viñas, vos en copia oculta): Uri habló con la agencia y espera hoy un pago de USD 4.000/5.000 y el resto en los próximos días (deuda de EUR 8.000 vencida el 20/11). Lo maneja Uri. Informativo.
-- 10:45 · Naty mandó a Turespaña (Gisela Gallego, vos en copia) la propuesta 2027: encuentro con agencias en la Embajada de España y participación en el TIF 9/3. Informativo, etiqueta OF DE TURISMO ESPAÑA. Lazo Europeo: sin novedad nueva.
-- 10:55 · Uri pasó a Operaciones (vos en copia oculta) el grupo Padre Cristian (De las Chicas, Jorgelina), file 24340: Puglia, Sur de Italia y Sicilia, salida 20/09/2027, 20 plazas Air Europa confirmadas. Pase a Operaciones = venta ganada. Informativo.
-- 11:15 · Erkitech mandó la factura del abono de mantenimiento informático de enero 2027 (ticket #57111). Habitualmente va a Administración. Queda en Recibidos, etiqueta ERKITECH.
-- 11:21 · Lucas Klenk (Viajes Fama): Abreu ya anda, pero al cliente también le aparece ONVIA en la marca blanca y pregunta qué es y si hay que sacarlo. Le toca a Agustín contestar o pasárselo a Edu. Queda en Recibidos.
-- 11:27 · YouHodler (Vincent Pache) ofrece pagos con cripto para Newton: venta en frío. Queda en Recibidos; dominio pasado a ORQ para IGNORAR.
-- 11:43 · Abril agradeció la liquidación de noviembre (hilo "Fc Noviembre"). Informativo, queda en Recibidos. Calendar: cambió el evento de LADEVI de hoy 11:30.
-- 11:49 · Abril mandó su factura de noviembre a Patricia (vos en copia). Informativo.
-- 11:49 · Comunidad: dos canjes nuevos de margaritaluquedelcerro (parlante bluetooth 128.000 pts y set matero 88.000 pts). Se suma al de LUCIABUDA de ayer.
-- 11:49 · Clientify (Viviana Manrique), venta en frío de CRM/WhatsApp, 3er mail "cierro por aquí". Dominio pasado a ORQ para IGNORAR.
-- 11:55 · Erkitech reclama el cobro del abono de diciembre 2026 (ticket #56682, factura del 16/11): "cuándo podríamos contar con este cobro". Le toca a Agustín pasarlo a Administración o contestar. Queda en Recibidos, etiqueta ERKITECH.
-- 12:22 · Pasada 12:20 · Seguridad: Google avisó a las 10:31 un inicio de sesión nuevo en Mac OS en gabriela@ (cuenta de Cloudflare y DigitalOcean). Avisado a Agustín por ADA para que confirme si fue alguien del equipo.
-- 12:22 · GitHub: se autorizó la app de Supabase en la cuenta de Agustín (él creó cuenta en Supabase). Informativo.
-- 12:22 · Uri contestó el seguimiento de Turismo Religioso: volvió a escribirle a la base y espera respuesta esta semana. Ya queda en espera con seguimiento el 15/12.
-- 12:22 · Victoria mandó su informe de la primera semana (Naty en copia). Informativo, queda en Recibidos.
-- 12:22 · Agustín le mandó a Eli el Excel de vendedores con saldo de puntos en la Comunidad. Informativo.
-- 12:22 · GMAIL dejó 6 borradores listos (Fc Noviembre x2, Victoria, Rotunno/Unicef, Lucas Klenk). Sigue el de Vanesa para las 15:00. Calendar: la reunión con LADEVI de hoy sumó el link de la transcripción; sin cambios de agenda nuevos.
-- 12:27 · Vanesa, en el hilo de Outlet de Viajes, pregunta por el Eduvie de Onvia: "tuvimos buena convocatoria?". Para contestar, queda en Recibidos.
-- 12:27 · Facilitatrip (Celeste Mussetti, le dice "Lucas") insiste: pide los datos que necesita para valorar el proyecto. Alberto y Vanesa ya acordaron hacer una reunión con demo desde el lunes. Para contestar o proponer la reunión, queda en Recibidos.
-- 12:33 · Agustín le contestó a Rodrigo Rotunno (Unicef): le escribe la semana del 21/12 para coordinar la reunión (ya cargado en el Tablero por GMAIL). Le reenvió a Cinthia el pedido de cita en FITUR de Terra Ignota (India). Edu volvió a escribir en el hilo de Sudameria. Calendar: se borró una serie vieja de octubre y noviembre, sin impacto.
-- 12:39 · Target Group Viajes (Valentino Tambasco) consultó por Canadá Costa a Costa Ecológica 2027. Agustín se lo reenvió a Lula y Naty. Delegado.
-- 12:45 · AERO (Alejandra Cassulo, hilo Operatoria Europamundo): explica cómo pagan hoy a Europamundo (Excel cada 15 días con las reservas pendientes y con eso arman el pago). Facundo ya había dicho que primero hablan con Piamonte y avisan antes del pedido de credenciales. Para leer o pasar a Administración; queda en Recibidos, etiqueta AERO. Target Group: Agustín lo delegó a Lula y Naty.
-- 12:52 · Soulreps (Laura Pasquale) le pasó a Cinthia (vos en copia) la info del cocktail de Euroriente en FITUR, 19/1, y pide reconfirmar quiénes van. Lo maneja Cinthia; si vas vos, confirmalo con ella. Queda en Recibidos.
-- 12:58 · Pago del envío de Eli a BHI: Administración mandó el comprobante de la transferencia y Agustín reaccionó. Cerrado. Vanesa les mandó a Agustín y a Mati Yaskowiak un mail "Cierre del año" (solo adjunto, sin texto). Para mirar, queda en Recibidos. Edu (Newton) mandó a Sudameria las credenciales (vos en copia). Informativo.
-- 13:06 · AERO (Gerardo Gil, hilo Integración Newton-Aero): pregunta cómo funcionan las credenciales del web service, si tienen que pasarles usuario y clave de cada proveedor o es un código. Para contestar con Edu. Queda en Recibidos, etiqueta AERO. Agustín le escribió a Naty que el lunes presenta Traza 2027 en la reunión comercial. Calendar: se borró otra instancia vieja (18/11), sin impacto.
-- 14:01 · Sheila (Operaciones) le reenvió a Agustín, sin comentario, una conversación de Calidad de Europamundo sobre la reserva SC01252989 (Tutta Italia con Sorrento, 30/10/2026). Para mirar, queda en Recibidos. Edam Travel (Paola Besnati) preguntó por cupo dbl Maragogi Praia Dourada: Agustín lo delegó a Lula.
-- 14:08 · Comunidad: canje nuevo de VFRETTE44, cafetera eléctrica por 120.000 pts. Ya van 4 canjes pendientes (LUCIABUDA de ayer, los dos de margaritaluquedelcerro y este).
-- 14:45 · Naty propone llevar incentivos preparados a las visitas a agencias desde la semana que viene (Romina de Outlet lo comentó en la visita de hoy). Para responder o decidir, queda en Recibidos (hilo "Incentivos agencias"). Alta nueva en Newton/VIETUR: Valeria Inés Barreiro (Valeva), mail automático de bienvenida. Informativo; el nombre sale con acentos rotos en el asunto (problema de codificación del mail de alta).
-- 14:51 · Producto (Lara): el cupo confirmado a Punta Cana con salida el 16/1 se completó con 10 pax. Informativo, para todo el equipo.
-- 15:00 · FUP a Vanesa (The Jury Experience) salió 15:00. Queda esperando respuesta, próximo seguimiento 15/12.
-- 15:09 · Incentivos agencias: Agustín le contestó a Naty que lo vean en la semana, pensado específicamente para cada agencia (los de antes no funcionaron); Naty lo anota como tema de la semana. Punta Cana 16/1: Agustín felicitó a Nico y Lara. Cerrados.
-- 15:15 · Reserva Europamundo SC01252989 (Tutta Italia con Sorrento): Agustín le contestó a Sheila que, si alguien le escribe, se lo pasa a los 2 o 3 días. Maribel (Ventas) pregunta, por el file 23655 Ferreira (doble a compartir, misma salida), si Europamundo respondió: la agencia Excellent está esperando. Agustín ya le pasó a Maribel (con Sheila en copia) la respuesta de Europamundo. Cerrado.
-- 15:25 · Calendar: se actualizó el evento de la entrevista con Milagros Talbot de hoy 15:00 (probablemente el link de la transcripción). Bloom Hoteles mandó actividades de El Galpón del Glaciar (promo). Informativo.
-- 15:43 · File 23655 Ferreira: Sheila le pasó a Maribel el texto editado de la respuesta de Europamundo para mandar a la agencia. Resuelto entre ellas. Agustín le mandó a Eli el listado de vendedores de su zona con puntos acumulados en la Comunidad.
-- 16:15 · Alberto reenvió a Cinthia, Malena, Vanesa y Agustín, sin comentario, un newsletter de Amadeus (novedades de producto y requisitos del sector). Informativo, queda en Recibidos.
-- 16:20 · Pasada 16:20 · OpenAI avisó un inicio de sesión nuevo en la cuenta de Newton (info@buscadornewton.com.ar, OpenAI Platform) a las 14:54, desde Buenos Aires, Chrome en Windows. Parece alguien del equipo; si no lo reconocés, revisalo. Sin aviso por ADA.
-- 16:20 · Rotunno (Unicef) agradeció la respuesta y queda atento a coordinar; ya está anotado escribirle la semana del 21/12. Eli agradeció el listado de puntos ("voy avisando antes del cierre"). Victoria: "Dale perfecto" en Primera semana. Informativos.
-- 16:20 · Borradores: no queda ninguno pendiente (los de GMAIL ya no están). Tareas repetitivas: nada para rodar. Calendar: sin eventos nuevos ni verdes; la entrevista con Milagros Talbot tiene la transcripción de Tactiq.
-- 16:27 · Gabi Curto (Administración) le mandó a Europamundo (Luis da Piedade), con vos y Vanesa en copia, los SWIFT y la aplicación de pagos: VIETUR EUR 80.480,94 (USD 87.804,70) y Tucano EUR 13.374,41. Lo maneja Gabi. Informativo. Calendar: se tocó una instancia vieja (12/11), sin impacto.
-- 16:43 · AERO / Operatoria Europamundo: Agustín sumó a Gabi Curto para que coordine con Administración de Aero (Aero opera como hijo de VIETUR desde el 01/01/2027). Delegado. Outlet de Viajes: Agustín les preguntó a Lula, Cele y Naty cómo les fue en la visita.
-- 16:55 · Naty les escribió a Vanesa y Agustín "Detalle ventas y comisiones": algunas comerciales preguntaron por el tema y propone tenerlo pensado antes de la reunión del lunes. Para leer y responder, queda en Recibidos. Traza 2027: Naty dio su visto bueno y Agustín le contestó.
-- 17:01 · Outlet de Viajes: entró la respuesta del equipo a "cómo les fue" en la visita. Para leer, queda en Recibidos.
-- 17:14 · Report (Verónica Patrón Sánchez) mandó la propuesta de continuidad 2027. El seguimiento de Report quedó como "respondieron". Se suma a la tarea de pauta (calcular 2026 y pedir aprobación del presupuesto 2027 a Alberto y Vanesa, lunes 14/12). Queda en Recibidos.
-- 17:14 · Soulreps (cocktail Euroriente en FITUR, 19/1): Agustín le contestó a Laura que van 1 o 2 del equipo y que confirman quiénes cuando vuelva Cinthia (22/12).
-- 17:48 · Victoria compartió las visitas confirmadas de la semana que viene: miércoles 16/12 Siglos Viajes y Turismo, Meeting Point y Smart Travel (prioridad 3). Informativo, queda en Recibidos.
-- 18:08 · Pipeline Software (Sebastián Briones): Alberto le contestó en el hilo, con Agustín y Vanesa en copia. Lo lleva Alberto, informativo. Soulreps respondió en FITUR 2027 (informativo). AERO: más mensajes en Operatoria Europamundo (lo maneja Gabi).
-- 18:50 · Taglit: un pasajero (Franco Lanzillotta) pregunta a info@ si puede pagar la extensión del pasaje con una transferencia desde una cuenta de EE.UU. Para derivar a quien lleve Taglit, queda en Recibidos.
+## 14/12/2026
+- 8:31 · Arranque enviado (briefing + arranque). Fin de semana barrido desde el 11/12 18:50.
+- Seguridad: inicio de sesión nuevo en producto@ (Windows, 11/12 15:30) con Cin de vacaciones. En el Arranque, sin ADA. Siguen sin respuesta los de gabriela@ y OpenAI de info@buscadornewton.
+- ORBIS (Pipeline, hilo 1a1f459c8c2fdf4e): Alberto le dijo a Sebastián Briones que Agustín lo contacta para verse en FITUR; Sebastián espera. Le toca a Agustín.
+- Eli (BHI, hilo 1a2616a6b9a9a453): consulta de la agencia Turmalina sobre unir puntos de Comunidad entre dos vendedores. Le toca a Agustín.
+- Comisiones (hilo 1a266a96e39953c5): Agustín contestó el sábado; Vanesa lo transmite hoy en la Reunión Equipo Comercial. Informativo, queda en Recibidos.
+- Savona Viajes (hilo 1a26a1b86ceb68e6): Agustín delegó el sábado a Uri y Male la cotización del grupo a Roma. Rutina, sin FUP.
+- Male: el sábado Agustín le mandó la nómina del grupo AR 13JAN FLN; falta el contacto (tarea sigue Pendiente).
+- Vanesa reenvió un CV para Producto "para guardar": etiqueta Curriculums, queda en Recibidos.
+- Aero (Operatoria Europamundo): Alejandra Cassulo le dijo a Gabi que está de acuerdo con todo. Anotado en HISTORIAL; FUP 15/12 sigue por Piamonte.
+- info@: alta de prueba "upreg" con mail example.com (parece bot o test del formulario).
+- Dudas: "NUEVO TRAZA" (mail de Agustín a sí mismo, solo adjunto) y "Dejá a la IA tranquila" de Naty (archivar?).
+- Reunión sin minuta del 11/12: entrevista de las 15:00 (con Vanesa, con Tactiq).
+- Archivados y leídos: informes de backup del 13 y 14/12 y un aviso de Naaloo. Etiquetas: Curriculums, Report, Aero, Comunidad VIETUR, ORBIS.
+- Sin reporte de Europamundo ni textos de Producto. Briefing de BRIEFING recibido y guardado.
