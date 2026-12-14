@@ -27,8 +27,6 @@ Redacciones de práctica o adaptaciones. Copiá el criterio, no las cifras, nomb
 > Te pongo en tema porque es la primera reserva que concreta esta agencia con nosotros. Autoricé los dos lugares y Ventas ya tiene el OK para avanzar.
 >
 > Te pido que la sigas de cerca. Cuando quede confirmada, llamalos para ver cómo les resultó esta primera experiencia y qué otras salidas están trabajando.
->
-> Gracias
 
 **Mail a la agencia**
 
@@ -70,6 +68,8 @@ Si ya mandó la propuesta, recuperá la decisión pendiente. El detalle técnico
 
 Si el destinatario solo tenía que mandar un material para poder publicar, el pedido es otro: «Pudiste ver mi mail? Necesito confirmar las medidas antes de mandar a hacer la pieza». Un motivo real transmite la urgencia sin subir el tono.
 
+En un seguimiento la pelota la tiene el otro. Lo obvio se afirma sin «entiendo» ni rodeos y, si hace falta cierre, «Avisame» va solo en la última línea, sin «Gracias».
+
 ## 4. Negociar y sostener una posición
 
 Para pedir precio, armá una comparación entendible. Si quiere dos cotizaciones, especificá las mismas prestaciones y consultá qué incluye cada importe. Su presupuesto interno es información aparte. Cuando le interesa cerrar, vinculá la mejora con el paso que habilita: «Podés revisar si hay margen para mejorar el valor de la técnica? Con ese dato terminamos de definirlo».
@@ -81,8 +81,6 @@ Para discutir un cargo, el orden cambia. Primero el acuerdo original. Después q
 > En el mail de agosto habíamos dejado aprobado el abono correspondiente a los servicios que ya podíamos usar. Durante septiembre seguíamos corrigiendo errores en las reservas y las liquidaciones, y todavía no podíamos operar con las agencias.
 >
 > Por eso, para septiembre corresponde mantener el importe que teníamos aprobado. Nos enviás la nota de crédito y la factura corregida por ese monto? Así Administración puede avanzar con el pago.
->
-> Gracias
 
 En el mail interno sobre ese mismo caso alcanza algo distinto: «Fede, por septiembre tenés aprobado el importe del mail de agosto. Pediles la nota de crédito y la factura corregida por ese valor». La contraparte necesita el fundamento. Administración necesita la instrucción.
 
@@ -108,31 +106,25 @@ Describí lo que hace hoy la agencia y qué debería poder hacer después. Un de
 
 ## 7. Pedirle algo a alguien del equipo
 
-Mensajes reales de Agustín (dic 2026). Los dos primeros los aprobó después de corregir borradores que se habían ido a un extremo.
+Mensajes reales de Agustín (dic 2026), sin el «Gracias» del final que él pidió sacar de los pedidos el 14/12/2026. Los dos primeros los aprobó después de corregir borradores que se habían ido a un extremo.
 
 > Hola Male
 >
 > Te pido que la semana que viene tomes las cotizaciones de la primera fecha, y la segunda la pedís cuando se liberen las tarifas de noviembre.
 >
 > Andá avisándome porfa
->
-> Gracias
 
 > Hola Eli, cómo estás?
 >
 > Te propongo que nos juntemos con Naty el jueves 10 a las 15 hs para ver juntos cómo viene la zona. Te mando la invitación con Meet.
->
-> Gracias
 
 > Lu, Cele
 >
 > Necesito porfa que carguen en una carpeta de Drive cada una las fotos y videos que tengan del FAM y de Juntas a Marruecos así le compartimos el material al equipo de Redes que va a armar un videito de cada salida.
 >
 > Me avisan porfa?
->
-> Gracias
 
-La fórmula es saludo con apodo, un verbo de pedido directo («Te pido», «Te propongo que», «Necesito porfa que»), el qué y el cuándo en indicativo, «Me avisás?» o «Avisame porfa» y «Gracias». De una a cuatro líneas.
+La fórmula es saludo con apodo, un verbo de pedido directo («Te pido», «Te propongo que», «Necesito porfa que»), el qué y el cuándo en indicativo, y «Me avisás?» o «Avisame porfa» al final. Sin «Gracias», porque es un pedido y no agradece nada. De una a cuatro líneas.
 
 Lo que hizo corregir a Agustín:
 - Demasiado seco: «Tomá las cotizaciones…», «Agendate…». Suena a orden.
