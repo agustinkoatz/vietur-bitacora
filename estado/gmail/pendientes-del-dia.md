@@ -17,3 +17,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - Reunión sin minuta del 11/12: entrevista de las 15:00 (con Vanesa, con Tactiq).
 - Archivados y leídos: informes de backup del 13 y 14/12 y un aviso de Naaloo. Etiquetas: Curriculums, Report, Aero, Comunidad VIETUR, ORBIS.
 - Sin reporte de Europamundo ni textos de Producto. Briefing de BRIEFING recibido y guardado.
+- 9:00 · Vigía: Agustín respondió desde GMAIL (ORBIS, Facilitatrip, Aero, Report, Eli, Outlet, Naty). Report cerrado; visitas de Cele siguen con FUP 18/12. Male pide el Marco a AR para emitir el grupo AR 13JAN FLN; Agustín sigue debiendo el contacto. Savona: Male avisa que Maribel ya cerró un grupo con esa agencia y ahora piden otras fechas.
