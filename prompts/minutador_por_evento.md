@@ -25,6 +25,6 @@ Estado: **vigente desde el 10/12/2026** (detector de Tactiq probado por ORQ). MI
    - Después se pasa Accionables a "Enviado a GMAIL", ubicando la fila por ID. El valor de la lista sigue siendo "Enviado a GMAIL". Sin accionables, va "Sin accionables" y no se le manda nada a CASILLA.
 
 ## Paso 3 · avisos y registro
-- Resumen corto por ADA a Agustín (from "MINUTADOR") y en el chat, con título, cantidad de accionables y link al Doc.
+- Resumen corto por ADA a Agustín (from "MINUTADOR") y en el chat, con título, cantidad de accionables y link al Doc. Sin IDs del Tablero. Cuando CASILLA confirma la carga, se le dice con la fórmula exacta "Te cargué FUP", "Te cargué backlog" o "Te cargué roadmap", más tema y fecha (Agustín, 14/12/2026).
 - Si Agustín marcó un criterio, va un archivo nuevo en decisiones/.
 - Commit y push solo si se escribió algo en la bitácora. Sin latido: no hay tarea programada, y la salud del detector la controla ORQ.
