@@ -1,6 +1,11 @@
-# CASILLA · traspaso a la sesión nueva (lunes 14/12/2026 07:43)
+# CASILLA · traspaso a la sesión nueva (actualizado lunes 14/12/2026 07:46)
 
 Estado al cierre del viernes 11/12/2026 (último movimiento 18:50 ART). Leer junto con REGLAS_VIGENTES.md, dominios/CASILLA.md, dominios/GMAIL.md, decisiones/ posteriores a _consolidado_hasta.txt y estado/gmail/pendientes-del-dia.md (detalle hora por hora del 11/12). GMAIL (session_01Pa7M7ev4H754wHq9e8SQCS) es la mesa de Agustín; CASILLA hace el fondo (vigía PR #2, Arranque 8:20, pasadas 12:20 y 16:20).
+
+## Sin procesar (revisado 14/12 07:46)
+- No llegó a esta sesión ningún aviso del vigía después del 11/12 18:50: el fin de semana y la madrugada del 14/12 no están barridos. La sesión nueva arranca barriendo Gmail desde el 11/12 (after:2026/12/11), Enviados y Calendar, antes del Arranque de las 8:20.
+- Sin envíos programados ni borradores pendientes. Sin dudas abiertas de CASILLA (estado/preguntas/CASILLA.md no tiene entradas nuevas).
+- El Arranque del 14/12 todavía no corrió (vence 8:20, después de la renovación).
 
 ## Envíos programados
 - Ninguno pendiente. El FUP a Vanesa (The Jury Experience, F-068) salió el 11/12 15:00; próximo FUP 15/12.
