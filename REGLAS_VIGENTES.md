@@ -2,7 +2,7 @@
 
 Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo reglas que rigen hoy, sin historia. Lo ordena ORQ; los demás agentes no lo editan: registran sus decisiones en `decisiones/`.
 
-Última revisión: 11/12/2026 · ORQ (consolidación: CASILLA en roles, feriados y autorizaciones).
+Última revisión: 14/12/2026 · ORQ (nunca "Gracias" al cierre).
 
 ## Índice
 - `decisiones/` (una por archivo; `DECISIONES.md` es el histórico hasta el 04/12/2026) · `estado/` (latidos, preguntas, briefing, `mapa.json`) · `AGENTES.md` (cada agente, dónde corre, tareas, permisos) · `PERSONAS.md` (leer antes de escribirle a alguien) · `SISTEMA.md` (herramientas, IDs, vencimientos, feriados, Telegram, plan) · `dominios/` (reglas de cada agente) · `ARCHIVO/` (lo que ya no rige) · `respaldos/` y `prompts/` (copias de código y de prompts).
@@ -24,8 +24,9 @@ Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo regla
 - Sin dos puntos ni punto y coma en la prosa (dan a texto de IA). No aplica a horas, rótulos, listas de datos ni formatos fijos ya aprobados.
 - Vanesa Crupnicoff (CEO) es su mamá: en los mails dirigidos a ella nunca "Vane" ni su nombre; él arranca con "Hola" a secas o entra directo. Hablándole a terceros se la nombra "Vanesa", nunca "nuestra CEO" (Agustín, 10/12/2026).
 - Si al redactar se cambia algo de lo que Agustín dictó, se le muestra antes de enviar, aunque haya dicho "mandale" (Agustín, 10/12/2026).
+- Nunca cerrar con "Gracias" un texto a su nombre, salvo que él lo dicte. Se cierra con lo que pide la situación ("Avisame", "Quedo atento", "Saludos", "Abrazo") o sin cierre (Agustín, 14/12/2026).
 - Saludo copiado de cómo lo saluda Agustín en sus Enviados reales (ver `PERSONAS.md`).
-- Seguimientos cortos: recuperar la decisión pendiente, sin volver a vender. En un FUP la pelota la tiene el otro: cierre con "Avisame" solo en la última línea, sin "Gracias", y lo obvio se afirma sin "entiendo" ni rodeos. Hay casos y casos, con criterio (Agustín, 10/12/2026).
+- Seguimientos cortos: recuperar la decisión pendiente, sin volver a vender. En un FUP la pelota la tiene el otro: cierre con "Avisame" solo en la última línea, y lo obvio se afirma sin "entiendo" ni rodeos. Hay casos y casos, con criterio (Agustín, 10/12/2026).
 - No poner en boca de Agustín posturas ni hechos suyos que no consten (viajes, reuniones). Si falta un dato, no inventarlo.
 - Borradores de Gmail con `includeSignature = true`; nunca escribir la firma a mano. Los agentes no firman con nombre propio sus mails ni resúmenes.
 - Control antes de mostrarle un texto que va a mandar o firmar: repasar cada punto de esta sección y buscar en `decisiones/` y `DECISIONES.md` por la persona o el tema.
