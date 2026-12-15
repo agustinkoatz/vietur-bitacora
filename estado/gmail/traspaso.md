@@ -1,51 +1,33 @@
-# CASILLA · traspaso a la sesión nueva (actualizado lunes 14/12/2026 07:46)
+# CASILLA · traspaso a la sesión nueva (actualizado martes 15/12/2026 07:45)
 
-Estado al cierre del viernes 11/12/2026 (último movimiento 18:50 ART). Leer junto con REGLAS_VIGENTES.md, dominios/CASILLA.md, dominios/GMAIL.md, decisiones/ posteriores a _consolidado_hasta.txt y estado/gmail/pendientes-del-dia.md (detalle hora por hora del 11/12). GMAIL (session_01Pa7M7ev4H754wHq9e8SQCS) es la mesa de Agustín; CASILLA hace el fondo (vigía PR #2, Arranque 8:20, pasadas 12:20 y 16:20).
+Estado al cierre del lunes 14/12/2026 (último aviso procesado: vigía 18:51 ART). Leer junto con REGLAS_VIGENTES.md, dominios/CASILLA.md, dominios/GMAIL.md, decisiones/ posteriores a _consolidado_hasta.txt y estado/gmail/pendientes-del-dia.md (bloque "Para la bandeja" y detalle hora por hora del 14/12). GMAIL (session_01Pa7M7ev4H754wHq9e8SQCS) es la mesa de Agustín; CASILLA hace el fondo (vigía PR #2, Arranque 8:20, pasadas 12:20 y 16:20).
 
-## Sin procesar (revisado 14/12 07:46)
-- No llegó a esta sesión ningún aviso del vigía después del 11/12 18:50: el fin de semana y la madrugada del 14/12 no están barridos. La sesión nueva arranca barriendo Gmail desde el 11/12 (after:2026/12/11), Enviados y Calendar, antes del Arranque de las 8:20.
-- Sin envíos programados ni borradores pendientes. Sin dudas abiertas de CASILLA (estado/preguntas/CASILLA.md no tiene entradas nuevas).
-- El Arranque del 14/12 todavía no corrió (vence 8:20, después de la renovación).
+## Sin procesar
+- No llegó ningún aviso del vigía después del de las 18:51 del 14/12: la noche del 14/12 y la madrugada del 15/12 no están barridas. La sesión nueva arranca barriendo Gmail (after:2026/12/14), Enviados y Calendar antes del Arranque de las 8:20.
+- Visto pero sin acción: en el hilo del mapa de zonas había un mensaje de Agustín a Naty fechado 14/12 19:22 sin etiqueta SENT (envío programado o borrador). Confirmar si salió.
+- El Arranque del 15/12 todavía no corrió (vence 8:20, después de la renovación).
 
-## Envíos programados
-- Ninguno pendiente. El FUP a Vanesa (The Jury Experience, F-068) salió el 11/12 15:00; próximo FUP 15/12.
+## Envíos programados y borradores
+- Ninguno de CASILLA. Sin dudas abiertas de CASILLA.
 
-## Borradores
-- Ninguno abierto (list_drafts vacío al cierre).
+## Seguimientos creados o tocados el 14/12 (Tablero)
+- Cerrados: LADEVI propuesta, Ruta 5 de Abril (estima recorrida en marzo 2027).
+- Nuevos: canje NASA con Abril (16/12), conciliaciones bancarias con Gabi y Fede (15/12), alta de Narella en Naaloo con Gabi (15/12), envío de últimos lugares de Japón con Lara (16/12).
+- GMAIL cargó: pauta 2027 con Alberto y Vanesa (16/12), TIF con Alberto (15/12, traer cada día hábil), Hotel Scala (16/12), zonas nuevas de Vicky y de Abril (04/01).
+- Abreu (sync Newton): Edu le contestó al proveedor, se espera su confirmación (FUP 17/12).
 
-## Para Agustín el lunes 14/12 (BACKLOG)
-- B-101 Presentar TRAZA en la Reunión Equipo Comercial 10:30-11:15 (Meet).
-- B-068 TIF: definir formato con Vanesa.
-- B-090 Pauta: calcular 2026 y pedir aprobación 2027 a Alberto y Vanesa. Ya llegaron la propuesta de Report (F-065 Respondieron, 11/12) y falta la de LADEVI (F-070, FUP 16/12).
-- B-073 Vale Kusnier (fotos + propuestas), B-095 nómina grupo AR 13JAN FLN a Male.
-- 15/12: B-011 aportes Europamundo, B-059 factura aguinaldo VIE, B-093 producción AGIL a Claudio.
+## Vencen
+- 15/12: Fede, Facu, Abril, Edu (carga IA), Erkitech, Lara (Benteveo), Vanesa, Alberto (TIF), Gabi y Fede (conciliaciones), Gabi (Naaloo). BACKLOG: Vale Kusnier, aportes Europamundo, factura aguinaldo VIE, AGIL.
+- 16/12: pauta 2027, Hotel Scala, canje NASA, Japón, Aero, Turismocity.
 
-## FUP que vencen
-- 15/12: F-068 Vanesa (The Jury Experience), F-030 Uri (Turismo Religioso).
-- 16/12: F-070 LADEVI (propuesta pauta), F-047 Aero, F-041 Turismocity.
-- 17/12: F-069 Eli (agencias BHI), F-071 Naty (Turespaña y DET).
-- Ojo: el 11/12 había dos F-070; el de Turespaña/DET pasó a F-071 (fila 72). Próximo libre F-073 en fila 74 (F-072 es Benteveo, cargado por GMAIL).
-
-## En Recibidos, acción de Agustín (del 11/12)
-- Naty "Detalle ventas y comisiones" (con Vanesa): pensarlo antes de la reunión del lunes. Hay respuestas nuevas en el hilo.
-- Vanesa en "Outlet de Viajes": "tuvimos buena convocatoria?" (Eduvie Onvia). El equipo además contó cómo les fue en la visita.
-- Facilitatrip (Celeste Mussetti) insiste por los datos para valorar el proyecto; Alberto y Vanesa quieren reunión con demo.
-- AERO (Gerardo Gil): cómo funcionan las credenciales del web service (contestar con Edu). Operatoria Europamundo con AERO: delegada a Gabi Curto.
-- Lucas Klenk (Viajes Fama): pregunta qué es ONVIA en la marca blanca.
-- Erkitech: reclamo de cobro del abono de diciembre y factura de enero (pasar a Administración).
-- Report: propuesta de continuidad 2027 (va con la pauta).
-- Comunidad: 4 canjes pendientes (LUCIABUDA, 2 de margaritaluquedelcerro, VFRETTE44).
-- Taglit: pasajero (Franco Lanzillotta) pregunta si puede pagar la extensión con transferencia desde EE.UU.
-- Vanesa "Cierre del año" (solo adjunto, a Agustín y Mati Yaskowiak).
-
-## Seguridad
-- 11/12 10:31 inicio de sesión nuevo en gabriela@ (Mac OS): avisado por ADA, sin respuesta.
-- 11/12 14:54 inicio de sesión nuevo en OpenAI de info@buscadornewton (Buenos Aires, Windows): anotado, sin ADA.
+## Recibidos importantes que siguen en la bandeja
+- LADEVI (propuesta con opción pago adelantado o 10 cheques), Erkitech (abono de diciembre), canjes de Comunidad (tres, uno repetido), Europamundo reserva, Black Ice Travel (Islandia), Mil23 (Tyvek), dudas de archivo ("NUEVO TRAZA" y "Dejá a la IA tranquila").
+- Caravana Europamundo: Pasajes pide los datos de quién viaja; Naty pidió cotizar primero los tramos indefinidos. Agustín pidió que no se emita nada sin su OK.
 
 ## Notas de trabajo
-- Escribir en la bitácora en detached sobre origin/main y push HEAD:main (la main local está desfasada).
-- after:<epoch> no anda en Gmail: usar after:AAAA/MM/DD o newer_than.
-- La búsqueda de Gmail tarda en indexar los mensajes nuevos: leer el hilo con get_thread.
+- Corrección: la serie "Reunión semanal con Abril" sigue desde el 21/12; solo se cayó la del 14/12.
+- El clasificador frena commits con nombres o datos de externos: escribir la bitácora sin nombres personales de terceros ni datos de CV.
+- after:<epoch> no anda en Gmail: usar after:AAAA/MM/DD. La búsqueda tarda en indexar: leer con get_thread.
 
 ---
 
