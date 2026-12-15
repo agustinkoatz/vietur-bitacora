@@ -2,12 +2,16 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 12:22)
+## Para la bandeja (juntos, actualizado 12:55)
 ### Vence hoy o mañana
-- Nada. Japón sale hoy (Agustín le pasó a Vanesa el texto de Aportes); mañana deciden el cupo con Vanesa (backlog del 16/12).
+- Aportes Europamundo (hilo 1a27a3f789471ab8): Vanesa pide que el mail lo mande Agustín, sin la parte de "aplicar o descontar" y con copia a Gabriel Sánchez.
+- Vanesa (hilo 1a27a570ab8653b7): pide que Agustín le busque los mails de Nico con la agencia Haland desde octubre.
+- Japón: mañana vencen los aéreos (11 lugares por salida). Vanesa escribió a los vendedores (hilo 1a27a63e4bef0410) y a Agustín le dijo que van a tener que bajar el cupo (hilo 1a2767d2dddae134). Se define mañana con ella.
 ### Recibidos importantes que le tocan a Agustín
 1. Hotel Scala (Alicia, hilo 1a1e9a84a714224a): tiene libres el 27 y el 28/04/2027 para el evento, espera que Agustín elija. Depende de que Europamundo confirme martes o miércoles (seguimiento nuevo).
 2. DigitalOcean (hilo 1a2796f35f88b289): la tarjeta cargada vence el mes que viene. Actualizar antes de enero.
+3. Edu (carga con IA, hilo 1a23d5dc028561ce): dice que está muy avanzado y que se demoró por las habitaciones triples de Europamundo (tarjeta en Trello). Agustín decide si le marca fecha.
+4. Sofía Deane (hilo 1a24256685570468): pregunta si le llegó su mail del 4/12 por el puesto de Producto y Marketing.
 ### BACKLOG del día y atrasado
 - Aportes Europamundo, factura a VIE por el aguinaldo, producción de AGIL a Claudio (reunión AGIL mañana 11:00) y primeras propuestas 2027 a Vale Kusnier (depende de la tierra de Marruecos de Lara).
 ### FUP de hoy o vencidos
@@ -30,3 +34,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 11:50 · Vigía: Caravana Europamundo, Agustín le preguntó a Male cuánto da BUE-MDZ-NQN-BUE para una persona (NQN muy caro); espera respuesta. El aviso de baja de la SG Juntas a Miami & Orlando ya lo archivó Agustín (Uri respondió). Calendar: se actualizó la Visita AGT Melincué del 17/12 16:00, sin cambio de horario; Agustín sin responder.
 - 12:22 · Pasada. Agustín contestó Facilitatrip (el 18/12 a las 9:00 no le sirve, desde las 11 de BA): seguimiento reabierto, espera nueva hora de Celeste. Fede espera a Fama hasta la tarde (conciliaciones). Agustín le pidió a Majo de UA Cuyo, NOA y NEA. Canje de NASA cerrado. TIF pasa a abril: seguimiento cerrado y uno nuevo para que Europamundo (Ange y Ale) confirme martes 27 o miércoles 28/04. Japón cerrado (sale hoy). Salió la producción de AGIL a Claudio y el texto de Aportes a Vanesa. Piamonte, carga con IA y Erkitech siguen esperando. Sin borradores. Calendar sin eventos verdes; la Meet con Facilitatrip del 18/12 sigue a las 9:00 hasta que Celeste la mueva.
 - 12:23 · Vigía: todo ya visto en la pasada. Agregado: Agustín le respondió a Fede en Fama (facturación Newton) que sigan en esa línea, y le corrigió a Male los tramos de la Caravana (BUE-MDZ, MDZ-NQN, NQN-BUE, preferentemente AEP). Gabi le mandó a Yael (Taiar) el saldo a favor 2026 de Europamundo, informativo.
+- 12:55 · Vigía: Vanesa pide que Agustín mande él los Aportes (sin "aplicar o descontar", copia a Gabriel Sánchez) y que le busque los mails de Nico con Haland. Japón: Vanesa avisa a los vendedores que mañana vencen los aéreos y le dice a Agustín que van a tener que bajar el cupo. Edu respondió por la carga con IA (seguimiento a Respondieron). Facu todavía no habló con Piamonte (sigue esperando). Sofía Deane insiste por el puesto de Producto y Marketing. Claudio (AGIL) agradece la producción y la repasan mañana. Mati mandó las piezas del newsletter de Lejano Oriente a Lara. Informativos: Trello (tarjeta de habitación triple ONVIA), alta de Lara en Price Navigator. Agustín le corrigió a Male los tramos de la Caravana (dos ida y vuelta). Corregido el seguimiento de TIF que había quedado Cerrado por error.
