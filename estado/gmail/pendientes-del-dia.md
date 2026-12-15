@@ -2,10 +2,10 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 14:33)
+## Para la bandeja (juntos, actualizado 15:05)
 ### Vence hoy o mañana
 - Aportes Europamundo (hilo 1a27a3f789471ab8): Vanesa pide que el mail lo mande Agustín, sin la parte de "aplicar o descontar" y con copia a Gabriel Sánchez.
-- Vanesa (hilo 1a27a570ab8653b7): pide que Agustín le busque los mails de Nico con la agencia Haland desde octubre.
+- Vanesa (hilo 1a27a570ab8653b7): pidió los mails de Nico con la agencia desde octubre. Agustín le contestó, pero Vanesa aclara que la agencia es "Handal", no "Haland". Hay que buscar de nuevo con ese nombre.
 - Japón: mañana vencen los aéreos (11 lugares por salida). Vanesa escribió a los vendedores (hilo 1a27a63e4bef0410) y a Agustín le dijo que van a tener que bajar el cupo (hilo 1a2767d2dddae134). Se define mañana con ella.
 - Claro corporativo (hilo 1a27a8138f9547d3): Vanesa le reenvió a Agustín la oferta de cambio de plan que ella aceptó el 20/11. Pide que Agustín le escriba a Claro (Claudia Bofelli, Clarocorpo) que está mal, porque no pueden pagar más de $12.000 por línea, como en las otras líneas.
 ### Recibidos importantes que le tocan a Agustín
@@ -39,3 +39,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 13:25 · Vigía: Vanesa pide que Agustín reclame a Claro corporativo por el cambio de plan (tope de $12.000 por línea), a la bandeja y pasado a GMAIL. Presentaciones Europamundo 2027 Santa Fe: Vale Yeoman (OLA) mandó los presupuestos del hotel Intertower y pide OK para pedir facturas (dirigido a Lucas de Europamundo, Piamonte y Vanesa; Agustín en copia), informativo. Trails of Indochina: newsletter, no se toca.
 - 14:01 · Vigía: Betina Sorgo (hilo 1a27aa60ee1233f1) pide la baja de un viaje de egresados de Río Colorado. El mail va dirigido a otra empresa (Turismo Tentación), parece mal enviado y no es de VIETUR. Queda en Recibidos sin tocar, Agustín decide si contesta que se equivocó de destinatario.
 - 14:33 · Vigía: Hotel Scala cotiza el 28/04 y pide aviso pronto si usan el 27 (actualizado en la bandeja). Cele reenvió el informe de Conatus y Artemis sobre el evento de grupales 2027 con pax directo (seguimiento a Respondieron). Caravana Europamundo: Naty arma el detalle de pasajeros y lo manda mañana. Triples ONVIA en Oriente: Gabriela (Tour Experto) agradece a Edu, informativo. Mati mandó las piezas del newsletter Sg Flexi Marzo a Lara.
+- 15:05 · Vigía: agencia de Vanesa, Agustín le respondió y ella aclara que es "Handal", no "Haland" (actualizado en la bandeja). Naty le agradeció a Cele el informe de Conatus y Artemis. Europamundo pide a TOPDEST la documentación de tren, barco o avión de una reserva con salida el 11/02/2027 (Agustín en copia, ya fuera de Recibidos), informativo.
