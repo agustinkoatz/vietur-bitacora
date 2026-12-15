@@ -9,7 +9,7 @@ Formato: situación · qué se había escrito · cómo lo quiere · fecha y orig
 - **Pedirle fecha a un desarrollador.** En este orden: en qué estado está, la fecha estimada para testear en producción y el plazo con su motivo, dicho sutil. (15/12/2026, GMAIL)
 
 ## Plata con proveedores
-- **Aportes que paga un proveedor.** Nunca "que nos tienen que pagar" ni "debe". Sí: "les detallo de cada acción el monto que le corresponde aportar a Europamundo a VIETUR". Que quede claro que el monto es lo que paga el otro, no el costo total: "(50% a cargo de Europamundo) · aporte EUR 750" y el total como "Total de aportes de Europamundo a VIETUR". (15/12/2026, GMAIL)
+- **Aportes que paga un proveedor.** Nunca "que nos tienen que pagar" ni "debe". Sí: "les detallo de cada acción el monto que le corresponde aportar de Europamundo a VIETUR". Que quede claro que el monto es lo que paga el otro, no el costo total: "(50% a cargo de Europamundo) · aporte EUR 750" y el total como "Total de aportes de Europamundo a VIETUR". (15/12/2026, GMAIL; "de Europamundo a VIETUR" corregido el mismo día)
 - **Cierre de año con un proveedor.** Intro: "Para cerrar el año, les paso el resumen de las acciones que hicimos en conjunto durante 2026. Así dejamos las cuentas ordenadas antes del cierre del año." Sin exagerar ("Fueron muchas"). Cierre: "Quedo atento a la aplicación de los mismos." y "Un saludo para todos". (15/12/2026, GMAIL)
 
 ## Pedidos y seguimientos
@@ -21,6 +21,14 @@ Formato: situación · qué se había escrito · cómo lo quiere · fecha y orig
   - "Hola Facu, cómo estás? Quería saber si hablaste con Piamonte, así le damos curso a eso con Europamundo. Quedo atento"
   (15/12/2026, GMAIL)
 - **"Gracias" después de "Avisame".** No va como cierre automático de un pedido. Pero en "Avisame porfa, gracias" agradece el aviso que pide, y ahí sí va. Según el caso y la persona. Cita: "fijate que el gracias está despues de un avisame, le estoy agradeciendo por el avisame". (15/12/2026, GMAIL)
+
+## Saludos, nombres y tono
+- **Varios destinatarios de una misma empresa.** Se había escrito "Hola Lucas, Luis, Manu, cómo están?". Saludo general: "Hola, cómo están?". (15/12/2026, GMAIL)
+- **Nombre de eventos.** Con el destino concreto. El evento con Trópicos es "de Japón", no "de Oriente". (15/12/2026, GMAIL)
+- **Mensajes cortos al equipo.** Se había escrito "Mañana lo vemos juntos antes de emitir y lo cerramos ese mismo día". Quedó "Naty, perfecto. Mañana miralo conmigo." Directo y corto, sin explicar de más. (15/12/2026, GMAIL)
+- **Devolución a una acción del equipo que todavía no vendió.** Igual se valora: "pero igual está bueno hacer acciones así". (15/12/2026, GMAIL)
+- **Números en premios y beneficios.** En letras: "Una noche", "Dos noches", "para dos personas", "Un año". También al comunicarlos a las agencias. (15/12/2026, GMAIL)
+- **Respetar la jerarquía de lo que dicta.** Si dicta una idea con varias partes, mantener qué es lo más importante y qué suma, sin ponerlas al mismo nivel. Se había escrito "Para mí hay que sumar en todos los campos, más allá del trabajo comercial...". Quedó "Para mí lo más importante sigue siendo el trabajo comercial que ya se está haciendo, lo de ventas y las automatizaciones con IA. Pero este programa también suma, y mucho. En mi opinión, como está hoy caducó, y cuando algo caduca hay que renovarlo." (15/12/2026, GMAIL)
 
 ## Personas
 - Manuel Avila (Europamundo) es "Manu". Cuando Vanesa manda ella un mail a un proveedor con Agustín en copia, Agustín le pasa el texto "como lo mandaría yo" solo a ella. Detalle en `PERSONAS.md`. (15/12/2026, GMAIL)
