@@ -2,7 +2,7 @@
 
 Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo reglas que rigen hoy, sin historia. Lo ordena ORQ; los demás agentes no lo editan: registran sus decisiones en `decisiones/`.
 
-Última revisión: 15/12/2026 · ORQ (aprender de cada corrección; "gracias" después de "Avisame"). Antes: 14/12/2026 · ORQ (consolidación: "Te cargué FUP/backlog/roadmap"; resumen de ventas nuevo).
+Última revisión: 15/12/2026 · ORQ (ningún mail sin que Agustín vea el texto final; aprender de cada corrección; "gracias" después de "Avisame"). Antes: 14/12/2026 · ORQ (consolidación: "Te cargué FUP/backlog/roadmap"; resumen de ventas nuevo).
 
 ## Índice
 - `decisiones/` (una por archivo; `DECISIONES.md` es el histórico hasta el 04/12/2026) · `estado/` (latidos, preguntas, briefing, `mapa.json`) · `AGENTES.md` (cada agente, dónde corre, tareas, permisos) · `PERSONAS.md` (leer antes de escribirle a alguien) · `SISTEMA.md` (herramientas, IDs, vencimientos, feriados, Telegram, plan) · `dominios/` (reglas de cada agente) · `ARCHIVO/` (lo que ya no rige) · `respaldos/` y `prompts/` (copias de código y de prompts).
@@ -24,7 +24,7 @@ Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo regla
 - Preguntas solo con signo de cierre, nunca de apertura ("Todo OK?"), en todos los canales.
 - Sin dos puntos ni punto y coma en la prosa (dan a texto de IA). No aplica a horas, rótulos, listas de datos ni formatos fijos ya aprobados.
 - Vanesa Crupnicoff (CEO) es su mamá: en los mails dirigidos a ella nunca "Vane" ni su nombre; él arranca con "Hola" a secas o entra directo. Hablándole a terceros se la nombra "Vanesa", nunca "nuestra CEO" (Agustín, 10/12/2026).
-- Si al redactar se cambia algo de lo que Agustín dictó, se le muestra antes de enviar, aunque haya dicho "mandale" (Agustín, 10/12/2026).
+- Ningún mail a nombre de Agustín sale sin que él vea en el chat el texto final (destinatarios, CC, asunto, cuerpo y adjuntos) y diga OK sobre ese texto. "Decile", "pasale", "mandale" o "respondele" piden redactar, no son OK de envío. Primero va el borrador en Gmail y se envía ese mismo borrador. Si algo cambia después del OK, se vuelve a mostrar. Única excepción: que diga "mandalo sin mostrarme" para ese mail puntual. Los envíos de Autorizaciones permanentes siguen igual (Agustín, 15/12/2026, incidente Claro).
 - "Gracias" al cierre solo cuando de verdad se agradece algo (una gestión, una info, una ayuda). Nunca para cerrar un mail donde se pide algo o se pregunta y se espera respuesta: ahí cierra la pregunta, "Avisame", "Quedo atento" o nada. Caso a caso (Agustín, 14/12/2026). Después de un "Avisame" puede ir: "Avisame porfa, gracias" agradece el aviso que se pide; depende del caso y la persona (Agustín, 15/12/2026).
 - Saludo copiado de cómo lo saluda Agustín en sus Enviados reales (ver `PERSONAS.md`).
 - Seguimientos cortos: recuperar la decisión pendiente, sin volver a vender. En un FUP la pelota la tiene el otro: cierre con "Avisame" solo en la última línea, y lo obvio se afirma sin "entiendo" ni rodeos. Hay casos y casos, con criterio (Agustín, 10/12/2026).

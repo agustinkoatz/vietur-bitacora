@@ -21,3 +21,5 @@ Reglas y sistemas que ya no rigen. Solo para consulta: ningún agente debe aplic
 - **SESIÓN 60'** (bloques de foco en Calendar, L-V 10-11; Ma, Mi y Vi 14:30-15:30; Ju 15-16; grafito, series en el historial de `SISTEMA.md`) y la regla de Gabriela Curto que las ajustaba por feriados o modalidad: Agustín dejó de usarlas el 02/12/2026 ("no me resultó").
 - **Fathom** (bot "Fathom Notetaker", API api.fathom.ai) como fuente de transcripciones de MINUTADOR: dado de baja el 03/12/2026 porque falló al entrar a las reuniones. Reemplazado por Tactiq.
 - **Resumen de ventas diario con párrafo "Mirá Agustín," y bloque semanal de los viernes con tablitas** (VENTAS, 02/12 y 04/12/2026): reemplazado el 14/12/2026 por el diario solo con casos y el semanal del primer día hábil (decisiones/2026-12-14_1300_ventas.md).
+
+- 15/12/2026 · REGLAS §2, reemplazada por "ningún mail sin que Agustín vea el texto final" (decisiones/2026-12-15_1625_gmail.md): Si al redactar se cambia algo de lo que Agustín dictó, se le muestra antes de enviar, aunque haya dicho "mandale" (Agustín, 10/12/2026).
