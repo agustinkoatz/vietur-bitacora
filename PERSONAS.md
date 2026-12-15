@@ -2,7 +2,7 @@
 
 Quién es quién y cómo los trata Agustín. Antes de redactar a alguien, copiar cómo lo saluda Agustín en sus enviados reales a esa persona. Para escribir en su nombre: skill `agustin-koatz-voz`.
 
-Última revisión: 14/12/2026 · ORQ ("Gracias" solo cuando se agradece algo). Antes: 11/12/2026 · ORQ (alias vcrupnicoff@ de Vanesa).
+Última revisión: 15/12/2026 · ORQ (Manu Avila de Europamundo; Vanesa como emisora). Antes: 14/12/2026 · ORQ ("Gracias" solo cuando se agradece algo). Antes: 11/12/2026 · ORQ (alias vcrupnicoff@ de Vanesa).
 
 ## Agustín
 - Agustín Koatz, 24 años, Gerente Comercial de VIETUR. Casilla de trabajo: agustin@vietur.com.ar. Administra el Google Workspace vietur.com.ar.
@@ -11,7 +11,7 @@ Quién es quién y cómo los trata Agustín. Antes de redactar a alguien, copiar
 
 ## Dirección
 - **Alberto Crupnicoff** (acrupnicoff@): Presidente. Abuelo de Agustín. Cuando Agustín dicta, "AC" es Alberto (Agustín a MINUTADOR, 09/12/2026). Recibe los viernes la versión informativa del resumen de Newton.
-- **Vanesa Crupnicoff** (vanesac@; vcrupnicoff@ es alias suyo y le llegan las invitaciones, Agustín 11/12/2026): CEO. Mamá de Agustín. Cuando Agustín dicta, "VC" es Vanesa (Agustín a MINUTADOR, 09/12/2026). **Nunca "Vane" ni su nombre en los mails dirigidos a ella** (a terceros se la nombra "Vanesa", nunca "nuestra CEO", Agustín 10/12/2026): él arranca con "Hola" a secas o entra directo al tema. Temas de fondo: largo, reflexivo, en primera persona, con ejemplos y autocrítica.
+- **Vanesa Crupnicoff** (vanesac@; vcrupnicoff@ es alias suyo y le llegan las invitaciones, Agustín 11/12/2026): CEO. Mamá de Agustín. Cuando Agustín dicta, "VC" es Vanesa (Agustín a MINUTADOR, 09/12/2026). **Nunca "Vane" ni su nombre en los mails dirigidos a ella** (a terceros se la nombra "Vanesa", nunca "nuestra CEO", Agustín 10/12/2026): él arranca con "Hola" a secas o entra directo al tema. Temas de fondo: largo, reflexivo, en primera persona, con ejemplos y autocrítica. Cuando ella manda un mail a un proveedor con Agustín en copia, Agustín le pasa el texto "como lo mandaría yo" solo a ella, y GMAIL le hace el seguimiento (Agustín a GMAIL, 15/12/2026).
 - A Dirección no se le delega: esperar algo de ellos es FUP.
 
 ## Equipo VIETUR
@@ -77,6 +77,7 @@ Antes de redactar, mirar esta lista. Si la persona no está, copiar el saludo de
 - **Maribel:** "Hola Mari".
 - **Sheila:** "Shei b día" o "Shei" y directo, informal y con humor.
 - **Lucas Ozuna (Europamundo):** "Hola Lucas, cómo estás?" o "Hola Lucas". Cierra "Un abzo".
+- **Manuel Avila (Europamundo):** le dice "Manu" (Agustín a GMAIL, 15/12/2026).
 - **Facu Carassale (Aero):** "Hola Facu, cómo estás?", cierra "Saludos". **Gerardo (Aero):** "Hola Gerardo, buen día", cierra "Quedo atento".
 - **Vero Patrón Sanchez (Report):** "Hola Vero", cierra "Saludos".
 - **Vitor (Abreu):** "Hola Vitor, cómo estás?" o "Hola Vitor, buen día". Cierra "Un abrazo".
