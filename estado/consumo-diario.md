@@ -12,3 +12,23 @@ Costo acumulado de cada sesión (get_session → usage.cost_usd) y contexto en u
 | NEWTON PM (desde hoy) | 4,47 | 203.220 | 784.000 |
 | TELEGRAM | 4,22 | 200.469 | 784.000 |
 Resto de los agentes: se toma la base en la primera medición.
+
+## 15/12/2026 18:40 ART
+Día = contra la noche del 14/12. CASILLA suma el cierre de la sesión vieja (+1,51).
+| Agente | USD acumulado | Día | Contexto en uso | Umbral |
+|---|---|---|---|---|
+| GMAIL | 127,88 | +48,0 | 342.627 | 343.000 (35% desde hoy) |
+| CASILLA (sesión nueva 15/12) | 19,79 | +21,3 | 187.434 | 343.000 |
+| ORQ | 51,13 | +15,2 | 179.625 | 343.000 |
+| NEWTON PROV | 84,65 | +6,3 | 127.446 | 343.000 |
+| VENTAS | 214,12 | +3,2 | 176.952 | 901.600 |
+| BRIEFING | 8,72 | +2,6 | 177.240 | 343.000 |
+| LINKEDIN | 12,89 | +2,5 | 309.533 | 784.000 |
+| NEWTON PM | 6,50 | +2,0 | 241.738 | 343.000 |
+| TELEGRAM | 5,85 | +1,6 | 224.314 | 343.000 |
+| MINUTADOR | 191,90 | 0 | 122.861 | 343.000 |
+| REPORTE EM | 86,78 | 0 | 655.800 | 901.600 |
+| EDUVIE | 74,03 | 0 | 654.982 | 784.000 |
+| VIE NEWS | 55,15 | 0 | 440.220 | 901.600 |
+| PRESUPUESTOS EM | 27,57 | 0 | 295.722 | 901.600 |
+Total del día: ~102,7. Con 35%: 8 de 14 (faltan VENTAS, LINKEDIN, REPORTE EM, EDUVIE, VIE NEWS, PRESUPUESTOS EM; van el viernes 18).
