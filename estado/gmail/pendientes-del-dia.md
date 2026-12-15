@@ -23,3 +23,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - Reunión sin minuta del 14/12: Reunión Equipo Comercial 10:30.
 - Sin reporte de Europamundo ni textos de Producto. Sin borradores.
 - Tablero: el seguimiento de Eli por TRAZA tenía un Estado fuera de lista. GMAIL lo corrigió a "Esperando" y lo deja en FUPS porque Agustín lo pidió como FUP (resuelto).
+- 8:46 · Vigía: Gabi reaccionó con 👍 al pedido de alta de Narella en Naaloo (hilo 1a2767ca6302aaaa). Es solo acuse, sin confirmar el alta: el seguimiento sigue en Esperando. Queda en Recibidos.
