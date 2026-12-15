@@ -11,7 +11,6 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 3. Majo Salazar (UA, hilo 1a2197d229511202): avisó a Eli de los GSA del interior y pregunta qué zonas busca Agustín.
 4. Abril (canje de NASA, hilo 1a25bdf21df16de1): pasó nombre y dirección en Jujuy. Falta el teléfono de contacto.
 6. Hotel Scala (Alicia, hilo 1a1e9a84a714224a): tiene libres el 27 y el 28/04/2027 para el evento, espera que Agustín elija.
-7. Lara (hilo 1a27a12c29fee2ca): baja de la SG Juntas a Miami & Orlando del 15/04/2027, pide confirmación obligatoria de lectura a todo el equipo.
 5. DigitalOcean (hilo 1a2796f35f88b289): la tarjeta cargada vence el mes que viene. Actualizar antes de enero.
 ### BACKLOG del día y atrasado
 - Aportes Europamundo, factura a VIE por el aguinaldo, producción de AGIL a Claudio (reunión AGIL mañana 11:00) y primeras propuestas 2027 a Vale Kusnier (depende de la tierra de Marruecos de Lara).
@@ -32,3 +31,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 9:49 · Vigía: salieron los 4 Tu día de VENTAS (Nico, Aixa, Maribel, Lula). Zaid Tours (Jordania) invita a su stand en FITUR 2027: masivo, ya fuera de Recibidos, no se toca.
 - 10:48 · Vigía: AVIS cambió el alquiler en Miami (cancelación de una reserva y confirmación de otra para el 16/12), mismo tema familiar que ayer. Etiqueta AVIS, quedan en Recibidos. Calendar: Alberto rechazó la Meet con Facilitatrip del 18/12; Vanesa sigue aceptada y Agustín sin responder.
 - 11:20 · Vigía: Hotel Scala confirma 27 y 28/04/2027 disponibles (seguimiento a Respondieron, Agustín elige fecha). Lara avisa la baja de la SG Juntas a Miami & Orlando (15/04/2027) y pide confirmación obligatoria. Agustín le respondió el saludo de fiestas a Virginia Bruno (Renaissance Hellas), rutina.
+- 11:50 · Vigía: Caravana Europamundo, Agustín le preguntó a Male cuánto da BUE-MDZ-NQN-BUE para una persona (NQN muy caro); espera respuesta. El aviso de baja de la SG Juntas a Miami & Orlando ya lo archivó Agustín (Uri respondió). Calendar: se actualizó la Visita AGT Melincué del 17/12 16:00, sin cambio de horario; Agustín sin responder.
