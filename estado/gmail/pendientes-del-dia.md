@@ -2,7 +2,9 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 8:26)
+## Para la bandeja (juntos, actualizado 9:47)
+### Vence hoy o mañana
+- Vanesa (hilo 1a2767d2dddae134): que hoy salga algo de Japón por varios lados, mañana vencen los lugares.
 ### Recibidos importantes que le tocan a Agustín
 1. Facilitatrip (Celeste): propone viernes 18/12 9:00 y mandó la invitación "Meet Vietur / Facilitatrip" (con Alberto, Vanesa y Aliénor). Falta aceptar o contestar. Hilos 1a25a486c1a03d13 e invitación 1a2790d0983689f5.
 2. Fede (conciliaciones VIE y DAVETUR, hilo 1a276739d0b2faef): explica los procesos de Gabi y propone diagramar ahora y probar en 2027. Definir si se juntan hoy.
