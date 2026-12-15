@@ -2,7 +2,7 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 16:22)
+## Para la bandeja (juntos, actualizado 16:37)
 ### Vence hoy o mañana
 - Japón: mañana vencen los aéreos (11 lugares por salida). Vanesa escribió a los vendedores (hilo 1a27a63e4bef0410) y a Agustín le dijo que van a tener que bajar el cupo (hilo 1a2767d2dddae134). Se define mañana con ella.
 ### Recibidos importantes que le tocan a Agustín
@@ -10,6 +10,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 2. DigitalOcean (hilo 1a2796f35f88b289): la tarjeta cargada vence el mes que viene. Actualizar antes de enero.
 3. Edu (carga con IA): reunión "Carga Automatizada JSON" mañana 16/12 de 15:00 a 16:00. Agustín le dijo que va a intentar estar.
 4. Mi Gestión, gestión 17418: piden los datos que faltan de los pasajeros (DNI, teléfono, mail, contacto) para mandar los vouchers terrestres. Ya está fuera de Recibidos, con etiqueta.
+5. Federico te reenvió FYI el Excel de últimos movimientos del banco que le pasó Patricia (solo informativo).
 ### BACKLOG del día y atrasado
 - Factura a VIE por el aguinaldo y primeras propuestas 2027 a Vale Kusnier (depende de la tierra de Marruecos de Lara).
 ### FUP de hoy o vencidos
@@ -40,3 +41,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 15:35 · Vigía: salió el mail de Aportes Europamundo a Lucas, Luis y Manu (GMAIL ya actualizó el seguimiento). Agustín le mandó a Claro el reclamo por el cambio de plan; Claro contestó con un automático que pide datos del servicio (a la bandeja). Le respondió a Sofía Deane, que agradece (cerrado). Edu lo invitó a la reunión "Carga Automatizada JSON" del 16/12 a las 15:00, todavía sin aceptar. Mi Gestión (gestión 17418) pide datos de pasajeros para los vouchers terrestres. Cele contó que Conatus y Artemis quieren vender con VIETUR, pero el cierre viene lento. Agustín quedó con Naty en ver mañana los pasajes de la Caravana.
 - 16:06 · Vigía: Agustín le pidió a Claro que desestime el reclamo porque esas líneas no se tienen que modificar (pasado a GMAIL, que lleva ese seguimiento). Agencia Handal: Agustín le dice a Vanesa que ya se lo mostró en persona (resuelto). Le pidió a Alicia (Hotel Scala) que espere hasta mañana para confirmar el 27 o el 28/04. A Edu le dijo que va a intentar estar en la reunión de mañana a las 15:00. Grupo Florianópolis del 13/01 (file 23083): Male emitió los pasajes y Agustín se los mandó a Nico Galer, que agradeció. El ajuste del file lo ve Vanesa. Mi Gestión (gestión 12830) pregunta a qué file corresponde un documento cargado en una reserva de 2025. Mati mandó las piezas de la SG Gran Escandinavia.
 - 16:22 · Pasada. Claro ya desestimó el mail del cambio de plan y dice que los cambios se hacen desde la web de autogestión (el seguimiento lo lleva GMAIL). Alicia (Scala) espera hasta mañana. Mi Gestión 12830 cerró la consulta del documento. Sin borradores. Calendar sin eventos verdes; la reunión "Carga Automatizada JSON" del 16/12 a las 15:00 sigue sin aceptar. En el BACKLOG no hay tareas que repiten marcadas Hecho para mover.
+- 16:37 · Vigía: Federico reenvió FYI el Excel de últimos movimientos del banco (a la bandeja, informativo). Claro y Scala sin novedad respecto de la pasada de las 16:20.
