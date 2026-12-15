@@ -45,17 +45,17 @@
    "sesion": "ver estado/sesiones.json (renovación diaria)",
    "tareas": [
     [
-     "trig_01X9EacnYvGDjhraJr6bAFS5",
+     "trig_015ZGzfLxyzbg8299Ke5DtY8",
      "L-V 8:20",
      "BRIEFING + ARRANQUE DEL DÍA (prompts/casilla_arranque.md)"
     ],
     [
-     "trig_01VZ9ifPduZxr854fJ3EPRoT",
+     "trig_01ShYADCAbBvrzUJLL9GXqua",
      "L-V 12:20",
      "pasada (prompts/casilla_pasada.md)"
     ],
     [
-     "trig_01J1CsZ8fcn65TzyhF1TbMhv",
+     "trig_01JHViwoXA6biK16QYyYsMNK",
      "L-V 16:20",
      "pasada (prompts/casilla_pasada.md)"
     ]
