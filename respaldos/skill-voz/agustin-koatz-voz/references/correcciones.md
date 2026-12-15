@@ -20,7 +20,7 @@ Formato: situación · qué se había escrito · cómo lo quiere · fecha y orig
   - "Hola Santi, alguna novedad sobre este tema? Avisame porfa, gracias"
   - "Hola Facu, cómo estás? Quería saber si hablaste con Piamonte, así le damos curso a eso con Europamundo. Quedo atento"
   (15/12/2026, GMAIL)
-- **"Gracias" en un FUP.** La regla general sigue: sin "Gracias" al cerrar un pedido o una pregunta. Si Agustín lo dicta, se respeta tal cual; el caso que dictó es un FUP a un proveedor con una gestión pendiente ("Avisame porfa, gracias"). Los agentes no lo agregan por su cuenta. (15/12/2026, GMAIL → ORQ)
+- **"Gracias" después de "Avisame".** No va como cierre automático de un pedido. Pero en "Avisame porfa, gracias" agradece el aviso que pide, y ahí sí va. Según el caso y la persona. Cita: "fijate que el gracias está despues de un avisame, le estoy agradeciendo por el avisame". (15/12/2026, GMAIL)
 
 ## Personas
 - Manuel Avila (Europamundo) es "Manu". Cuando Vanesa manda ella un mail a un proveedor con Agustín en copia, Agustín le pasa el texto "como lo mandaría yo" solo a ella. Detalle en `PERSONAS.md`. (15/12/2026, GMAIL)
