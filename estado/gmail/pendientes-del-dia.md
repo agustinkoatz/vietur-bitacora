@@ -2,15 +2,14 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 15:35)
+## Para la bandeja (juntos, actualizado 16:06)
 ### Vence hoy o mañana
-- Vanesa (hilo 1a27a570ab8653b7): pidió los mails de Nico con la agencia desde octubre. Agustín le contestó, pero Vanesa aclara que la agencia es "Handal", no "Haland". Hay que buscar de nuevo con ese nombre.
 - Japón: mañana vencen los aéreos (11 lugares por salida). Vanesa escribió a los vendedores (hilo 1a27a63e4bef0410) y a Agustín le dijo que van a tener que bajar el cupo (hilo 1a2767d2dddae134). Se define mañana con ella.
-- Claro corporativo (hilo 1a27add1662a9e2b): Agustín mandó el reclamo. Claro contestó con un mensaje automático que pide los datos para identificar el servicio. Falta completarlos.
+- Claro corporativo (hilo 1a27add1662a9e2b): Agustín le escribió a Claro que desestime el reclamo, porque esas líneas no se tienen que modificar. Falta ver si se manda un reclamo corregido.
 ### Recibidos importantes que le tocan a Agustín
-1. Hotel Scala (Alicia, hilo 1a1e9a84a714224a): tiene libres el 27 y el 28/04/2027. Ya está cotizando el 28 y pide que le avisen pronto si van a usar el 27. Depende de que Europamundo confirme martes o miércoles.
+1. Hotel Scala (Alicia, hilo 1a1e9a84a714224a): Agustín le pidió que espere hasta mañana para confirmarle si es el 27 o el 28/04. Depende de lo que diga Europamundo.
 2. DigitalOcean (hilo 1a2796f35f88b289): la tarjeta cargada vence el mes que viene. Actualizar antes de enero.
-3. Edu (carga con IA): lo invitó a la reunión "Carga Automatizada JSON" mañana 16/12 de 15:00 a 16:00 (con Gustavo y el equipo). Falta aceptar la invitación.
+3. Edu (carga con IA): reunión "Carga Automatizada JSON" mañana 16/12 de 15:00 a 16:00. Agustín le dijo que va a intentar estar.
 4. Mi Gestión, gestión 17418: piden los datos que faltan de los pasajeros (DNI, teléfono, mail, contacto) para mandar los vouchers terrestres. Ya está fuera de Recibidos, con etiqueta.
 ### BACKLOG del día y atrasado
 - Factura a VIE por el aguinaldo y primeras propuestas 2027 a Vale Kusnier (depende de la tierra de Marruecos de Lara).
@@ -40,3 +39,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 14:33 · Vigía: Hotel Scala cotiza el 28/04 y pide aviso pronto si usan el 27 (actualizado en la bandeja). Cele reenvió el informe de Conatus y Artemis sobre el evento de grupales 2027 con pax directo (seguimiento a Respondieron). Caravana Europamundo: Naty arma el detalle de pasajeros y lo manda mañana. Triples ONVIA en Oriente: Gabriela (Tour Experto) agradece a Edu, informativo. Mati mandó las piezas del newsletter Sg Flexi Marzo a Lara.
 - 15:05 · Vigía: agencia de Vanesa, Agustín le respondió y ella aclara que es "Handal", no "Haland" (actualizado en la bandeja). Naty le agradeció a Cele el informe de Conatus y Artemis. Europamundo pide a TOPDEST la documentación de tren, barco o avión de una reserva con salida el 11/02/2027 (Agustín en copia, ya fuera de Recibidos), informativo.
 - 15:35 · Vigía: salió el mail de Aportes Europamundo a Lucas, Luis y Manu (GMAIL ya actualizó el seguimiento). Agustín le mandó a Claro el reclamo por el cambio de plan; Claro contestó con un automático que pide datos del servicio (a la bandeja). Le respondió a Sofía Deane, que agradece (cerrado). Edu lo invitó a la reunión "Carga Automatizada JSON" del 16/12 a las 15:00, todavía sin aceptar. Mi Gestión (gestión 17418) pide datos de pasajeros para los vouchers terrestres. Cele contó que Conatus y Artemis quieren vender con VIETUR, pero el cierre viene lento. Agustín quedó con Naty en ver mañana los pasajes de la Caravana.
+- 16:06 · Vigía: Agustín le pidió a Claro que desestime el reclamo porque esas líneas no se tienen que modificar (pasado a GMAIL, que lleva ese seguimiento). Agencia Handal: Agustín le dice a Vanesa que ya se lo mostró en persona (resuelto). Le pidió a Alicia (Hotel Scala) que espere hasta mañana para confirmar el 27 o el 28/04. A Edu le dijo que va a intentar estar en la reunión de mañana a las 15:00. Grupo Florianópolis del 13/01 (file 23083): Male emitió los pasajes y Agustín se los mandó a Nico Galer, que agradeció. El ajuste del file lo ve Vanesa. Mi Gestión (gestión 12830) pregunta a qué file corresponde un documento cargado en una reserva de 2025. Mati mandó las piezas de la SG Gran Escandinavia.
