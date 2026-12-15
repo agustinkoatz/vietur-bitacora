@@ -2,11 +2,12 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 12:55)
+## Para la bandeja (juntos, actualizado 13:25)
 ### Vence hoy o mañana
 - Aportes Europamundo (hilo 1a27a3f789471ab8): Vanesa pide que el mail lo mande Agustín, sin la parte de "aplicar o descontar" y con copia a Gabriel Sánchez.
 - Vanesa (hilo 1a27a570ab8653b7): pide que Agustín le busque los mails de Nico con la agencia Haland desde octubre.
 - Japón: mañana vencen los aéreos (11 lugares por salida). Vanesa escribió a los vendedores (hilo 1a27a63e4bef0410) y a Agustín le dijo que van a tener que bajar el cupo (hilo 1a2767d2dddae134). Se define mañana con ella.
+- Claro corporativo (hilo 1a27a8138f9547d3): Vanesa le reenvió a Agustín la oferta de cambio de plan que ella aceptó el 20/11. Pide que Agustín le escriba a Claro (Claudia Bofelli, Clarocorpo) que está mal, porque no pueden pagar más de $12.000 por línea, como en las otras líneas.
 ### Recibidos importantes que le tocan a Agustín
 1. Hotel Scala (Alicia, hilo 1a1e9a84a714224a): tiene libres el 27 y el 28/04/2027 para el evento, espera que Agustín elija. Depende de que Europamundo confirme martes o miércoles (seguimiento nuevo).
 2. DigitalOcean (hilo 1a2796f35f88b289): la tarjeta cargada vence el mes que viene. Actualizar antes de enero.
@@ -35,3 +36,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 12:22 · Pasada. Agustín contestó Facilitatrip (el 18/12 a las 9:00 no le sirve, desde las 11 de BA): seguimiento reabierto, espera nueva hora de Celeste. Fede espera a Fama hasta la tarde (conciliaciones). Agustín le pidió a Majo de UA Cuyo, NOA y NEA. Canje de NASA cerrado. TIF pasa a abril: seguimiento cerrado y uno nuevo para que Europamundo (Ange y Ale) confirme martes 27 o miércoles 28/04. Japón cerrado (sale hoy). Salió la producción de AGIL a Claudio y el texto de Aportes a Vanesa. Piamonte, carga con IA y Erkitech siguen esperando. Sin borradores. Calendar sin eventos verdes; la Meet con Facilitatrip del 18/12 sigue a las 9:00 hasta que Celeste la mueva.
 - 12:23 · Vigía: todo ya visto en la pasada. Agregado: Agustín le respondió a Fede en Fama (facturación Newton) que sigan en esa línea, y le corrigió a Male los tramos de la Caravana (BUE-MDZ, MDZ-NQN, NQN-BUE, preferentemente AEP). Gabi le mandó a Yael (Taiar) el saldo a favor 2026 de Europamundo, informativo.
 - 12:55 · Vigía: Vanesa pide que Agustín mande él los Aportes (sin "aplicar o descontar", copia a Gabriel Sánchez) y que le busque los mails de Nico con Haland. Japón: Vanesa avisa a los vendedores que mañana vencen los aéreos y le dice a Agustín que van a tener que bajar el cupo. Edu respondió por la carga con IA (seguimiento a Respondieron). Facu todavía no habló con Piamonte (sigue esperando). Sofía Deane insiste por el puesto de Producto y Marketing. Claudio (AGIL) agradece la producción y la repasan mañana. Mati mandó las piezas del newsletter de Lejano Oriente a Lara. Informativos: Trello (tarjeta de habitación triple ONVIA), alta de Lara en Price Navigator. Agustín le corrigió a Male los tramos de la Caravana (dos ida y vuelta). El seguimiento duplicado de TIF quedó Cerrado (GMAIL lo cerró a propósito, ya estaba el del Hotel Scala).
+- 13:25 · Vigía: Vanesa pide que Agustín reclame a Claro corporativo por el cambio de plan (tope de $12.000 por línea), a la bandeja y pasado a GMAIL. Presentaciones Europamundo 2027 Santa Fe: Vale Yeoman (OLA) mandó los presupuestos del hotel Intertower y pide OK para pedir facturas (dirigido a Lucas de Europamundo, Piamonte y Vanesa; Agustín en copia), informativo. Trails of Indochina: newsletter, no se toca.
