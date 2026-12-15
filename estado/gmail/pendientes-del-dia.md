@@ -2,7 +2,7 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 17:08)
+## Para la bandeja (juntos, actualizado 17:40)
 ### Vence hoy o mañana
 - Japón: mañana vencen los aéreos (11 lugares por salida). Vanesa escribió a los vendedores (hilo 1a27a63e4bef0410) y a Agustín le dijo que van a tener que bajar el cupo (hilo 1a2767d2dddae134). Se define mañana con ella.
 ### Recibidos importantes que le tocan a Agustín
@@ -11,6 +11,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 3. Edu (carga con IA): reunión "Carga Automatizada JSON" mañana 16/12 de 15:00 a 16:00. Agustín le dijo que va a intentar estar.
 4. Mi Gestión, gestión 17418: piden los datos que faltan de los pasajeros (DNI, teléfono, mail, contacto) para mandar los vouchers terrestres. Ya está fuera de Recibidos, con etiqueta.
 5. Conciliación bancaria con Fede y Gabi: Fede te mandó el Excel de últimos movimientos del banco, la ruta del informe de YCIX para cruzar y la planilla de Administración donde se registran los movimientos. Con eso podés armar la herramienta.
+6. Pato dice que la transferencia de la factura de noviembre de Abril ya está firmada y debería estar acreditada. Te pide que le digas a Abril que lo verifique.
 ### BACKLOG del día y atrasado
 - Factura a VIE por el aguinaldo y primeras propuestas 2027 a Vale Kusnier (depende de la tierra de Marruecos de Lara).
 ### FUP de hoy o vencidos
@@ -43,3 +44,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 16:22 · Pasada. Claro ya desestimó el mail del cambio de plan y dice que los cambios se hacen desde la web de autogestión (el seguimiento lo lleva GMAIL). Alicia (Scala) espera hasta mañana. Mi Gestión 12830 cerró la consulta del documento. Sin borradores. Calendar sin eventos verdes; la reunión "Carga Automatizada JSON" del 16/12 a las 15:00 sigue sin aceptar. En el BACKLOG no hay tareas que repiten marcadas Hecho para mover.
 - 16:37 · Vigía: Federico reenvió FYI el Excel de últimos movimientos del banco (a la bandeja, informativo). Claro y Scala sin novedad respecto de la pasada de las 16:20.
 - 17:07 · Vigía: Fede mandó la ruta del informe de YCIX y la planilla de Administración para la conciliación bancaria (seguimiento en Respondieron, a la bandeja). Agustín le preguntó a Pato si se pagó la factura de noviembre de Abril (delegación de rutina, sin seguimiento). Naty le dio la bienvenida a Narella con Agustín en copia. Abril reaccionó al canje NASA (cerrado) y a la baja de la SG Juntas a Miami & Orlando. Otro mail de Betina Sorgo dirigido a otra empresa, sin tocar.
+- 17:39 · Vigía: Pato respondió por la factura de noviembre de Abril (transferencia firmada, pide que Abril verifique; a la bandeja). Julia Tours mandó la factura de la presentación Europamundo 2027 Zona Norte para pagos de VIETUR y Piamonte. Agustín tiene programado para las 18:35 un mail a Naty para que le pase a Pato las facturas de la caravana y siga que se paguen (delegación, sin seguimiento).
