@@ -10,6 +10,8 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 2. Fede (conciliaciones VIE y DAVETUR, hilo 1a276739d0b2faef): explica los procesos de Gabi y propone diagramar ahora y probar en 2027. Definir si se juntan hoy.
 3. Majo Salazar (UA, hilo 1a2197d229511202): avisó a Eli de los GSA del interior y pregunta qué zonas busca Agustín.
 4. Abril (canje de NASA, hilo 1a25bdf21df16de1): pasó nombre y dirección en Jujuy. Falta el teléfono de contacto.
+6. Hotel Scala (Alicia, hilo 1a1e9a84a714224a): tiene libres el 27 y el 28/04/2027 para el evento, espera que Agustín elija.
+7. Lara (hilo 1a27a12c29fee2ca): baja de la SG Juntas a Miami & Orlando del 15/04/2027, pide confirmación obligatoria de lectura a todo el equipo.
 5. DigitalOcean (hilo 1a2796f35f88b289): la tarjeta cargada vence el mes que viene. Actualizar antes de enero.
 ### BACKLOG del día y atrasado
 - Aportes Europamundo, factura a VIE por el aguinaldo, producción de AGIL a Claudio (reunión AGIL mañana 11:00) y primeras propuestas 2027 a Vale Kusnier (depende de la tierra de Marruecos de Lara).
@@ -29,3 +31,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 9:17 · Vigía: Vanesa (hilo 1a2767d2dddae134, Calendario 14 al 18/12) pide que hoy salga algo de Japón por varios lados porque mañana vencen los lugares. Le toca a Agustín hoy; pasado a GMAIL. Caravana Europamundo (hilo 1a2416a75366f072): Male le pasó a Naty la cotización de los tramos indefinidos (MDZ y otros). Agustín ya pidió que no se emita sin su OK; informativo. Calendar: en la Meet con Facilitatrip del 18/12 9:00 Vanesa aceptó y se sumó Alberto; Agustín sigue sin responder.
 - 9:49 · Vigía: salieron los 4 Tu día de VENTAS (Nico, Aixa, Maribel, Lula). Zaid Tours (Jordania) invita a su stand en FITUR 2027: masivo, ya fuera de Recibidos, no se toca.
 - 10:48 · Vigía: AVIS cambió el alquiler en Miami (cancelación de una reserva y confirmación de otra para el 16/12), mismo tema familiar que ayer. Etiqueta AVIS, quedan en Recibidos. Calendar: Alberto rechazó la Meet con Facilitatrip del 18/12; Vanesa sigue aceptada y Agustín sin responder.
+- 11:20 · Vigía: Hotel Scala confirma 27 y 28/04/2027 disponibles (seguimiento a Respondieron, Agustín elige fecha). Lara avisa la baja de la SG Juntas a Miami & Orlando (15/04/2027) y pide confirmación obligatoria. Agustín le respondió el saludo de fiestas a Virginia Bruno (Renaissance Hellas), rutina.
