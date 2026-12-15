@@ -8,12 +8,12 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - Japón: mañana vencen los aéreos (11 lugares por salida). Vanesa escribió a los vendedores (hilo 1a27a63e4bef0410) y a Agustín le dijo que van a tener que bajar el cupo (hilo 1a2767d2dddae134). Se define mañana con ella.
 - Claro corporativo (hilo 1a27add1662a9e2b): Agustín mandó el reclamo. Claro contestó con un mensaje automático que pide los datos para identificar el servicio. Falta completarlos.
 ### Recibidos importantes que le tocan a Agustín
-1. Hotel Scala (Alicia, hilo 1a1e9a84a714224a): tiene libres el 27 y el 28/04/2027. Ya está cotizando el 28 y pide que le avisen pronto si van a usar el 27. Depende de que Europamundo confirme martes o miércoles (seguimiento nuevo).
+1. Hotel Scala (Alicia, hilo 1a1e9a84a714224a): tiene libres el 27 y el 28/04/2027. Ya está cotizando el 28 y pide que le avisen pronto si van a usar el 27. Depende de que Europamundo confirme martes o miércoles.
 2. DigitalOcean (hilo 1a2796f35f88b289): la tarjeta cargada vence el mes que viene. Actualizar antes de enero.
 3. Edu (carga con IA): lo invitó a la reunión "Carga Automatizada JSON" mañana 16/12 de 15:00 a 16:00 (con Gustavo y el equipo). Falta aceptar la invitación.
 4. Mi Gestión, gestión 17418: piden los datos que faltan de los pasajeros (DNI, teléfono, mail, contacto) para mandar los vouchers terrestres. Ya está fuera de Recibidos, con etiqueta.
 ### BACKLOG del día y atrasado
-- Aportes Europamundo, factura a VIE por el aguinaldo, producción de AGIL a Claudio (reunión AGIL mañana 11:00) y primeras propuestas 2027 a Vale Kusnier (depende de la tierra de Marruecos de Lara).
+- Factura a VIE por el aguinaldo y primeras propuestas 2027 a Vale Kusnier (depende de la tierra de Marruecos de Lara).
 ### FUP de hoy o vencidos
 - Alberto (TIF), Vanesa (The Jury Experience), Fede (cobro de noviembre), Fede y Gabi (conciliaciones, ya contestó Fede), Gabi (alta de Narella en Naaloo), Facu (Piamonte), Edu (carga con IA), Lara (Marruecos), Abril (viáticos de Perú), Eli (TRAZA) y Erkitech (backup SQL).
 
