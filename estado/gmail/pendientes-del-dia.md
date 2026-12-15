@@ -2,17 +2,16 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 15:05)
+## Para la bandeja (juntos, actualizado 15:35)
 ### Vence hoy o mañana
-- Aportes Europamundo (hilo 1a27a3f789471ab8): Vanesa pide que el mail lo mande Agustín, sin la parte de "aplicar o descontar" y con copia a Gabriel Sánchez.
 - Vanesa (hilo 1a27a570ab8653b7): pidió los mails de Nico con la agencia desde octubre. Agustín le contestó, pero Vanesa aclara que la agencia es "Handal", no "Haland". Hay que buscar de nuevo con ese nombre.
 - Japón: mañana vencen los aéreos (11 lugares por salida). Vanesa escribió a los vendedores (hilo 1a27a63e4bef0410) y a Agustín le dijo que van a tener que bajar el cupo (hilo 1a2767d2dddae134). Se define mañana con ella.
-- Claro corporativo (hilo 1a27a8138f9547d3): Vanesa le reenvió a Agustín la oferta de cambio de plan que ella aceptó el 20/11. Pide que Agustín le escriba a Claro (Claudia Bofelli, Clarocorpo) que está mal, porque no pueden pagar más de $12.000 por línea, como en las otras líneas.
+- Claro corporativo (hilo 1a27add1662a9e2b): Agustín mandó el reclamo. Claro contestó con un mensaje automático que pide los datos para identificar el servicio. Falta completarlos.
 ### Recibidos importantes que le tocan a Agustín
 1. Hotel Scala (Alicia, hilo 1a1e9a84a714224a): tiene libres el 27 y el 28/04/2027. Ya está cotizando el 28 y pide que le avisen pronto si van a usar el 27. Depende de que Europamundo confirme martes o miércoles (seguimiento nuevo).
 2. DigitalOcean (hilo 1a2796f35f88b289): la tarjeta cargada vence el mes que viene. Actualizar antes de enero.
-3. Edu (carga con IA, hilo 1a23d5dc028561ce): dice que está muy avanzado y que se demoró por las habitaciones triples de Europamundo (tarjeta en Trello). Agustín decide si le marca fecha.
-4. Sofía Deane (hilo 1a24256685570468): pregunta si le llegó su mail del 4/12 por el puesto de Producto y Marketing.
+3. Edu (carga con IA): lo invitó a la reunión "Carga Automatizada JSON" mañana 16/12 de 15:00 a 16:00 (con Gustavo y el equipo). Falta aceptar la invitación.
+4. Mi Gestión, gestión 17418: piden los datos que faltan de los pasajeros (DNI, teléfono, mail, contacto) para mandar los vouchers terrestres. Ya está fuera de Recibidos, con etiqueta.
 ### BACKLOG del día y atrasado
 - Aportes Europamundo, factura a VIE por el aguinaldo, producción de AGIL a Claudio (reunión AGIL mañana 11:00) y primeras propuestas 2027 a Vale Kusnier (depende de la tierra de Marruecos de Lara).
 ### FUP de hoy o vencidos
@@ -40,3 +39,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 14:01 · Vigía: Betina Sorgo (hilo 1a27aa60ee1233f1) pide la baja de un viaje de egresados de Río Colorado. El mail va dirigido a otra empresa (Turismo Tentación), parece mal enviado y no es de VIETUR. Queda en Recibidos sin tocar, Agustín decide si contesta que se equivocó de destinatario.
 - 14:33 · Vigía: Hotel Scala cotiza el 28/04 y pide aviso pronto si usan el 27 (actualizado en la bandeja). Cele reenvió el informe de Conatus y Artemis sobre el evento de grupales 2027 con pax directo (seguimiento a Respondieron). Caravana Europamundo: Naty arma el detalle de pasajeros y lo manda mañana. Triples ONVIA en Oriente: Gabriela (Tour Experto) agradece a Edu, informativo. Mati mandó las piezas del newsletter Sg Flexi Marzo a Lara.
 - 15:05 · Vigía: agencia de Vanesa, Agustín le respondió y ella aclara que es "Handal", no "Haland" (actualizado en la bandeja). Naty le agradeció a Cele el informe de Conatus y Artemis. Europamundo pide a TOPDEST la documentación de tren, barco o avión de una reserva con salida el 11/02/2027 (Agustín en copia, ya fuera de Recibidos), informativo.
+- 15:35 · Vigía: salió el mail de Aportes Europamundo a Lucas, Luis y Manu (GMAIL ya actualizó el seguimiento). Agustín le mandó a Claro el reclamo por el cambio de plan; Claro contestó con un automático que pide datos del servicio (a la bandeja). Le respondió a Sofía Deane, que agradece (cerrado). Edu lo invitó a la reunión "Carga Automatizada JSON" del 16/12 a las 15:00, todavía sin aceptar. Mi Gestión (gestión 17418) pide datos de pasajeros para los vouchers terrestres. Cele contó que Conatus y Artemis quieren vender con VIETUR, pero el cierre viene lento. Agustín quedó con Naty en ver mañana los pasajes de la Caravana.
