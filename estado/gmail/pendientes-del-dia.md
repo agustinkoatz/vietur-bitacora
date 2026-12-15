@@ -2,16 +2,12 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 9:47)
+## Para la bandeja (juntos, actualizado 12:22)
 ### Vence hoy o mañana
-- Vanesa (hilo 1a2767d2dddae134): que hoy salga algo de Japón por varios lados, mañana vencen los lugares.
+- Nada. Japón sale hoy (Agustín le pasó a Vanesa el texto de Aportes); mañana deciden el cupo con Vanesa (backlog del 16/12).
 ### Recibidos importantes que le tocan a Agustín
-1. Facilitatrip (Celeste): propone viernes 18/12 9:00 y mandó la invitación "Meet Vietur / Facilitatrip" (con Alberto, Vanesa y Aliénor). Falta aceptar o contestar. Hilos 1a25a486c1a03d13 e invitación 1a2790d0983689f5.
-2. Fede (conciliaciones VIE y DAVETUR, hilo 1a276739d0b2faef): explica los procesos de Gabi y propone diagramar ahora y probar en 2027. Definir si se juntan hoy.
-3. Majo Salazar (UA, hilo 1a2197d229511202): avisó a Eli de los GSA del interior y pregunta qué zonas busca Agustín.
-4. Abril (canje de NASA, hilo 1a25bdf21df16de1): pasó nombre y dirección en Jujuy. Falta el teléfono de contacto.
-6. Hotel Scala (Alicia, hilo 1a1e9a84a714224a): tiene libres el 27 y el 28/04/2027 para el evento, espera que Agustín elija.
-5. DigitalOcean (hilo 1a2796f35f88b289): la tarjeta cargada vence el mes que viene. Actualizar antes de enero.
+1. Hotel Scala (Alicia, hilo 1a1e9a84a714224a): tiene libres el 27 y el 28/04/2027 para el evento, espera que Agustín elija. Depende de que Europamundo confirme martes o miércoles (seguimiento nuevo).
+2. DigitalOcean (hilo 1a2796f35f88b289): la tarjeta cargada vence el mes que viene. Actualizar antes de enero.
 ### BACKLOG del día y atrasado
 - Aportes Europamundo, factura a VIE por el aguinaldo, producción de AGIL a Claudio (reunión AGIL mañana 11:00) y primeras propuestas 2027 a Vale Kusnier (depende de la tierra de Marruecos de Lara).
 ### FUP de hoy o vencidos
@@ -32,3 +28,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 10:48 · Vigía: AVIS cambió el alquiler en Miami (cancelación de una reserva y confirmación de otra para el 16/12), mismo tema familiar que ayer. Etiqueta AVIS, quedan en Recibidos. Calendar: Alberto rechazó la Meet con Facilitatrip del 18/12; Vanesa sigue aceptada y Agustín sin responder.
 - 11:20 · Vigía: Hotel Scala confirma 27 y 28/04/2027 disponibles (seguimiento a Respondieron, Agustín elige fecha). Lara avisa la baja de la SG Juntas a Miami & Orlando (15/04/2027) y pide confirmación obligatoria. Agustín le respondió el saludo de fiestas a Virginia Bruno (Renaissance Hellas), rutina.
 - 11:50 · Vigía: Caravana Europamundo, Agustín le preguntó a Male cuánto da BUE-MDZ-NQN-BUE para una persona (NQN muy caro); espera respuesta. El aviso de baja de la SG Juntas a Miami & Orlando ya lo archivó Agustín (Uri respondió). Calendar: se actualizó la Visita AGT Melincué del 17/12 16:00, sin cambio de horario; Agustín sin responder.
+- 12:22 · Pasada. Agustín contestó Facilitatrip (el 18/12 a las 9:00 no le sirve, desde las 11 de BA): seguimiento reabierto, espera nueva hora de Celeste. Fede espera a Fama hasta la tarde (conciliaciones). Agustín le pidió a Majo de UA Cuyo, NOA y NEA. Canje de NASA cerrado. TIF pasa a abril: seguimiento cerrado y uno nuevo para que Europamundo (Ange y Ale) confirme martes 27 o miércoles 28/04. Japón cerrado (sale hoy). Salió la producción de AGIL a Claudio y el texto de Aportes a Vanesa. Piamonte, carga con IA y Erkitech siguen esperando. Sin borradores. Calendar sin eventos verdes; la Meet con Facilitatrip del 18/12 sigue a las 9:00 hasta que Celeste la mueva.
