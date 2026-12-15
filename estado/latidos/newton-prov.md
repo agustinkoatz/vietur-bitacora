@@ -3,3 +3,4 @@
 2026-12-12 16:17 · sin-informe (noviembre todavía no está en Drive)
 2026-12-13 16:17 · sin-informe (noviembre todavía no está en Drive)
 2026-12-14 16:17 · sin-informe (noviembre todavía no está en Drive)
+- 2026-12-15 16:17 · sin-informe (NOV no está en Drive; último día de revisión, aviso a Agustín por ADA)
