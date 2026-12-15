@@ -22,4 +22,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - LADEVI, Erkitech, canjes, reserva Europamundo, Black Ice, Mil23, "NUEVO TRAZA" y "Dejá a la IA tranquila": ya no están en Recibidos (los archivó Agustín).
 - Reunión sin minuta del 14/12: Reunión Equipo Comercial 10:30.
 - Sin reporte de Europamundo ni textos de Producto. Sin borradores.
-- Duda de Tablero: el seguimiento de Eli por TRAZA tiene Estado "Pendiente" (fuera de la lista válida), hay una fila vacía justo antes, y la próxima acción es de Agustín (iría a BACKLOG). No es fila de CASILLA, se avisó a GMAIL.
+- Tablero: el seguimiento de Eli por TRAZA tenía un Estado fuera de lista. GMAIL lo corrigió a "Esperando" y lo deja en FUPS porque Agustín lo pidió como FUP (resuelto).
