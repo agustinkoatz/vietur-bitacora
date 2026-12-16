@@ -6,3 +6,4 @@ Una línea por consulta: fecha · casilla · qué se buscó · para qué. Sin co
 - 16/12/2026 17:07 · desarrollo@vietur.com.ar · mismo pedido, casilla corregida por Agustín (la de getur se canceló sin leer y se borró el registro)
 - 16/12/2026 17:25 · desarrollo@vietur.com.ar · registro de auditoría de Drive del día (CSV que bajó Agustín de la consola) · mismo pedido, sumado al desglose
 - 16/12/2026 17:40 · desarrollo@vietur.com.ar · registro de auditoría de Gmail del día (CSV que bajó Agustín de la consola) · mismo pedido, veredicto final
+- 16/12/2026 17:32 · gabriela@vietur.com.ar · contactos de IT/soporte de Special Tours (solo direcciones) · pedido de Agustín
