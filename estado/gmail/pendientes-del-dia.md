@@ -49,3 +49,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 10:42 · Vigía: Scala confirmó el 28/04 (FUP cerrado). Agustín respondió Angélica, Ricky, OLA, Naty, Equipo, TAIAR y salidas China-Japón. Nuevos: grupos EK de Male, facturas E2E de Fede.
 - 11:12 · Vigía: Eli urgente por puntos de Portus. Más idas y vueltas en Ricky Viñas y TIF. Pago de mochilas hecho. AGIL con transcripción.
 - 11:44 · Vigía: Fede mandó extractos para la conciliación. Correcciones de Alberto a la salutación de fiestas ya pasadas a Matías. Más movimiento en FAM China, TAIAR, Ricky y Facilitatrip.
+- 11:56 · Minuta AGIL (MINUTADOR): cargados FUP escala de incentivo 2027 de Claudio (18/12) y backlog revisar escala (21/12) y reunión eventos 2027 (15/02/2027).
