@@ -10,7 +10,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 1. Pauta 2027: Alberto propone dejar la asignación para febrero y pide agendarlo (hilo 1a275bffbeb553e6).
 2. Grupo de Ricky Viñas (file 23016): Uri pregunta qué responder por los 2 echeq (hilo 19e88259b96b86ba).
 3. Presentación Europamundo Santa Fe: OLA pide OK al presupuesto del hotel Intertower, Piamonte ya lo dio (hilo 1a27a79d750b216c).
-4. Equipo COMERCIAL: Alberto y Vanesa opinan que el mail de Naty con el mapa de zonas no tenía que ir a todos. Agustín ya contestó, queda abierto si le dice algo a Naty (hilo 1a27b627e7299859).
+4. Equipo COMERCIAL: Alberto y Vanesa opinan que el mail de Naty con el mapa de zonas no tenía que ir a todos. Agustín ya contestó. 16/12 08:38 Vanesa le aclaró que los datos de los comerciales pueden ir a todos, pero no el acceso al Drive con el informe de división comercial. Queda abierto si le dice algo a Naty (hilo 1a27b627e7299859).
 5. Naty: recordatorio de sacar el FAB de los clientes de Narella (hilo 1a27b9b324e7a611).
 6. DigitalOcean: la tarjeta cargada vence el mes que viene (hilo 1a2796f35f88b289).
 7. Facilitatrip: Celeste movió la Meet al viernes 18/12 11:00, falta aceptar la invitación (hilo 1a27e615f02bf175).
@@ -26,3 +26,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - Facilitatrip: FUP cerrado (Meet en el Calendar el 18/12 11:00), hilo archivado.
 - Pauta 2027 y TIF pasan a Respondieron. Conciliaciones: Agustín mandó a Fede el cruce de Macro con dudas, queda Esperando con FUP el 17/12.
 - Archivado y leído el informe de backup. Etiqueta Curriculums al CV nuevo.
+- 08:40 · Vigía: Vanesa respondió en Equipo COMERCIAL (datos ok para todos, Drive no). Actualizado en la bandeja.
