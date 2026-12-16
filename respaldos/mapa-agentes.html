@@ -61,7 +61,7 @@ footer{color:var(--mut);font-size:13px}
 <section class="band">
  <div class="wrap">
   <h1>Mi equipo de agentes</h1>
-  <p class="lead">Catorce agentes de IA trabajan para la Gerencia Comercial de VIETUR. Cada uno tiene un puesto, como en una empresa: yo hablo con dos o tres y el resto trabaja solo.</p>
+  <p class="lead">Quince agentes de IA trabajan para la Gerencia Comercial de VIETUR. Cada uno tiene un puesto, como en una empresa: yo hablo con dos o tres y el resto trabaja solo.</p>
   <div class="boss" id="boss"></div>
   <div class="areas" id="areas"></div>
   <div class="keys">
@@ -97,13 +97,14 @@ const P={
  ven:{n:'VENTAS',r:'Supervisor de ventas',g:'com',p:0,h:1,hs:'c',a:'t',d:'Sigue los mails de los vendedores. Cada mañana le da a cada uno su lista y a la tarde me dice cómo nos fue.'},
  pre:{n:'PRESUPUESTOS EM',r:'Asistente de presupuestos',g:'com',p:4,h:0,hs:'r',a:'n',d:'Los jueves baja los presupuestos de particulares de Europamundo y los deja listos para que salga el mail.'},
  rep:{n:'REPORTE EM',r:'Analista de reportes',g:'com',p:2,h:4,hs:'c',a:'g',d:'Cada mes carga las ventas de Europamundo en la planilla de números.'},
+ mvi:{n:'MAILS VIE',r:'Auditor de casillas',g:'com',p:3,h:5,hs:'c',a:'g',d:'Cuando se lo pido, lee las casillas de operaciones, comercial o administración para reconstruir un file o un reclamo. Solo lee.'},
  edu:{n:'EDUVIE',r:'Coordinadora de capacitaciones',g:'com',p:1,h:2,hs:'k',a:'h',d:'Maneja las capacitaciones a agencias: inscripción, recordatorios y certificados.'},
  npm:{n:'NEWTON PM',r:'Product manager de Newton',g:'new',p:0,h:0,hs:'k',a:'g',d:'Sigue el desarrollo de Newton y me manda el resumen de cada semana.'},
  npv:{n:'NEWTON PROV',r:'Ejecutivo de proveedores',g:'new',p:3,h:4,hs:'c',a:'t',d:'Una vez por mes le manda a cada proveedor su actualización de Newton.'},
  lin:{n:'LINKEDIN',r:'Community manager',g:'mar',p:4,h:3,hs:'l',a:'n',d:'Me propone posts los lunes y publica los que apruebo.'},
  vie:{n:'VIE NEWS',r:'Editor del newsletter',g:'mar',p:2,h:1,hs:'c',a:'g',d:'Revisa los textos del newsletter antes de que salgan.'}
 };
-const A=[['mail','Mails y agenda','Mi día a día',['gmail','cas','brf','min','tg']],['com','Ventas','El equipo comercial',['ven','pre','rep','edu']],['new','Newton','Nuestro buscador',['npm','npv']],['mar','Marca','Cómo nos ven',['lin','vie']]];
+const A=[['mail','Mails y agenda','Mi día a día',['gmail','cas','brf','min','tg']],['com','Ventas','El equipo comercial',['ven','pre','rep','edu','mvi']],['new','Newton','Nuestro buscador',['npm','npv']],['mar','Marca','Cómo nos ven',['lin','vie']]];
 function person(k,x,y,s,flip){
  const o=P[k],sk=SK[o.p],hc=HA[o.h],sh=COL[o.g];
  let g=`<g transform="translate(${x},${y})${flip?' scale(-1,1)':''}">`;

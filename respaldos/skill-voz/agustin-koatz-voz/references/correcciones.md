@@ -10,6 +10,7 @@ Formato: situación · qué se había escrito · cómo lo quiere · fecha y orig
 
 ## Plata con proveedores
 - **Aportes que paga un proveedor.** Nunca "que nos tienen que pagar" ni "debe". Sí: "les detallo de cada acción el monto que le corresponde aportar de Europamundo a VIETUR". Que quede claro que el monto es lo que paga el otro, no el costo total: "(50% a cargo de Europamundo) · aporte EUR 750" y el total como "Total de aportes de Europamundo a VIETUR". (15/12/2026, GMAIL; "de Europamundo a VIETUR" corregido el mismo día)
+- **Reclamo de una agencia por gastos o cancelación.** No se ofrece devolver plata de la nada: si hay compensación, es una acción comercial (por ejemplo, créditos para reservas). Nunca se le reconoce a una agencia lo que cobró o no cobró el operador: es información interna. Cita: "nunca le voy a reconocer que Europa Mundo no los cobró ... sería una locura reconocérselo". (16/12/2026, VENTAS)
 - **Cierre de año con un proveedor.** Intro: "Para cerrar el año, les paso el resumen de las acciones que hicimos en conjunto durante 2026. Así dejamos las cuentas ordenadas antes del cierre del año." Sin exagerar ("Fueron muchas"). Cierre: "Quedo atento a la aplicación de los mismos." y "Un saludo para todos". (15/12/2026, GMAIL)
 
 ## Pedidos y seguimientos
@@ -21,6 +22,9 @@ Formato: situación · qué se había escrito · cómo lo quiere · fecha y orig
   - "Hola Facu, cómo estás? Quería saber si hablaste con Piamonte, así le damos curso a eso con Europamundo. Quedo atento"
   (15/12/2026, GMAIL)
 - **"Gracias" después de "Avisame".** No va como cierre automático de un pedido. Pero en "Avisame porfa, gracias" agradece el aviso que pide, y ahí sí va. Según el caso y la persona. Cita: "fijate que el gracias está despues de un avisame, le estoy agradeciendo por el avisame". (15/12/2026, GMAIL)
+
+- **Consulta interna sobre un hilo de cliente.** Se responde dentro de ese hilo y solo al equipo, sin presentar el tema ni explicar por qué se les escribe (nada de "Les escribo por la consulta de..."). Arranca con el nombre ("Gabi") y va directo a la propuesta, planteada como pregunta. Cita: "ellas ya saben que si yo les respondo solo a ellas es porque les estoy hablando sin responder al cliente". (16/12/2026, GMAIL)
+- **Texto dictado por Agustín.** Se respeta su redacción: solo se corrige la ortografía y las reglas de estilo (sin dos puntos, preguntas solo con signo de cierre). (16/12/2026, GMAIL)
 
 ## Saludos, nombres y tono
 - **Varios destinatarios de una misma empresa.** Se había escrito "Hola Lucas, Luis, Manu, cómo están?". Saludo general: "Hola, cómo están?". (15/12/2026, GMAIL)

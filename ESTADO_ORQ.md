@@ -2,7 +2,7 @@
 
 Control interno de ORQ. No lo editan los demás agentes.
 
-- Última consolidación: 15/12/2026 19:37, hasta decisiones/2026-12-15_2055_gmail.md inclusive (marca en decisiones/_consolidado_hasta.txt). Hash previo a la consolidación: 788e7d0. Consumo: 35% rige en 8 de 14; los otros 6 se renuevan el viernes 18 a las 20:00. REGLAS_VIGENTES.md en ~2.000 palabras: propuesta de recorte el viernes.
+- Última consolidación: 16/12/2026 19:37, hasta decisiones/2026-12-16_1700_orq.md inclusive (marca en decisiones/_consolidado_hasta.txt). Hash previo a la consolidación: 4e8a846. Consumo: 35% rige en 9 de 15 (MAILS VIE nació así); VENTAS, LINKEDIN, REPORTE EM, EDUVIE, VIE NEWS y PRESUPUESTOS EM se renuevan el viernes 18 a las 20:00. REGLAS_VIGENTES.md en ~2.000 palabras: propuesta de recorte el viernes.
 - Riesgos aceptados por Agustín (04/12/2026, decisiones/2026-12-04_2041_orq.md), no volver a proponerlos salvo error real: GMAIL concentrando tareas, la cadena BRIEFING → GMAIL, el envío automático a Alberto de los viernes y la demora de MINUTADOR sin despertadores.
 - La consolidación diaria (L-V 19:37) toma los archivos de decisiones/ posteriores a esa marca. DECISIONES.md está congelado desde el 04/12/2026.
 

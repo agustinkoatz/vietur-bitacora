@@ -2,7 +2,7 @@
 
 La memoria completa de este agente es el `CLAUDE.md` del repo `agustinkoatz/vietur-gerente-ventas` y el documento de definición https://claude.ai/artifact/DHpYeCTN2KMU7A24h8fATs. Acá va solo el resumen que otros agentes necesitan.
 
-Última revisión: 14/12/2026 · ORQ (resumen nuevo: diario solo con casos y semanal del primer día hábil; WhatsApp descartado). Antes: 11/12/2026 · ORQ (canal de correcciones del Tu día).
+Última revisión: 16/12/2026 · ORQ (mails desde otra casilla de VIETUR). Antes: 14/12/2026 · ORQ (resumen nuevo: diario solo con casos y semanal del primer día hábil; WhatsApp descartado). Antes: 11/12/2026 · ORQ (canal de correcciones del Tu día).
 
 ## Qué hace
 - Lee en solo lectura las casillas ventas@, ventas1@, ventas3@ y ventas5@, clasifica cada mail con IA y le manda a agustin@ el "Resumen de ventas" (desde el 14/12/2026, decisiones/2026-12-14_1300_ventas.md):
@@ -28,6 +28,7 @@ La memoria completa de este agente es el `CLAUDE.md` del repo `agustinkoatz/viet
 - Liquidaciones, proformas y saldos no son cotizaciones.
 - Una consulta cuenta como respondida si contestó otro vendedor o cualquier dirección de la misma agencia. Pedir datos para seguir cotizando u ofrecer otra modalidad (regular en vez de grupal) no es desistir. Si la agencia siguió escribiendo después del vendedor, nunca es perdida ni abandonada. La hora de cada mail se toma de Gmail (02/12/2026, quejas de Lula y Maribel, caso Kolek).
 - Una cotización enviada por mail sin pedido previo por mail (la agencia la pidió por teléfono o WhatsApp) es cotización real: cuenta como cotización y como pedido nuevo, no se penaliza en la calidad y va a la planilla (30/11/2026).
+- Un mail que llega desde otra casilla de VIETUR (por ejemplo comercial2@) se vincula a la agencia que va en copia, para saber si la consulta tuvo respuesta. Rige desde el Tu día del 17/12/2026 (Agustín, 16/12/2026: "Activar y responder"; decisiones/2026-12-16_1015_ventas.md).
 - Horario hábil L-V 9:30-18:30 hora Argentina, sin feriados.
 - Primera respuesta: menos de 30 minutos es bueno, menos de 1 hora es aceptable. Seguimiento de cotización: al día siguiente, a los 2 o 3 días y a la semana.
 - Venta ganada: la agencia pide reservar, dice "avanzamos", manda seña o se pasa a Operaciones.
