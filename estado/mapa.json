@@ -1,221 +1,225 @@
 {
- "actualizado": "2026-12-11",
- "roles": {
-  "ORQ": "presidente: cambia todo el sistema por orden de Agustín",
-  "GMAIL": "CEO y mesa de trabajo de Agustín (bandeja, ping-pong, borradores); sin tareas ni vigía",
-  "resto": "solo su función",
-  "CASILLA": "fondo de la casilla: vigía, Arranque, pasadas, FUP y Tablero; no habla con Agustín"
- },
- "agentes": {
-  "ORQ": {
-   "sesion": "session_01Pa7M7eehZMCAGajqUgpcYP",
-   "tareas": [
-    [
-     "trig_01PzreCS4qRyNCJ37FZP17C6",
-     "L-V 19:37",
-     "latidos + consolidación; viernes respaldo"
-    ],
-    [
-     "trig_01Vp9rDQzp9uRQha4H4iE3qp",
-     "dom 14:53",
-     "control semanal"
-    ],
-    [
-     "trig_01Q5E8wBMEJ74g8PGq5AQwcp",
-     "día 2 (primer hábil) 10:13",
-     "revisión mensual"
-    ],
-    [
-     "trig_01V7QxAkgKQHka1KMH1g6uRF",
-     "21/12 07:13 (cada 10 días)",
-     "renovación de GMAIL"
-    ],
-    [
-     "trig_01NGLGAAacQmcXsWZe77snpL",
-     "L-V 07:43",
-     "renovación diaria de CASILLA"
-    ]
-   ]
+  "actualizado": "2026-12-16",
+  "roles": {
+    "ORQ": "presidente: cambia todo el sistema por orden de Agustín",
+    "GMAIL": "CEO y mesa de trabajo de Agustín (bandeja, ping-pong, borradores); sin tareas ni vigía",
+    "resto": "solo su función",
+    "CASILLA": "fondo de la casilla: vigía, Arranque, pasadas, FUP y Tablero; no habla con Agustín"
   },
-  "GMAIL": {
-   "sesion": "session_01Pa7M7ev4H754wHq9e8SQCS",
-   "tareas": []
+  "agentes": {
+    "ORQ": {
+      "sesion": "session_01Pa7M7eehZMCAGajqUgpcYP",
+      "tareas": [
+        [
+          "trig_01PzreCS4qRyNCJ37FZP17C6",
+          "L-V 19:37",
+          "latidos + consolidación; viernes respaldo"
+        ],
+        [
+          "trig_01Vp9rDQzp9uRQha4H4iE3qp",
+          "dom 14:53",
+          "control semanal"
+        ],
+        [
+          "trig_01Q5E8wBMEJ74g8PGq5AQwcp",
+          "día 2 (primer hábil) 10:13",
+          "revisión mensual"
+        ],
+        [
+          "trig_01V7QxAkgKQHka1KMH1g6uRF",
+          "21/12 07:13 (cada 10 días)",
+          "renovación de GMAIL"
+        ],
+        [
+          "trig_01NGLGAAacQmcXsWZe77snpL",
+          "L-V 07:43",
+          "renovación diaria de CASILLA"
+        ]
+      ]
+    },
+    "GMAIL": {
+      "sesion": "session_01Pa7M7ev4H754wHq9e8SQCS",
+      "tareas": []
+    },
+    "CASILLA": {
+      "sesion": "ver estado/sesiones.json (renovación diaria)",
+      "tareas": [
+        [
+          "trig_015ZGzfLxyzbg8299Ke5DtY8",
+          "L-V 8:20",
+          "BRIEFING + ARRANQUE DEL DÍA (prompts/casilla_arranque.md)"
+        ],
+        [
+          "trig_01ShYADCAbBvrzUJLL9GXqua",
+          "L-V 12:20",
+          "pasada (prompts/casilla_pasada.md)"
+        ],
+        [
+          "trig_01JHViwoXA6biK16QYyYsMNK",
+          "L-V 16:20",
+          "pasada (prompts/casilla_pasada.md)"
+        ]
+      ],
+      "pr": "#2 vigía"
+    },
+    "BRIEFING": {
+      "sesion": "session_01Pa7M7gHiJ319EMBtzSQ75M",
+      "tareas": [
+        [
+          "trig_01KQDA3VS4g83PTqJi3cJhVn",
+          "L-V 8:05",
+          "briefing → CASILLA (id de estado/sesiones.json); feriado mail"
+        ]
+      ]
+    },
+    "MINUTADOR": {
+      "sesion": "session_01Pa7M7g2Na4ZgaoacJGgF67",
+      "tareas": [],
+      "evento": "Detector de Tactiq (PR #3) y ADA"
+    },
+    "NEWTON PM": {
+      "sesion": "session_01Pa7M7gfKom8CBfvmXzybCv",
+      "tareas": [
+        [
+          "trig_01XbFgB57oBhGm7JgNMcDtVK",
+          "vie 17:30",
+          "resumen + borrador Alberto"
+        ],
+        [
+          "trig_017W5o3QG8JLZ57zGVXaMe4U",
+          "vie 18:30",
+          "envío a Alberto salvo veto"
+        ],
+        [
+          "trig_01VPyBWcRnT2MWVEstU9METF",
+          "L-V 10:41",
+          "Menciones en Trello sin respuesta"
+        ]
+      ]
+    },
+    "NEWTON PROV": {
+      "sesion": "session_01Pa7M7i97fwxLBfwMHLkSJh",
+      "tareas": [
+        [
+          "trig_01ABcwqNS3XsojyaDA6srkZ5",
+          "días 10-15, 16:17",
+          "busca el informe; novedades a Agustín por ADA; envío a proveedores con OK de novedades"
+        ],
+        [
+          "trig_01ULtCK6YuoWsjxWkZJbSBN8",
+          "16, 17 y 18/12/2026, 11:17 (temporal)",
+          "sigue buscando el informe de noviembre; se borra sola"
+        ]
+      ]
+    },
+    "VIE NEWS": {
+      "sesion": "session_01Pa7M7gLunZMuKat5FFgVVh",
+      "tareas": [
+        [
+          "trig_01XR3ywVRJyag9YSEX5xYfa9",
+          "18/12 19:00",
+          "corte"
+        ]
+      ],
+      "por_evento": "CASILLA le pasa los textos de Producto"
+    },
+    "LINKEDIN": {
+      "sesion": "session_01Pa7M7f7sSUjKEveLDpG6Ao",
+      "tareas": [
+        [
+          "trig_011yFFNVTGUboEsgKvWo5vqw",
+          "lun 9:47",
+          "plan"
+        ],
+        [
+          "trig_013LeGTGdf8X6bMFowZXdMHT",
+          "ma-mi-ju 11:07",
+          "publicación"
+        ],
+        [
+          "trig_01BU1a5KEFsL8ypoKCFpbh13",
+          "18/01 9:41",
+          "aviso token"
+        ]
+      ]
+    },
+    "PRESUPUESTOS EM": {
+      "sesion": "nueva por corrida",
+      "tareas": [
+        [
+          "trig_01HRnXfeumK9A7XtuggHyYtd",
+          "jue 10:12",
+          "carga al Sheet de Davetur, aviso ADA"
+        ]
+      ]
+    },
+    "REPORTE EM": {
+      "sesion": "session_01Pa7M7iN7GeaRqEvm1b6nBL",
+      "tareas": [],
+      "por_evento": "CASILLA le pasa el reporte"
+    },
+    "EDUVIE": {
+      "sesion": "session_01Pa7M7gxaPZPw6rF3DnVNtV",
+      "tareas": [
+        [
+          "Apps Script (cuenta de Naty)",
+          "cada 5 min",
+          "tick(): formularios, invitaciones, recordatorios, encuesta y certificados"
+        ]
+      ]
+    },
+    "VENTAS": {
+      "sesion": "session_01Pa7M7giud2ZzZRiPExnU1u",
+      "tareas": [
+        [
+          "Cloud Scheduler",
+          "L-V 9:25",
+          "Tu día"
+        ],
+        [
+          "Cloud Scheduler",
+          "L-V 18:30",
+          "Resumen de ventas (solo si hay casos)"
+        ],
+        [
+          "Cloud Scheduler",
+          "1er día hábil 9:28",
+          "Resumen semanal de ventas"
+        ]
+      ]
+    },
+    "TELEGRAM": {
+      "sesion": "session_01Pa7M7gQU6wXdhxxmAizURz",
+      "tareas": [],
+      "por_evento": "cada mensaje de ADA llega como comentario al PR buzón vietur-bitacora#1"
+    },
+    "MAILS VIE": {
+      "sesion": "session_01Pa7M7iYqgo2JatVZgNDj6Z",
+      "tareas": []
+    }
   },
-  "CASILLA": {
-   "sesion": "ver estado/sesiones.json (renovación diaria)",
-   "tareas": [
-    [
-     "trig_015ZGzfLxyzbg8299Ke5DtY8",
-     "L-V 8:20",
-     "BRIEFING + ARRANQUE DEL DÍA (prompts/casilla_arranque.md)"
-    ],
-    [
-     "trig_01ShYADCAbBvrzUJLL9GXqua",
-     "L-V 12:20",
-     "pasada (prompts/casilla_pasada.md)"
-    ],
-    [
-     "trig_01JHViwoXA6biK16QYyYsMNK",
-     "L-V 16:20",
-     "pasada (prompts/casilla_pasada.md)"
-    ]
-   ],
-   "pr": "#2 vigía"
+  "flujos": [
+    "BRIEFING → CASILLA (briefing, 8:05)",
+    "MINUTADOR → CASILLA (accionables)",
+    "CASILLA → VIE NEWS (textos de Producto)",
+    "CASILLA → REPORTE EM (reporte de Europamundo)",
+    "NEWTON PM → NEWTON PROV (novedades generales del mes)",
+    "TELEGRAM → todos (mensajes de Agustín)",
+    "todos → Agustín por ADA (sin push)",
+    "todos → estado/latidos/ → ORQ 19:37"
+  ],
+  "canales": {
+    "mail": "BRIEFING + ARRANQUE DEL DÍA (GMAIL), Resumen de ventas y Tu día (VENTAS), Newton (NEWTON PM), actualización mensual a proveedores (NEWTON PROV, con OK), briefing solo en feriado",
+    "ADA": "todos los avisos",
+    "chat": "ORQ para el sistema, GMAIL para el día a día"
   },
-  "BRIEFING": {
-   "sesion": "session_01Pa7M7gHiJ319EMBtzSQ75M",
-   "tareas": [
-    [
-     "trig_01KQDA3VS4g83PTqJi3cJhVn",
-     "L-V 8:05",
-     "briefing → CASILLA (id de estado/sesiones.json); feriado mail"
-    ]
-   ]
-  },
-  "MINUTADOR": {
-   "sesion": "session_01Pa7M7g2Na4ZgaoacJGgF67",
-   "tareas": [],
-   "evento": "Detector de Tactiq (PR #3) y ADA"
-  },
-  "NEWTON PM": {
-   "sesion": "session_01Pa7M7gfKom8CBfvmXzybCv",
-   "tareas": [
-    [
-     "trig_01XbFgB57oBhGm7JgNMcDtVK",
-     "vie 17:30",
-     "resumen + borrador Alberto"
-    ],
-    [
-     "trig_017W5o3QG8JLZ57zGVXaMe4U",
-     "vie 18:30",
-     "envío a Alberto salvo veto"
-    ],
-    [
-     "trig_01VPyBWcRnT2MWVEstU9METF",
-     "L-V 10:41",
-     "Menciones en Trello sin respuesta"
-    ]
-   ]
-  },
-  "NEWTON PROV": {
-   "sesion": "session_01Pa7M7i97fwxLBfwMHLkSJh",
-   "tareas": [
-    [
-     "trig_01ABcwqNS3XsojyaDA6srkZ5",
-     "días 10-15, 16:17",
-     "busca el informe; novedades a Agustín por ADA; envío a proveedores con OK de novedades"
-    ],
-    [
-     "trig_01ULtCK6YuoWsjxWkZJbSBN8",
-     "16, 17 y 18/12/2026, 11:17 (temporal)",
-     "sigue buscando el informe de noviembre; se borra sola"
-    ]
-   ]
-  },
-  "VIE NEWS": {
-   "sesion": "session_01Pa7M7gLunZMuKat5FFgVVh",
-   "tareas": [
-    [
-     "trig_01XR3ywVRJyag9YSEX5xYfa9",
-     "18/12 19:00",
-     "corte"
-    ]
-   ],
-   "por_evento": "CASILLA le pasa los textos de Producto"
-  },
-  "LINKEDIN": {
-   "sesion": "session_01Pa7M7f7sSUjKEveLDpG6Ao",
-   "tareas": [
-    [
-     "trig_011yFFNVTGUboEsgKvWo5vqw",
-     "lun 9:47",
-     "plan"
-    ],
-    [
-     "trig_013LeGTGdf8X6bMFowZXdMHT",
-     "ma-mi-ju 11:07",
-     "publicación"
-    ],
-    [
-     "trig_01BU1a5KEFsL8ypoKCFpbh13",
-     "18/01 9:41",
-     "aviso token"
-    ]
-   ]
-  },
-  "PRESUPUESTOS EM": {
-   "sesion": "nueva por corrida",
-   "tareas": [
-    [
-     "trig_01HRnXfeumK9A7XtuggHyYtd",
-     "jue 10:12",
-     "carga al Sheet de Davetur, aviso ADA"
-    ]
-   ]
-  },
-  "REPORTE EM": {
-   "sesion": "session_01Pa7M7iN7GeaRqEvm1b6nBL",
-   "tareas": [],
-   "por_evento": "CASILLA le pasa el reporte"
-  },
-  "EDUVIE": {
-   "sesion": "session_01Pa7M7gxaPZPw6rF3DnVNtV",
-   "tareas": [
-    [
-     "Apps Script (cuenta de Naty)",
-     "cada 5 min",
-     "tick(): formularios, invitaciones, recordatorios, encuesta y certificados"
-    ]
-   ]
-  },
-  "VENTAS": {
-   "sesion": "session_01Pa7M7giud2ZzZRiPExnU1u",
-   "tareas": [
-    [
-     "Cloud Scheduler",
-     "L-V 9:25",
-     "Tu día"
-    ],
-    [
-     "Cloud Scheduler",
-     "L-V 18:30",
-     "Resumen de ventas (solo si hay casos)"
-    ],
-    [
-     "Cloud Scheduler",
-     "1er día hábil 9:28",
-     "Resumen semanal de ventas"
-    ]
-   ]
-  },
-  "TELEGRAM": {
-   "sesion": "session_01Pa7M7gQU6wXdhxxmAizURz",
-   "tareas": [],
-   "por_evento": "cada mensaje de ADA llega como comentario al PR buzón vietur-bitacora#1"
+  "fechas": {
+    "2026-12-07": "se trabaja",
+    "2026-12-08": "feriado",
+    "2026-12-17": "corte MINUTADOR",
+    "2026-12-18": "corte VIE NEWS",
+    "2026-12-24": "renovación GMAIL",
+    "2027-01": "confirmar feriados 2027",
+    "2027-01-31": "decidir facturación Google Cloud"
   }
- },
- "flujos": [
-  "BRIEFING → CASILLA (briefing, 8:05)",
-  "MINUTADOR → CASILLA (accionables)",
-  "CASILLA → VIE NEWS (textos de Producto)",
-  "CASILLA → REPORTE EM (reporte de Europamundo)",
-  "NEWTON PM → NEWTON PROV (novedades generales del mes)",
-  "TELEGRAM → todos (mensajes de Agustín)",
-  "todos → Agustín por ADA (sin push)",
-  "todos → estado/latidos/ → ORQ 19:37"
- ],
- "canales": {
-  "mail": "BRIEFING + ARRANQUE DEL DÍA (GMAIL), Resumen de ventas y Tu día (VENTAS), Newton (NEWTON PM), actualización mensual a proveedores (NEWTON PROV, con OK), briefing solo en feriado",
-  "ADA": "todos los avisos",
-  "chat": "ORQ para el sistema, GMAIL para el día a día"
- },
- "fechas": {
-  "2026-12-07": "se trabaja",
-  "2026-12-08": "feriado",
-  "2026-12-17": "corte MINUTADOR",
-  "2026-12-18": "corte VIE NEWS",
-  "2026-12-24": "renovación GMAIL",
-  "2027-01": "confirmar feriados 2027",
-  "2027-01-31": "decidir facturación Google Cloud"
- }
 }

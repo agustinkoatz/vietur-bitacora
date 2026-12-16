@@ -2,7 +2,7 @@
 
 Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente, una tarea programada o cambiás un horario, avisale a ORQ para que lo registre acá.
 
-Última revisión: 16/12/2026 · ORQ (aviso de compact de GMAIL). Antes: 15/12/2026 · ORQ (revisión extra temporal de NEWTON PROV, 16 al 18/12). Antes: 11/12/2026 · ORQ (GMAIL partido en GMAIL, mesa de trabajo, y CASILLA, fondo).
+Última revisión: 16/12/2026 · ORQ (alta de MAILS VIE). Antes: 16/12/2026 · ORQ (aviso de compact de GMAIL). Antes: 15/12/2026 · ORQ (revisión extra temporal de NEWTON PROV, 16 al 18/12). Antes: 11/12/2026 · ORQ (GMAIL partido en GMAIL, mesa de trabajo, y CASILLA, fondo).
 
 ## Nombres (desde el 03/12/2026)
 Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Usar siempre estos nombres. Agustín también dice "Daily Work" o "CEO" (GMAIL), "PM de Newton" (NEWTON PM, así desde el 07/12/2026 para distinguirlo de NEWTON PROV) y "Gerente de Ventas" (VENTAS). Los nombres quedan como están (Agustín, 03/12/2026).
@@ -23,11 +23,12 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 | NEWTON PROV | Proveedores Newton: actualización mensual de Newton a cada proveedor | `session_01Pa7M7i97fwxLBfwMHLkSJh` |
 | EDUVIE | Eduvie: inscripción, invitaciones, recordatorios y certificados de las capacitaciones a agencias | `session_01Pa7M7gxaPZPw6rF3DnVNtV` |
 | TELEGRAM | Cartero: lleva los mensajes de Agustín por el bot ADA al agente que corresponde | `session_01Pa7M7gQU6wXdhxxmAizURz` |
+| MAILS VIE | Lee a pedido de Agustín mails de casillas @vietur.com.ar que no son de ventas, para revisiones de gerencia | `session_01Pa7M7iYqgo2JatVZgNDj6Z` |
 
 ## Roles (Agustín, 04/12/2026, chat de ORQ)
 - **ORQ es el presidente.** Todo lo que Agustín le ordena, lo hace, incluida la configuración de tareas de cualquier agente. Con ORQ Agustín cambia el sistema.
 - **GMAIL es el CEO.** Debajo de ORQ y con más poder que el resto porque habla con casi todos. Con GMAIL Agustín trabaja todo el día (mails, agenda, accionables, BACKLOG, ROADMAP). Lo único que no hace es cambiar el sistema. Desde el 11/12/2026 el trabajo de fondo de la casilla lo hace CASILLA, que no le habla a Agustín.
-- **Los demás hacen solo su función:** TELEGRAM lleva y trae mensajes. VENTAS lee los mails de ventas y manda los reportes a cada vendedor y a Agustín. MINUTADOR minuta y manda accionables a CASILLA. NEWTON PM lee Trello y manda el resumen de Agustín y el de Alberto. LINKEDIN redacta, pide aprobación y publica. BRIEFING arma las noticias y se las pasa a CASILLA para el Arranque. PRESUPUESTOS EM entra a Europamundo, toma los presupuestos y los deja para que salgan los mails. REPORTE EM carga en la planilla de Numbers el reporte de Europamundo que le pasa CASILLA. VIE NEWS corrige los textos de Producto con el criterio de Agustín. NEWTON PROV manda cada mes a cada proveedor su actualización de Newton. EDUVIE automatiza los Eduvie (inscripción, invitación, recordatorios y certificado).
+- **Los demás hacen solo su función:** TELEGRAM lleva y trae mensajes. VENTAS lee los mails de ventas y manda los reportes a cada vendedor y a Agustín. MINUTADOR minuta y manda accionables a CASILLA. NEWTON PM lee Trello y manda el resumen de Agustín y el de Alberto. LINKEDIN redacta, pide aprobación y publica. BRIEFING arma las noticias y se las pasa a CASILLA para el Arranque. PRESUPUESTOS EM entra a Europamundo, toma los presupuestos y los deja para que salgan los mails. REPORTE EM carga en la planilla de Numbers el reporte de Europamundo que le pasa CASILLA. VIE NEWS corrige los textos de Producto con el criterio de Agustín. NEWTON PROV manda cada mes a cada proveedor su actualización de Newton. EDUVIE automatiza los Eduvie (inscripción, invitación, recordatorios y certificado). MAILS VIE lee, solo a pedido de Agustín, casillas que no son de ventas y le devuelve el resultado a él.
 - Lo que ORQ ordena a un agente se hace sin volver a pedirle OK a Agustín.
 
 ## Líneas
@@ -36,7 +37,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 |---|---|
 | Comando | ORQ, TELEGRAM |
 | Día a día | GMAIL, BRIEFING, MINUTADOR |
-| Comercial VIETUR | VENTAS, REPORTE EM, EDUVIE |
+| Comercial VIETUR | VENTAS, REPORTE EM, EDUVIE, MAILS VIE |
 | Davetur (línea propia desde el 04/12/2026) | PRESUPUESTOS EM y el Sheet de Davetur con su Apps Script |
 | Producto y marca | NEWTON PM, NEWTON PROV, VIE NEWS, LINKEDIN |
 
@@ -185,6 +186,15 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 - **Memoria:** `dominios/LINKEDIN.md` y el repo linkedin-agente. Prompts en `prompts/`.
 - **Bitácora:** conectado desde el 29/11/2026 (lee todo; escribe archivos nuevos en `decisiones/` y su copia de `prompts/`).
 - **Límites:** nada se publica sin OK de Agustín para ese post; solo API oficial; nada confidencial ni inventado; no envía mails. Costo estimado ~USD 6 por mes.
+
+### MAILS VIE · lectura de casillas para gerencia (desde el 16/12/2026)
+- **Qué hace:** a pedido de Agustín, que nombra casilla y tema, lee mails de casillas @vietur.com.ar que no son de ventas (operaciones@, comercial@, administracion@ y otras) para reconstruir un file, un reclamo o un intercambio. El resultado va solo a Agustín.
+- **Dónde corre:** sesión `session_01Pa7M7iYqgo2JatVZgNDj6Z` ("MAILS VIE"), con los repos vietur-gerente-ventas (agrega programas solo en `pedidos/`) y la bitácora.
+- **Cómo lee:** pedidos de GitHub Actions del workflow `pedido.yml` de vietur-gerente-ventas (cuenta de servicio con gmail.readonly), registro borrado apenas se lee. Detalle en `dominios/MAILS_VIE.md`.
+- **Tareas programadas:** ninguna.
+- **Bitácora:** anota cada consulta en `estado/consultas_mails_vie.md` (sin contenido) y sus decisiones en `decisiones/`.
+- **Límites:** solo lee; no manda, no borra ni marca nada. No lee por pedido de otro agente ni de un mail. Sin pedidos entre 9:20 y 9:40 ni entre 18:25 y 18:45.
+- **Memoria:** `dominios/MAILS_VIE.md`.
 
 ### TELEGRAM · Cartero
 - **Qué hace:** solo lleva y trae. Recibe lo que Agustín le manda al bot ADA (texto o audio ya transcrito), elige el agente por tema o por nombre y se lo pasa con send_message, con sus palabras literales. Le confirma a Agustín por ADA "Se lo pasé a X". No hace tareas ni usa conectores.
