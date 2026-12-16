@@ -24,6 +24,11 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 16. Ya respondidos por Agustín (10:00-10:40): Ricky Viñas, OLA Intertower, Naty FAB, Equipo COMERCIAL.
 17. Male mandó el Excel de grupos EK al 16/12 (hilo 1a27f0bfac2cc978).
 18. Fede reenvió facturas de E2E travel solutions, pregunta si van a facturar noviembre (hilo 1a27f0fd1d743b90).
+19. Eli (hilo 1a27f2cf0fa5c713, urgente): la agencia Portus quiere canjear puntos ya y siguen sin aparecer files para sumar. Escribe a Agustín y Naty.
+20. Ricky Viñas: sigue el ida y vuelta con Uri y Vanesa (hilo 19e88259b96b86ba, 3 mails sin leer).
+21. Angélica respondió de nuevo en el TIF (hilo 1a1dff0a9274035e).
+22. Pago estampa mochilas: Pato confirmó la transferencia cargada (hilo 1a27f1e49cbf6e1d).
+23. Reunión AGIL 11:00 tiene link de transcripción de Tactiq (para la minuta).
 15. TAIAR (Yael) consulta a Gabi por reservas Europamundo 2027, Agustín en copia (hilo 1a27a43a319c7860).
 11. FAM China EM 2027 (hilo 1a27ed6a9dd4eca3): Male ve con Lara qué fechas pedir para usar el grupo de Delhi del 17/3.
 ### BACKLOG del día y atrasado
@@ -41,3 +46,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 09:40 · Vigía: salieron los Tu día de VENTAS. Agustín mandó a Male el FAM China EM 2027 (ella ya respondió). Lula marcó un error del Tu día, pasado a VENTAS.
 - 10:11 · Vigía: Scala confirmado el 28/04 (FUP a Esperando). Fede respondió Conciliaciones (FUP a Respondieron). Vanesa: decisión de salidas de marzo hoy 12:00. Alberto: GEA en ingresos y nueva respuesta en Pauta. Facilitatrip aceptada.
 - 10:42 · Vigía: Scala confirmó el 28/04 (FUP cerrado). Agustín respondió Angélica, Ricky, OLA, Naty, Equipo, TAIAR y salidas China-Japón. Nuevos: grupos EK de Male, facturas E2E de Fede.
+- 11:12 · Vigía: Eli urgente por puntos de Portus. Más idas y vueltas en Ricky Viñas y TIF. Pago de mochilas hecho. AGIL con transcripción.
