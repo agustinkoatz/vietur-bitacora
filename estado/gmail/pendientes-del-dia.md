@@ -50,10 +50,10 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 39. FAM China EM 2027: Vanesa te deja elegir 8 o 12 días, lo definís mañana con Lara y Male en la oficina. Te cargué backlog FAM China, 17/12.
 40. Gran Escandinavia 2027: Vanesa dice que la publicación no deja claro si es salida acompañada ni si incluye aéreo, pregunta qué te parece. Agustín respondió que no es acompañada y que lo está trabajando. Vanesa agrega que tampoco queda claro si incluye aéreo, para cuando lo mires (hilo 1a27fbe134f20748).
 41. Tip Travel: Vanesa reenvía su grupal Turquía y Egipto con 17% de comisión, "sale a rifar todo pero debe estar vendiendo" (hilo 1a27fbcd44787ab0). Agustín le contestó que vende mucho.
-42. Report: Bibi confirmó y Lara mandó las piezas, el envío sale el 17/12. Vanesa pide revisar la pieza antes de que salga (hilo 1a27f6ec94a4484e).
+42. Report: Bibi confirmó y Lara mandó las piezas, el envío sale el 17/12. Vanesa pidió revisar la pieza y Agustín le contestó que ya la validó con ella por WhatsApp (hilo 1a27f6ec94a4484e).
 43. Análisis de competencia de grupales: Vanesa respondió y Agustín quedó en verlo con ella mañana en la oficina.
 44. Sueños de China y Japón MAR27: Lara le pidió a Mati el pie de mail para el lunes (hilo 1a280329ebe1dfa1).
-45. Saludo de Navidad y Año Nuevo: Mati mandó las piezas (feed, enviador e historia en dos modelos) para elegir (hilo 1a280086fa47c120).
+45. Saludo de Navidad y Año Nuevo: Mati mandó las piezas (feed, enviador e historia en dos modelos) para elegir. Agustín eligió el de destellos (hilo 1a280086fa47c120).
 46. Portus: Naty le confirmó a Eli que ya estaba resuelto (hilo 1a2804b9a929986c).
 47. Comunidad VIETUR: canje nuevo, mochila antirrobo (usuario vietur7378).
 48. Agustín mandó FUP a TUI, Turismocity y Erkitech (backup de Taurus), y le pidió a Naty ver mañana los pasajes de la Caravana.
@@ -85,3 +85,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 15:24 · Vigía: Report, Agustín le escribió a Bibi por el envío de mañana. Pago de seña de Mediterránea a Administración (informativo).
 - 15:54 · Vigía: Report confirmado para mañana. Análisis de competencia respondido, se ve mañana. Pie de mail de China y Japón pedido a Mati.
 - 16:21 · Pasada 16:20: Vanesa pide revisar el Report antes del envío. Piezas de Navidad de Mati. FUPs de Agustín a TUI, Turismocity y Erkitech. Leído el Excel de grupos EK. Sin borradores ni eventos verdes.
+- 16:26 · Vigía: Report validado. Saludo de Navidad elegido. Conciliaciones, Agustín le respondió a Fede (FUP a Esperando). Reunión Carga Automatizada JSON con notas de Gemini.
