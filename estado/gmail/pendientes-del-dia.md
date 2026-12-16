@@ -4,7 +4,8 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 
 ## Para la bandeja (juntos, actualizado 08:25)
 ### Vence hoy o mañana
-- Hotel Scala y TIF: Angélica (Europamundo, hilo 1a1dff0a9274035e) dice que el 27 y el 28/04 le sirven a Ale. Agustín elige fecha y confirma a ella y a Alicia (hilo 1a1e9a84a714224a), que espera hoy. Alicia ya cotizó el 28.
+- Hotel Scala y TIF: 10:02 Agustín confirmó a Alicia el miércoles 28/04/2027 y le pidió aviso cuando quede 100% confirmada (hilo 1a1e9a84a714224a). Falta confirmarle la fecha a Angélica (Europamundo, hilo 1a1dff0a9274035e) si no lo hizo.
+- SALIDAS MARZO, hoy 12:00: Vanesa pide decidir baja o continuidad de las salidas de marzo (Japón y China con Turkish, base 16) (hilo 1a27ef450a0ff6f8). Male espera la definición para avisarle a TK antes de las 13 (sigue con 10 ventas, hilo 1a27ee06c64f9304).
 - Japón: hoy vencen los aéreos (11 lugares por salida). Definir el cupo con Vanesa (hilo 1a27a63e4bef0410). Uri reenvió el cupo de EK de junio (hilo 19e8d8ce2d2f105f).
 ### Recibidos importantes que le tocan a Agustín
 1. Pauta 2027: Alberto propone dejar la asignación para febrero y pide agendarlo. 16/12 08:43 Vanesa le contestó que no se puede esperar a febrero, las grupales necesitan difusión ya (hilo 1a275bffbeb553e6).
@@ -13,10 +14,14 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 4. Equipo COMERCIAL: Alberto y Vanesa opinan que el mail de Naty con el mapa de zonas no tenía que ir a todos. Agustín ya contestó. 16/12 08:38 Vanesa le aclaró que los datos de los comerciales pueden ir a todos, pero no el acceso al Drive con el informe de división comercial. Queda abierto si le dice algo a Naty (hilo 1a27b627e7299859).
 5. Naty: recordatorio de sacar el FAB de los clientes de Narella (hilo 1a27b9b324e7a611).
 6. DigitalOcean: la tarjeta cargada vence el mes que viene (hilo 1a2796f35f88b289).
-7. Facilitatrip: Celeste movió la Meet al viernes 18/12 11:00, falta aceptar la invitación (hilo 1a27e615f02bf175).
+7. Facilitatrip: Meet viernes 18/12 11:00, invitación ya aceptada. Alberto le escribió a Celeste en el hilo 1a25a486c1a03d13.
 8. Moivaro (lodges Tanzania y Zanzíbar) insiste con oferta 2027, en frío (hilo 1a2554d196104108).
 9. info@: CV de Víctor Giménez, con etiqueta Curriculums.
-10. Lula (hilo 1a27edd29b83c97f): avisa que su Tu día de hoy marcó a Culturas y Raíces como esperando respuesta, pero ella contestó ayer en el momento. Pasado a VENTAS.
+10. Lula (hilo 1a27edd29b83c97f): marcó un error del Tu día (Culturas y Raíces). Agustín ya le contestó. Pasado a VENTAS.
+12. Conciliaciones Macro: Fede respondió las dudas (hilo 1a27be01190298bd).
+13. Ingresos 15/12: Alberto pide mirar lo de GEA y tomar posición (hilo 1a27ea4ae573b20c).
+14. Pauta 2027: Alberto le volvió a responder a Vanesa (hilo 1a275bffbeb553e6).
+15. TAIAR (Yael) consulta a Gabi por reservas Europamundo 2027, Agustín en copia (hilo 1a27a43a319c7860).
 11. FAM China EM 2027 (hilo 1a27ed6a9dd4eca3): Male ve con Lara qué fechas pedir para usar el grupo de Delhi del 17/3.
 ### BACKLOG del día y atrasado
 - Cupo de Japón con Vanesa. Pasajes de la Caravana con Naty antes de emitir. Difusión de grupales. Propuesta 2027 a Gustavo Cabral. WhatsApp a Lara Chispa. Propuesta Europamundo a Martín Ponce. Propuestas 2027 a Vale Kusnier. Comentarios del post de LinkedIn.
@@ -31,3 +36,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 08:40 · Vigía: Vanesa respondió en Equipo COMERCIAL (datos ok para todos, Drive no). Actualizado en la bandeja.
 - 09:10 · Vigía: Vanesa respondió en Pauta 2027 (no esperar a febrero). Agustín envió el borrador Comunidad VIETUR 2027 a Alberto y Vanesa (sale de Borradores).
 - 09:40 · Vigía: salieron los Tu día de VENTAS. Agustín mandó a Male el FAM China EM 2027 (ella ya respondió). Lula marcó un error del Tu día, pasado a VENTAS.
+- 10:11 · Vigía: Scala confirmado el 28/04 (FUP a Esperando). Fede respondió Conciliaciones (FUP a Respondieron). Vanesa: decisión de salidas de marzo hoy 12:00. Alberto: GEA en ingresos y nueva respuesta en Pauta. Facilitatrip aceptada.
