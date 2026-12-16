@@ -2,7 +2,7 @@
 
 Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente, una tarea programada o cambiás un horario, avisale a ORQ para que lo registre acá.
 
-Última revisión: 15/12/2026 · ORQ (revisión extra temporal de NEWTON PROV, 16 al 18/12). Antes: 11/12/2026 · ORQ (GMAIL partido en GMAIL, mesa de trabajo, y CASILLA, fondo).
+Última revisión: 16/12/2026 · ORQ (aviso de compact de GMAIL). Antes: 15/12/2026 · ORQ (revisión extra temporal de NEWTON PROV, 16 al 18/12). Antes: 11/12/2026 · ORQ (GMAIL partido en GMAIL, mesa de trabajo, y CASILLA, fondo).
 
 ## Nombres (desde el 03/12/2026)
 Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Usar siempre estos nombres. Agustín también dice "Daily Work" o "CEO" (GMAIL), "PM de Newton" (NEWTON PM, así desde el 07/12/2026 para distinguirlo de NEWTON PROV) y "Gerente de Ventas" (VENTAS). Los nombres quedan como están (Agustín, 03/12/2026).
@@ -59,6 +59,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 - **Dónde corre:** sesión `session_01Pa7M7eehZMCAGajqUgpcYP` ("ORQ", desde el 12/12/2026). Reemplazó a `session_01Pa7M7i8kbivcgUX2CUsG3j` (archivada el 12/12). Traspaso en `estado/TRASPASO_ORQ_2026-12-12.md`.
 - **Tareas programadas** (todas en su sesión):
   - "ORQ · Consolidación diaria de la bitácora" · `trig_01PzreCS4qRyNCJ37FZP17C6` · L-V 19:37. Primero controla los latidos del día (avisa por ADA solo lo que falte o falló) y la salud del vigía de la casilla (desde el 09/12/2026), después pasa las decisiones/ nuevas a reglas y dominios. Los viernes termina con el respaldo en Drive.
+  - "ORQ · Aviso de compact de GMAIL" · `trig_01BKVs8CJKhy6vB7T9P1pjGA` · L-V 12:57, sesión nueva en cada disparo y sin conectores. Si GMAIL pasa los 200k de contexto, le avisa a Agustín por ADA que le mande /compact. Tiene el id de GMAIL escrito en el prompt: al renovar GMAIL, actualizarlo (decisiones/2026-12-16_0945_orq.md).
   - "ORQ · Control semanal de agentes (domingo)" · `trig_01Vp9rDQzp9uRQha4H4iE3qp` · domingos 14:53. Compara las tareas reales contra este archivo y revisa latidos de la semana; resultado por chat y ADA.
   - "ORQ · Renovación de GMAIL (cada 10 días)" · una sola vez, se reprograma sola · próxima lunes 21/12/2026 07:13 (`trig_01V7QxAkgKQHka1KMH1g6uRF`).
   - "ORQ · Revisión mensual del sistema de agentes" · `trig_01Q5E8wBMEJ74g8PGq5AQwcp` · primer día hábil desde el 2 de cada mes, 10:13 (la tarea dispara el 2 y, si no es hábil, se reprograma al siguiente hábil). Consulta a los agentes y le trae a Agustín la lista de cambios para aprobar sí/no. Primera: 04/01/2027.
