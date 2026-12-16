@@ -1,0 +1,1 @@
+- 16/12/2026 · Backup de los crudos de OpenSearch (reunión Carga Automatizada JSON) fuera del dominio de Newton: qué cuenta de Drive se usa? Opciones: 1) Gmail genérica nueva 2) cuenta de VIETUR 3) cuenta personal de Agustín 4) otra. Respuesta va a CASILLA (backlog/FUP a Nico) y a la minuta.
