@@ -66,6 +66,10 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 55. Gira 2027: Pato le pide a Naty que en cada pago indique fecha del evento y qué se paga (hilo 1a280878d4e8bc12).
 56. Presentaciones Europamundo 2027: Juliá dio OK en Santa Fe y Piamonte en Córdoba (hilos 1a27a79d750b216c y 1a27f9feaeed1b32).
 57. Chispa Travel: Agustín agendó un Meet con Lara el viernes 18/12 a las 12:30.
+58. Comunidad VIETUR 2027: Alberto respondió, pide implementarlo evaluando en conjunto la política de comisiones por potencial del cliente y el régimen de incentivos (hilo 1a27b73535b64b83).
+59. Navidad: Alberto suma a la lista a los guardias de LMC, el chico de limpieza y los oficiales de cuenta de los bancos (hilo 1a2805601c6a9aef).
+60. Report: la prueba de control estaba en spam, Agustín ya la encontró (hilo 1a2805db2c721c15).
+61. Puntos Comunidad: Agustín le respondió a Lucila de Portus cómo se calculan los puntos, con Naty en copia (hilo 1a280805cd9d14e8).
 ### BACKLOG del día y atrasado
 - Cupo de Japón con Vanesa. Pasajes de la Caravana con Naty antes de emitir. Difusión de grupales. Propuesta 2027 a Gustavo Cabral. WhatsApp a Lara Chispa. Propuesta Europamundo a Martín Ponce. Propuestas 2027 a Vale Kusnier. Comentarios del post de LinkedIn.
 ### FUP de hoy o vencidos
@@ -98,3 +102,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 16:38 · MINUTADOR (Carga Automatizada JSON): carga con IA actualizada (corte el 21/12). FUP nuevos con Nico, OpenSearch al 08/01/2027 y servidor de DigitalOcean al 01/02/2027.
 - 16:57 · Vigía: prueba de control del Report para comentar. Facturas de la Caravana a Administración. Pie de mail de China y Japón listo. Fede responde Conciliaciones más tarde.
 - 17:27 · Vigía: Report sin prueba de control todavía. Consulta de puntos Comunidad reenviada por Naty. OK de Santa Fe y Córdoba. Meet con Chispa el 18/12.
+- 17:59 · Vigía: Alberto respondió Comunidad 2027 (FUP a Respondieron) y sumó nombres para Navidad. Prueba del Report encontrada en spam. Agustín le respondió a Portus por los puntos.
