@@ -41,7 +41,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 30. Report: César indica el contacto para el envío pautado del 17/12 (hilo 1a27f6ec94a4484e).
 31. Cabify (Tomás) hace seguimiento comercial, en frío.
 32. Mi Gestión: aviso de 17.925 hoteles.
-33. Presentaciones Europamundo 2027 Salta: Julieta (OLA) pasa dos presupuestos para el almuerzo (Club 20 de Febrero o Brizo), a Agustín y Piamonte (hilo 1a27f84bc8980515).
+33. Presentaciones Europamundo 2027 Salta: Julieta (OLA) pasa dos presupuestos para el almuerzo (Club 20 de Febrero o Brizo). Piamonte ya dijo que Brizo está OK, falta lo de VIETUR (hilo 1a27f84bc8980515).
 34. Turismo Springfield (file 20175): Vanesa de acuerdo con que Agustín los llame para recuperar la cuenta (hilo 1a27f4f31d78cec1).
 35. Nites (Martín Cornejo) sigue analizando Newton y pregunta si confirmás el costo de setup con 32 proveedores, Europamundo vía VIETUR y el resto directo (hilo 1a0a51853b811415).
 36. Conciliaciones Macro: Fede lo ve muy viable, implica cambio de método una vez medida la efectividad (hilo 1a27be01190298bd).
@@ -49,7 +49,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 38. Presentaciones Europamundo 2027 Córdoba: Juliá pasa presupuesto en el 5° Centenario (hilo 1a27f9feaeed1b32).
 39. FAM China EM 2027: Vanesa te deja elegir 8 o 12 días, lo definís mañana con Lara y Male en la oficina. Te cargué backlog FAM China, 17/12.
 40. Gran Escandinavia 2027: Vanesa dice que la publicación no deja claro si es salida acompañada ni si incluye aéreo, pregunta qué te parece. Agustín respondió que no es acompañada y que lo está trabajando. Vanesa agrega que tampoco queda claro si incluye aéreo, para cuando lo mires (hilo 1a27fbe134f20748).
-41. Tip Travel: Vanesa reenvía su grupal Turquía y Egipto con 17% de comisión, "sale a rifar todo pero debe estar vendiendo" (hilo 1a27fbcd44787ab0). Sirve para la revisión de difusión de grupales.
+41. Tip Travel: Vanesa reenvía su grupal Turquía y Egipto con 17% de comisión, "sale a rifar todo pero debe estar vendiendo" (hilo 1a27fbcd44787ab0). Agustín le contestó que vende mucho.
 ### BACKLOG del día y atrasado
 - Cupo de Japón con Vanesa. Pasajes de la Caravana con Naty antes de emitir. Difusión de grupales. Propuesta 2027 a Gustavo Cabral. WhatsApp a Lara Chispa. Propuesta Europamundo a Martín Ponce. Propuestas 2027 a Vale Kusnier. Comentarios del post de LinkedIn.
 ### FUP de hoy o vencidos
@@ -74,3 +74,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 13:15 · Vigía: Nites respondió (FUP a Respondieron). Fede ok con el método de conciliación. Portus pide revisar puntos. Córdoba con presupuesto. FAM China queda para mañana (backlog nuevo). Lara reclamó la cotización a Mundimaroc.
 - 13:47 · Vigía: Portus resuelto. Vanesa comenta la publicación de Escandinavia y reenvía la grupal de Tip Travel.
 - 14:20 · Vigía: Escandinavia, Agustín respondió y Vanesa sumó lo del aéreo. Caravana BHI, OLA agradeció las facturas.
+- 14:52 · Vigía: Agustín mandó a Vanesa el análisis de competencia de grupales (backlog de difusión hecho, FUP nuevo para el 18/12). Salta, Piamonte ok con Brizo.
