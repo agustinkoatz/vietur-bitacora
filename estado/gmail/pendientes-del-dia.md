@@ -35,6 +35,12 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 26. Salidas China y Japón marzo: Vanesa explicó que son USD 1.000 dejar el riesgo en 20 en vez de 16, Agustín de acuerdo. Lara lo ve con Agustín para la difusión (hilo 1a27f58d8a71ae2e).
 15. TAIAR (Yael) consulta a Gabi por reservas Europamundo 2027, Agustín en copia (hilo 1a27a43a319c7860).
 11. FAM China EM 2027 (hilo 1a27ed6a9dd4eca3): Male ve con Lara qué fechas pedir para usar el grupo de Delhi del 17/3.
+27. Pauta 2027: Alberto sugiere 3 meses, foco en Ladevi.
+28. Grupo EK: Male le pregunta a Vanesa 15+1 o 19+1.
+29. VIE NEWS: Agustín le pidió a Lara un News para mañana (ACOMPAÑANTE GARANTIZADO).
+30. Report: César indica el contacto para el envío pautado del 17/12 (hilo 1a27f6ec94a4484e).
+31. Cabify (Tomás) hace seguimiento comercial, en frío.
+32. Mi Gestión: aviso de 17.925 hoteles.
 ### BACKLOG del día y atrasado
 - Cupo de Japón con Vanesa. Pasajes de la Caravana con Naty antes de emitir. Difusión de grupales. Propuesta 2027 a Gustavo Cabral. WhatsApp a Lara Chispa. Propuesta Europamundo a Martín Ponce. Propuestas 2027 a Vale Kusnier. Comentarios del post de LinkedIn.
 ### FUP de hoy o vencidos
@@ -54,3 +60,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 11:44 · Vigía: Fede mandó extractos para la conciliación. Correcciones de Alberto a la salutación de fiestas ya pasadas a Matías. Más movimiento en FAM China, TAIAR, Ricky y Facilitatrip.
 - 11:56 · Minuta AGIL (MINUTADOR): cargados FUP escala de incentivo 2027 de Claudio (18/12) y backlog revisar escala (21/12) y reunión eventos 2027 (15/02/2027).
 - 12:14 · Vigía: Vanesa respondió Comunidad 2027 (FUP a Respondieron). Facturas de la caravana BHI con precio del salón hasta el 18/12. Salidas China-Japón encaminadas.
+- 12:21 · Pasada 12:20: Report a FUP nuevo (envío 17/12). TAIAR cerrado. Ricky a Respondieron. Comunidad a Esperando (falta Alberto, 21/12). Eli Traza sigue con FUP el 17/12. Archivados Tipo de cambio y Facilitatrip. Sin borradores viejos ni eventos verdes.
