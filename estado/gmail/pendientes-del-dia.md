@@ -86,3 +86,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 15:54 · Vigía: Report confirmado para mañana. Análisis de competencia respondido, se ve mañana. Pie de mail de China y Japón pedido a Mati.
 - 16:21 · Pasada 16:20: Vanesa pide revisar el Report antes del envío. Piezas de Navidad de Mati. FUPs de Agustín a TUI, Turismocity y Erkitech. Leído el Excel de grupos EK. Sin borradores ni eventos verdes.
 - 16:26 · Vigía: Report validado. Saludo de Navidad elegido. Conciliaciones, Agustín le respondió a Fede (FUP a Esperando). Reunión Carga Automatizada JSON con notas de Gemini.
+- 16:38 · MINUTADOR (Carga Automatizada JSON): carga con IA actualizada (corte el 21/12). FUP nuevos con Nico, OpenSearch al 08/01/2027 y servidor de DigitalOcean al 01/02/2027.
