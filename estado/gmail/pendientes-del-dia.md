@@ -29,6 +29,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 21. Angélica respondió de nuevo en el TIF (hilo 1a1dff0a9274035e).
 22. Pago estampa mochilas: Pato confirmó la transferencia cargada (hilo 1a27f1e49cbf6e1d).
 23. Reunión AGIL 11:00 tiene link de transcripción de Tactiq (para la minuta).
+24. Conciliaciones: Fede mandó los extractos y últimos movimientos de todas las cuentas descargados hoy (hilo 1a27f4393ab1d9f6).
 15. TAIAR (Yael) consulta a Gabi por reservas Europamundo 2027, Agustín en copia (hilo 1a27a43a319c7860).
 11. FAM China EM 2027 (hilo 1a27ed6a9dd4eca3): Male ve con Lara qué fechas pedir para usar el grupo de Delhi del 17/3.
 ### BACKLOG del día y atrasado
@@ -47,3 +48,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 10:11 · Vigía: Scala confirmado el 28/04 (FUP a Esperando). Fede respondió Conciliaciones (FUP a Respondieron). Vanesa: decisión de salidas de marzo hoy 12:00. Alberto: GEA en ingresos y nueva respuesta en Pauta. Facilitatrip aceptada.
 - 10:42 · Vigía: Scala confirmó el 28/04 (FUP cerrado). Agustín respondió Angélica, Ricky, OLA, Naty, Equipo, TAIAR y salidas China-Japón. Nuevos: grupos EK de Male, facturas E2E de Fede.
 - 11:12 · Vigía: Eli urgente por puntos de Portus. Más idas y vueltas en Ricky Viñas y TIF. Pago de mochilas hecho. AGIL con transcripción.
+- 11:44 · Vigía: Fede mandó extractos para la conciliación. Correcciones de Alberto a la salutación de fiestas ya pasadas a Matías. Más movimiento en FAM China, TAIAR, Ricky y Facilitatrip.
