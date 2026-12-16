@@ -57,6 +57,10 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 46. Portus: Naty le confirmó a Eli que ya estaba resuelto (hilo 1a2804b9a929986c).
 47. Comunidad VIETUR: canje nuevo, mochila antirrobo (usuario vietur7378).
 48. Agustín mandó FUP a TUI, Turismocity y Erkitech (backup de Taurus), y le pidió a Naty ver mañana los pasajes de la Caravana.
+49. Report (Mardigraf): llega la prueba de control del envío de mañana y esperan comentarios para programarlo (hilo 1a2805db2c721c15).
+50. Caravana Europamundo 2027: Naty pasó a Administración las facturas de Zona Norte y Bahía Blanca. Los pasajes los ven mañana con Male (hilo 1a2416a75366f072).
+51. Sueños de China y Japón: Lara avisó al equipo la reducción del cupo aéreo y Mati mandó el pie de mail (hilos 1a2804e4eaaec1b3 y 1a280329ebe1dfa1).
+52. Alejandro Galli ofrece una herramienta de seguimiento de envíos, en frío.
 ### BACKLOG del día y atrasado
 - Cupo de Japón con Vanesa. Pasajes de la Caravana con Naty antes de emitir. Difusión de grupales. Propuesta 2027 a Gustavo Cabral. WhatsApp a Lara Chispa. Propuesta Europamundo a Martín Ponce. Propuestas 2027 a Vale Kusnier. Comentarios del post de LinkedIn.
 ### FUP de hoy o vencidos
@@ -87,3 +91,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 16:21 · Pasada 16:20: Vanesa pide revisar el Report antes del envío. Piezas de Navidad de Mati. FUPs de Agustín a TUI, Turismocity y Erkitech. Leído el Excel de grupos EK. Sin borradores ni eventos verdes.
 - 16:26 · Vigía: Report validado. Saludo de Navidad elegido. Conciliaciones, Agustín le respondió a Fede (FUP a Esperando). Reunión Carga Automatizada JSON con notas de Gemini.
 - 16:38 · MINUTADOR (Carga Automatizada JSON): carga con IA actualizada (corte el 21/12). FUP nuevos con Nico, OpenSearch al 08/01/2027 y servidor de DigitalOcean al 01/02/2027.
+- 16:57 · Vigía: prueba de control del Report para comentar. Facturas de la Caravana a Administración. Pie de mail de China y Japón listo. Fede responde Conciliaciones más tarde.
