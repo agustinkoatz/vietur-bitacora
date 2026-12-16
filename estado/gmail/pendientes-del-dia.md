@@ -43,6 +43,11 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 32. Mi Gestión: aviso de 17.925 hoteles.
 33. Presentaciones Europamundo 2027 Salta: Julieta (OLA) pasa dos presupuestos para el almuerzo (Club 20 de Febrero o Brizo), a Agustín y Piamonte (hilo 1a27f84bc8980515).
 34. Turismo Springfield (file 20175): Vanesa de acuerdo con que Agustín los llame para recuperar la cuenta (hilo 1a27f4f31d78cec1).
+35. Nites (Martín Cornejo) sigue analizando Newton y pregunta si confirmás el costo de setup con 32 proveedores, Europamundo vía VIETUR y el resto directo (hilo 1a0a51853b811415).
+36. Conciliaciones Macro: Fede lo ve muy viable, implica cambio de método una vez medida la efectividad (hilo 1a27be01190298bd).
+37. Puntos Comunidad de Portus: Naty te pide revisarlos (le llegó por Maribel) (hilo 1a27fa139d08cc11).
+38. Presentaciones Europamundo 2027 Córdoba: Juliá pasa presupuesto en el 5° Centenario (hilo 1a27f9feaeed1b32).
+39. FAM China EM 2027: Vanesa te deja elegir 8 o 12 días, lo definís mañana con Lara y Male en la oficina. Te cargué backlog FAM China, 17/12.
 ### BACKLOG del día y atrasado
 - Cupo de Japón con Vanesa. Pasajes de la Caravana con Naty antes de emitir. Difusión de grupales. Propuesta 2027 a Gustavo Cabral. WhatsApp a Lara Chispa. Propuesta Europamundo a Martín Ponce. Propuestas 2027 a Vale Kusnier. Comentarios del post de LinkedIn.
 ### FUP de hoy o vencidos
@@ -64,3 +69,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 12:14 · Vigía: Vanesa respondió Comunidad 2027 (FUP a Respondieron). Facturas de la caravana BHI con precio del salón hasta el 18/12. Salidas China-Japón encaminadas.
 - 12:21 · Pasada 12:20: Report a FUP nuevo (envío 17/12). TAIAR cerrado. Ricky a Respondieron. Comunidad a Esperando (falta Alberto, 21/12). Eli Traza sigue con FUP el 17/12. Archivados Tipo de cambio y Facilitatrip. Sin borradores viejos ni eventos verdes.
 - 12:44 · Vigía: Salta con presupuestos de almuerzo de OLA. Springfield, Vanesa ok con el llamado. Caravana BHI, Agustín le pide a Naty los pagos mañana temprano. Vanesa sumó detalle de las tarjetas en Comunidad.
+- 13:15 · Vigía: Nites respondió (FUP a Respondieron). Fede ok con el método de conciliación. Portus pide revisar puntos. Córdoba con presupuesto. FAM China queda para mañana (backlog nuevo). Lara reclamó la cotización a Mundimaroc.
