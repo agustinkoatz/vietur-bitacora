@@ -38,7 +38,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 27. Pauta 2027: Alberto sugiere 3 meses, foco en Ladevi.
 28. Grupo EK: Male le pregunta a Vanesa 15+1 o 19+1.
 29. VIE NEWS: Agustín le pidió a Lara un News para mañana (ACOMPAÑANTE GARANTIZADO).
-30. Report: César indica el contacto para el envío pautado del 17/12 (hilo 1a27f6ec94a4484e).
+30. Report: César pasó el contacto (Bibi) y Agustín ya le escribió por el envío pautado del 17/12. Falta que Bibi confirme (hilo 1a27f6ec94a4484e).
 31. Cabify (Tomás) hace seguimiento comercial, en frío.
 32. Mi Gestión: aviso de 17.925 hoteles.
 33. Presentaciones Europamundo 2027 Salta: Julieta (OLA) pasa dos presupuestos para el almuerzo (Club 20 de Febrero o Brizo). Piamonte ya dijo que Brizo está OK, falta lo de VIETUR (hilo 1a27f84bc8980515).
@@ -75,3 +75,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 13:47 · Vigía: Portus resuelto. Vanesa comenta la publicación de Escandinavia y reenvía la grupal de Tip Travel.
 - 14:20 · Vigía: Escandinavia, Agustín respondió y Vanesa sumó lo del aéreo. Caravana BHI, OLA agradeció las facturas.
 - 14:52 · Vigía: Agustín mandó a Vanesa el análisis de competencia de grupales (backlog de difusión hecho, FUP nuevo para el 18/12). Salta, Piamonte ok con Brizo.
+- 15:24 · Vigía: Report, Agustín le escribió a Bibi por el envío de mañana. Pago de seña de Mediterránea a Administración (informativo).
