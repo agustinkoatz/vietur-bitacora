@@ -48,7 +48,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 37. Puntos Comunidad de Portus: resuelto, Agustín le confirmó a Naty que quedaron OK (hilo 1a27fa139d08cc11).
 38. Presentaciones Europamundo 2027 Córdoba: Juliá pasa presupuesto en el 5° Centenario (hilo 1a27f9feaeed1b32).
 39. FAM China EM 2027: Vanesa te deja elegir 8 o 12 días, lo definís mañana con Lara y Male en la oficina. Te cargué backlog FAM China, 17/12.
-40. Gran Escandinavia 2027: Vanesa dice que la publicación no deja claro si es salida acompañada ni si incluye aéreo, pregunta qué te parece (hilo 1a27fbe134f20748).
+40. Gran Escandinavia 2027: Vanesa dice que la publicación no deja claro si es salida acompañada ni si incluye aéreo, pregunta qué te parece. Agustín respondió que no es acompañada y que lo está trabajando. Vanesa agrega que tampoco queda claro si incluye aéreo, para cuando lo mires (hilo 1a27fbe134f20748).
 41. Tip Travel: Vanesa reenvía su grupal Turquía y Egipto con 17% de comisión, "sale a rifar todo pero debe estar vendiendo" (hilo 1a27fbcd44787ab0). Sirve para la revisión de difusión de grupales.
 ### BACKLOG del día y atrasado
 - Cupo de Japón con Vanesa. Pasajes de la Caravana con Naty antes de emitir. Difusión de grupales. Propuesta 2027 a Gustavo Cabral. WhatsApp a Lara Chispa. Propuesta Europamundo a Martín Ponce. Propuestas 2027 a Vale Kusnier. Comentarios del post de LinkedIn.
@@ -73,3 +73,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 12:44 · Vigía: Salta con presupuestos de almuerzo de OLA. Springfield, Vanesa ok con el llamado. Caravana BHI, Agustín le pide a Naty los pagos mañana temprano. Vanesa sumó detalle de las tarjetas en Comunidad.
 - 13:15 · Vigía: Nites respondió (FUP a Respondieron). Fede ok con el método de conciliación. Portus pide revisar puntos. Córdoba con presupuesto. FAM China queda para mañana (backlog nuevo). Lara reclamó la cotización a Mundimaroc.
 - 13:47 · Vigía: Portus resuelto. Vanesa comenta la publicación de Escandinavia y reenvía la grupal de Tip Travel.
+- 14:20 · Vigía: Escandinavia, Agustín respondió y Vanesa sumó lo del aéreo. Caravana BHI, OLA agradeció las facturas.
