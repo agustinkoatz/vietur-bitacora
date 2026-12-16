@@ -1,33 +1,23 @@
-# CASILLA · traspaso a la sesión nueva (actualizado martes 15/12/2026 07:45)
+# CASILLA · traspaso a la sesión nueva (actualizado miércoles 16/12/2026 07:45)
 
-Estado al cierre del lunes 14/12/2026 (último aviso procesado: vigía 18:51 ART). Leer junto con REGLAS_VIGENTES.md, dominios/CASILLA.md, dominios/GMAIL.md, decisiones/ posteriores a _consolidado_hasta.txt y estado/gmail/pendientes-del-dia.md (bloque "Para la bandeja" y detalle hora por hora del 14/12). GMAIL (session_01Pa7M7ev4H754wHq9e8SQCS) es la mesa de Agustín; CASILLA hace el fondo (vigía PR #2, Arranque 8:20, pasadas 12:20 y 16:20).
+Estado al cierre del martes 15/12/2026 (último aviso procesado: vigía 18:40 ART). Leer junto con REGLAS_VIGENTES.md, dominios/CASILLA.md, decisiones/ posteriores a _consolidado_hasta.txt y estado/gmail/pendientes-del-dia.md (bloque "Para la bandeja", actualizado 18:41, y detalle hora por hora del 15/12). GMAIL es la mesa de Agustín; CASILLA hace el fondo (vigía PR #2, Arranque 8:20, pasadas 12:20 y 16:20).
 
 ## Sin procesar
-- No llegó ningún aviso del vigía después del de las 18:51 del 14/12: la noche del 14/12 y la madrugada del 15/12 no están barridas. La sesión nueva arranca barriendo Gmail (after:2026/12/14), Enviados y Calendar antes del Arranque de las 8:20.
-- Visto pero sin acción: en el hilo del mapa de zonas había un mensaje de Agustín a Naty fechado 14/12 19:22 sin etiqueta SENT (envío programado o borrador). Confirmar si salió.
-- El Arranque del 15/12 todavía no corrió (vence 8:20, después de la renovación).
+- No llegó ningún aviso del vigía después del de las 18:40 del 15/12: la noche del 15/12 y la madrugada del 16/12 no están barridas. Barrer Gmail, Enviados y Calendar desde el 15/12 en el Arranque de las 8:20.
+- El Arranque del 16/12 todavía no corrió.
 
-## Envíos programados y borradores
-- Ninguno de CASILLA. Sin dudas abiertas de CASILLA.
+## Envíos y dudas
+- Ningún envío programado ni borrador de CASILLA. Sin dudas abiertas.
 
-## Seguimientos creados o tocados el 14/12 (Tablero)
-- Cerrados: LADEVI propuesta, Ruta 5 de Abril (estima recorrida en marzo 2027).
-- Nuevos: canje NASA con Abril (16/12), conciliaciones bancarias con Gabi y Fede (15/12), alta de Narella en Naaloo con Gabi (15/12), envío de últimos lugares de Japón con Lara (16/12).
-- GMAIL cargó: pauta 2027 con Alberto y Vanesa (16/12), TIF con Alberto (15/12, traer cada día hábil), Hotel Scala (16/12), zonas nuevas de Vicky y de Abril (04/01).
-- Abreu (sync Newton): Edu le contestó al proveedor, se espera su confirmación (FUP 17/12).
+## Bandeja abierta
+- Todo lo que sigue abierto está en pendientes-del-dia.md, ítems 1 a 8 más "Vence hoy o mañana" (Japón vence hoy 16/12). La reunión de Edu de hoy a las 15:00 sigue sin aceptar en Calendar.
 
-## Vencen
-- 15/12: Fede, Facu, Abril, Edu (carga IA), Erkitech, Lara (Benteveo), Vanesa, Alberto (TIF), Gabi y Fede (conciliaciones), Gabi (Naaloo). BACKLOG: Vale Kusnier, aportes Europamundo, factura aguinaldo VIE, AGIL.
-- 16/12: pauta 2027, Hotel Scala, canje NASA, Japón, Aero, Turismocity.
-
-## Recibidos importantes que siguen en la bandeja
-- LADEVI (propuesta con opción pago adelantado o 10 cheques), Erkitech (abono de diciembre), canjes de Comunidad (tres, uno repetido), Europamundo reserva, Black Ice Travel (Islandia), Mil23 (Tyvek), dudas de archivo ("NUEVO TRAZA" y "Dejá a la IA tranquila").
-- Caravana Europamundo: Pasajes pide los datos de quién viaja; Naty pidió cotizar primero los tramos indefinidos. Agustín pidió que no se emita nada sin su OK.
+## Tablero
+- Seguimientos tocados el 15/12 registrados en HISTORIAL hasta la fila 208.
 
 ## Notas de trabajo
-- Corrección: la serie "Reunión semanal con Abril" sigue desde el 21/12; solo se cayó la del 14/12.
-- El clasificador frena commits con nombres o datos de externos: escribir la bitácora sin nombres personales de terceros ni datos de CV.
-- after:<epoch> no anda en Gmail: usar after:AAAA/MM/DD. La búsqueda tarda en indexar: leer con get_thread.
+- La bandeja no menciona promociones ni newsletters. Lo que vence hoy o mañana va arriba de la bandeja, no a ADA.
+- Escribir la bitácora sin datos de pagos, cuentas ni nombres de terceros: el control de permisos frena esos commits.
 
 ---
 
