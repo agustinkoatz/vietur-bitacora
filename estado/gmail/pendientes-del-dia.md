@@ -7,6 +7,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - Hotel Scala y TIF: resuelto. Scala confirmó el 28/04/2027 y Agustín ya le escribió a Angélica.
 - SALIDAS MARZO, hoy 12:00: Vanesa pide decidir baja o continuidad de las salidas de marzo (Japón y China con Turkish, base 16) (hilo 1a27ef450a0ff6f8). Male espera la definición para avisarle a TK antes de las 13 (sigue con 10 ventas, hilo 1a27ee06c64f9304). Agustín ya opinó: tomar el riesgo con 16 y garantizar que salga acompañada (también a Vanesa, hilo 1a27f012d6b89c0a).
 - Japón: hoy vencen los aéreos (11 lugares por salida). Definir el cupo con Vanesa (hilo 1a27a63e4bef0410). Uri reenvió el cupo de EK de junio (hilo 19e8d8ce2d2f105f).
+- Caravana Europamundo BHI 18/02: Laura (LC GSA) mandó facturas, el salón respeta el precio cotizado solo hasta el 18/12 (hilo 1a27f558d24f821b).
 ### Recibidos importantes que le tocan a Agustín
 1. Pauta 2027: Alberto propone dejar la asignación para febrero y pide agendarlo. 16/12 08:43 Vanesa le contestó que no se puede esperar a febrero, las grupales necesitan difusión ya (hilo 1a275bffbeb553e6).
 2. Grupo de Ricky Viñas (file 23016): Uri pregunta qué responder por los 2 echeq (hilo 19e88259b96b86ba).
@@ -30,6 +31,8 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 22. Pago estampa mochilas: Pato confirmó la transferencia cargada (hilo 1a27f1e49cbf6e1d).
 23. Reunión AGIL 11:00 tiene link de transcripción de Tactiq (para la minuta).
 24. Conciliaciones: Fede mandó los extractos y últimos movimientos de todas las cuentas descargados hoy (hilo 1a27f4393ab1d9f6).
+25. Comunidad VIETUR 2027: Vanesa coincide en todo y propone el premio en tarjeta de débito virtual (hilo 1a27b73535b64b83).
+26. Salidas China y Japón marzo: Vanesa explicó que son USD 1.000 dejar el riesgo en 20 en vez de 16, Agustín de acuerdo. Lara lo ve con Agustín para la difusión (hilo 1a27f58d8a71ae2e).
 15. TAIAR (Yael) consulta a Gabi por reservas Europamundo 2027, Agustín en copia (hilo 1a27a43a319c7860).
 11. FAM China EM 2027 (hilo 1a27ed6a9dd4eca3): Male ve con Lara qué fechas pedir para usar el grupo de Delhi del 17/3.
 ### BACKLOG del día y atrasado
@@ -50,3 +53,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 11:12 · Vigía: Eli urgente por puntos de Portus. Más idas y vueltas en Ricky Viñas y TIF. Pago de mochilas hecho. AGIL con transcripción.
 - 11:44 · Vigía: Fede mandó extractos para la conciliación. Correcciones de Alberto a la salutación de fiestas ya pasadas a Matías. Más movimiento en FAM China, TAIAR, Ricky y Facilitatrip.
 - 11:56 · Minuta AGIL (MINUTADOR): cargados FUP escala de incentivo 2027 de Claudio (18/12) y backlog revisar escala (21/12) y reunión eventos 2027 (15/02/2027).
+- 12:14 · Vigía: Vanesa respondió Comunidad 2027 (FUP a Respondieron). Facturas de la caravana BHI con precio del salón hasta el 18/12. Salidas China-Japón encaminadas.
