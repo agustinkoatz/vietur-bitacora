@@ -236,7 +236,9 @@ function revisar() {
     } catch (e) {
       const n = Number(p.getProperty('TACTIQ_ERRORES') || 0) + 1;
       p.setProperty('TACTIQ_ERRORES', String(n));
-      if (n === 3) avisar_('TACTIQ: no puedo mirar la carpeta de Tactiq (' + e.message + '). Avisale a ORQ.');
+      p.setProperty('TACTIQ_ULTIMO_ERROR', Utilities.formatDate(new Date(), TZ, 'dd/MM HH:mm') + ' ' + e.message);
+      console.error('TACTIQ: ' + e.message); // queda en Ejecuciones
+      if (n === 1 || n % 24 === 0) avisar_('TACTIQ: no pude avisarle a MINUTADOR (' + e.message + '). Reintento cada 5 minutos. Avisale a ORQ.');
     }
     // 5) Un mensaje sin destinatario que quedó esperando: pasado el plazo, va igual a TELEGRAM.
     try { vencerSinDestino_(p); } catch (e) {}
@@ -609,14 +611,20 @@ function tactiq_() {
     if (vistos.indexOf(id) >= 0) continue;
     if (primera) { vistos.push(id); continue; }
     if (ahora - f.getLastUpdated().getTime() < TACTIQ_QUIETO_MIN * 60000) continue; // todavía se está escribiendo
-    vistos.push(id);
     nuevos.push(id);
   }
-  p.setProperty('TACTIQ_VISTOS', JSON.stringify(vistos.slice(-300)));
-  if (primera) { p.setProperty('TACTIQ_LISTO', '1'); return; }
+  if (primera) {
+    p.setProperty('TACTIQ_VISTOS', JSON.stringify(vistos.slice(-300)));
+    p.setProperty('TACTIQ_LISTO', '1');
+    return;
+  }
+  console.log('TACTIQ: ' + nuevos.length + ' transcripción(es) nueva(s) lista(s) para avisar');
   if (!nuevos.length) return;
+  // Desde el 16/12/2026: un Doc queda como visto recién cuando el aviso a MINUTADOR salió bien. Si falla, se reintenta.
   revision_(PR_MINUTADOR, 'ORIGEN: tactiq\nFECHA: ' + Utilities.formatDate(d, TZ, 'dd/MM/yyyy HH:mm') + '\n' +
     'DOCS (ID de transcripciones nuevas de Tactiq): ' + nuevos.join(', '));
+  p.setProperty('TACTIQ_VISTOS', JSON.stringify(vistos.concat(nuevos).slice(-300)));
+  console.log('TACTIQ: aviso a MINUTADOR enviado (' + nuevos.join(', ') + ')');
 }
 
 // Para probar a mano (Ejecutar > probarTactiq): dice si encuentra la carpeta y cuántos Docs hay de los últimos 7 días.
@@ -628,6 +636,7 @@ function probarTactiq() {
   let n = 0;
   const f = DriveApp.searchFiles("'" + c.getId() + "' in parents and trashed = false and modifiedDate > '" + desde + "'");
   while (f.hasNext()) { f.next(); n++; }
+  Logger.log('Último error del detector: ' + (props_().getProperty('TACTIQ_ULTIMO_ERROR') || 'ninguno') + '. Errores seguidos: ' + (props_().getProperty('TACTIQ_ERRORES') || '0'));
   Logger.log('Carpeta encontrada. Transcripciones de los últimos 7 días: ' + n + '. Calendar: ' + calendarCambios_(new Date(Date.now() - 86400000)).length + ' eventos cambiados en 24 h.');
 }
 
