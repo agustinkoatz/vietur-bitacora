@@ -16,6 +16,8 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 7. Facilitatrip: Celeste movió la Meet al viernes 18/12 11:00, falta aceptar la invitación (hilo 1a27e615f02bf175).
 8. Moivaro (lodges Tanzania y Zanzíbar) insiste con oferta 2027, en frío (hilo 1a2554d196104108).
 9. info@: CV de Víctor Giménez, con etiqueta Curriculums.
+10. Lula (hilo 1a27edd29b83c97f): avisa que su Tu día de hoy marcó a Culturas y Raíces como esperando respuesta, pero ella contestó ayer en el momento. Pasado a VENTAS.
+11. FAM China EM 2027 (hilo 1a27ed6a9dd4eca3): Male ve con Lara qué fechas pedir para usar el grupo de Delhi del 17/3.
 ### BACKLOG del día y atrasado
 - Cupo de Japón con Vanesa. Pasajes de la Caravana con Naty antes de emitir. Difusión de grupales. Propuesta 2027 a Gustavo Cabral. WhatsApp a Lara Chispa. Propuesta Europamundo a Martín Ponce. Propuestas 2027 a Vale Kusnier. Comentarios del post de LinkedIn.
 ### FUP de hoy o vencidos
@@ -28,3 +30,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - Archivado y leído el informe de backup. Etiqueta Curriculums al CV nuevo.
 - 08:40 · Vigía: Vanesa respondió en Equipo COMERCIAL (datos ok para todos, Drive no). Actualizado en la bandeja.
 - 09:10 · Vigía: Vanesa respondió en Pauta 2027 (no esperar a febrero). Agustín envió el borrador Comunidad VIETUR 2027 a Alberto y Vanesa (sale de Borradores).
+- 09:40 · Vigía: salieron los Tu día de VENTAS. Agustín mandó a Male el FAM China EM 2027 (ella ya respondió). Lula marcó un error del Tu día, pasado a VENTAS.
