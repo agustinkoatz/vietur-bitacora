@@ -32,3 +32,24 @@ Día = contra la noche del 14/12. CASILLA suma el cierre de la sesión vieja (+1
 | VIE NEWS | 55,15 | 0 | 440.220 | 901.600 |
 | PRESUPUESTOS EM | 27,57 | 0 | 295.722 | 901.600 |
 Total del día: ~102,7. Con 35%: 8 de 14 (faltan VENTAS, LINKEDIN, REPORTE EM, EDUVIE, VIE NEWS, PRESUPUESTOS EM; van el viernes 18).
+
+## 16/12/2026 18:40 ART
+Día = contra el 15/12 18:40. CASILLA suma el cierre de la sesión vieja (19,92 − 19,79 = +0,13).
+| Agente | USD acumulado | Día | Contexto en uso | Umbral |
+|---|---|---|---|---|
+| CASILLA (sesión nueva 16/12) | 20,75 | +20,9 | 252.364 | 343.000 |
+| GMAIL | 145,50 | +17,6 | 306.000 | 343.000 |
+| ORQ | 68,46 | +17,3 | 198.430 | 343.000 |
+| VENTAS | 225,32 | +11,2 | 339.540 | 901.600 |
+| MAILS VIE (nueva 16/12) | 5,11 | +5,1 | 255.971 | 343.000 |
+| MINUTADOR | 196,20 | +4,3 | 255.115 | 343.000 |
+| LINKEDIN | 15,47 | +2,6 | 320.021 | 784.000 |
+| NEWTON PM | 8,84 | +2,3 | 287.606 | 343.000 |
+| BRIEFING | 10,00 | +1,3 | 251.454 | 343.000 |
+| NEWTON PROV | 85,39 | +0,7 | 138.174 | 343.000 |
+| TELEGRAM | 5,97 | +0,1 | 229.540 | 343.000 |
+| REPORTE EM | 86,78 | 0 | 655.800 | 901.600 |
+| EDUVIE | 74,03 | 0 | 654.982 | 784.000 |
+| VIE NEWS | 55,15 | 0 | 440.220 | 901.600 |
+| PRESUPUESTOS EM | 27,57 | 0 | 295.722 | 901.600 |
+Total del día: ~83,4 (ayer ~102,7, −19%). Con 35%: 9 de 15 (MAILS VIE nace en 35%).
