@@ -18,3 +18,4 @@ Formato: fecha · sesión · cost_usd acumulado · diferencia · contexto used_t
 2026-12-16 · CASILLA (cierre) · sesión 5QVBT · 19,92 · 193.311
 2026-12-16 · GMAIL · sesión 8SQCS · 145,50 · +17,62 · 306.000 (medido 18:40)
 2026-12-16 · CASILLA · sesión URAhuxH (renovada hoy) · 20,75 · 20,75 (sesión nueva; la vieja cerró en 19,92) · 252.364 · 20 (08:40 a 18:29)
+2026-12-17 · CASILLA (cierre) · sesión uxH · 20,75 · 252.364
