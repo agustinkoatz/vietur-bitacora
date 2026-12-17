@@ -14,7 +14,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 4. Conciliaciones Macro: Fede responde cuando termine otro tema (hilo 1a27be01190298bd).
 5. Uri, Ricky Viñas (file 23016): hoy lo hablan por los echeq (hilo 19e88259b96b86ba).
 ### BACKLOG del día y atrasado
-- Pasajes de la Caravana con Naty antes de emitir. FAM China EM 2027 con Lara y Male (8 o 12 días). Reunión con Gustavo Cabral. Propuestas de mailing y newsletters pagos. Minuta Reunión Gerencial (hoy no está en el Calendar). FUP Tareas Reunión Gerencial Pasada (minuta del 03/12).
+- Pasajes de la Caravana con Naty antes de emitir. FAM China EM 2027 con Lara y Male (8 o 12 días). Reunión con Gustavo Cabral. Propuestas de mailing y newsletters pagos. Minuta Reunión Gerencial (es la Reunión Planificación de las 12 con Vanesa). FUP Tareas Reunión Gerencial Pasada (minuta del 03/12).
 ### FUP de hoy o vencidos
 - Edu (roadmap de filtros y los 63 circuitos de Abreu), Fede (cobro Newton a Viajes Fama), Facu de Aero (Piamonte), Eli (agencias prioritarias BHI), Naty (Turespaña y DET), Lara (Benteveo), Sebastián Briones (ORBIS, FITUR). Respondieron: Alberto y Vanesa (Comunidad), Uri (Ricky).
 
