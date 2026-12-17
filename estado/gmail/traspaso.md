@@ -1,23 +1,29 @@
-# CASILLA · traspaso a la sesión nueva (actualizado miércoles 16/12/2026 07:45)
+# CASILLA · traspaso a la sesión nueva (actualizado jueves 17/12/2026 07:45)
 
-Estado al cierre del martes 15/12/2026 (último aviso procesado: vigía 18:40 ART). Leer junto con REGLAS_VIGENTES.md, dominios/CASILLA.md, decisiones/ posteriores a _consolidado_hasta.txt y estado/gmail/pendientes-del-dia.md (bloque "Para la bandeja", actualizado 18:41, y detalle hora por hora del 15/12). GMAIL es la mesa de Agustín; CASILLA hace el fondo (vigía PR #2, Arranque 8:20, pasadas 12:20 y 16:20).
+Estado al cierre del miércoles 16/12/2026 (último aviso procesado: vigía 18:29 ART). Leer junto con REGLAS_VIGENTES.md, dominios/CASILLA.md, decisiones/ posteriores a _consolidado_hasta.txt y estado/gmail/pendientes-del-dia.md (bloque "Para la bandeja", ítems 1 a 64, y detalle hora por hora del 16/12). GMAIL es la mesa de Agustín; CASILLA hace el fondo (vigía PR #2, Arranque 8:20, pasadas 12:20 y 16:20).
 
 ## Sin procesar
-- No llegó ningún aviso del vigía después del de las 18:40 del 15/12: la noche del 15/12 y la madrugada del 16/12 no están barridas. Barrer Gmail, Enviados y Calendar desde el 15/12 en el Arranque de las 8:20.
-- El Arranque del 16/12 todavía no corrió.
+- No llegó ningún aviso del vigía después del de las 18:29 del 16/12. La noche del 16/12 y la madrugada del 17/12 no están barridas. En el Arranque de las 8:20, barrer Gmail, Enviados y Calendar desde el 16/12 18:25.
+- El Arranque del 17/12 todavía no corrió. Las pasadas del 16/12 (12:20 y 16:20) corrieron ok.
 
 ## Envíos y dudas
 - Ningún envío programado ni borrador de CASILLA. Sin dudas abiertas.
 
-## Bandeja abierta
-- Todo lo que sigue abierto está en pendientes-del-dia.md, ítems 1 a 8 más "Vence hoy o mañana" (Japón vence hoy 16/12). La reunión de Edu de hoy a las 15:00 sigue sin aceptar en Calendar.
+## Abierto para hoy 17/12
+- Report: el envío pautado sale hoy. Lara aprobó la prueba de control anoche (hilo 1a2805db2c721c15).
+- En la oficina: FAM China EM 2027, 8 o 12 días con Lara y Male (backlog). Pasajes de la Caravana con Naty y Male antes de emitir (backlog). Análisis de competencia de grupales con Vanesa. Coordinar la reunión con Gustavo Cabral (backlog), con la propuesta el 18/12.
+- Comunidad VIETUR 2027: Alberto respondió (FUP en Respondieron). Pide evaluarlo junto con la política de comisiones y los incentivos.
+- Grupo AGIL: cuando llegue el mail de Claudio con la escala 2027, se cumple su FUP y arranca el backlog de revisarla con Alberto y Vanesa.
+- Viernes 18/12 12:30: Meet con Chispa Travel (Lara), agendado por Agustín.
 
 ## Tablero
-- Seguimientos tocados el 15/12 registrados en HISTORIAL hasta la fila 208.
+- Seguimientos tocados el 16/12 registrados en HISTORIAL hasta la fila 237. Último FUP F-095 (fila 96) y último BACKLOG B-113 (fila 114).
+- Desde MINUTA-19 (Carga Automatizada JSON): la carga con IA quedó en el FUP de Edu (21/12). FUP nuevos con Nico: OpenSearch (08/01/2027) y servidor de DigitalOcean (01/02/2027).
 
 ## Notas de trabajo
 - La bandeja no menciona promociones ni newsletters. Lo que vence hoy o mañana va arriba de la bandeja, no a ADA.
 - Escribir la bitácora sin datos de pagos, cuentas ni nombres de terceros: el control de permisos frena esos commits.
+- No anotar opiniones sobre personas del equipo ni roces internos. El control de permisos frenó dos commits el 16/12 por eso. Escribir solo hechos neutros.
 
 ---
 
