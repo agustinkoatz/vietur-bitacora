@@ -13,6 +13,8 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 3. Cajas de Navidad: falta definir compra y lista final (hilo 1a2805601c6a9aef).
 4. Conciliaciones Macro: Fede responde cuando termine otro tema (hilo 1a27be01190298bd).
 6. Europamundo: TIJE canceló la reserva AO034174, Encantos Asiáticos (ASOCHINA26) del 12/03/2027 (hilo 1a283fbf2b8be87e).
+7. Caravana Europamundo 2027: Agustín compartió la planilla de gastos con Administración, Vanesa y Naty. Pato dice que con la planilla alcanza (hilo 1a283fe23fffdc44).
+8. Europamundo Administración le manda a Gabi las cuentas actualizadas, con saldos de VIE pendientes de conciliar. Vanesa y Agustín en copia (hilo 1a284066e9fdd2cd).
 5. Uri, Ricky Viñas (file 23016): hoy lo hablan por los echeq (hilo 19e88259b96b86ba).
 ### BACKLOG del día y atrasado
 - Pasajes de la Caravana con Naty antes de emitir. FAM China EM 2027 con Lara y Male (8 o 12 días). Reunión con Gustavo Cabral. Propuestas de mailing y newsletters pagos. Minuta Reunión Gerencial (es la Reunión Planificación de las 12 con Vanesa). FUP Tareas Reunión Gerencial Pasada (minuta del 03/12).
@@ -24,3 +26,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - Archivados y leídos el informe de backup y dos avisos de Trello. Etiquetas Report (prueba de control) y Tour Experto (Special Tours).
 - Tablero: cerrado el FUP viejo de Eli por Traza (sigue el nuevo). Erkitech, próximo FUP el 21/12.
 - 09:32 · Vigía: salieron los Tu día de VENTAS. Agustín dio OK a Administración en los pagos de la Caravana. Europamundo avisa cancelación de una reserva de TIJE a China de marzo.
+- 10:04 · Vigía: Agustín mandó FUP a Edu, Eli, Naty y Lara (Benteveo) y le propuso a Gus reunión el miércoles 23 a las 15. Planilla de la Caravana compartida con Administración. Europamundo mandó cuentas con saldos de VIE a conciliar. Tablero ya al día.
