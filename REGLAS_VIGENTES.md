@@ -2,7 +2,7 @@
 
 Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo reglas que rigen hoy, sin historia. Lo ordena ORQ; los demás agentes no lo editan: registran sus decisiones en `decisiones/`.
 
-Última revisión: 16/12/2026 · ORQ (sin envíos programados por agentes). Antes: 15/12/2026 · ORQ (ningún mail sin que Agustín vea el texto final; aprender de cada corrección; "gracias" después de "Avisame"). Antes: 14/12/2026 · ORQ (consolidación: "Te cargué FUP/backlog/roadmap"; resumen de ventas nuevo).
+Última revisión: 17/12/2026 · ORQ (compromisos de Agustín en Enviados a BACKLOG aunque el hilo esté archivado; Reunión Planificación = Reunión Gerencial). Antes: 16/12/2026 · ORQ (sin envíos programados por agentes). Antes: 15/12/2026 · ORQ (ningún mail sin que Agustín vea el texto final; aprender de cada corrección; "gracias" después de "Avisame"). Antes: 14/12/2026 · ORQ (consolidación: "Te cargué FUP/backlog/roadmap"; resumen de ventas nuevo).
 
 ## Índice
 - `decisiones/` (una por archivo; `DECISIONES.md` es el histórico hasta el 04/12/2026) · `estado/` (latidos, preguntas, briefing, `mapa.json`) · `AGENTES.md` (cada agente, dónde corre, tareas, permisos) · `PERSONAS.md` (leer antes de escribirle a alguien) · `SISTEMA.md` (herramientas, IDs, vencimientos, feriados, Telegram, plan) · `dominios/` (reglas de cada agente) · `ARCHIVO/` (lo que ya no rige) · `respaldos/` y `prompts/` (copias de código y de prompts).
@@ -17,6 +17,7 @@ Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo regla
 - Si algo queda corriendo, avisar apenas termina. Sin reportes no pedidos, salvo los envíos programados.
 - Agustín no lee el Tablero (FUPS, BACKLOG, ROADMAP, MINUTAS, en la planilla "VIETUR · Tablero"; Notion ya no se usa): lo que tenga que saber o decidir se le dice en el chat, por ADA o en un mail; no alcanza con dejarlo anotado.
 - Los IDs del Tablero (F-, B-, R-, MINUTA-) son de uso interno de los agentes: nunca se le muestran a Agustín (mails, Arranque, bandeja, chat, ADA). Se nombra el tema y la persona (Agustín, 11/12/2026).
+- Archivar un hilo nunca saca un compromiso del radar (Agustín, 17/12/2026, incidente "Lo vemos mañana" con Vanesa): GMAIL y CASILLA repasan los Enviados desde la pasada anterior en cada pasada, Arranque y bandeja, aunque el hilo esté archivado. Todo compromiso de Agustín con día o fecha ("mañana", "lo vemos", "te paso", "el lunes", "la semana que viene") va a BACKLOG con esa fecha; lo delegado o en espera, a FUPS. Sin fecha clara, se asume la mínima y se dice.
 - Al cargar algo en el Tablero, el agente se lo dice con la fórmula exacta "Te cargué FUP", "Te cargué backlog" o "Te cargué roadmap", más el tema y la fecha. Nada de frases indirectas ("te lo traigo el miércoles") (Agustín, 14/12/2026).
 
 ## 2. Escribir en nombre de Agustín
