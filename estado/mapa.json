@@ -45,17 +45,17 @@
       "sesion": "ver estado/sesiones.json (renovación diaria)",
       "tareas": [
         [
-          "trig_015ZGzfLxyzbg8299Ke5DtY8",
+          "ver AGENTES.md (ids cambian en cada renovación)",
           "L-V 8:20",
           "BRIEFING + ARRANQUE DEL DÍA (prompts/casilla_arranque.md)"
         ],
         [
-          "trig_01ShYADCAbBvrzUJLL9GXqua",
+          "ver AGENTES.md",
           "L-V 12:20",
           "pasada (prompts/casilla_pasada.md)"
         ],
         [
-          "trig_01JHViwoXA6biK16QYyYsMNK",
+          "ver AGENTES.md",
           "L-V 16:20",
           "pasada (prompts/casilla_pasada.md)"
         ]
