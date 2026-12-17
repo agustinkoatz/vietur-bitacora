@@ -18,7 +18,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 8. Europamundo Administración le manda a Gabi las cuentas actualizadas, con saldos de VIE pendientes de conciliar. Vanesa y Agustín en copia (hilo 1a284066e9fdd2cd).
 5. Uri, Ricky Viñas (file 23016): hoy lo hablan por los echeq (hilo 19e88259b96b86ba).
 ### BACKLOG del día y atrasado
-- Pasajes de la Caravana con Naty antes de emitir. FAM China EM 2027 con Lara y Male (8 o 12 días). Reunión con Gustavo Cabral. Propuestas de mailing y newsletters pagos. Minuta Reunión Gerencial (es la Reunión Planificación de las 12 con Vanesa). FUP Tareas Reunión Gerencial Pasada (minuta del 03/12).
+- Pasajes de la Caravana con Naty antes de emitir. FAM China EM 2027 con Lara y Male (8 o 12 días). Reunión con Gustavo Cabral. Propuestas de mailing y newsletters pagos. Hoy Vanesa canceló la Reunión Planificación (Gerencial) de las 12, así que hoy no hay minuta. La minuta y el repaso de tareas de la gerencial pasan al jueves 24/12.
 ### FUP de hoy o vencidos
 - Edu (roadmap de filtros y los 63 circuitos de Abreu), Fede (cobro Newton a Viajes Fama), Facu de Aero (Piamonte), Eli (agencias prioritarias BHI), Naty (Turespaña y DET), Lara (Benteveo), Sebastián Briones (ORBIS, FITUR). Respondieron: Alberto y Vanesa (Comunidad), Uri (Ricky).
 
@@ -31,3 +31,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 10:34 · Vigía: filtro de ciudades de Newton en producción (Edu), Agustín pidió un cambio de palabra en el toolbox. Calendar: Agustín creó Reunión en Emirates el 05/01/2027 11:00 (Vanesa y Cinthia, reasignación de cupos) y se borró otro evento. Tablero ya al día.
 - 11:06 · Vigía: Eli confirmó Froid y Pasaporte Dorado para mañana, Agustín dijo que sí y pidió los mails. Te cargué backlog de mandar las invitaciones (hoy) y FUP a Eli para el 18/12. Eventos nuevos en el Calendar.
 - 11:36 · Vigía: Eli pasó los mails de Froid y Pasaporte Dorado, quedan las invitaciones de Agustín. Davetur: envío automático de los jueves, 31 enviados y 0 errores.
+- 12:20 · Pasada: Vanesa canceló la Reunión Planificación de hoy (la serie sigue el 24/12). Caro mandó los bonos con traslados de Mi Gestión 17793 para verificar. Canje Comunidad de SBaridon96 (Set Matero, 88.000 puntos). Carolina reenvió corregidos los ingresos del 16/12. Gabi respondió a Europamundo por los saldos y cerró con TAIAR. Nueva Vista DMC (Grecia) escribió en frío. TIPO DE CAMBIO archivado. Sin borradores, sin repetitivas para reprogramar, sin eventos verdes nuevos.
