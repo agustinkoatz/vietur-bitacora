@@ -27,3 +27,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - Tablero: cerrado el FUP viejo de Eli por Traza (sigue el nuevo). Erkitech, próximo FUP el 21/12.
 - 09:32 · Vigía: salieron los Tu día de VENTAS. Agustín dio OK a Administración en los pagos de la Caravana. Europamundo avisa cancelación de una reserva de TIJE a China de marzo.
 - 10:04 · Vigía: Agustín mandó FUP a Edu, Eli, Naty y Lara (Benteveo) y le propuso a Gus reunión el miércoles 23 a las 15. Planilla de la Caravana compartida con Administración. Europamundo mandó cuentas con saldos de VIE a conciliar. Tablero ya al día.
+- 10:34 · Vigía: filtro de ciudades de Newton en producción (Edu), Agustín pidió un cambio de palabra en el toolbox. Calendar: Agustín creó Reunión en Emirates el 05/01/2027 11:00 (Vanesa y Cinthia, reasignación de cupos) y se borró otro evento. Tablero ya al día.
