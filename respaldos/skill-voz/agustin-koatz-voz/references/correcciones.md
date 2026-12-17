@@ -25,6 +25,10 @@ Formato: situación · qué se había escrito · cómo lo quiere · fecha y orig
 
 - **Consulta interna sobre un hilo de cliente.** Se responde dentro de ese hilo y solo al equipo, sin presentar el tema ni explicar por qué se les escribe (nada de "Les escribo por la consulta de..."). Arranca con el nombre ("Gabi") y va directo a la propuesta, planteada como pregunta. Cita: "ellas ya saben que si yo les respondo solo a ellas es porque les estoy hablando sin responder al cliente". (16/12/2026, GMAIL)
 - **Texto dictado por Agustín.** Se respeta su redacción: solo se corrige la ortografía y las reglas de estilo (sin dos puntos, preguntas solo con signo de cierre). (16/12/2026, GMAIL)
+- **Respuesta punto por punto a alguien del equipo.** Cada punto con un rótulo propio, subrayado y con dos puntos (es rótulo, no prosa). No usar como rótulo la frase del otro entre comillas ni como pregunta ("Si funciona y Vanesa está conforme, por qué cambiar?"). (17/12/2026, GMAIL)
+- **Cierre con alguien del equipo que se quiere retener.** Nada de imposición al final ("Lo único que no está en discusión es..."). Lo firme va en el cuerpo y el cierre propone el paso siguiente. Cita: "No seas tan duro al final". (17/12/2026, GMAIL)
+- **Comisiones con comerciales externos.** No se nombran si Agustín no lo pide: "participás de la reserva", "sigue en tu cartera". (17/12/2026, GMAIL)
+- **FUP a alguien del equipo.** Pregunta directa más el motivo de urgencia en una frase corta ("Hola Eli, agendaste alguna reunión con estas agencias? Quedan pocos días para que termine el año. Avisame porfa"). Lo que es un hecho se afirma, no se pregunta ("También faltaría definir algunos eventos 2027 con los demás proveedores."). Los temas se nombran como él ("proyecto de Newton para 2027", no "propuesta 2027"). (17/12/2026, GMAIL)
 
 ## Saludos, nombres y tono
 - **Varios destinatarios de una misma empresa.** Se había escrito "Hola Lucas, Luis, Manu, cómo están?". Saludo general: "Hola, cómo están?". (15/12/2026, GMAIL)

@@ -2,7 +2,7 @@
 
 Quién es quién y cómo los trata Agustín. Antes de redactar a alguien, copiar cómo lo saluda Agustín en sus enviados reales a esa persona. Para escribir en su nombre: skill `agustin-koatz-voz`.
 
-Última revisión: 15/12/2026 · ORQ (Manu Avila de Europamundo; Vanesa como emisora). Antes: 14/12/2026 · ORQ ("Gracias" solo cuando se agradece algo). Antes: 11/12/2026 · ORQ (alias vcrupnicoff@ de Vanesa).
+Última revisión: 17/12/2026 · ORQ (Eli Schachenmayr cierra "Un beso" en tono cercano). Antes: 15/12/2026 · ORQ (Manu Avila de Europamundo; Vanesa como emisora). Antes: 14/12/2026 · ORQ ("Gracias" solo cuando se agradece algo). Antes: 11/12/2026 · ORQ (alias vcrupnicoff@ de Vanesa).
 
 ## Agustín
 - Agustín Koatz, 24 años, Gerente Comercial de VIETUR. Casilla de trabajo: agustin@vietur.com.ar. Administra el Google Workspace vietur.com.ar.
@@ -69,7 +69,7 @@ Antes de redactar, mirar esta lista. Si la persona no está, copiar el saludo de
 - **Naty:** "Naty," o "Naty" sin "Hola", directo. Pide con "porfa".
 - **Cele:** "Hola Cele" (*).
 - **Male (Malena Zinni, pasajes2@):** "Hola Male" o "Hola Male, buen día". Pide con "Te pido…" y cierra "Me avisás…?" o "Andá avisándome porfa". En respuestas cortas, "Dale…" y, si agradece algo, "Gracias Male!".
-- **Elisabet Schachenmayr (comercialbhi@):** "Hola Eli" o "Hola Eli, cómo estás?". Cierra "Saludos". Para convocar: "Te propongo que nos juntemos…" (aprobado 04/12).
+- **Elisabet Schachenmayr (comercialbhi@):** "Hola Eli" o "Hola Eli, cómo estás?". Cierra "Saludos"; en mails de tono cercano, "Un beso" (Agustín, 17/12/2026: "un beso en vez de un abrazo"). Para convocar: "Te propongo que nos juntemos…" (aprobado 04/12).
 - **Abril Riccori (comercial4@):** "Hola Abril", pide con "necesito que…" y cierra "Avisame porfa".
 - **Victoria Luciani:** "Hola Victoria, buen día" (es nueva, más formal). En respuestas, "Listo".
 - **Patricia:** "Hola" a secas. Las facturas van sin texto, solo el adjunto.

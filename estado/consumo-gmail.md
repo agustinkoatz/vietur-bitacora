@@ -20,3 +20,5 @@ Formato: fecha · sesión · cost_usd acumulado · diferencia · contexto used_t
 2026-12-16 · CASILLA · sesión URAhuxH (renovada hoy) · 20,75 · 20,75 (sesión nueva; la vieja cerró en 19,92) · 252.364 · 20 (08:40 a 18:29)
 2026-12-17 · CASILLA (cierre) · sesión uxH · 20,75 · 252.364
 17/12 CASILLA (cierre real al archivar) uxH 23,03 · 273.833 (corrige la línea anterior, sumó el traspaso)
+2026-12-17 · GMAIL · sesión e9SQCS · 177,70 · +32,20 · 327.850
+2026-12-17 · CASILLA · sesión qKQQiv · 20,42 · +22,70 (20,42 de la nueva + 2,28 del cierre de la vieja) · 245.594 · despertadas del vigía hoy: 18 (09:32 a 18:55)
