@@ -4,7 +4,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 
 ## Para la bandeja (juntos, actualizado 08:26)
 ### Vence hoy o mañana
-- Pagos de la Caravana Europamundo: firmar hoy. Naty pasó a Administración las facturas de Zona Norte y Bahía Blanca (hilos 1a2805724b0432b6 y 1a28069b6e27e4b1). Falta la firma de Vanesa.
+- Pagos de la Caravana Europamundo: firmar hoy. Naty pasó a Administración las facturas de Zona Norte y Bahía Blanca (hilos 1a2805724b0432b6 y 1a28069b6e27e4b1). 09:00 Agustín dio OK a Pato en los dos hilos (todos pagos Gira Europamundo 2027, Vanesa en copia).
 - Caravana Europamundo BHI 18/02: el salón respeta el precio cotizado solo hasta mañana 18/12 (hilo 1a27f558d24f821b).
 - Propuesta 2027 a Gustavo Cabral: vence mañana 18/12.
 ### Recibidos importantes que le tocan a Agustín
@@ -12,6 +12,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 2. Presentaciones Europamundo 2027: OK de Juliá en Santa Fe (hilo 1a27a79d750b216c), Piamonte en Córdoba (hilo 1a27f9feaeed1b32) y Brizo en Salta (hilo 1a27f84bc8980515). Falta el OK de VIETUR en los tres.
 3. Cajas de Navidad: falta definir compra y lista final (hilo 1a2805601c6a9aef).
 4. Conciliaciones Macro: Fede responde cuando termine otro tema (hilo 1a27be01190298bd).
+6. Europamundo: TIJE canceló la reserva AO034174, Encantos Asiáticos (ASOCHINA26) del 12/03/2027 (hilo 1a283fbf2b8be87e).
 5. Uri, Ricky Viñas (file 23016): hoy lo hablan por los echeq (hilo 19e88259b96b86ba).
 ### BACKLOG del día y atrasado
 - Pasajes de la Caravana con Naty antes de emitir. FAM China EM 2027 con Lara y Male (8 o 12 días). Reunión con Gustavo Cabral. Propuestas de mailing y newsletters pagos. Minuta Reunión Gerencial (es la Reunión Planificación de las 12 con Vanesa). FUP Tareas Reunión Gerencial Pasada (minuta del 03/12).
@@ -22,3 +23,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 08:26 · Arranque enviado (briefing + arranque). Barrido desde el 16/12 18:29.
 - Archivados y leídos el informe de backup y dos avisos de Trello. Etiquetas Report (prueba de control) y Tour Experto (Special Tours).
 - Tablero: cerrado el FUP viejo de Eli por Traza (sigue el nuevo). Erkitech, próximo FUP el 21/12.
+- 09:32 · Vigía: salieron los Tu día de VENTAS. Agustín dio OK a Administración en los pagos de la Caravana. Europamundo avisa cancelación de una reserva de TIJE a China de marzo.
