@@ -7,7 +7,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - Pagos de la Caravana Europamundo: firmar hoy. Naty pasó a Administración las facturas de Zona Norte y Bahía Blanca (hilos 1a2805724b0432b6 y 1a28069b6e27e4b1). 09:00 Agustín dio OK a Pato en los dos hilos (todos pagos Gira Europamundo 2027, Vanesa en copia).
 - Caravana Europamundo BHI 18/02: el salón respeta el precio cotizado solo hasta mañana 18/12 (hilo 1a27f558d24f821b).
 - Propuesta 2027 a Gustavo Cabral: vence mañana 18/12.
-- Mañana 18/12: reuniones virtuales con Froid (10:00) y Pasaporte Dorado (12:00), agendadas por Eli. Eli ya pasó los mails, falta que Agustín mande las invitaciones con link (hilo 1a2616f6fa2ff673). Los eventos están en el Calendar sin invitados ni Meet.
+- Mañana 18/12: reuniones virtuales con Froid (10:00) y Pasaporte Dorado (12:00), agendadas por Eli. Invitaciones con Meet ya enviadas por Agustín (hilo 1a2616f6fa2ff673).
 ### Recibidos importantes que le tocan a Agustín
 1. Comunidad VIETUR 2027: Alberto pide implementarlo evaluando en conjunto la política de comisiones por potencial del cliente y el régimen de incentivos (hilo 1a27b73535b64b83).
 2. Presentaciones Europamundo 2027: OK de Juliá en Santa Fe (hilo 1a27a79d750b216c), Piamonte en Córdoba (hilo 1a27f9feaeed1b32) y Brizo en Salta (hilo 1a27f84bc8980515). Falta el OK de VIETUR en los tres.
@@ -32,3 +32,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 11:06 · Vigía: Eli confirmó Froid y Pasaporte Dorado para mañana, Agustín dijo que sí y pidió los mails. Te cargué backlog de mandar las invitaciones (hoy) y FUP a Eli para el 18/12. Eventos nuevos en el Calendar.
 - 11:36 · Vigía: Eli pasó los mails de Froid y Pasaporte Dorado, quedan las invitaciones de Agustín. Davetur: envío automático de los jueves, 31 enviados y 0 errores.
 - 12:20 · Pasada: Vanesa canceló la Reunión Planificación de hoy (la serie sigue el 24/12). Caro mandó los bonos con traslados de Mi Gestión 17793 para verificar. Canje Comunidad de SBaridon96 (Set Matero, 88.000 puntos). Carolina reenvió corregidos los ingresos del 16/12. Gabi respondió a Europamundo por los saldos y cerró con TAIAR. Nueva Vista DMC (Grecia) escribió en frío. TIPO DE CAMBIO archivado. Sin borradores, sin repetitivas para reprogramar, sin eventos verdes nuevos.
+- 12:32 · Vigía: Agustín mandó las invitaciones con Meet a Froid y Pasaporte Dorado para mañana, tarea cerrada. Le pasó a Pato un pago (arreglo del teclado de la notebook para Victoria). Vanesa te reenvió un CV para guardar. Calendar: cambios en la serie de una reunión semanal de los jueves, sin impacto en hoy.
