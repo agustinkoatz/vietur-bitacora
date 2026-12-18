@@ -125,7 +125,6 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 - **Circuito:** cada mes lee el informe de proveedores del Drive, le pasa a Agustín por ADA las novedades de NEWTON PM para aprobar y manda un mail HTML por proveedor desde agustin@ (detalle en `dominios/NEWTON_PROV.md`).
 - **Tareas programadas** (en su sesión):
   - "NEWTON PROV · Revisión informe mensual (10 al 15)" · `trig_01ABcwqNS3XsojyaDA6srkZ5` · días 10 al 15 de cada mes, 16:17. Busca el informe que sube Gustavo Cabral; si el 15 no está, avisa por ADA. Con el informe, pide novedades a NEWTON PM y se las pasa a Agustín por ADA. Latido en `estado/latidos/newton-prov.md`. Prompt en `prompts/newton-prov-revision-mensual.md`.
-  - "NEWTON PROV · Revisión extra informe noviembre (16 al 18/12)" · `trig_01ULtCK6YuoWsjxWkZJbSBN8` · 16, 17 y 18/12/2026, 11:17. Temporal: sigue buscando el informe de noviembre de Gustavo; si aparece, sigue el circuito mensual y se borra; el 18 sin informe avisa por ADA y se borra. Orden de Agustín por ADA, 15/12/2026 (decisiones/2026-12-15_1620_newton-prov.md, prompts/newton-prov-revision-extra-2026-11.md).
 - **Flujo:** NEWTON PM le pasa por send_message las novedades generales lanzadas en el mes (nunca algo propio de un proveedor).
 - **Memoria:** `dominios/NEWTON_PROV.md`.
 - **Bitácora:** conectado desde el 07/12/2026 (lee todo; escribe en `decisiones/` y en su copia de `prompts/`).
