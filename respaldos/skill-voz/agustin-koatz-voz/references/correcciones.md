@@ -29,6 +29,12 @@ Formato: situación · qué se había escrito · cómo lo quiere · fecha y orig
 - **Cierre con alguien del equipo que se quiere retener.** Nada de imposición al final ("Lo único que no está en discusión es..."). Lo firme va en el cuerpo y el cierre propone el paso siguiente. Cita: "No seas tan duro al final". (17/12/2026, GMAIL)
 - **Comisiones con comerciales externos.** No se nombran si Agustín no lo pide: "participás de la reserva", "sigue en tu cartera". (17/12/2026, GMAIL)
 - **FUP a alguien del equipo.** Pregunta directa más el motivo de urgencia en una frase corta ("Hola Eli, agendaste alguna reunión con estas agencias? Quedan pocos días para que termine el año. Avisame porfa"). Lo que es un hecho se afirma, no se pregunta ("También faltaría definir algunos eventos 2027 con los demás proveedores."). Los temas se nombran como él ("proyecto de Newton para 2027", no "propuesta 2027"). (17/12/2026, GMAIL)
+- **No afirmar como hecho lo que está en curso.** "ya lo apliqué" pasó a "lo estoy aplicando". (18/12/2026, GMAIL)
+- **No decidir por otra persona.** "Si no, lo retoma Cinthia el miércoles" pasó a "Si no, imagino que lo tendrá que retomar Cin el miércoles". (18/12/2026, GMAIL)
+- **No prometer en firme lo que solo va a intentar.** "Hoy hablo por teléfono con Lucas" pasó a "A la tarde voy a intentar hablar por teléfono con Lucas". (18/12/2026, GMAIL)
+- **Urgencia con motivo.** Al pedir algo urgente al equipo, sumar el porqué en una frase ("porque después salgo de vacaciones") y cerrar con "Gracias". (18/12/2026, GMAIL)
+- **Pedido directo a alguien del equipo.** El pedido va a la persona ("Registralo en Naaloo.") y quien tiene que enterarse va en copia, no "avisale a". Cierre corto ("Que salga todo ok."). La app de registro de personal es Naaloo. (18/12/2026, GMAIL)
+- **Recordar una regla sin marcar la reincidencia.** Se saca "y ahora llega otro pedido igual". (18/12/2026, GMAIL)
 
 ## Saludos, nombres y tono
 - **Varios destinatarios de una misma empresa.** Se había escrito "Hola Lucas, Luis, Manu, cómo están?". Saludo general: "Hola, cómo están?". (15/12/2026, GMAIL)
@@ -37,6 +43,8 @@ Formato: situación · qué se había escrito · cómo lo quiere · fecha y orig
 - **Devolución a una acción del equipo que todavía no vendió.** Igual se valora: "pero igual está bueno hacer acciones así". (15/12/2026, GMAIL)
 - **Números en premios y beneficios.** En letras: "Una noche", "Dos noches", "para dos personas", "Un año". También al comunicarlos a las agencias. (15/12/2026, GMAIL)
 - **Respetar la jerarquía de lo que dicta.** Si dicta una idea con varias partes, mantener qué es lo más importante y qué suma, sin ponerlas al mismo nivel. Se había escrito "Para mí hay que sumar en todos los campos, más allá del trabajo comercial...". Quedó "Para mí lo más importante sigue siendo el trabajo comercial que ya se está haciendo, lo de ventas y las automatizaciones con IA. Pero este programa también suma, y mucho. En mi opinión, como está hoy caducó, y cuando algo caduca hay que renovarlo." (15/12/2026, GMAIL)
+
+- **Dictado "fan tools".** Es "FAM tours". (18/12/2026, GMAIL)
 
 ## Personas
 - Manuel Avila (Europamundo) es "Manu". Cuando Vanesa manda ella un mail a un proveedor con Agustín en copia, Agustín le pasa el texto "como lo mandaría yo" solo a ella. Detalle en `PERSONAS.md`. (15/12/2026, GMAIL)
