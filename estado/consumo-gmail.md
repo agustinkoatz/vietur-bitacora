@@ -23,3 +23,4 @@ Formato: fecha · sesión · cost_usd acumulado · diferencia · contexto used_t
 2026-12-17 · GMAIL · sesión e9SQCS · 177,70 · +32,20 · 327.850
 2026-12-17 · CASILLA · sesión qKQQiv · 20,42 · +22,70 (20,42 de la nueva + 2,28 del cierre de la vieja) · 245.594 · despertadas del vigía hoy: 18 (09:32 a 18:55)
 2026-12-18 · CASILLA (cierre) · sesión KQQiv · 19,42 · 246.203
+2026-12-18 · CASILLA (cierre real al archivar) · sesión KQQiv · 21,54 · 260.665 (corrige la línea anterior, sumó el traspaso)
