@@ -118,20 +118,20 @@
       "por_evento": "CASILLA le pasa los textos de Producto"
     },
     "LINKEDIN": {
-      "sesion": "session_01Pa7M7f7sSUjKEveLDpG6Ao",
+      "sesion": "session_01Pa7M7htxdgcYJrFGmnJH1p",
       "tareas": [
         [
-          "trig_011yFFNVTGUboEsgKvWo5vqw",
+          "trig_015VxLcxAH8ZXfghh96srqMs",
           "lun 9:47",
           "plan"
         ],
         [
-          "trig_013LeGTGdf8X6bMFowZXdMHT",
+          "trig_01Tahs2JVZtk45vWDm2574hb",
           "ma-mi-ju 11:07",
           "publicación"
         ],
         [
-          "trig_01BU1a5KEFsL8ypoKCFpbh13",
+          "trig_01RjyN66G1wEdUj3SPsTUPHR",
           "18/01 9:41",
           "aviso token"
         ]
@@ -148,12 +148,12 @@
       ]
     },
     "REPORTE EM": {
-      "sesion": "session_01Pa7M7iN7GeaRqEvm1b6nBL",
+      "sesion": "session_01Pa7M7gx3Q9XmXx4JmiSMZN",
       "tareas": [],
       "por_evento": "CASILLA le pasa el reporte"
     },
     "EDUVIE": {
-      "sesion": "session_01Pa7M7gxaPZPw6rF3DnVNtV",
+      "sesion": "session_01Pa7M7gpL4BJt1MXSVB5wSq",
       "tareas": [
         [
           "Apps Script (cuenta de Naty)",
@@ -163,7 +163,7 @@
       ]
     },
     "VENTAS": {
-      "sesion": "session_01Pa7M7giud2ZzZRiPExnU1u",
+      "sesion": "session_01Pa7M7grEeAodZjzSpi2Qm5",
       "tareas": [
         [
           "Cloud Scheduler",

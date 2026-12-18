@@ -2,7 +2,7 @@
 
 Registro de todos los agentes de Agustín. Lo mantiene ORQ. Si creás un agente, una tarea programada o cambiás un horario, avisale a ORQ para que lo registre acá.
 
-Última revisión: 16/12/2026 · ORQ (alta de MAILS VIE). Antes: 16/12/2026 · ORQ (aviso de compact de GMAIL). Antes: 15/12/2026 · ORQ (revisión extra temporal de NEWTON PROV, 16 al 18/12). Antes: 11/12/2026 · ORQ (GMAIL partido en GMAIL, mesa de trabajo, y CASILLA, fondo).
+Última revisión: 18/12/2026 · ORQ (VENTAS, EDUVIE, REPORTE EM y LINKEDIN renovadas al 35%). Antes: 16/12/2026 · ORQ (alta de MAILS VIE). Antes: 16/12/2026 · ORQ (aviso de compact de GMAIL). Antes: 15/12/2026 · ORQ (revisión extra temporal de NEWTON PROV, 16 al 18/12). Antes: 11/12/2026 · ORQ (GMAIL partido en GMAIL, mesa de trabajo, y CASILLA, fondo).
 
 ## Nombres (desde el 03/12/2026)
 Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Usar siempre estos nombres. Agustín también dice "Daily Work" o "CEO" (GMAIL), "PM de Newton" (NEWTON PM, así desde el 07/12/2026 para distinguirlo de NEWTON PROV) y "Gerente de Ventas" (VENTAS). Los nombres quedan como están (Agustín, 03/12/2026).
@@ -12,16 +12,16 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 | ORQ | Orquestador | `session_01Pa7M7eehZMCAGajqUgpcYP` |
 | GMAIL | Mesa de trabajo de Agustín: bandeja, ping-pong, borradores y mails a su nombre | `session_01Pa7M7ev4H754wHq9e8SQCS` |
 | CASILLA | Fondo de la casilla: vigía, Arranque, pasadas, FUP y Tablero (no habla con Agustín) | `session_01Pa7M7giKe2xb1catUT47hm` |
-| VENTAS | Gerente de Ventas IA | `session_01Pa7M7giud2ZzZRiPExnU1u` |
+| VENTAS | Gerente de Ventas IA | `session_01Pa7M7grEeAodZjzSpi2Qm5` |
 | NEWTON PM | Newton PM | `session_01Pa7M7gfKom8CBfvmXzybCv` |
 | BRIEFING | Briefing diario | `session_01Pa7M7gHiJ319EMBtzSQ75M` |
 | VIE NEWS | VIE NEWS | `session_01Pa7M7gLunZMuKat5FFgVVh` |
 | PRESUPUESTOS EM | Presupuestos Europamundo (sesión de referencia) | `session_01Pa7M7iZHUiTBACpS1TXn7o` |
-| REPORTE EM | Reporte Ventas Europamundo | `session_01Pa7M7iN7GeaRqEvm1b6nBL` |
+| REPORTE EM | Reporte Ventas Europamundo | `session_01Pa7M7gx3Q9XmXx4JmiSMZN` |
 | MINUTADOR | Minutas de reuniones | `session_01Pa7M7g2Na4ZgaoacJGgF67` |
-| LINKEDIN | LinkedIn personal | `session_01Pa7M7f7sSUjKEveLDpG6Ao` |
+| LINKEDIN | LinkedIn personal | `session_01Pa7M7htxdgcYJrFGmnJH1p` |
 | NEWTON PROV | Proveedores Newton: actualización mensual de Newton a cada proveedor | `session_01Pa7M7i97fwxLBfwMHLkSJh` |
-| EDUVIE | Eduvie: inscripción, invitaciones, recordatorios y certificados de las capacitaciones a agencias | `session_01Pa7M7gxaPZPw6rF3DnVNtV` |
+| EDUVIE | Eduvie: inscripción, invitaciones, recordatorios y certificados de las capacitaciones a agencias | `session_01Pa7M7gpL4BJt1MXSVB5wSq` |
 | TELEGRAM | Cartero: lleva los mensajes de Agustín por el bot ADA al agente que corresponde | `session_01Pa7M7gQU6wXdhxxmAizURz` |
 | MAILS VIE | Lee a pedido de Agustín mails de casillas @vietur.com.ar que no son de ventas, para revisiones de gerencia | `session_01Pa7M7iYqgo2JatVZgNDj6Z` |
 
@@ -65,7 +65,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
   - "ORQ · Renovación de GMAIL (cada 10 días)" · una sola vez, se reprograma sola · próxima lunes 21/12/2026 07:13 (`trig_01V7QxAkgKQHka1KMH1g6uRF`).
   - "ORQ · Revisión mensual del sistema de agentes" · `trig_01Q5E8wBMEJ74g8PGq5AQwcp` · primer día hábil desde el 2 de cada mes, 10:13 (la tarea dispara el 2 y, si no es hábil, se reprograma al siguiente hábil). Consulta a los agentes y le trae a Agustín la lista de cambios para aprobar sí/no. Primera: 04/01/2027.
   - "ORQ · Renovación diaria de CASILLA" · `trig_01NGLGAAacQmcXsWZe77snpL` · L-V 07:43 (ver CASILLA).
-  - Renovaciones aprobadas el 09/12/2026 (una sola vez cada una, `prompts/orq_renovar_sesion.md`): NEWTON PM 14/12 09:13 (`trig_01TrvbZN8ohT6Ht911HaCHAi`), VIE NEWS 21/12 09:13 (`trig_01QCZts6UALT8PH84DeoiRmb`), REPORTE EM y EDUVIE 07/01/2027 10:13 (`trig_0125ibAsFqwf1sY9RhR49WPc`). TELEGRAM, BRIEFING y LINKEDIN renovadas el 10/12/2026; ORQ el 12/12/2026.
+  - Renovaciones aprobadas el 09/12/2026 (una sola vez cada una, `prompts/orq_renovar_sesion.md`): NEWTON PM 14/12 09:13 (`trig_01TrvbZN8ohT6Ht911HaCHAi`), VIE NEWS 21/12 09:13 (`trig_01QCZts6UALT8PH84DeoiRmb`), REPORTE EM y EDUVIE 07/01/2027 10:13 (`trig_0125ibAsFqwf1sY9RhR49WPc`). TELEGRAM y BRIEFING renovadas el 10/12/2026; ORQ el 12/12/2026. VENTAS, EDUVIE, REPORTE EM y LINKEDIN renovadas el 18/12/2026 para que resuman al 35% (decisiones/2026-12-14_2110_orq.md).
 - **Permisos y límites:** presidente del sistema (ver Roles). Escribe en `vietur-bitacora` y cambia horarios, estado y texto de las tareas de todos. Las instrucciones de una tarea atada a otra sesión se las manda al agente para que las aplique desde su sesión.
 
 ### GMAIL · mesa de trabajo de Agustín (desde el 11/12/2026)
@@ -90,7 +90,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 
 ### VENTAS · Gerente de Ventas IA
 - **Qué hace:** lee (solo lectura) las 4 casillas de ventas, clasifica con IA y manda el resumen diario de gestión comercial. Análisis a pedido.
-- **Dónde corre:** sesión `session_01Pa7M7giud2ZzZRiPExnU1u` ("VENTAS") + repo `agustinkoatz/vietur-gerente-ventas` + Google Cloud (proyecto `vietur-gerente-ventas`).
+- **Dónde corre:** sesión `session_01Pa7M7grEeAodZjzSpi2Qm5` ("VENTAS") + repo `agustinkoatz/vietur-gerente-ventas` + Google Cloud (proyecto `vietur-gerente-ventas`).
 - **Tareas programadas:** no son de Claude.
   - Cloud Scheduler `resumen-diario-1830` (L-V 18:30, sin feriados) → Cloud Run job `resumen-diario`. Mail "Resumen de ventas · <día> dd/mm" (viernes: "diario + semanal") solo a agustin@ (Lula estuvo en copia del 30/11 al 01/12/2026; sale el 02/12 y sigue con su mail de las 9:28).
   - Cloud Scheduler `manana-vendedores-0925` (L-V 9:25, sin feriados) → Cloud Run job `manana-vendedores`. Mail "Tu día · <nombre>" a cada vendedor (~9:28), desde el 1/12/2026.
@@ -133,7 +133,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 
 ### EDUVIE
 - **Qué hace:** arma y opera la automatización de los Eduvie (capacitaciones por Zoom a agencias, 50 a 90 inscriptos): Formulario de Google con estética VIE, invitación de calendario con invitados ocultos, recordatorios, encuesta y certificado PDF, todo desde eduvie@ (alias de Naty).
-- **Dónde corre:** sesión `session_01Pa7M7gxaPZPw6rF3DnVNtV` ("EDUVIE", Opus), desde el 07/12/2026. El pedido lo tomó GMAIL (decisiones/2026-12-07_1525_gmail.md).
+- **Dónde corre:** sesión `session_01Pa7M7gpL4BJt1MXSVB5wSq` ("EDUVIE", Opus), desde el 07/12/2026. El pedido lo tomó GMAIL (decisiones/2026-12-07_1525_gmail.md).
 - **En producción desde el 07/12/2026 (~16:40):** proyecto de Apps Script "EDUVIE · Automatización" en la cuenta de Naty (desarrollo@), con disparador propio `tick()` cada 5 minutos. No es una tarea de Claude: no usa el plan, ni sesión, ni conectores. Mails desde eduvie@ ("Enviar como" de Naty); las invitaciones las organiza Naty.
 - **Cómo se usa:** Naty carga una fila en la Hoja "Calendario EDUVIES" (fecha, hora, edición, temática, disertante, link de Zoom). En hasta 5 minutos el script crea formulario, encuesta, planilla de inscriptos y palabra clave, y avisa "Formulario listo" a Naty y a Cinthia. Después: confirmación con invitación (invitados ocultos), recordatorios 24 h y 1 h, encuesta al terminar (abierta 7 días) y certificado PDF si la clave coincide. Errores por mail a agustin@ y estado en la columna M de la Hoja. Detalle en `dominios/EDUVIE.md` y `respaldos/eduvie/INSTALACION.md`.
 - **Tareas programadas de Claude:** ninguna.
@@ -161,7 +161,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 
 ### REPORTE EM · Reporte Ventas Europamundo
 - **Qué hace:** carga el reporte mensual de ventas de Europamundo (plazas y pax por Serie) en la solapa VENTA EUROPAMUNDO de la planilla Numbers, con comparación contra el año anterior.
-- **Dónde corre:** sesión `session_01Pa7M7iN7GeaRqEvm1b6nBL` ("REPORTE EM").
+- **Dónde corre:** sesión `session_01Pa7M7gx3Q9XmXx4JmiSMZN` ("REPORTE EM").
 - **Tareas programadas:** ninguna. Arranca cuando CASILLA detecta el reporte (llega entre el 1 y el 5 de cada mes) y le avisa, o a pedido de Agustín.
 - **Memoria:** `dominios/REPORTE_VENTAS_EUROPAMUNDO.md`.
 - **Bitácora:** conectado desde el 27/11/2026 (lee todo; escribe solo archivos nuevos en `decisiones/`).
@@ -178,11 +178,11 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 
 ### LINKEDIN · LinkedIn personal
 - **Qué hace:** solo posts del LinkedIn personal de Agustín (ideas, redacción, calendario y publicación por la API oficial). Fuera de alcance: bandeja, comentarios, respuestas e invitaciones.
-- **Dónde corre:** sesión `session_01Pa7M7f7sSUjKEveLDpG6Ao` ("LINKEDIN"), repo privado `agustinkoatz/linkedin-agente`, environment propio "linkedin-agente" (`env_01MMkagZjts11LwW2ze1CyvT`).
+- **Dónde corre:** sesión `session_01Pa7M7htxdgcYJrFGmnJH1p` ("LINKEDIN"), repo privado `agustinkoatz/linkedin-agente`, environment propio "linkedin-agente" (`env_01MMkagZjts11LwW2ze1CyvT`).
 - **Tareas programadas** (todas en su sesión):
-  - "LinkedIn · Plan semanal (lunes)" · `trig_011yFFNVTGUboEsgKvWo5vqw` · lunes 9:47. 3 borradores al chat y aviso por ADA. No publica.
-  - "LinkedIn · Publicación (ma-mi-ju)" · `trig_013LeGTGdf8X6bMFowZXdMHT` · ma, mi y ju 11:07. Publica solo lo aprobado; sin OK, avisa por ADA y no publica.
-  - Aviso único de vencimiento del token · `trig_01BU1a5KEFsL8ypoKCFpbh13` · 18/01/2027 9:41.
+  - "LinkedIn · Plan semanal (lunes)" · `trig_015VxLcxAH8ZXfghh96srqMs` · lunes 9:47. 3 borradores al chat y aviso por ADA. No publica.
+  - "LinkedIn · Publicación (ma-mi-ju)" · `trig_01Tahs2JVZtk45vWDm2574hb` · ma, mi y ju 11:07. Publica solo lo aprobado; sin OK, avisa por ADA y no publica.
+  - Aviso único de vencimiento del token · `trig_01RjyN66G1wEdUj3SPsTUPHR` · 18/01/2027 9:41.
 - **Memoria:** `dominios/LINKEDIN.md` y el repo linkedin-agente. Prompts en `prompts/`.
 - **Bitácora:** conectado desde el 29/11/2026 (lee todo; escribe archivos nuevos en `decisiones/` y su copia de `prompts/`).
 - **Límites:** nada se publica sin OK de Agustín para ese post; solo API oficial; nada confidencial ni inventado; no envía mails. Costo estimado ~USD 6 por mes.
