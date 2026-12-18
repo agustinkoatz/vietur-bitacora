@@ -20,7 +20,7 @@ Corre por evento: el procedimiento está en `estado/fase2-textos/VIE_NEWS_por_ev
 - Decidido que no: corrida extra los lunes.
 
 ## Telegram (desde 03/12/2026, informado por VIE NEWS)
-- Los avisos (revisión lista, borrador listo para Producto, corte del 18/12 en trig_01XR3ywVRJyag9YSEX5xYfa9) salen por ADA.
+- Los avisos (revisión lista, borrador listo para Producto) salen por ADA.
 
 ## Desde el 04/12/2026 (reestructuración, orden de Agustín)
 - Roles: ORQ presidente, GMAIL CEO, cada uno de los demás solo su función (AGENTES.md → Roles).

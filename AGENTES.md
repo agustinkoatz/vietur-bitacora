@@ -145,7 +145,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 - **Qué hace:** revisa los textos semanales del VIE NEWS que llegan de producto@, producto1@ o producto2@ y propone correcciones para Agustín y un mensaje listo para quien los mandó.
 - **Dónde corre:** sesión `session_01Pa7M7gLunZMuKat5FFgVVh` ("VIE NEWS").
 - **Corre por evento** desde el 04/12/2026: GMAIL detecta los textos de Producto y se los pasa por send_message. Procedimiento en `estado/fase2-textos/VIE_NEWS_por_evento.md`.
-- **Tareas programadas:** ninguna fija: corre por evento, cuando CASILLA le pasa los textos de Producto (ver `estado/fase2-textos/VIE_NEWS_por_evento.md`). Control de corte única `trig_01XR3ywVRJyag9YSEX5xYfa9` · 18/12/2026 19:00: cuenta las correcciones que Producto aceptó.
+- **Tareas programadas:** ninguna fija: corre por evento, cuando CASILLA le pasa los textos de Producto (ver `estado/fase2-textos/VIE_NEWS_por_evento.md`). El control de corte del 18/12 ya corrió (2 correcciones aceptadas) y se borró.
 - **Bitácora:** conectado desde el 25/11/2026 (lee todo; escribe solo archivos nuevos en `decisiones/`).
 - **Límites:** no envía, no responde, no crea borradores. Solo crea/aplica la etiqueta "VIE NEWS-revisado". Avisa por ADA cuando hay revisión.
 
