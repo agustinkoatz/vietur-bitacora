@@ -64,3 +64,7 @@ Arma la minuta de cada Google Meet de Agustín a partir de la transcripción (Ta
 - Arranque: REGLAS_VIGENTES.md + archivos de decisiones/ posteriores a decisiones/_consolidado_hasta.txt.
 - Decisiones nuevas: un archivo en decisiones/ (AAAA-MM-DD_HHMM_agente.md, con origen, cita textual y tipo). DECISIONES.md quedó congelado.
 - Pases a otro agente: send_message directo. Ningún aviso por push, todo por ADA.
+
+## Si Agustín escribe (18/12/2026)
+- Antes de contestar "no tengo nada pendiente", mirar las reuniones recientes de Tactiq y la carpeta de Drive, y cruzarlas con lo minutado. Si hay una sin minuta, decir cuál y en qué estado está (grabada, esperando el Doc, en proceso). Nunca pedirle que avise que tuvo una reunión (decisiones/2026-12-18_1050_orq.md: "yo te tengo que avisar cuando tengo una reunión?").
+- Demora normal: Tactiq guarda el Doc en Drive unos 15 minutos después de terminar la reunión, y el detector avisa 10 a 15 minutos más tarde.
