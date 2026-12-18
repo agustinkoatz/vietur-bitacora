@@ -2,7 +2,7 @@
 
 El prompt completo está en la tarea programada `trig_01XbFgB57oBhGm7JgNMcDtVK`. La memoria del agente es el Google Doc "Newton | Historial de resúmenes semanales" (`1zr_57QoClJHvNZ9syn2tXRy0QJKRB4nik1gDjIYKX5w`). Acá van las reglas que no están en el prompt o que conviene tener a mano.
 
-Última revisión: 10/12/2026 · ORQ (horas no vuelven, ONVIA proveedor nuevo; consolidación: menciones en Trello, doc-fin.json, mails puntuales por GMAIL).
+Última revisión: 18/12/2026 · ORQ (resumen a Alberto sin preguntar ni recordar). Antes: 10/12/2026 · ORQ (horas no vuelven, ONVIA proveedor nuevo; consolidación: menciones en Trello, doc-fin.json, mails puntuales por GMAIL).
 
 - Objetivo de Agustín: enterarse de cómo viene el desarrollo sin entrar a Trello ni consultarle a Eduardo.
 - Resumen semanal los viernes. Programado a las 17:30, el disparo real cae entre las 17:35 y las 17:40 y el mail llega unos minutos después (antes era jueves). Solo semanal, sin mensual. Mail a agustin@vietur.com.ar.
@@ -31,7 +31,7 @@ El prompt completo está en la tarea programada `trig_01XbFgB57oBhGm7JgNMcDtVK`.
 - Arranque: REGLAS_VIGENTES.md + archivos de decisiones/ posteriores a decisiones/_consolidado_hasta.txt.
 - Decisiones nuevas: un archivo en decisiones/ (AAAA-MM-DD_HHMM_agente.md, con origen, cita textual y tipo). DECISIONES.md quedó congelado.
 - Pases a otro agente: send_message directo. Ningún aviso por push, todo por ADA.
-- Viernes 17:30: resumen a Agustín + borrador para Alberto, con la línea "Sale a Alberto a las 18:30, salvo que me digas que no". Viernes 18:30 (trig_017W5o3QG8JLZ57zGVXaMe4U): manda el borrador salvo veto en estado/newton/veto-AAAA-MM-DD.md (lo crea NEWTON PM si Agustín dice "no a Alberto"). Si el viernes es feriado, el resumen siguiente cubre las dos semanas.
+- Viernes 17:30: resumen a Agustín + borrador para Alberto. Desde el 18/12/2026 no se le pregunta ni se le recuerda nada sobre el envío a Alberto (decisiones/2026-12-18_1755_newton-pm.md). Viernes 18:30 (trig_017W5o3QG8JLZ57zGVXaMe4U): manda el borrador siempre, salvo que Agustín por su cuenta diga "no a Alberto" (NEWTON PM crea estado/newton/veto-AAAA-MM-DD.md). Si el viernes es feriado, el resumen siguiente cubre las dos semanas.
 
 ## Novedades para NEWTON PROV (Agustín, 07/12/2026)
 - Una vez por mes, cuando NEWTON PROV lo pide por send_message, NEWTON PM releva en Trello el mes calendario anterior completo y deja las novedades en `estado/newton-prov/novedades-AAAA-MM.md` (AAAA-MM = mes relevado), con aviso por send_message.

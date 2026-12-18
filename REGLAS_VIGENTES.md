@@ -2,7 +2,7 @@
 
 Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo reglas que rigen hoy, sin historia. Lo ordena ORQ; los demás agentes no lo editan: registran sus decisiones en `decisiones/`.
 
-Última revisión: 17/12/2026 · ORQ (compromisos de Agustín en Enviados a BACKLOG aunque el hilo esté archivado; Reunión Planificación = Reunión Gerencial). Antes: 16/12/2026 · ORQ (sin envíos programados por agentes). Antes: 15/12/2026 · ORQ (ningún mail sin que Agustín vea el texto final; aprender de cada corrección; "gracias" después de "Avisame"). Antes: 14/12/2026 · ORQ (consolidación: "Te cargué FUP/backlog/roadmap"; resumen de ventas nuevo).
+Última revisión: 18/12/2026 · ORQ (resumen a Alberto sale siempre, sin preguntar). Antes: 17/12/2026 · ORQ (compromisos de Agustín en Enviados a BACKLOG aunque el hilo esté archivado; Reunión Planificación = Reunión Gerencial). Antes: 16/12/2026 · ORQ (sin envíos programados por agentes). Antes: 15/12/2026 · ORQ (ningún mail sin que Agustín vea el texto final; aprender de cada corrección; "gracias" después de "Avisame"). Antes: 14/12/2026 · ORQ (consolidación: "Te cargué FUP/backlog/roadmap"; resumen de ventas nuevo).
 
 ## Índice
 - `decisiones/` (una por archivo; `DECISIONES.md` es el histórico hasta el 04/12/2026) · `estado/` (latidos, preguntas, briefing, `mapa.json`) · `AGENTES.md` (cada agente, dónde corre, tareas, permisos) · `PERSONAS.md` (leer antes de escribirle a alguien) · `SISTEMA.md` (herramientas, IDs, vencimientos, feriados, Telegram, plan) · `dominios/` (reglas de cada agente) · `ARCHIVO/` (lo que ya no rige) · `respaldos/` y `prompts/` (copias de código y de prompts).
@@ -46,7 +46,7 @@ Todo agente de Claude de Agustín lee este archivo antes de trabajar. Solo regla
 ## Autorizaciones permanentes
 Lo que no figura acá pide OK de Agustín (Agustín, 04/12/2026). Las condiciones completas de cada una están en el dominio del agente y se cumplen todas.
 - VENTAS: "Tu día" a cada vendedor, de lunes a viernes hábiles, y el "Resumen de ventas" a Agustín (diario solo con casos y semanal del primer día hábil).
-- NEWTON PM: la versión informativa del resumen semanal a Alberto, los viernes, con ventana de veto.
+- NEWTON PM: la versión informativa del resumen semanal a Alberto, los viernes, siempre. No se le pregunta ni se le recuerda a Agustín; solo no sale si él dice "no a Alberto" (18/12/2026).
 - Sheet de Davetur: los mails a clientes de los jueves a las 11:00.
 - ORQ: renovar las sesiones de GMAIL y CASILLA cada 10 días, y cambiar tareas programadas solo con una orden de Agustín registrada.
 - LINKEDIN: publica solo con OK de Agustín por cada post.
