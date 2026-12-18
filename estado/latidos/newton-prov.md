@@ -6,3 +6,4 @@
 - 2026-12-15 16:17 · sin-informe (NOV no está en Drive; último día de revisión, aviso a Agustín por ADA)
 - 2026-12-16 11:21 · sin-informe (revisión extra; NOV todavía no está en Drive)
 - 2026-12-17 11:21 · sin-informe (revisión extra; NOV no está y no hay archivos nuevos en DATOS 2026)
+- 2026-12-18 11:21 · sin-informe (última revisión extra; NOV no está, aviso a Agustín por ADA y tarea extra borrada)
