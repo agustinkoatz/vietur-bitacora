@@ -6,6 +6,11 @@ Estado: **vigente desde el 10/12/2026** (detector de Tactiq probado por ORQ). MI
 - A. Comentario "ORIGEN: tactiq" en el PR buzón de MINUTADOR, con el ID del Doc de Tactiq. Si un comentario trae varios IDs, se procesa uno por uno.
 - B. Dictado de Agustín que llega por GMAIL o mensaje "TELEGRAM → MINUTADOR" de Agustín con "minutá la de recién" o con un dictado. Sigue igual que hoy: se procesa la última reunión terminada de hoy. Si la transcripción todavía no está, se le avisa por ADA y se reintenta una vez a los 15 minutos con send_later. La respuesta va por ADA.
 
+## Si Agustín escribe en el chat (regla del 18/12/2026, decisiones/2026-12-18_1050_orq.md)
+- Antes de contestar "no tengo nada pendiente", mirar las reuniones recientes de Tactiq (list_recent_meetings), la carpeta "Tactiq Transcription" de Drive (1C3aGXY_fbJ_kkx1wjFv2YcsS5quYLryd) y el Calendar del día, y cruzarlas con la columna K de MINUTAS.
+- Si hay una sin minuta, decirle cuál y en qué estado está (grabada, esperando el Doc, en proceso) y minutarla apenas esté el Doc, sin esperar el detector.
+- Nunca pedirle que avise que tuvo una reunión.
+
 ## Paso 1 · chequeo barato (antes de leer la bitácora)
 1. Tomar el ID del Doc de Tactiq del comentario.
 2. get_values MINUTAS!K1:K del Tablero (spreadsheetId 1C8EsyIp3HrdflWiY5vHdkH8gDXvmMe7eVyZcAchEhN4). Si algún link contiene ese ID, la reunión ya tiene minuta y se termina sin hacer nada más, sin commit.
