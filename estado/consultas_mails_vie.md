@@ -8,3 +8,4 @@ Una línea por consulta: fecha · casilla · qué se buscó · para qué. Sin co
 - 16/12/2026 17:40 · desarrollo@vietur.com.ar · registro de auditoría de Gmail del día (CSV que bajó Agustín de la consola) · mismo pedido, veredicto final
 - 16/12/2026 17:32 · gabriela@vietur.com.ar · contactos de IT/soporte de Special Tours (solo direcciones) · pedido de Agustín
 - 18/12 11:20 · todas las casillas @vietur.com.ar (pedidos/buscar_todas.py) · mails que mencionen a una persona (nombre dado por Agustín) · pedido de Agustín por chat
+- 18/12 11:45 · agustin@, desarrollo@, eduvie@, producto@, cinthia@, gabicurto@, administracion2@, administracion1@ (pedidos/buscar_lote.py) · fechas de acuerdo con proveedores por aportes a eventos 2026, para la planilla de aportes · pedido de Agustín por chat
