@@ -93,3 +93,7 @@ Día = contra el 17/12 18:40. CASILLA suma el cierre de la sesión vieja (21,54 
 | TELEGRAM | 5,97 | 0 | 229.540 | 343.000 |
 | REPORTE EM, EDUVIE, PRESUPUESTOS EM | sin cambios | 0 | | |
 Total parcial: ~88,5 (ayer ~85,7). Semana: mar 102,7 · mié 83,4 · jue 85,7 · vie 88,5 parcial. Promedio mié-vie ~86 (−16% vs martes), sin seguir bajando. GMAIL + CASILLA = ~50% del gasto diario.
+
+## 18/12/2026 18:40 ART (cierre del día)
+Cambios desde las 17:02: NEWTON PM 20,77 (+5,6, resúmenes del viernes), ORQ 95,35 (+4,3), MAILS VIE 26,86 (+2,9), CASILLA 24,95 (+1,6). El resto, igual.
+Día completo: CASILLA +26,1 · GMAIL +18,6 · MAILS VIE +17,5 · ORQ +16,6 · NEWTON PM +9,2 · MINUTADOR +7,9 · VENTAS +3,3 · BRIEFING +2,0 · NEWTON PROV +1,6. Total ~103 (jueves ~85,7). Semana: mar 102,7 · mié 83,4 · jue 85,7 · vie ~103. Las tres propuestas de ahorro se rechazaron (decisiones/2026-12-18_1710_orq.md).
