@@ -9,3 +9,4 @@ Una línea por consulta: fecha · casilla · qué se buscó · para qué. Sin co
 - 16/12/2026 17:32 · gabriela@vietur.com.ar · contactos de IT/soporte de Special Tours (solo direcciones) · pedido de Agustín
 - 18/12 11:20 · todas las casillas @vietur.com.ar (pedidos/buscar_todas.py) · mails que mencionen a una persona (nombre dado por Agustín) · pedido de Agustín por chat
 - 18/12 11:45 · agustin@, desarrollo@, eduvie@, producto@, cinthia@, gabicurto@, administracion2@, administracion1@ (pedidos/buscar_lote.py) · fechas de acuerdo con proveedores por aportes a eventos 2026, para la planilla de aportes · pedido de Agustín por chat
+- 18/12 18:46 · ventas@vietur.com.ar (pedidos/buscar_agencia.py, "martesa", 365 días) · historial de Martesa Tours (devolución USD 4.000, file 23613) tras la alerta del resumen 18:30 · pedido de Agustín por chat; log borrado
