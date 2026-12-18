@@ -1,29 +1,31 @@
-# CASILLA · traspaso a la sesión nueva (actualizado jueves 17/12/2026 07:45)
+# CASILLA · traspaso a la sesión nueva (actualizado viernes 18/12/2026 07:45)
 
-Estado al cierre del miércoles 16/12/2026 (último aviso procesado: vigía 18:29 ART). Leer junto con REGLAS_VIGENTES.md, dominios/CASILLA.md, decisiones/ posteriores a _consolidado_hasta.txt y estado/gmail/pendientes-del-dia.md (bloque "Para la bandeja", ítems 1 a 64, y detalle hora por hora del 16/12). GMAIL es la mesa de Agustín; CASILLA hace el fondo (vigía PR #2, Arranque 8:20, pasadas 12:20 y 16:20).
+Estado al cierre del jueves 17/12/2026 (último aviso procesado: vigía 18:55 ART). Leer junto con REGLAS_VIGENTES.md, dominios/CASILLA.md, decisiones/ posteriores a _consolidado_hasta.txt (en especial las de GMAIL del 17/12: 1230, 1231, 1300 y 1640) y estado/gmail/pendientes-del-dia.md (detalle hora por hora del 17/12). GMAIL es la mesa de Agustín. CASILLA hace el fondo: vigía del PR #2, Arranque 8:20 y pasadas 12:20 y 16:20.
 
 ## Sin procesar
-- No llegó ningún aviso del vigía después del de las 18:29 del 16/12. La noche del 16/12 y la madrugada del 17/12 no están barridas. En el Arranque de las 8:20, barrer Gmail, Enviados y Calendar desde el 16/12 18:25.
-- El Arranque del 17/12 todavía no corrió. Las pasadas del 16/12 (12:20 y 16:20) corrieron ok.
+- Después del aviso de las 18:55 del 17/12 no llegó ningún otro. La noche del 17/12 y la madrugada del 18/12 no están barridas. En el Arranque de las 8:20 hay que barrer Gmail, Enviados y Calendar desde el 17/12 18:50.
+- Las pasadas del 17/12 de las 12:20 y las 16:20 corrieron ok, con latido. El Arranque del 18/12 todavía no corrió.
 
 ## Envíos y dudas
-- Ningún envío programado ni borrador de CASILLA. Sin dudas abiertas.
+- CASILLA no tiene envíos programados ni borradores. No hay dudas abiertas.
 
-## Abierto para hoy 17/12
-- Report: el envío pautado sale hoy. Lara aprobó la prueba de control anoche (hilo 1a2805db2c721c15).
-- En la oficina: FAM China EM 2027, 8 o 12 días con Lara y Male (backlog). Pasajes de la Caravana con Naty y Male antes de emitir (backlog). Análisis de competencia de grupales con Vanesa. Coordinar la reunión con Gustavo Cabral (backlog), con la propuesta el 18/12.
-- Comunidad VIETUR 2027: Alberto respondió (FUP en Respondieron). Pide evaluarlo junto con la política de comisiones y los incentivos.
-- Grupo AGIL: cuando llegue el mail de Claudio con la escala 2027, se cumple su FUP y arranca el backlog de revisarla con Alberto y Vanesa.
-- Viernes 18/12 12:30: Meet con Chispa Travel (Lara), agendado por Agustín.
+## Abierto para hoy 18/12
+- Reuniones: Froid 10:00, Facilitatrip 11:00, Pasaporte Dorado 12:00 y Chispa 12:30. Las invitaciones con Meet ya salieron.
+- Gustavo Cabral: se le manda la propuesta 2027 (backlog). Además hay reunión con Gus por Proyecto Newton 2027 el 23/12 a las 15:00, aceptada.
+- FAM China: Male recotiza los aéreos con el itinerario de Lucas recortado y lo ve con Lara (FUP 18/12). La tarea de llamar a Lucas puede haber quedado vieja, porque según el hilo Lucas ya respondió.
+- FUP del 18/12: Naty por Melincué, Fede por Libro Banco y extractos (respondió), y Pato y Gabi por aportes. El de aportes ya se cerró: Gabi compartió la planilla y Agustín le pasó su lista. El nuevo FUP a Gabi es para el 21/12.
+- Tarea de los 18 puntos de Accionables comunicación de grupales: la lleva GMAIL. En el Arranque se pregunta el conteo y GMAIL rueda la fecha. No cerrarla ni sacarla. Los temas sueltos de esa minuta no se recuerdan, porque Agustín los trabaja en su cuaderno.
+- Pendientes que trajo la casilla: Fede pregunta por la factura de Tije por la implementación de B2 de noviembre (hilo 1a27f0fd1d743b90). Monaco Cluster pide que le verifiquen el perfil (hilo 1a285a07106f16b1). Mati mandó las piezas del saludo de Año Nuevo, que Agustín tiene que revisar (hilo 1a280086fa47c120). DigitalOcean empieza a cobrar las copias regionales de snapshots desde el 01/02/2027 (hilo 1a285e0d0a31e304).
 
 ## Tablero
-- Seguimientos tocados el 16/12 registrados en HISTORIAL hasta la fila 237. Último FUP F-095 (fila 96) y último BACKLOG B-113 (fila 114).
-- Desde MINUTA-19 (Carga Automatizada JSON): la carga con IA quedó en el FUP de Edu (21/12). FUP nuevos con Nico: OpenSearch (08/01/2027) y servidor de DigitalOcean (01/02/2027).
+- Lo tocado el 17/12 está en HISTORIAL hasta la fila 264.
+- Último FUP: F-102 (fila 103). Último BACKLOG: B-122 (fila 123).
+- Ojo: GMAIL y CASILLA cargan en paralelo y el 17/12 hubo choques de fila. Antes de escribir una fila nueva, releer las últimas filas y usar append.
 
 ## Notas de trabajo
 - La bandeja no menciona promociones ni newsletters. Lo que vence hoy o mañana va arriba de la bandeja, no a ADA.
-- Escribir la bitácora sin datos de pagos, cuentas ni nombres de terceros: el control de permisos frena esos commits.
-- No anotar opiniones sobre personas del equipo ni roces internos. El control de permisos frenó dos commits el 16/12 por eso. Escribir solo hechos neutros.
+- La bitácora se escribe sin datos de pagos, cuentas, credenciales ni CUIT. Los mails de bienvenida de Newton traen usuario y clave: no copiarlos.
+- No anotar opiniones sobre personas del equipo. Escribir solo hechos neutros.
 
 ---
 
