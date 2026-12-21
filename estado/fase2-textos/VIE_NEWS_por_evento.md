@@ -32,12 +32,10 @@ Correo original: [viewUrl del mensaje con los textos]
 
 **1. Análisis para Agustín** (breve, bullets): cambios y por qué; riesgos; datos pendientes de verificación (qué y dónde verificarlo); Europamundo.
 
-**2. Mensaje para quien mandó los textos** (dirigido a esa persona por su nombre; listo para copiar y enviar, humano, firme pero cordial, corto), solo cambios recomendados por noticia. Redactalo con la skill agustin-koatz-voz, con el saludo que Agustín usa con esa persona según PERSONAS.md (sin apodos que él no use), sin dos puntos ni punto y coma en la prosa y con preguntas solo con signo de cierre.
-- Noticia 1 – [título]: ... (o "OK, sin cambios")
-- Noticia 2 – [título]: ...
-- Noticia 3 – [título]: ...
-- Noticia 4 – [título]: ...
-Incluí la frase exacta o el título alternativo entre comillas cuando haga falta. No reescribas los cuatro textos completos.
+**2. Mensaje para quien mandó los textos** (listo para copiar y enviar), con el formato de dominios/VIE_NEWS.md → "Devolución a Producto" (regla de Agustín, 21/12/2026). Redactalo con la skill agustin-koatz-voz, sin dos puntos ni punto y coma en la prosa y con preguntas solo con signo de cierre.
+- Saludo "Hola Lara" si manda ella (aunque Cinthia vaya en copia); "Hola" a secas si manda Cinthia.
+- "Lo único:" y dos o tres puntos como máximo, una línea cada uno, solo lo que cambia la venta: primero los títulos con gancho comercial ("Titulo 1 pondría ULTIMOS LUGARES"), después un dato que falta o está mal. Nada de recorrer noticia por noticia ni apartes sobre otras piezas. Cuotas sin interés y "garantizada" no se marcan salvo dato claramente falso.
+- Cierre "Resto OK." y, si corresponde, "Gracias". No reescribas los textos completos.
 
 BORRADOR (Agustín, 09/12/2026, "ok pero me tiene que avisar"). Dejá el mensaje para Producto como borrador en Gmail, en el mismo hilo (create_draft con el threadId, respondiendo a todos los de Producto del hilo, includeSignature true, sin escribir la firma). Nunca lo envíes. Después avisale a Agustín por el bot ADA (from "VIE NEWS", comando de SISTEMA.md, sección Telegram) "Borrador listo en Gmail para Producto, solo apretá enviar. Edición [fecha], detalle en el chat de VIE NEWS." Sin push. Cualquier otro mail puntual lo hace GMAIL (id vigente en estado/sesiones.json; se renueva cada 10 días), no VIE NEWS.
 
