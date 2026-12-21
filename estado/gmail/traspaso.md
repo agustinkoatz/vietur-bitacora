@@ -119,4 +119,4 @@ Dato de trabajo pasado por ORQ al abrir la sesión nueva (la GMAIL anterior no p
 - Eli: videollamada Traza (r1408144668355204614)
 - Edu: carga con IA, estado y fecha real antes de la reunión con Gustavo del 23/12 (r4568945517477329669)
 Tablero actualizado con las respuestas a la bandeja del 21/12 (HISTORIAL 328 a 343, nuevo F-118).
-- 21/12 17:00: enviados Naty y Vanesa (notebook), Vanesa (UA), Alberto y Vanesa (B2), Eli (Traza, sin "Un beso"), Edu (IA). Borrador a Uri por turismo religioso (r6874976417787695884) esperando OK.
+- 21/12 17:00: enviados Naty y Vanesa (notebook), Vanesa (UA), Alberto y Vanesa (B2), Eli (Traza, sin "Un beso"), Edu (IA). Uri por turismo religioso enviado (sin "cómo va").
