@@ -43,3 +43,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 16:28 vigía: sin novedades nuevas (hilos y eventos ya procesados en la pasada 16:20 y la auditoría de ORQ).
 - 16:35 (CASILLA) Pedido de ORQ por la decisión 2026-12-21_1640: las tareas de Arranque y de pasadas ya leen prompts/casilla_*.md, así que toman el texto nuevo sin cambios. No se pudo crear la pasada de las 19:10: el control de permisos de la sesión bloqueó crear la tarea programada. Le avisé a ORQ.
 - 16:37 (CASILLA) ORQ creó la pasada de las 19:10 en esta sesión, con el mismo puntero; corre desde hoy.
+- 17:04 vigía: Uri le confirmó a Rolo (Lamroth Hakol) la apertura del grupo Bálticos 08-17/06/2027 (vos en CCO), informativo, queda en Recibidos. Aéreos Caravana: tu "Ok!" a Male cubre el tuyo ya emitido; siguen pendientes Abril y Naty (sin cambios en el Tablero). Calendar: cambió la serie de la reunión semanal con Abril, sin FUP.
