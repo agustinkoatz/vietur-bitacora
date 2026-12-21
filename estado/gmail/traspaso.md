@@ -129,3 +129,4 @@ Tablero actualizado con las respuestas a la bandeja del 21/12 (HISTORIAL 328 a 3
 - Presupuestos de mailing 2027 (pedido de Agustín vía MAILS VIE): 3 borradores en Gmail SIN enviar, esperan su OK. Mensajero (Luz Perez), Dailyweb/HSM (Eliana Magdalena, ya había mandado propuesta el 19/11) y Giganet (Andrés Giudice). El Enviador e Info Hotelera: falta mail comercial. Ladevi y Report no van.
 - 4º borrador de mailing, El Enviador (elenviador.com@gmail.com, contacto que pasó Agustín vía MAILS VIE): también SIN enviar. Solo falta contacto de Info Hotelera.
 - ACTUALIZACIÓN: los 4 mails de presupuesto de mailing (Mensajero, HSM, Giganet, El Enviador) se ENVIARON con OK de Agustín. FUP 28/12 (fecha asumida). Info Hotelera sigue sin contacto.
+- Info Hotelera: descartada por Agustín (21/12, vía MAILS VIE). No armar borrador.
