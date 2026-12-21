@@ -557,8 +557,8 @@ function vigiar_() {
 
   const avisosHoy = p.getProperty('VIGIA_DIA') === hoy ? Number(p.getProperty('VIGIA_AVISOS') || 0) : 0;
   const desdeUltimo = ahora - Number(p.getProperty('VIGIA_ULTIMO_AVISO') || 0);
-  // Mails importantes entrantes: aviso cada 30 minutos como mucho (VIGIA_ENTRE_AVISOS_MIN). Lo enviado y el Calendar viajan con ese aviso.
-  const toca = pend.n.length > 0 && desdeUltimo >= VIGIA_ENTRE_AVISOS_MIN * 60000;
+  // Mails importantes entrantes o lo que mandó Agustín (desde el 21/12/2026): aviso cada 30 minutos como mucho (VIGIA_ENTRE_AVISOS_MIN). El Calendar viaja con ese aviso.
+  const toca = (pend.n.length > 0 || pend.r.length > 0) && desdeUltimo >= VIGIA_ENTRE_AVISOS_MIN * 60000;
   if (!toca || avisosHoy >= VIGIA_MAX_DIA) {
     p.setProperty('VIGIA_PEND', JSON.stringify(pend));
     return;

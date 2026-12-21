@@ -17,8 +17,8 @@ Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciale
 | 10:12 jue | Carga de presupuestos de particulares en el Sheet de Davetur, aviso por ADA | PRESUPUESTOS EM |
 | 11:00 a 11:30 jue | Envío de mails desde ventas@davetur.com.ar (Apps Script) | Sheet de Davetur |
 | 11:07 ma, mi, ju | Publicación de LinkedIn (solo posts aprobados) | LINKEDIN |
-| 12:20 y 16:20 L-V | Pasadas de barrido (lo que mandó Agustín, borradores, agenda, BACKLOG, mails no importantes), sin mails; textos de Producto a VIE NEWS | CASILLA (desde el 11/12/2026; antes una sola de GMAIL a las 14:20) |
-| 8:20 a 19:00 L-V | Vigía de la casilla: despierta a CASILLA por mails importantes (lo enviado y el Calendar viajan con esos avisos) | Script TELEGRAM · ADA → CASILLA |
+| 12:20, 16:20 y 19:10 L-V | Pasadas de barrido (lo que mandó Agustín, borradores, agenda, BACKLOG, mails no importantes), sin mails; textos de Producto a VIE NEWS | CASILLA (desde el 11/12/2026; antes una sola de GMAIL a las 14:20) |
+| 8:20 a 19:00 L-V | Vigía de la casilla: despierta a CASILLA por mails importantes y por lo que manda Agustín (desde el 21/12/2026; el Calendar viaja con esos avisos) | Script TELEGRAM · ADA → CASILLA |
 | 8:00 a 22:00 L-V | Detector de Tactiq: despierta a MINUTADOR cuando hay una transcripción nueva | Script TELEGRAM · ADA → MINUTADOR |
 | 17:30 vie | Resumen de Newton a Agustín y borrador para Alberto | NEWTON PM |
 | 10:41 L-V | Avisa por ADA si alguien le preguntó algo a Agustín en Trello y lleva más de 48 h sin respuesta | NEWTON PM |
@@ -153,7 +153,7 @@ VIETUR es mayorista B2B y no le vende al público. Los particulares que cotizan 
 ### Detector de Tactiq (MINUTADOR por evento, desde el 10/12/2026)
 - El mismo script mira la carpeta "Tactiq Transcription" de Drive (solo lectura) L-V de 8:00 a 22:00, cada 5 minutos. Cuando un Doc nuevo lleva 10 minutos sin cambios (la reunión terminó), deja en el PR buzón `agustinkoatz/vietur-bitacora#3` un comentario "ORIGEN: tactiq" con el ID del Doc, sin contenido. La sesión MINUTADOR está suscrita a ese PR y minuta esa reunión. La primera corrida marca como vistos los Docs que ya estaban. Un Doc queda como visto recién cuando el aviso salió bien; si falla, reintenta cada 5 minutos y avisa por ADA en el primer error y cada 24 seguidos ("TACTIQ: ..."), con el error en Ejecuciones (16/12/2026). Para probar a mano: función `probarTactiq`.
 - MINUTADOR ya no tiene revisiones programadas (detector probado el 10/12/2026). "minutá la de recién" por ADA sigue igual. La lista de reuniones sin minuta de la sección AYER del Arranque la arma CASILLA desde el Calendar y la pestaña MINUTAS.
-- Lo que el vigía no ve (borradores, agenda, Tablero, mails no importantes) lo barren las pasadas de CASILLA de las 12:20 y 16:20 (desde el 11/12/2026). Su salud la controla ORQ en la consolidación de las 19:37.
+- Lo que el vigía no ve (borradores, agenda, Tablero, mails no importantes) lo barren las pasadas de CASILLA de las 12:20, 16:20 y 19:10 (la de 19:10 desde el 21/12/2026). Desde el 21/12/2026 lo ENVIADO por Agustín también despierta a CASILLA, con el mismo tope de un aviso cada 30 minutos (`decisiones/2026-12-21_1640_orq.md`). Su salud la controla ORQ en la consolidación de las 19:37.
 - No mira fines de semana ni de noche (lo cubre el Arranque). No sabe de feriados: ese día CASILLA ignora los avisos. Si falla 3 veces seguidas, avisa por ADA ("VIGÍA: ...").
 - Cuando CASILLA se renueva, la sesión vieja se desuscribe del PR #2 y la nueva se suscribe.
 

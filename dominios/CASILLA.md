@@ -6,7 +6,7 @@ Agente de fondo de la casilla de Agustín (agustin@vietur.com.ar), desde el 11/1
 
 ## Qué hace
 - Lo despierta el vigía (PR buzón #2) con los mails importantes que entran. Procesa en silencio: FUP, Tablero, HISTORIAL, etiquetas, archivo con lista cerrada.
-- Tareas: Arranque 8:20 (manda el mail BRIEFING + ARRANQUE DEL DÍA), pasadas 12:20 y 16:20 (lo enviado por Agustín, borradores, agenda, recurrentes de BACKLOG, mails no importantes).
+- Tareas: Arranque 8:20 (manda el mail BRIEFING + ARRANQUE DEL DÍA), pasadas 12:20, 16:20 y 19:10 (lo enviado por Agustín, borradores, agenda, recurrentes de BACKLOG, mails no importantes).
 - Recibe el briefing de BRIEFING, los accionables de MINUTADOR (los carga en el Tablero) y ejecuta los envíos programados que Agustín aprobó.
 - Pasa a REPORTE EM el reporte de Europamundo y a VIE NEWS los textos de Producto.
 - Deja en estado/gmail/pendientes-del-dia.md todo lo que GMAIL tiene que mostrar en la próxima "bandeja".
