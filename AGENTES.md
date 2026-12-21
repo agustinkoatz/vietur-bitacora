@@ -207,6 +207,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 - "SKILL DE REDACCIÓN AK" (`session_01Pa7M7j6DKwDYBhcHx765QF`): armó la skill `agustin-koatz-voz`, que ya está activa en la cuenta. Archivada el 25/11/2026 con OK de Agustín.
 - "GMAIL AGENT" (`session_01Pa7M7ecfGShHe2Fa2hUt58`): archivada, reemplazada por GMAIL.
 - Asistente de la app de Claude ("Project coordinator", `session_01Pa7M7eo8ZBYryuiW2ovxwY`): lo activó Agustín desde el iPhone el 10/12/2026 y lo usa desde el celular. Tiene dos tareas propias, "Morning brief" (`trig_01WE7e5JcGZ7dTLkZoWTAjk6`, 8:28 todos los días) y "Heartbeat" (`trig_018HFXk1waTwrMu9LXRKiqFm`, 5 veces por día). No es parte del sistema de agentes: ORQ no lo toca ni lo controla (Agustín, 12/12/2026: "dejalo, lo uso desde el celu").
+- Tarea "Alerta lunes Traza YCIX" (`trig_01HRZxM5ztcBbbsKckRUfEwo`, lunes 08:39, sesión nueva en cada corrida, conector Gmail): le manda a Agustín el recordatorio de subir a Traza los dos listados semanales de YCIX. Pedida por Agustín (14/12/2026). Sin latido; se controla con el last_run.
 
 ## Cómo registrar un agente nuevo
 

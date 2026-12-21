@@ -36,6 +36,9 @@ Formato: situación · qué se había escrito · cómo lo quiere · fecha y orig
 - **Pedido directo a alguien del equipo.** El pedido va a la persona ("Registralo en Naaloo.") y quien tiene que enterarse va en copia, no "avisale a". Cierre corto ("Que salga todo ok."). La app de registro de personal es Naaloo. (18/12/2026, GMAIL)
 - **Recordar una regla sin marcar la reincidencia.** Se saca "y ahora llega otro pedido igual". (18/12/2026, GMAIL)
 
+- **No abrir puertas que él no ofreció.** Al marcar un límite (solo el pool de Europamundo puede hacer campaña pública) se sacó "pero me encantaría que veamos juntos qué sí podemos hacer". El párrafo cierra en el límite. (21/12/2026, GMAIL, caso a caso)
+- **Cómo se presenta VIETUR a un proveedor.** En un pedido de presupuesto se sacó "vendemos únicamente a través de agencias de viajes" y quedó "Somos un operador mayorista". En otro mail del mismo día "trabaja solo con agencias de viajes" sí quedó. Caso a caso. (21/12/2026, GMAIL)
+
 ## Devoluciones del VIE NEWS
 - Dos o tres puntos como máximo, una línea cada uno, arrancando por los títulos con gancho comercial; sin apartes sobre otras piezas; "Hola Lara" si manda ella. Cuotas sin interés y "garantizada" no se marcan. Modelo: "Lo único: / Titulo 1 pondría ULTIMOS LUGARES / Titulo 4 pondría TARIFAS CONGELADAS / Resto OK." (21/12/2026, VIE NEWS)
 
@@ -48,6 +51,10 @@ Formato: situación · qué se había escrito · cómo lo quiere · fecha y orig
 - **Respetar la jerarquía de lo que dicta.** Si dicta una idea con varias partes, mantener qué es lo más importante y qué suma, sin ponerlas al mismo nivel. Se había escrito "Para mí hay que sumar en todos los campos, más allá del trabajo comercial...". Quedó "Para mí lo más importante sigue siendo el trabajo comercial que ya se está haciendo, lo de ventas y las automatizaciones con IA. Pero este programa también suma, y mucho. En mi opinión, como está hoy caducó, y cuando algo caduca hay que renovarlo." (15/12/2026, GMAIL)
 
 - **Dictado "fan tools".** Es "FAM tours". (18/12/2026, GMAIL)
+
+- **Pedido firme a alguien del equipo.** En el FUP a Eli por Traza se sacó el "Un beso" final: cierra con "Avisame qué día te queda bien." (21/12/2026, GMAIL, se le preguntó si es regla)
+- **Si la acaba de ver.** Si Agustín vio o habló con la persona ese mismo día, el saludo va sin "cómo estás" ni "cómo va": "Hola Uri" a secas. (21/12/2026, GMAIL)
+- **LinkedIn, remates y cierres.** Sin frases cortas de remate ("Eso explica casi todo.", "Para mí eso cambia todo."). No todo post cierra nombrando a VIETUR: puede cerrar con su postura. Cierre de Newton: "Para eso justamente existe Newton". Atribuciones de fuentes caso a caso; "Un ejemplo de esto." en vez de "X lo mostró con un ejemplo". Sin dos puntos aunque el texto lo haya editado él. (21/12/2026, LINKEDIN)
 
 ## Personas
 - Manuel Avila (Europamundo) es "Manu". Cuando Vanesa manda ella un mail a un proveedor con Agustín en copia, Agustín le pasa el texto "como lo mandaría yo" solo a ella. Detalle en `PERSONAS.md`. (15/12/2026, GMAIL)
