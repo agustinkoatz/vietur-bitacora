@@ -10,7 +10,7 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 | Nombre | Agente | Sesión |
 |---|---|---|
 | ORQ | Orquestador | `session_01Pa7M7eehZMCAGajqUgpcYP` |
-| GMAIL | Mesa de trabajo de Agustín: bandeja, ping-pong, borradores y mails a su nombre | `session_01Pa7M7ev4H754wHq9e8SQCS` |
+| GMAIL | Mesa de trabajo de Agustín: bandeja, ping-pong, borradores y mails a su nombre | `session_01Pa7M7goc9ZXTh2mCJa2o7V` |
 | CASILLA | Fondo de la casilla: vigía, Arranque, pasadas, FUP y Tablero (no habla con Agustín) | `session_01Pa7M7giKe2xb1catUT47hm` |
 | VENTAS | Gerente de Ventas IA | `session_01Pa7M7grEeAodZjzSpi2Qm5` |
 | NEWTON PM | Newton PM | `session_01Pa7M7gfKom8CBfvmXzybCv` |
@@ -62,7 +62,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
   - "ORQ · Consolidación diaria de la bitácora" · `trig_01PzreCS4qRyNCJ37FZP17C6` · L-V 19:37. Primero controla los latidos del día (avisa por ADA solo lo que falte o falló) y la salud del vigía de la casilla (desde el 09/12/2026), después pasa las decisiones/ nuevas a reglas y dominios. Los viernes termina con el respaldo en Drive.
   - "ORQ · Aviso de compact de GMAIL" · `trig_01BKVs8CJKhy6vB7T9P1pjGA` · L-V 12:57, sesión nueva en cada disparo y sin conectores. Si GMAIL pasa los 200k de contexto, le avisa a Agustín por ADA que le mande /compact. Tiene el id de GMAIL escrito en el prompt: al renovar GMAIL, actualizarlo (decisiones/2026-12-16_0945_orq.md).
   - "ORQ · Control semanal de agentes (domingo)" · `trig_01Vp9rDQzp9uRQha4H4iE3qp` · domingos 14:53. Compara las tareas reales contra este archivo y revisa latidos de la semana; resultado por chat y ADA.
-  - "ORQ · Renovación de GMAIL (cada 10 días)" · una sola vez, se reprograma sola · próxima lunes 21/12/2026 07:13 (`trig_01V7QxAkgKQHka1KMH1g6uRF`).
+  - "ORQ · Renovación de GMAIL (cada 10 días)" · una sola vez, se reprograma sola · próxima jueves 31/12/2026 07:13 (última: 21/12) (`trig_01V7QxAkgKQHka1KMH1g6uRF`).
   - "ORQ · Revisión mensual del sistema de agentes" · `trig_01Q5E8wBMEJ74g8PGq5AQwcp` · primer día hábil desde el 2 de cada mes, 10:13 (la tarea dispara el 2 y, si no es hábil, se reprograma al siguiente hábil). Consulta a los agentes y le trae a Agustín la lista de cambios para aprobar sí/no. Primera: 04/01/2027.
   - "ORQ · Renovación diaria de CASILLA" · `trig_01NGLGAAacQmcXsWZe77snpL` · L-V 07:43 (ver CASILLA).
   - Renovaciones aprobadas el 09/12/2026 (una sola vez cada una, `prompts/orq_renovar_sesion.md`): NEWTON PM 14/12 09:13 (`trig_01TrvbZN8ohT6Ht911HaCHAi`), VIE NEWS 21/12 09:13 (`trig_01QCZts6UALT8PH84DeoiRmb`), REPORTE EM y EDUVIE 07/01/2027 10:13 (`trig_0125ibAsFqwf1sY9RhR49WPc`). TELEGRAM y BRIEFING renovadas el 10/12/2026; ORQ el 12/12/2026. VENTAS, EDUVIE, REPORTE EM y LINKEDIN renovadas el 18/12/2026 para que resuman al 35% (decisiones/2026-12-14_2110_orq.md).
@@ -70,7 +70,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 
 ### GMAIL · mesa de trabajo de Agustín (desde el 11/12/2026)
 - **Qué hace:** es el chat donde Agustín trabaja sus mails: "bandeja" (lista numerada en vivo), ping-pong, borradores y mails a su nombre (con su OK), "anotá"/"BACKLOG:" que llegan por ADA, respuestas a "Te esperan". No tiene tareas programadas ni lo despierta el vigía (decisiones/2026-12-10_1730_orq.md).
-- **Dónde corre:** sesión `session_01Pa7M7ev4H754wHq9e8SQCS` ("GMAIL", desde el 11/12/2026). Reemplazó a `session_01Pa7M7h6GVyJzXSH4xeCxoC` (GMAIL 04/12 al 10/12, archivada el 11/12). Traspaso en `estado/gmail/traspaso.md`.
+- **Dónde corre:** sesión `session_01Pa7M7goc9ZXTh2mCJa2o7V` ("GMAIL", desde el 11/12/2026). Reemplazó a `session_01Pa7M7h6GVyJzXSH4xeCxoC` (GMAIL 04/12 al 10/12, archivada el 11/12). Traspaso en `estado/gmail/traspaso.md`.
 - **Renovación:** cada 10 días a las 07:13 la hace ORQ (`trig_01V7QxAkgKQHka1KMH1g6uRF`, próxima lunes 21/12/2026). Procedimiento en `prompts/orq_renovacion_gmail.md`. Id vigente en `estado/sesiones.json`.
 - **Memoria:** `dominios/GMAIL.md` ("Dos chats", "Bandeja", "Pingpong", "Envíos a pedido" y las secciones de criterio). Repo `vietur-bitacora` (lee todo; escribe en `decisiones/` y `estado/`).
 - **Nunca:** mandar un mail sin el OK de Agustín (salvo texto dictado literal con "mandalo así"), archivar mails del equipo, tocar Google Tasks.
