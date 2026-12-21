@@ -15,7 +15,7 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 | VENTAS | Gerente de Ventas IA | `session_01Pa7M7grEeAodZjzSpi2Qm5` |
 | NEWTON PM | Newton PM | `session_01Pa7M7gfKom8CBfvmXzybCv` |
 | BRIEFING | Briefing diario | `session_01Pa7M7gHiJ319EMBtzSQ75M` |
-| VIE NEWS | VIE NEWS | `session_01Pa7M7gLunZMuKat5FFgVVh` |
+| VIE NEWS | VIE NEWS | `session_01Pa7M7j2gFkpDz3M2PWVJPP` |
 | PRESUPUESTOS EM | Presupuestos Europamundo (sesión de referencia) | `session_01Pa7M7iZHUiTBACpS1TXn7o` |
 | REPORTE EM | Reporte Ventas Europamundo | `session_01Pa7M7gx3Q9XmXx4JmiSMZN` |
 | MINUTADOR | Minutas de reuniones | `session_01Pa7M7g2Na4ZgaoacJGgF67` |
@@ -143,7 +143,7 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 
 ### VIE NEWS
 - **Qué hace:** revisa los textos semanales del VIE NEWS que llegan de producto@, producto1@ o producto2@ y propone correcciones para Agustín y un mensaje listo para quien los mandó.
-- **Dónde corre:** sesión `session_01Pa7M7gLunZMuKat5FFgVVh` ("VIE NEWS").
+- **Dónde corre:** sesión `session_01Pa7M7j2gFkpDz3M2PWVJPP` ("VIE NEWS").
 - **Corre por evento** desde el 04/12/2026: GMAIL detecta los textos de Producto y se los pasa por send_message. Procedimiento en `estado/fase2-textos/VIE_NEWS_por_evento.md`.
 - **Tareas programadas:** ninguna fija: corre por evento, cuando CASILLA le pasa los textos de Producto (ver `estado/fase2-textos/VIE_NEWS_por_evento.md`). El control de corte del 18/12 ya corrió (2 correcciones aceptadas) y se borró.
 - **Bitácora:** conectado desde el 25/11/2026 (lee todo; escribe solo archivos nuevos en `decisiones/`).
