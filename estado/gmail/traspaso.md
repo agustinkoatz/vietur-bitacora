@@ -112,10 +112,11 @@ Dato de trabajo pasado por ORQ al abrir la sesión nueva (la GMAIL anterior no p
 - El ID nuevo de REPORTE EM (session_01Pa7M7gx3Q9XmXx4JmiSMZN) ya rige en los prompts de CASILLA (decisiones/2026-12-18_2010_casilla.md).
 
 ### 21/12 tarde · borradores esperando OK de Agustín
-- Vanesa: aéreos Caravana pendientes (r2230521219722316792)
+- Vanesa: aéreos Caravana pendientes (r2230521219722316792) · lo manda Agustín, queda en borradores
 - Naty: notebook Abril (r-7327981497565215983) · Vanesa: notebook Abril (r8178379278694244649)
 - Vanesa: acuerdo UA para firmar (r2447944926916846654)
 - Alberto y Vanesa: factura B2 Tije (r7424202425763679962)
 - Eli: videollamada Traza (r1408144668355204614)
 - Edu: carga con IA, estado y fecha real antes de la reunión con Gustavo del 23/12 (r4568945517477329669)
 Tablero actualizado con las respuestas a la bandeja del 21/12 (HISTORIAL 328 a 343, nuevo F-118).
+- 21/12 17:00: enviados Naty y Vanesa (notebook), Vanesa (UA), Alberto y Vanesa (B2), Eli (Traza, sin "Un beso"), Edu (IA). Borrador a Uri por turismo religioso (r6874976417787695884) esperando OK.
