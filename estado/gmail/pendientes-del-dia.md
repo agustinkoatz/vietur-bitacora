@@ -4,7 +4,6 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 
 ## Para la bandeja (juntos, actualizado 08:26)
 ### Vence hoy o mañana
-- Aéreos Caravana pendientes de tu OK a Male: Abril Salta-Tucumán 10-12/02 (ARS 354.696,80, la reserva se cae el 22/12 a las 03:31 si no se emite) y Naty Corrientes por Resistencia 25/02 (ARS 167.696). El tuyo a Neuquén ya quedó emitido (ARS 346.431,80). https://mail.google.com/mail/?authuser=agustin@vietur.com.ar#all/1a299e3af0beeed8
 - Hoy 21/12: paro de la CGT de 10 a 14, sin vuelos en esa franja y bancos de 13 a 17 en el AMBA.
 - Difusión por WhatsApp: hoy 11:00 Cupos Verano Brasil 2027 (historia) y 14:00 SG Medio Oriente. Mañana 11:00 SG Sueños de China y Japón y 14:00 Flexi Europa. El celular de difusión quedó apagado en el escritorio de Lara.
 ### Recibidos importantes que le tocan a Agustín
@@ -44,3 +43,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 16:35 (CASILLA) Pedido de ORQ por la decisión 2026-12-21_1640: las tareas de Arranque y de pasadas ya leen prompts/casilla_*.md, así que toman el texto nuevo sin cambios. No se pudo crear la pasada de las 19:10: el control de permisos de la sesión bloqueó crear la tarea programada. Le avisé a ORQ.
 - 16:37 (CASILLA) ORQ creó la pasada de las 19:10 en esta sesión, con el mismo puntero; corre desde hoy.
 - 17:04 vigía: Uri le confirmó a Rolo (Lamroth Hakol) la apertura del grupo Bálticos 08-17/06/2027 (vos en CCO), informativo, queda en Recibidos. Aéreos Caravana: tu "Ok!" a Male cubre el tuyo ya emitido; siguen pendientes Abril y Naty (sin cambios en el Tablero). Calendar: cambió la serie de la reunión semanal con Abril, sin FUP.
+- 17:36 vigía: cerrado el FUP de los aéreos de la Caravana. Male emitió los 3 (el tuyo, Abril y Naty), mandó los tickets y están en el file 24428. Corrige lo anotado a las 17:04: tu "Ok!" era para los tres. Saqué el aviso de vencimiento.
