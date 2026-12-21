@@ -90,3 +90,23 @@ Dato de trabajo pasado por ORQ al abrir la sesión nueva (la GMAIL anterior no p
 ### Notas
 - update_draft pierde la firma: crear uno nuevo con firma y borrar el viejo.
 - Ningún mail sale sin OK sobre el texto final.
+
+---
+
+## CASILLA · traspaso del fondo (renovación 21/12/2026)
+
+### Estado
+- Última pasada: viernes 18/12 a las 16:20, ok, con latido. Vigías procesadas hasta la de las 18:41 del 18/12, todo commiteado y subido. El lunes 21/12 todavía no corrió el Arranque de las 8:20.
+- Tablero: los últimos IDs que cargó CASILLA son F-116 y B-128. GMAIL también carga, así que hay que releer las últimas filas antes de crear.
+
+### Abierto para el Arranque del lunes
+- La sección AYER cubre el viernes 18/12. Reuniones sin minuta: "Vietur & Chispa" (15:00) quedó DESESTIMADA por Agustín, no se lista (decisiones/2026-12-18_1624_casilla.md). Cruzar las demás de ese día con la pestaña MINUTAS: Froid, Facilitatrip y Pasaporte Dorado.
+- Pedido de Naty sin respuesta de Agustín: si hay en la oficina una PC para Abril, para Traza (hilo 1a28b0b68e69918b, en Recibidos).
+- Caso del día de Ventas del 18/12: Martesa Tours (lo sigue Lula).
+- Universal Assistance: el 18/12 Agustín le dio el OK a Jessica para mandarle el contrato a Vanesa a firmar. Hoy chequear que lo firmó.
+- Reuniones de hoy cargadas: "Vietur x Portus" 11:00 con Eli y Naty (va 3 de 4 de las agencias BHI) y "Reu Aportes Proveedores 2027" 11:30 con Naty y Administración (sumar la columna Tipo de cambio que pidió Vanesa).
+- Grupo Mujeres: Lara dejó un master con IB y UX para ajustar el miércoles con Cin. Mundimaroc todavía no contestó si el liberado va en base single.
+- Civitatis: el 18/12 Gabi le reclamó a Tatiana los USD 150. FUP el 23/12.
+
+### Nada pendiente de enviar ni dudas sin registrar.
+- El ID nuevo de REPORTE EM (session_01Pa7M7gx3Q9XmXx4JmiSMZN) ya rige en los prompts de CASILLA (decisiones/2026-12-18_2010_casilla.md).
