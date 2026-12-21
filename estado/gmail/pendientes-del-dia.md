@@ -23,3 +23,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - Tablero: ORBIS marcado como respondieron. Te cargué backlog: notebook para Abril con Vanesa y temas administrativos con Naty, ambos hoy 21/12.
 - Alerta de Google Workspace del 19/12 por posible suplantación de nombre "Vietur" (hilo 1a28f6f46625f452). Sin acción, va en el Arranque.
 - 09:04 · Vigía: Rubén (Taurus) mandó saludo de Felices Fiestas con imagen, informativo, sin acción (hilo 1a2987c61a4d2fa8).
+- 09:34 · Vigía: salieron los Tu día de VENTAS (Lula, Maribel, Aixa, Nicolás). Lula respondió con aviso automático de día off, vuelve mañana 22/12 (hilo 1a2989377975ce4f). Civitatis (Tatiana) confirmó que cargan los USD 150 de la presentación CABA al wallet, lo lleva Gabi (hilo 1a28afb2db4e8d5d). Armenia Holidays invita a reunirse en FITUR 2027, a producto@ e info@ (hilo 1a2988a29c64894a). Erkitech mandó saludo de fiestas, informativo.
