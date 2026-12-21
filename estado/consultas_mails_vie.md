@@ -11,3 +11,5 @@ Una línea por consulta: fecha · casilla · qué se buscó · para qué. Sin co
 - 18/12 11:45 · agustin@, desarrollo@, eduvie@, producto@, cinthia@, gabicurto@, administracion2@, administracion1@ (pedidos/buscar_lote.py) · fechas de acuerdo con proveedores por aportes a eventos 2026, para la planilla de aportes · pedido de Agustín por chat
 - 18/12 18:46 · ventas@vietur.com.ar (pedidos/buscar_agencia.py, "martesa", 365 días) · historial de Martesa Tours (devolución USD 4.000, file 23613) tras la alerta del resumen 18:30 · pedido de Agustín por chat; log borrado
 - 21/12 12:40 · administracion1@vietur.com.ar (pedidos/buscar_agencia.py "splendid" y pedidos/hilos_adjuntos.py, hilos de pagos/saldos desde 2024 con adjuntos) · estado de cuenta con Splendid Travel · pedido de Agustín por chat; logs borrados
+
+- 21/12/2026 · agustin@ · pedido de Agustín (servicios de envío pagos que usan los competidores) · pedidos/remitentes_masivos.py, "category:promotions newer_than:30d", solo encabezados (1.281 mensajes) + Gmail MCP (hilos con Ladevi, Rèport, Mensajero) · logs de las corridas 50899261312 y 50899190757 borrados.
