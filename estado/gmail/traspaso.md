@@ -126,3 +126,4 @@ Tablero actualizado con las respuestas a la bandeja del 21/12 (HISTORIAL 328 a 3
 - Facilitatrip: Agustín ya le dio su postura a Alberto y Vanesa (prefiere desarrollo propio). Ahora definen ellos, FUP 23/12 (fecha asumida).
 - GSA del interior UA: rodado a 22/12. Eli BHI agencias: cerrado (hizo 3, alcanza). Eli: queda solo el FUP por Traza, miércoles 23/12.
 - Naty "Equipo comercial - Varios comentarios": respondido por Agustín en otro mail con copia a Gabi Curto.
+- Presupuestos de mailing 2027 (pedido de Agustín vía MAILS VIE): 3 borradores en Gmail SIN enviar, esperan su OK. Mensajero (Luz Perez), Dailyweb/HSM (Eliana Magdalena, ya había mandado propuesta el 19/11) y Giganet (Andrés Giudice). El Enviador e Info Hotelera: falta mail comercial. Ladevi y Report no van.
