@@ -27,3 +27,4 @@ Formato: fecha · sesión · cost_usd acumulado · diferencia · contexto used_t
 2026-12-18 · GMAIL · sesión e9SQCS · 196,28 · +18,58 · 340.796
 2026-12-18 · CASILLA · sesión hT47hm (renovada hoy) · 26,82 · +27,94 (26,82 de la nueva + 1,12 del cierre de la vieja) · 290.000 aprox · despertadas del vigía hoy: 20 (08:50 a 18:41)
 2026-12-21 · GMAIL (cierre) · sesión 8SQCS · cost_usd final 200,03 · used_tokens 136.870
+2026-12-21 · CASILLA (cierre) · sesión UT47hm · cost_usd final 28,47 · used_tokens 316.675
