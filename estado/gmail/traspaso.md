@@ -58,3 +58,35 @@ Leer junto con REGLAS_VIGENTES.md, dominios/GMAIL.md y decisiones/ posteriores a
 - Lo resuelto desde este chat se archiva y se marca leído apenas sale, salvo que en el hilo quede algo de Agustín o que diga "dejalo".
 - vcrupnicoff@vietur.com.ar es alias de Vanesa.
 - Mensajes por Telegram: responder por ADA apenas llegan.
+
+---
+
+## GMAIL · traspaso de la mesa (renovación 21/12/2026)
+
+Dato de trabajo pasado por ORQ al abrir la sesión nueva (la GMAIL anterior no pudo subirlo).
+
+### Borradores para aprobar
+- Ninguno.
+
+### Bandeja
+- Pipeline (Sebastián Briones), hilo "Evaluacion de ORBIS": propone verse el mié 20/01 16:00 o el vie 22/01 10:00. Va unido al FUP de ORBIS, no como entrada nueva.
+- Europamundo avisa cierre de oficinas 24 y 25/12 (informativo).
+- Informe diario de backup: no se trae.
+- Factura Piamonte La Plata: Agustín la dejó en Recibidos a propósito, no tocar.
+
+### Abierto
+- Lucas Ozuna (FAM China EM 2027) no contestó el WhatsApp del 18/12. Hoy recordarle llamarlo o reescribirle. Con el itinerario cerrado, Lara corta la tierra y Male cotiza aéreos.
+- Universal Assistance: el 18/12 Agustín le dio OK a Jessica para mandarle el contrato a Vanesa a firmar. Hoy chequear que le llegó y lo firmó.
+- Aéreos caros de la Caravana Europamundo: Agustín los ve hoy con Vanesa y le da OK o cambio a Male.
+- Factura de Tije por B2 noviembre: mail del 18/12 a Vanesa y Alberto, espera su opinión y cómo planteárselo a Lucas Klenk. FUP hoy.
+- Cele (Mupu, Málaga, Outlet): Agustín le pregunta en persona hoy. El borrador se borró por pedido suyo, no volver a proponerlo.
+- Accionables de grupales (18 puntos): preguntar cada día hábil cuántos avanzó (18/12: 0 de 18) y rodar la fecha.
+- Lunes cargado: proponer repartir parte en martes y miércoles, una sola vez, si sale.
+
+### Hoy en el Tablero (21/12)
+- Reunión 11:30 con Naty y Gabi (aportes de proveedores 2027), difusión de WhatsApp lunes y martes a primera hora, Grupo AGIL (escala de incentivo 2027 con Alberto y Vanesa), Facilitatrip, conciliaciones con IA, comisiones Comunidad 2027, emisión Grupo Nico Galer, actualizar TRAZA, Rodrigo Rotunno y los FUPs que vencen hoy.
+- CASILLA también carga en el Tablero: releer las últimas filas antes de agregar.
+
+### Notas
+- update_draft pierde la firma: crear uno nuevo con firma y borrar el viejo.
+- Ningún mail sale sin OK sobre el texto final.
