@@ -36,6 +36,9 @@ Formato: situación · qué se había escrito · cómo lo quiere · fecha y orig
 - **Pedido directo a alguien del equipo.** El pedido va a la persona ("Registralo en Naaloo.") y quien tiene que enterarse va en copia, no "avisale a". Cierre corto ("Que salga todo ok."). La app de registro de personal es Naaloo. (18/12/2026, GMAIL)
 - **Recordar una regla sin marcar la reincidencia.** Se saca "y ahora llega otro pedido igual". (18/12/2026, GMAIL)
 
+## Devoluciones del VIE NEWS
+- Dos o tres puntos como máximo, una línea cada uno, arrancando por los títulos con gancho comercial; sin apartes sobre otras piezas; "Hola Lara" si manda ella. Cuotas sin interés y "garantizada" no se marcan. Modelo: "Lo único: / Titulo 1 pondría ULTIMOS LUGARES / Titulo 4 pondría TARIFAS CONGELADAS / Resto OK." (21/12/2026, VIE NEWS)
+
 ## Saludos, nombres y tono
 - **Varios destinatarios de una misma empresa.** Se había escrito "Hola Lucas, Luis, Manu, cómo están?". Saludo general: "Hola, cómo están?". (15/12/2026, GMAIL)
 - **Nombre de eventos.** Con el destino concreto. El evento con Trópicos es "de Japón", no "de Oriente". (15/12/2026, GMAIL)
