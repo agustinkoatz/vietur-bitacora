@@ -12,6 +12,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 3. Aviso automático: listado de agencias de YCIX sin actualizar desde el 07/12 (hilo 1a2934e205bf0a1f).
 4. Universal Assistance: chequear que Vanesa haya firmado el acuerdo (hilo 1a2854fee054d86a).
 5. Factura de Tije por B2 de noviembre: Vanesa y Alberto ya opinaron, falta que Agustín lo dé por cerrado (hilo 1a288f683cdac1f2).
+6. Fede (Administración): por la factura de Benteveo, AC pide las horas mensuales por proyecto (Nueva Web y Newton). Ezequiel dice 140 horas entre los dos y que Agustín tiene el desglose. Pregunta si tiene esa distribución (hilo 1a298d6fcb0be51b).
 ### BACKLOG del día y atrasado
 - Actualizar TRAZA (lunes). 18 puntos de Accionables grupales (0 de 18 el viernes). Lucas Ozuna por FAM China. Difusión WhatsApp. Facilitatrip segunda reunión. Conciliaciones con IA. Comunidad VIETUR 2027 escalas. Aéreos caros de la Caravana con Vanesa. Reunión de aportes 11:30. Emisión Grupo Nico Galer. Rodrigo Rotunno. Grupo AGIL (unificado con el FUP). Notebook para Abril con Vanesa (nuevo). Temas administrativos y organizativos con Naty (nuevo, fecha asumida).
 ### FUP de hoy o vencidos
@@ -25,3 +26,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 09:04 · Vigía: Rubén (Taurus) mandó saludo de Felices Fiestas con imagen, informativo, sin acción (hilo 1a2987c61a4d2fa8).
 - 09:34 · Vigía: salieron los Tu día de VENTAS (Lula, Maribel, Aixa, Nicolás). Lula respondió con aviso automático de día off, vuelve mañana 22/12 (hilo 1a2989377975ce4f). Civitatis (Tatiana) confirmó que cargan los USD 150 de la presentación CABA al wallet, lo lleva Gabi (hilo 1a28afb2db4e8d5d). Armenia Holidays invita a reunirse en FITUR 2027, a producto@ e info@ (hilo 1a2988a29c64894a). Erkitech mandó saludo de fiestas, informativo.
 - 10:04 · Vigía: Luis da Piedade (Europamundo) mandó la nota de abono de los aportes 2026 y después la factura corregida (la primera tenía fecha 22/12). FUP marcado como respondieron, falta que Agustín o Gabi confirmen importes (hilo 1a27ae249985c0ee). Se registró en Newton Juan José Veneroso de Preferentia Travel (mail de bienvenida, sin copiar datos de acceso).
+- 10:43 · Vigía: Agustín le agradeció a Luis da Piedade la factura corregida, FUP de aportes Europamundo cerrado. Fede pregunta por el desglose de horas de Benteveo entre Nueva Web y Newton, sumado a recibidos importantes (hilo 1a298d6fcb0be51b).
