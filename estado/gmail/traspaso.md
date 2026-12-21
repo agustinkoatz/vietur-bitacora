@@ -120,3 +120,9 @@ Dato de trabajo pasado por ORQ al abrir la sesión nueva (la GMAIL anterior no p
 - Edu: carga con IA, estado y fecha real antes de la reunión con Gustavo del 23/12 (r4568945517477329669)
 Tablero actualizado con las respuestas a la bandeja del 21/12 (HISTORIAL 328 a 343, nuevo F-118).
 - 21/12 17:00: enviados Naty y Vanesa (notebook), Vanesa (UA), Alberto y Vanesa (B2), Eli (Traza, sin "Un beso"), Edu (IA). Uri por turismo religioso enviado (sin "cómo va").
+
+### 21/12 cierre del día (respuestas a "quedó algo para hoy?")
+- Llamada a Lucas Ozuna por FAM China EM: en pausa hasta que conteste Zhou Fan (Fantástica China). Fecha atada al FUP de Zhou (28/12).
+- Facilitatrip: Agustín ya le dio su postura a Alberto y Vanesa (prefiere desarrollo propio). Ahora definen ellos, FUP 23/12 (fecha asumida).
+- GSA del interior UA: rodado a 22/12. Eli BHI agencias: cerrado (hizo 3, alcanza). Eli: queda solo el FUP por Traza, miércoles 23/12.
+- Naty "Equipo comercial - Varios comentarios": respondido por Agustín en otro mail con copia a Gabi Curto.
