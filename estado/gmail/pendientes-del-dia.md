@@ -2,11 +2,11 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 17:50)
+## Para la bandeja (juntos, actualizado 18:09)
 Agustín respondió la bandeja a las 11:46 (ver traspaso.md). Queda solo lo que sigue abierto.
 ### Vence hoy o mañana
 - Mañana 23/12, Te cargué backlog: agendar la reunión con los comerciales para explicarles la Comunidad VIETUR 2027, ya definida. Falta día, hora e invitados.
-- Mañana 23/12, Te cargué backlog: responderle a Naty por la planilla de Acciones 2027 (hilo 1a29f7c2797ab65d).
+- Mañana 23/12, Te cargué backlog: revisar con Naty la planilla de Acciones 2027. Hoy le respondiste "Sii dale" y falta fijar si es mañana o la primera semana de enero (hilo 1a29f7c2797ab65d).
 - Mañana 23/12, Te cargué backlog: mandarle a Eli (BHI) todos los canjes juntos, se lo prometiste hoy 12:19 (hilo 1a27a4586b23c092).
 - Mañana 23/12: respuesta de Alberto y Vanesa por Facilitatrip y si se ven el jueves 24/12 a la mañana (hilo 1a2994a5d4f64588). Vuelve Cin, preguntar avance de los 18 puntos de grupales. Naty por Turespaña y DET.
 - Mañana 23/12: armar con Cin el master de Juntas a Marruecos 2027 (AMO VIAJAR). Se lo confirmaste hoy a Male, y después va la propuesta a la agencia. Male ya pasó los aéreos de noviembre (03/11 al 14/11/2027, 16 lugares). IB USD 1.306 neto, vence el jueves 24/12, sin liberado. UX USD 1.311 neto, vence el 30/12, 1 liberado cada 15 que paga impuestos (aprox USD 170) y cancelación sin gastos hasta el 02/09/2027. Prorrateando el lugar 16, IB queda en unos USD 1.393, así que esta vez conviene UX. Las cotizaciones de octubre ya vencieron, si esa fecha sigue en pie hay que pedirle a Male que recotice (hilo 1a24115ec1c25c12).
@@ -15,10 +15,11 @@ Agustín respondió la bandeja a las 11:46 (ver traspaso.md). Queda solo lo que 
 2. Llegó la cotización de Report para el mailing: $115.000 + IVA por envío, solo en packs. El de 12 sale $1.586.310 final y el de 20 $2.504.700 final (calculado con el 5% y 10% de descuento y el 21% de IVA), a usar en 12 meses. Por 12 envíos es más caro que HSM ($720.000 con IVA) y El Enviador ($985.000). No pasó cantidad de contactos, aperturas, reporte ni forma de pago. La pauta anual la recotiza en febrero, los precios de ahora no se mantienen (hilo 1a29e5d6103f227c).
 3. GSA del interior: Majo (UA) te pasó contactos, los teléfonos están en el mail. Cuyo, Gastón Benavides, que también te puede orientar por el NOA. NEA, Rocío Alvidez, comercial de UA (no hay GSA en esa plaza). Para el NOA no tiene a quién recomendarte. Te toca escribirles (hilo 1a2197d229511202).
 4. Llegó la cotización de Ladevi para el mailing, solo en packs. Pago adelantado, 9 envíos $2.537.739, 12 $3.195.672 y 26 $6.516.666, más IVA. Con cheques sale más caro (9 en 3 de $873.828, 12 en 4 de $883.964,50, 26 en 8 de $908.668, más IVA). Es la más cara hasta ahora, unos $266.000 por envío en el de 12 contra $109.000 de Report, los dos sin IVA. Escribió "IVA 2.5%", conviene confirmar la alícuota. Mitad de la base es interior, entrega reporte de Google Analytics y no dio promedio de aperturas ni clics. Patricia ofrece una llamada corta para explicarte las cantidades (hilo 1a275a386c2060c0).
+5. Mensajero no cotiza el mailing: no vende paquetes solo de envíos y no le aprobaron un plan a medida por 2 por mes. Luz lo revisaría si se suman banners o un aviso en la revista. Falta solo Giganet (hilo 1a29a765d5229fa4).
 ### Duda para preguntarle
 - Ninguna.
 ### En espera, sin nada que hacer
-- 28/12: FAM China (Miguel, Amparo y Zhou Fan), mailing 2027 (faltan los precios de Mensajero, que contestó hoy y Agustín ya le aclaró el plazo, y Giganet, avisarle a Agustín cuando llegue cada cotización), Uri por la base de contactos de Turismo Religioso (AICA no tiene la guía digital, sigue con el Padre y le pidió a AICA una propuesta económica por envíos a su base, fecha asumida), Cele, Eli por Traza (contestó que ve cuándo puede hacerlo sola, no propuso día, le insististe hoy; fecha asumida).
+- 28/12: FAM China (Miguel, Amparo y Zhou Fan), mailing 2027 (falta solo Giganet, avisarle a Agustín cuando llegue), Uri por la base de contactos de Turismo Religioso (AICA no tiene la guía digital, sigue con el Padre y le pidió a AICA una propuesta económica por envíos a su base, fecha asumida), Cele, Eli por Traza (contestó que ve cuándo puede hacerlo sola, no propuso día, le insististe hoy; fecha asumida).
 - 04/01: propuesta completa de ORBIS (hilo 1a1f459c8c2fdf4e). Reunión el 20/01 16 hs, Pabellón 12, Stand 12E03.
 
 ## 22/12/2026
@@ -44,3 +45,4 @@ Agustín respondió la bandeja a las 11:46 (ver traspaso.md). Queda solo lo que 
 - 17:05 · Vigía: Mensajero contestó sin precios (no vende envíos sueltos, base de 113 mil contactos entre Argentina y la región) y Agustín le respondió a las 16:59 que serían unos 2 por mes en 6 meses. Sigue en espera al 28/12. Vanesa reenvió otra gift card y Agustín ya archivó todas, salen de la bandeja.
 - 17:35 · Vigía: Grupo GEA mandó el listado actualizado de agencias (alta GF Travel de Córdoba, bajas Diamante Viajes y Vía Roly, cambios de datos en Cum Laude y Kaitur). Circular periódica, etiquetada, queda en la bandeja de entrada, sin acción cargada.
 - 17:50 · Aviso de GMAIL: Agustín cerró en el chat los avisos de Google de emergencias.vietur, los canjes de Dcarnevale59 (ya en su planilla), Tierra Santa y la paridad euro dólar de Uri. Salen de la bandeja y no se vuelven a traer. La Comunidad 2027 quedó definida, entran para mañana la reunión con los comerciales y la respuesta a Naty.
+- 18:07 · Vigía: Mensajero avisó que no cotiza envíos solos, a la bandeja, falta solo Giganet. Agustín le respondió "Sii dale" a Naty por la planilla de Acciones 2027, sin fecha elegida, queda la revisión para mañana (fecha asumida). iWeb (Tranett), venta en frío, sin acción.
