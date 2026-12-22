@@ -30,3 +30,4 @@ Formato: fecha · sesión · cost_usd acumulado · diferencia · contexto used_t
 2026-12-21 · CASILLA (cierre) · sesión UT47hm · cost_usd final 28,47 · used_tokens 316.675
 2026-12-21 · GMAIL · sesión Ja2o7V (renovada hoy) · 19,16 · +19,16 (sesión nueva) · 251.281
 2026-12-21 · CASILLA · sesión upm5H6 (renovada hoy) · 21,79 · +21,79 (sesión nueva) · 166.734 · despertadas del vigía hoy: 19 (09:04 a 18:37)
+2026-12-22 · CASILLA (cierre) · sesión upm5H6 · cost_usd final 21,79 · used_tokens 166.734
