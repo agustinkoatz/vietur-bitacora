@@ -125,3 +125,7 @@ Tablero actualizado con las respuestas a la bandeja del 21/12 (HISTORIAL 328 a 3
 - Corrientes: Naty es de VIETUR, falta el OK de las otras empresas. Agustín no tiene que hacer nada.
 - Tablero al día. Mailing: Agustín arma su cuadro comparativo, solo avisarle cuando llegue cada cotización.
 - Estadísticas de noviembre de Newton y el news de funciones nuevas (hilo 1a2984252386ac17): descartado y archivado. Agustín lo sigue por otro lado. No traerlo en bandeja ni Arranque, ni preguntarle.
+
+## 22/12/2026 17:40 · Navidad
+- 90 borradores "Feliz Navidad" creados en Gmail, SIN enviar. Salen el 23/12 a las 08:06 desde esta sesión (recordatorio trig_01WhWkyAbhM1q19xP62APmFg). OK de Agustín en `decisiones/2026-12-22_1740_gmail.md`. Antes de mandar, revisar Enviados para no duplicar; después, rebotes y avisarle.
+- Faltan los mails de 6 personas: Ciro (Emirates), Pablo Tortosa Rivas, Gonzalo Yrurtia, Claudia Gonzalez (Ladevi), Laura (Jumping), Matias Dwek (GEA).
