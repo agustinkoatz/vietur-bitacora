@@ -55,6 +55,8 @@ Formato: situación · qué se había escrito · cómo lo quiere · fecha y orig
 - **Pedido firme a alguien del equipo.** En el FUP a Eli por Traza se sacó el "Un beso" final: cierra con "Avisame qué día te queda bien." (21/12/2026, GMAIL, se le preguntó si es regla)
 - **Si la acaba de ver.** Si Agustín vio o habló con la persona ese mismo día, el saludo va sin "cómo estás" ni "cómo va": "Hola Uri" a secas. (21/12/2026, GMAIL)
 - **LinkedIn, remates y cierres.** Sin frases cortas de remate ("Eso explica casi todo.", "Para mí eso cambia todo."). No todo post cierra nombrando a VIETUR: puede cerrar con su postura. Cierre de Newton: "Para eso justamente existe Newton". Atribuciones de fuentes caso a caso; "Un ejemplo de esto." en vez de "X lo mostró con un ejemplo". Sin dos puntos aunque el texto lo haya editado él. (21/12/2026, LINKEDIN)
+- **Dos mails casi iguales a la misma persona.** Si alguien está en copia de dos mails parecidos, variar al menos el cierre. Y entrar directo: "Elegimos el circuito..." en vez de "Realmente nos gusta mucho el circuito...". (22/12/2026, GMAIL, caso a caso)
+- **Seguimiento corto.** No repetir lo que el otro ya sabe por el mismo hilo: "Pudiste averiguar algo de los GSA?" en vez de "...de los GSA para Cuyo, NOA y NEA?". (22/12/2026, GMAIL)
 
 ## Personas
 - Manuel Avila (Europamundo) es "Manu". Cuando Vanesa manda ella un mail a un proveedor con Agustín en copia, Agustín le pasa el texto "como lo mandaría yo" solo a ella. Detalle en `PERSONAS.md`. (15/12/2026, GMAIL)

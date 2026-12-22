@@ -31,3 +31,5 @@ Formato: fecha · sesión · cost_usd acumulado · diferencia · contexto used_t
 2026-12-21 · GMAIL · sesión Ja2o7V (renovada hoy) · 19,16 · +19,16 (sesión nueva) · 251.281
 2026-12-21 · CASILLA · sesión upm5H6 (renovada hoy) · 21,79 · +21,79 (sesión nueva) · 166.734 · despertadas del vigía hoy: 19 (09:04 a 18:37)
 2026-12-22 · CASILLA (cierre) · sesión upm5H6 · cost_usd final 23,00 · used_tokens 182.639
+2026-12-22 · GMAIL · sesión Ja2o7V · 53,71 · +34,55 · 132.496
+2026-12-22 · CASILLA · sesión DtR183 (renovada hoy) · 26,30 · +26,30 (sesión nueva) · 300.083 · despertadas del vigía hoy: 18 (09:30 a 18:39)
