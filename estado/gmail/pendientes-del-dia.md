@@ -26,3 +26,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - Tablero: Zhou Fan y Facilitatrip a respondieron, precios de El Enviador en notas. Sin repetitivas para mover, sin borradores, sin eventos verdes.
 - Etiquetas puestas: Fantástica China, El Enviador, Orbis, Facilita Trip y FYA Tour. Archivado y leído el informe de backup (0 archivos subidos).
 - Mi Gestión 17925: Agustín ya le pidió la factura del saldo a Sandra, resuelto de su lado. Cabify, Raya Cash y Texas BBQ, ventas en frío sin acción.
+- 09:30 · Vigía: salieron los Tu día de VENTAS (Lula, Maribel, Aixa, Nicolás). Sin acción.
