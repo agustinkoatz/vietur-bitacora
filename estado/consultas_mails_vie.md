@@ -13,3 +13,4 @@ Una línea por consulta: fecha · casilla · qué se buscó · para qué. Sin co
 - 21/12 12:40 · administracion1@vietur.com.ar (pedidos/buscar_agencia.py "splendid" y pedidos/hilos_adjuntos.py, hilos de pagos/saldos desde 2024 con adjuntos) · estado de cuenta con Splendid Travel · pedido de Agustín por chat; logs borrados
 
 - 21/12/2026 · agustin@ · pedido de Agustín (servicios de envío pagos que usan los competidores) · pedidos/remitentes_masivos.py, "category:promotions newer_than:30d", solo encabezados (1.281 mensajes) + Gmail MCP (hilos con Ladevi, Rèport, Mensajero) · logs de las corridas 50899261312 y 50899190757 borrados.
+- 22/12/2026 · vanesac@ · pedido de Agustín (dirección de Lola de Europamundo) · pedidos/direcciones_dominio.py europamundo.com "Lola newer_than:2y", sin texto de mails · log de la corrida 51070482480 borrado.
