@@ -2,7 +2,7 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 16:35)
+## Para la bandeja (juntos, actualizado 17:07)
 Agustín respondió la bandeja a las 11:46 (ver traspaso.md). Queda solo lo que sigue abierto.
 ### Vence hoy o mañana
 - Hoy 22/12 a la tarde: definir con Vanesa la Comunidad VIETUR 2027, con la política de comisiones por escalas como base (hilo 1a27b73535b64b83).
@@ -18,11 +18,10 @@ Agustín respondió la bandeja a las 11:46 (ver traspaso.md). Queda solo lo que 
 6. Uri te avisa que el grupo Tierra Santa (30/10 al 08/11/2027, 15 lugares por Iberia) ya está cargado en YCIX y falta sacarlo a la venta con publicidad. Se cancela sin gastos hasta el 15/01/2027 (hilo 1a29e5c5318fb2f0).
 7. Uri les sugiere a vos y a Vanesa revisar los precios de las grupales por la paridad euro dólar. Dice que en la charla de Europamundo de hoy hablaron de 1,07 y de un descuento para los mercados que venden en dólares. Adjuntó la placa (hilo 1a29e955f7d3564f).
 8. Llegó la cotización de Ladevi para el mailing, solo en packs. Pago adelantado, 9 envíos $2.537.739, 12 $3.195.672 y 26 $6.516.666, más IVA. Con cheques sale más caro (9 en 3 de $873.828, 12 en 4 de $883.964,50, 26 en 8 de $908.668, más IVA). Es la más cara hasta ahora, unos $266.000 por envío en el de 12 contra $109.000 de Report, los dos sin IVA. Escribió "IVA 2.5%", conviene confirmar la alícuota. Mitad de la base es interior, entrega reporte de Google Analytics y no dio promedio de aperturas ni clics. Patricia ofrece una llamada corta para explicarte las cantidades (hilo 1a275a386c2060c0).
-9. Vanesa te reenvió hoy, entre las 16:04 y las 16:31, 9 gift cards virtuales de Pago24 que le fue pasando Sheila entre enero y noviembre. No aclara para qué, así que conviene preguntarle si son para usar (por ejemplo en la compra de premios de mañana) o de referencia para la Comunidad 2027. Traen los datos completos de las tarjetas, no reenviarlos (primer hilo 1a29f24c9a57bdd7, el último 1a29f3d0f918809c).
 ### Duda para preguntarle
 - Ninguna.
 ### En espera, sin nada que hacer
-- 28/12: FAM China (Miguel, Amparo y Zhou Fan), mailing 2027 (faltan Mensajero y Giganet, avisarle a Agustín cuando llegue cada cotización), Uri por la base de contactos de Turismo Religioso (AICA no tiene la guía digital, sigue con el Padre y le pidió a AICA una propuesta económica por envíos a su base, fecha asumida), Cele, Eli por Traza (contestó que ve cuándo puede hacerlo sola, no propuso día, le insististe hoy; fecha asumida).
+- 28/12: FAM China (Miguel, Amparo y Zhou Fan), mailing 2027 (faltan los precios de Mensajero, que contestó hoy y Agustín ya le aclaró el plazo, y Giganet, avisarle a Agustín cuando llegue cada cotización), Uri por la base de contactos de Turismo Religioso (AICA no tiene la guía digital, sigue con el Padre y le pidió a AICA una propuesta económica por envíos a su base, fecha asumida), Cele, Eli por Traza (contestó que ve cuándo puede hacerlo sola, no propuso día, le insististe hoy; fecha asumida).
 - 04/01: propuesta completa de ORBIS (hilo 1a1f459c8c2fdf4e). Reunión el 20/01 16 hs, Pabellón 12, Stand 12E03.
 
 ## 22/12/2026
@@ -45,3 +44,4 @@ Agustín respondió la bandeja a las 11:46 (ver traspaso.md). Queda solo lo que 
 - 16:01 · Vigía: Agustín le confirmó a Male que mañana arma el master de Marruecos con Cin (ya estaba en el backlog del 23/12) y le explicó a Eli que la Comunidad se muestra desde el usuario testing, sale de la bandeja. Lo de Gustavo es del tema descartado, sin acción.
 - 16:21 · Pasada: barrido desde las 12:20. Lo nuevo fue la gift card que reenvió Vanesa. Mapa Group saludó por las fiestas, Naty mandó a Piamonte la factura y retención de La Plata (Agustín en copia) y la gestión 17720 cerró con un gracias, sin acción. Agustín ya abrió y archivó las cotizaciones de Report y Ladevi. Marruecos quedó en una sola tarea (había dos iguales). Sin borradores, sin eventos verdes, sin repetitivas para mover, sin no leídos archivados con etiqueta ni hilos de Tip Travel en Principal.
 - 16:33 · Vigía: Vanesa reenvió 8 gift cards más de Pago24 (9 en total), juntas en un solo punto de la bandeja. Montos y datos de las tarjetas no se copian. Respuesta automática de Nites a Newton, sin acción.
+- 17:05 · Vigía: Mensajero contestó sin precios (no vende envíos sueltos, base de 113 mil contactos entre Argentina y la región) y Agustín le respondió a las 16:59 que serían unos 2 por mes en 6 meses. Sigue en espera al 28/12. Vanesa reenvió otra gift card y Agustín ya archivó todas, salen de la bandeja.
