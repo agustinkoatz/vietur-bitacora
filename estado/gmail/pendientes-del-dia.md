@@ -2,7 +2,7 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 17:07)
+## Para la bandeja (juntos, actualizado 17:38)
 Agustín respondió la bandeja a las 11:46 (ver traspaso.md). Queda solo lo que sigue abierto.
 ### Vence hoy o mañana
 - Hoy 22/12 a la tarde: definir con Vanesa la Comunidad VIETUR 2027, con la política de comisiones por escalas como base (hilo 1a27b73535b64b83).
@@ -45,3 +45,4 @@ Agustín respondió la bandeja a las 11:46 (ver traspaso.md). Queda solo lo que 
 - 16:21 · Pasada: barrido desde las 12:20. Lo nuevo fue la gift card que reenvió Vanesa. Mapa Group saludó por las fiestas, Naty mandó a Piamonte la factura y retención de La Plata (Agustín en copia) y la gestión 17720 cerró con un gracias, sin acción. Agustín ya abrió y archivó las cotizaciones de Report y Ladevi. Marruecos quedó en una sola tarea (había dos iguales). Sin borradores, sin eventos verdes, sin repetitivas para mover, sin no leídos archivados con etiqueta ni hilos de Tip Travel en Principal.
 - 16:33 · Vigía: Vanesa reenvió 8 gift cards más de Pago24 (9 en total), juntas en un solo punto de la bandeja. Montos y datos de las tarjetas no se copian. Respuesta automática de Nites a Newton, sin acción.
 - 17:05 · Vigía: Mensajero contestó sin precios (no vende envíos sueltos, base de 113 mil contactos entre Argentina y la región) y Agustín le respondió a las 16:59 que serían unos 2 por mes en 6 meses. Sigue en espera al 28/12. Vanesa reenvió otra gift card y Agustín ya archivó todas, salen de la bandeja.
+- 17:35 · Vigía: Grupo GEA mandó el listado actualizado de agencias (alta GF Travel de Córdoba, bajas Diamante Viajes y Vía Roly, cambios de datos en Cum Laude y Kaitur). Circular periódica, etiquetada, queda en la bandeja de entrada, sin acción cargada.
