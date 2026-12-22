@@ -2,7 +2,7 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 18:42)
+## Para la bandeja (juntos, actualizado 19:12)
 Agustín respondió la bandeja a las 11:46 (ver traspaso.md). Queda solo lo que sigue abierto.
 ### Vence hoy o mañana
 - Mañana 23/12, Te cargué backlog: agendar la reunión con los comerciales para explicarles la Comunidad VIETUR 2027, ya definida. Falta día, hora e invitados.
@@ -47,3 +47,4 @@ Agustín respondió la bandeja a las 11:46 (ver traspaso.md). Queda solo lo que 
 - 17:50 · Aviso de GMAIL: Agustín cerró en el chat los avisos de Google de emergencias.vietur, los canjes de Dcarnevale59 (ya en su planilla), Tierra Santa y la paridad euro dólar de Uri. Salen de la bandeja y no se vuelven a traer. La Comunidad 2027 quedó definida, entran para mañana la reunión con los comerciales y la respuesta a Naty.
 - 18:07 · Vigía: Mensajero avisó que no cotiza envíos solos, a la bandeja, falta solo Giganet. Agustín le respondió "Sii dale" a Naty por la planilla de Acciones 2027, sin fecha elegida, queda la revisión para mañana (fecha asumida). iWeb (Tranett), venta en frío, sin acción.
 - 18:39 · Vigía: Vanesa reenvió dos avisos de firma de Universal Assistance. El acuerdo 2026 ya figura firmado por todas las partes, y a las 18:16 le llegó a ella un segundo documento para firmar, la aceptación del acuerdo. El tema ya estaba cerrado, los dos hilos están etiquetados y archivados, sin acción de Agustín.
+- 19:12 · Pasada: barrido desde las 16:20, sin novedades fuera de lo que ya trajo el vigía. Agustín archivó el listado de Grupo GEA. Salió el mail de VENTAS con 3 casos para Agustín (dueño VENTAS). Los únicos borradores son los de Feliz Navidad, que salen mañana con su OK. Agenda sin cambios, sin eventos verdes, sin repetitivas para mover, sin no leídos archivados con etiqueta ni hilos de Tip Travel en Principal.
