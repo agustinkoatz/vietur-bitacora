@@ -2,14 +2,14 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 11:06)
+## Para la bandeja (juntos, actualizado 11:38)
 ### Vence hoy o mañana
 - Hoy 22/12, difusión por WhatsApp: 11:00 SG Sueños de China y Japón y 14:00 Flexi Europa 23/04/2027. Mañana vuelve Cin.
 - Presupuesto de Corrientes (presentación Europamundo, Hotel Casino, ARS 4.040.435, ARS 1.010.109 por empresa): vale 3 días desde la emisión, Naty espera el OK de todos (hilo 1a29a6dced71d89e).
 ### Recibidos importantes que le tocan a Agustín
-1. Alberto por Facilitatrip: pide dos números, cuánto cuesta la integración a la página nueva (Benteveo y otros) y cuánto se paga por mes para mantener YCIX, motor de aéreos, Nemo hoteles y los demás motores. No confirmó la reunión del jueves 24/12 a la mañana que propusiste. Sigue pendiente su pedido de reclamarle a ORBIS una propuesta completa, no figura enviado (hilo 1a2994a5d4f64588).
-2. FAM China 2027, dos opciones en paralelo, las dos con FUP para el 28/12. Fantástica China (Zhou Fan) tiene que pasar el descuento del circuito No. 39 (hilo 1a29a6304bb57481). Europamundo: Lola le pasó el pedido a Sergio García, de Grupos, que cotiza el tramo final (hilo 1a29dfaa721543ca). Ojo, al equipo le dijiste que esperás también tarifas especiales de Europamundo, pero en el mail a Lola no se pidieron, ni figura la cantidad de pasajeros.
-3. Mailing 2027, 12 envíos: HSM $720.000 con IVA (35.839 contactos, 11.236 del interior, reporte $14.000 aparte) y El Enviador $985.000 (40.800 contactos). Faltan Mensajero y Giganet (hilos 1a29a765b5a823ed y 1a29a796ab17b6c0).
+1. Facilitatrip: ya le pasaste los costos a Alberto, FUP para el 23/12 (que responda y confirme si se ven el jueves 24/12 a la mañana). Dos cosas para mirar. En el mail pusiste que Lara estimó 10 a 20 semanas, y ella escribió 10 a 12 (hilo 1a240f53aa846fd2), con lo cual el cálculo de horas y los USD 12.000 darían menos. Y sigue sin figurar enviado el reclamo a ORBIS por la propuesta completa que pidió Alberto (hilo 1a2994a5d4f64588).
+2. FAM China 2027: Miguel Braña (Grupos de Europamundo) no cotiza el tramo final hasta que definas la fecha de salida, cuántas personas son y qué quieren hacer en la extensión (hilo 1a29dfaa721543ca). Las 15 personas ya se las pasaste a Amparo, a él no. En espera, con FUP para el 28/12: tarifas especiales de Amparo (hilo 1a29e2b64d3f2f23) y descuento de Zhou Fan por el circuito No. 39 (hilo 1a29a6304bb57481).
+3. Mailing 2027, 12 envíos: HSM $720.000 con IVA (35.839 contactos, 11.236 del interior, reporte $14.000 aparte) y El Enviador $985.000 (40.800 contactos). Faltan Mensajero, Giganet, Ladevi y Report, a estos dos les pediste hoy cotización de envíos (hilos 1a29a765b5a823ed y 1a29a796ab17b6c0).
 4. VENTAS, 2 casos para intervenir: Martesa Tours y Araucarias (hilo 1a29a874675ee833).
 5. ORBIS agendó el 20/01 16 hs, Pabellón 12, Stand 12E03 (hilo 1a1f459c8c2fdf4e).
 6. emergencias.vietur@gmail.com: dos avisos de Google del 21/12, sin confirmación de Agustín (hilo 1a2991ab9ce3e69a).
@@ -21,7 +21,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 ### BACKLOG del día y atrasado
 - 18 puntos de Accionables grupales (0 de 18 el 21/12, preguntar avance). Difusión WhatsApp. Propuestas de mailing y newsletters. Política de comisiones de la Comunidad VIETUR 2027.
 ### FUP de hoy o vencidos
-- Cele (Propuesta Partners; Conatus y Artemis), Facu de Aero (Piamonte, Alta), Jessi y Majo de UA (GSA interior), Camila (idea de agencia). Respondieron: Alberto por Facilitatrip, Naty por Turespaña y DET (sigue el 23/12).
+- Cele (Propuesta Partners; Conatus y Artemis), Facu de Aero (Piamonte, Alta), Jessi y Majo de UA (GSA interior), Camila (idea de agencia). Respondieron: Naty por Turespaña y DET (sigue el 23/12).
 
 ## 22/12/2026
 - 08:26 · Arranque enviado (briefing + arranque). Barrido desde el 21/12 19:10. Control de los mails enviados el 21/12: nada escapado.
@@ -32,3 +32,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 10:00 · Vigía: Agustín le respondió a Alberto por Facilitatrip y propuso reunión el jueves 24/12 a la mañana, FUP al 23/12. Europamundo le recordó a Topdest los datos de traslados de la reserva SC01265670 (28/04/2027), Agustín en copia, etiquetado, sin acción.
 - 10:31 · Vigía: Agustín le respondió a Zhou Fan, vuelve a esperando con FUP 28/12, hilo archivado. Ricky Viñas (echeq) y Exploria Travel (Panamá) a la bandeja.
 - 11:02 · Vigía: Alberto pide costos por Facilitatrip (a respondieron). HSM mandó tarifas. Lola (Europamundo) derivó el FAM China a Sergio García, hilo etiquetado y archivado con FUP 28/12. Agustín avisó al equipo por el FAM. Saludo de fiestas de Nites, sin acción. Phoenix Tour Armenia a la bandeja.
+- 11:34 · Vigía: Agustín le pasó los costos a Alberto (vuelve a esperando, FUP 23/12, hilo archivado), escribió a Ladevi, Report y Amparo (FUP cargados por GMAIL) y saludó a Nites, sin acción. Miguel Braña pide fecha y cantidad para el FAM China, queda en la bandeja de entrada.
