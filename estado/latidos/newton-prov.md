@@ -8,3 +8,4 @@
 - 2026-12-17 11:21 · sin-informe (revisión extra; NOV no está y no hay archivos nuevos en DATOS 2026)
 - 2026-12-18 11:21 · sin-informe (última revisión extra; NOV no está, aviso a Agustín por ADA y tarea extra borrada)
 - 2026-12-21 11:21 · sin-informe (revisión extra; NOV no está y no hay archivos nuevos en DATOS 2026)
+- 2026-12-22 11:19 · sin-informe (revisión extra; NOV no está y no hay archivos nuevos en DATOS 2026)
