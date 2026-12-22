@@ -1,29 +1,25 @@
-# CASILLA · traspaso a la sesión nueva (actualizado viernes 18/12/2026 07:45)
+# CASILLA · traspaso a la sesión nueva (actualizado martes 22/12/2026, renovación diaria)
 
-Estado al cierre del jueves 17/12/2026 (último aviso procesado: vigía 18:55 ART). Leer junto con REGLAS_VIGENTES.md, dominios/CASILLA.md, decisiones/ posteriores a _consolidado_hasta.txt (en especial las de GMAIL del 17/12: 1230, 1231, 1300 y 1640) y estado/gmail/pendientes-del-dia.md (detalle hora por hora del 17/12). GMAIL es la mesa de Agustín. CASILLA hace el fondo: vigía del PR #2, Arranque 8:20 y pasadas 12:20 y 16:20.
+Leer junto con REGLAS_VIGENTES.md, dominios/CASILLA.md, decisiones/ posteriores a _consolidado_hasta.txt y estado/gmail/pendientes-del-dia.md (detalle hora por hora del 21/12). CASILLA hace el fondo: vigía del PR #2, Arranque 8:20 y pasadas 12:20, 16:20 y 19:10 (la de las 19:10 es nueva, desde el 21/12). Textos en prompts/casilla_arranque.md y prompts/casilla_pasada.md: las tareas programadas son punteros a esos archivos.
 
-## Sin procesar
-- Después del aviso de las 18:55 del 17/12 no llegó ningún otro. La noche del 17/12 y la madrugada del 18/12 no están barridas. En el Arranque de las 8:20 hay que barrer Gmail, Enviados y Calendar desde el 17/12 18:50.
-- Las pasadas del 17/12 de las 12:20 y las 16:20 corrieron ok, con latido. El Arranque del 18/12 todavía no corrió.
+## Estado
+- Última pasada: lunes 21/12 a las 19:10, ok, con latido. Vigías procesadas hasta la de las 18:37. Todo subido.
+- Sin barrer: Gmail, Enviados y Calendar desde el 21/12 19:10. Lo toma el Arranque del 22/12 a las 8:20, que ahora incluye el paso 4 bis (control de ayer).
+- Sin envíos pendientes ni dudas abiertas de CASILLA. No había borradores en Gmail a las 19:10.
+- Tablero al cierre: último FUP F-126 (fila 127), último BACKLOG B-134 (fila 135). GMAIL también carga: releer las últimas filas antes de agregar.
 
-## Envíos y dudas
-- CASILLA no tiene envíos programados ni borradores. No hay dudas abiertas.
-
-## Abierto para hoy 18/12
-- Reuniones: Froid 10:00, Facilitatrip 11:00, Pasaporte Dorado 12:00 y Chispa 12:30. Las invitaciones con Meet ya salieron.
-- Gustavo Cabral: se le manda la propuesta 2027 (backlog). Además hay reunión con Gus por Proyecto Newton 2027 el 23/12 a las 15:00, aceptada.
-- FAM China: Male recotiza los aéreos con el itinerario de Lucas recortado y lo ve con Lara (FUP 18/12). La tarea de llamar a Lucas puede haber quedado vieja, porque según el hilo Lucas ya respondió.
-- FUP del 18/12: Naty por Melincué, Fede por Libro Banco y extractos (respondió), y Pato y Gabi por aportes. El de aportes ya se cerró: Gabi compartió la planilla y Agustín le pasó su lista. El nuevo FUP a Gabi es para el 21/12.
-- Tarea de los 18 puntos de Accionables comunicación de grupales: la lleva GMAIL. En el Arranque se pregunta el conteo y GMAIL rueda la fecha. No cerrarla ni sacarla. Los temas sueltos de esa minuta no se recuerdan, porque Agustín los trabaja en su cuaderno.
-- Pendientes que trajo la casilla: Fede pregunta por la factura de Tije por la implementación de B2 de noviembre (hilo 1a27f0fd1d743b90). Monaco Cluster pide que le verifiquen el perfil (hilo 1a285a07106f16b1). Mati mandó las piezas del saludo de Año Nuevo, que Agustín tiene que revisar (hilo 1a280086fa47c120). DigitalOcean empieza a cobrar las copias regionales de snapshots desde el 01/02/2027 (hilo 1a285e0d0a31e304).
-
-## Tablero
-- Lo tocado el 17/12 está en HISTORIAL hasta la fila 264.
-- Último FUP: F-102 (fila 103). Último BACKLOG: B-122 (fila 123).
-- Ojo: GMAIL y CASILLA cargan en paralelo y el 17/12 hubo choques de fila. Antes de escribir una fila nueva, releer las últimas filas y usar append.
+## Abierto
+- emergencias.vietur@gmail.com: dos avisos de Google el 21/12 (11:56 cambio de contraseña e inicio de sesión en Windows, 18:07 otro inicio de sesión en Windows), los dos avisados por ADA. No consta respuesta de Agustín (hilo 1a2991ab9ce3e69a).
+- Corrientes, presentación Europamundo: el presupuesto que mandó Naty al pool el 21/12 vale 3 días y espera el OK de todos, Agustín en copia (hilo 1a29a6dced71d89e).
+- VENTAS le mandó a Agustín 2 casos para intervenir, Martesa Tours y Araucarias (hilo 1a29a874675ee833, en Recibidos, sin leer a las 19:10). El dueño es VENTAS.
+- Mi Gestión 17925: piden la factura del saldo (hilo 1a29a1a93a39f037).
+- FUP con fecha 22/12: GSA del interior (Universal), Propuesta Partners (Cele), Aero y Piamonte (Facu), Conatus y Artemis (Cele), Camila.
+- BACKLOG con fecha 22/12: propuestas de mailing y newsletters, 18 puntos de Accionables de grupales, difusión de WhatsApp, política de comisiones de la Comunidad 2027.
+- Aéreos de la Caravana: cerrado, Male emitió los tres el 21/12.
 
 ## Notas de trabajo
-- La bandeja no menciona promociones ni newsletters. Lo que vence hoy o mañana va arriba de la bandeja, no a ADA.
+- Conectores: mcp__Gmail__*, mcp__Google_Sheets__*, mcp__Google_Calendar__* (hay que cargarlos con ToolSearch).
+- Todo mail que manda Agustín termina en BACKLOG, FUP o nada (decisiones/2026-12-21_1640_orq.md).
 - La bitácora se escribe sin datos de pagos, cuentas, credenciales ni CUIT. Los mails de bienvenida de Newton traen usuario y clave: no copiarlos.
 - No anotar opiniones sobre personas del equipo. Escribir solo hechos neutros.
 
@@ -93,23 +89,7 @@ Dato de trabajo pasado por ORQ al abrir la sesión nueva (la GMAIL anterior no p
 
 ---
 
-## CASILLA · traspaso del fondo (renovación 21/12/2026)
-
-### Estado
-- Última pasada: viernes 18/12 a las 16:20, ok, con latido. Vigías procesadas hasta la de las 18:41 del 18/12, todo commiteado y subido. El lunes 21/12 todavía no corrió el Arranque de las 8:20.
-- Tablero: los últimos IDs que cargó CASILLA son F-116 y B-128. GMAIL también carga, así que hay que releer las últimas filas antes de crear.
-
-### Abierto para el Arranque del lunes
-- La sección AYER cubre el viernes 18/12. Reuniones sin minuta: "Vietur & Chispa" (15:00) quedó DESESTIMADA por Agustín, no se lista (decisiones/2026-12-18_1624_casilla.md). Cruzar las demás de ese día con la pestaña MINUTAS: Froid, Facilitatrip y Pasaporte Dorado.
-- Pedido de Naty sin respuesta de Agustín: si hay en la oficina una PC para Abril, para Traza (hilo 1a28b0b68e69918b, en Recibidos).
-- Caso del día de Ventas del 18/12: Martesa Tours (lo sigue Lula).
-- Universal Assistance: el 18/12 Agustín le dio el OK a Jessica para mandarle el contrato a Vanesa a firmar. Hoy chequear que lo firmó.
-- Reuniones de hoy cargadas: "Vietur x Portus" 11:00 con Eli y Naty (va 3 de 4 de las agencias BHI) y "Reu Aportes Proveedores 2027" 11:30 con Naty y Administración (sumar la columna Tipo de cambio que pidió Vanesa).
-- Grupo Mujeres: Lara dejó un master con IB y UX para ajustar el miércoles con Cin. Mundimaroc todavía no contestó si el liberado va en base single.
-- Civitatis: el 18/12 Gabi le reclamó a Tatiana los USD 150. FUP el 23/12.
-
-### Nada pendiente de enviar ni dudas sin registrar.
-- El ID nuevo de REPORTE EM (session_01Pa7M7gx3Q9XmXx4JmiSMZN) ya rige en los prompts de CASILLA (decisiones/2026-12-18_2010_casilla.md).
+## GMAIL · agregados del 21/12/2026
 
 ### 21/12 tarde · borradores esperando OK de Agustín
 - Vanesa: aéreos Caravana pendientes (r2230521219722316792) · enviado por Agustín 13:42
