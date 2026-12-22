@@ -111,3 +111,4 @@ Tablero actualizado con las respuestas a la bandeja del 21/12 (HISTORIAL 328 a 3
 - ACTUALIZACIÓN: los 4 mails de presupuesto de mailing (Mensajero, HSM, Giganet, El Enviador) se ENVIARON con OK de Agustín. FUP 28/12 (fecha asumida). Info Hotelera sigue sin contacto.
 - Info Hotelera: descartada por Agustín (21/12, vía MAILS VIE). No armar borrador.
 - 22/12/2026 · Mail a Lola Aguilera (laguilera@europamundo.com, CC lucaso@europamundo.com), "VIETUR | FAM China 2027": borrador r6612110870771545550 mostrado a Agustín, SIN enviar, espera su OK. Circuito: Auténtica China y Sueños de Avatar, 11 días, catálogo 2027-28, salida mayo o junio. Al enviarse: FUP a Lola y actualizar el backlog pausado de Lucas Ozuna.
+- 22/12/2026 · ACTUALIZACIÓN: el mail a Lola Aguilera (FAM China 2027) se ENVIÓ con OK de Agustín. Hilo 1a29dfaa721543ca. FUP F-127 al 28/12 (fecha asumida), B-121 actualizado.
