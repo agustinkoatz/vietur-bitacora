@@ -2,12 +2,13 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 13:42)
+## Para la bandeja (juntos, actualizado 14:14)
 Agustín respondió la bandeja a las 11:46 (ver traspaso.md). Queda solo lo que sigue abierto.
 ### Vence hoy o mañana
-- Hoy 22/12: política de comisiones de la Comunidad VIETUR 2027.
+- Hoy 22/12 a la tarde: definir con Vanesa la Comunidad VIETUR 2027, con la política de comisiones por escalas como base (hilo 1a27b73535b64b83).
 - Mañana 23/12, Te cargué backlog: mandarle a Eli (BHI) todos los canjes juntos, se lo prometiste hoy 12:19 (hilo 1a27a4586b23c092).
 - Mañana 23/12: respuesta de Alberto y Vanesa por Facilitatrip y si se ven el jueves 24/12 a la mañana (hilo 1a2994a5d4f64588). Vuelve Cin, preguntar avance de los 18 puntos de grupales. Naty por Turespaña y DET.
+- Mañana 23/12: armar con Cin el master de Juntas a Marruecos 2027 (AMO VIAJAR). Male ya pasó los aéreos de noviembre (03/11 al 14/11/2027, 16 lugares). IB USD 1.306 neto, vence el jueves 24/12, sin liberado. UX USD 1.311 neto, vence el 30/12, 1 liberado cada 15 que paga impuestos (aprox USD 170) y cancelación sin gastos hasta el 02/09/2027. Prorrateando el lugar 16, IB queda en unos USD 1.393, así que esta vez conviene UX. Las cotizaciones de octubre ya vencieron, si esa fecha sigue en pie hay que pedirle a Male que recotice (hilo 1a24115ec1c25c12).
 ### Recibidos importantes que le tocan a Agustín
 1. FAM China 2027: de tu lado queda definir la fecha exacta y confirmársela a Miguel Braña (hilo 1a29dfaa721543ca).
 2. emergencias.vietur@gmail.com: dos avisos de Google del 21/12, sin confirmación tuya (hilo 1a2991ab9ce3e69a).
@@ -16,6 +17,7 @@ Agustín respondió la bandeja a las 11:46 (ver traspaso.md). Queda solo lo que 
 5. GSA del interior: Majo (UA) te pasó contactos, los teléfonos están en el mail. Cuyo, Gastón Benavides, que también te puede orientar por el NOA. NEA, Rocío Alvidez, comercial de UA (no hay GSA en esa plaza). Para el NOA no tiene a quién recomendarte. Te toca escribirles (hilo 1a2197d229511202).
 6. Uri te avisa que el grupo Tierra Santa (30/10 al 08/11/2027, 15 lugares por Iberia) ya está cargado en YCIX y falta sacarlo a la venta con publicidad. Se cancela sin gastos hasta el 15/01/2027 (hilo 1a29e5c5318fb2f0).
 7. Uri les sugiere a vos y a Vanesa revisar los precios de las grupales por la paridad euro dólar. Dice que en la charla de Europamundo de hoy hablaron de 1,07 y de un descuento para los mercados que venden en dólares. Adjuntó la placa (hilo 1a29e955f7d3564f).
+8. Eli (BHI) no puede entrar a la Comunidad con su usuario para explicarles los premios a las agencias, solo pudo con el usuario testing. Falta que le resuelvan el acceso (hilo 1a27a4586b23c092).
 ### Duda para preguntarle
 - Ninguna.
 ### En espera, sin nada que hacer
@@ -37,3 +39,4 @@ Agustín respondió la bandeja a las 11:46 (ver traspaso.md). Queda solo lo que 
 - 12:37 · Vigía: Report cotizó los envíos (falta Ladevi), Cele reenvió métricas de Add Travel y Uri el grupo Tierra Santa, los tres a la bandeja. Eli y los canjes ya estaban procesados en la pasada.
 - 13:07 · Vigía: Majo (UA) pasó los contactos de GSA, a la bandeja. Uri reenvió la respuesta de AICA y Agustín le contestó "Ok avisame", FUP al 28/12. Add Travel sale de la bandeja, Agustín ya le respondió a Cele que se pausa. Respuestas automáticas de Nites a Newton, sin acción.
 - 13:39 · Vigía: Uri sugirió revisar precios de grupales por la paridad euro dólar, a la bandeja. También le pidió a AICA una propuesta económica por envíos, anotado en la espera del 28/12.
+- 14:11 · Vigía: Male pasó los aéreos de noviembre para Marruecos (en las notas del master, vence IB el 24/12) y Eli avisó que no entra a la Comunidad con su usuario, los dos a la bandeja. Mercado Pago de Ezequiel, sin acción (Agustín lo descartó).
