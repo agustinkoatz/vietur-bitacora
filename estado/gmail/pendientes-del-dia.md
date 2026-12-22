@@ -2,7 +2,7 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 12:24)
+## Para la bandeja (juntos, actualizado 12:40)
 Agustín respondió la bandeja a las 11:46 (ver traspaso.md). Queda solo lo que sigue abierto.
 ### Vence hoy o mañana
 - Hoy 22/12: política de comisiones de la Comunidad VIETUR 2027.
@@ -12,10 +12,13 @@ Agustín respondió la bandeja a las 11:46 (ver traspaso.md). Queda solo lo que 
 1. FAM China 2027: de tu lado queda definir la fecha exacta y confirmársela a Miguel Braña (hilo 1a29dfaa721543ca).
 2. emergencias.vietur@gmail.com: dos avisos de Google del 21/12, sin confirmación tuya (hilo 1a2991ab9ce3e69a).
 3. Canjes nuevos de la Comunidad, usuario Dcarnevale59: Juguera Eléctrica (260.000 puntos), Balanza + Termómetro (70.000) y Set Matero (88.000). Sumarlos a la compra de premios, que está para mañana (hilo 1a29e4990cfc3364).
+4. Llegó la cotización de Report para el mailing: $115.000 + IVA por envío, solo en packs. El de 12 sale $1.586.310 final y el de 20 $2.504.700 final (calculado con el 5% y 10% de descuento y el 21% de IVA), a usar en 12 meses. Por 12 envíos es más caro que HSM ($720.000 con IVA) y El Enviador ($985.000). No pasó cantidad de contactos, aperturas, reporte ni forma de pago. La pauta anual la recotiza en febrero, los precios de ahora no se mantienen (hilo 1a29e5d6103f227c).
+5. Add Travel, Vie Conecta París, Londres y Ámsterdam: del 8 al 22/12 tuvo 42 conversaciones, $74.485 de inversión y ninguna reserva. Preguntan por precio final, cuotas y salidas en septiembre u octubre. Lo reenvió Cele, informativo (hilo 1a112b191508287a).
+6. Uri te avisa que el grupo Tierra Santa (30/10 al 08/11/2027, 15 lugares por Iberia) ya está cargado en YCIX y falta sacarlo a la venta con publicidad. Se cancela sin gastos hasta el 15/01/2027 (hilo 1a29e5c5318fb2f0).
 ### Duda para preguntarle
 - Ninguna.
 ### En espera, sin nada que hacer
-- 28/12: FAM China (Miguel, Amparo y Zhou Fan), mailing 2027 (Mensajero, Giganet, Ladevi y Report, avisarle a Agustín cuando llegue cada cotización), GSA del interior (Majo de UA), Cele, Eli por Traza (contestó que ve cuándo puede hacerlo sola, no propuso día, le insististe hoy; fecha asumida).
+- 28/12: FAM China (Miguel, Amparo y Zhou Fan), mailing 2027 (Mensajero, Giganet y Ladevi, avisarle a Agustín cuando llegue cada cotización), GSA del interior (Majo de UA), Cele, Eli por Traza (contestó que ve cuándo puede hacerlo sola, no propuso día, le insististe hoy; fecha asumida).
 - 04/01: propuesta completa de ORBIS (hilo 1a1f459c8c2fdf4e). Reunión el 20/01 16 hs, Pabellón 12, Stand 12E03.
 
 ## 22/12/2026
@@ -30,3 +33,4 @@ Agustín respondió la bandeja a las 11:46 (ver traspaso.md). Queda solo lo que 
 - 11:34 · Vigía: Agustín le pasó los costos a Alberto (vuelve a esperando, FUP 23/12, hilo archivado), escribió a Ladevi, Report y Amparo (FUP cargados por GMAIL) y saludó a Nites, sin acción. Agustín ya le contestó a Miguel Braña por el FAM China (11:34), en espera al 28/12, hilo archivado.
 - 12:06 · Vigía: Agustín le corrigió a Alberto la estimación de desarrollo, le pidió a ORBIS la propuesta completa y le recordó a Majo (UA) los GSA, todo cargado por GMAIL. El hilo 1a2984252386ac17 y el mail a Gustavo son del tema que Agustín descartó del radar, no se cargan. Bandeja rearmada con sus respuestas.
 - 12:24 · Pasada: barrido desde las 08:20. Lo nuevo fue el cruce con Eli (canjes al backlog del 23/12, Traza al 28/12) y los 3 canjes de Dcarnevale59. Sin borradores, sin eventos verdes, sin repetitivas para mover, sin no leídos archivados con etiqueta ni hilos de Tip Travel en Principal.
+- 12:37 · Vigía: Report cotizó los envíos (falta Ladevi), Cele reenvió métricas de Add Travel y Uri el grupo Tierra Santa, los tres a la bandeja. Eli y los canjes ya estaban procesados en la pasada.
