@@ -129,3 +129,7 @@ Tablero actualizado con las respuestas a la bandeja del 21/12 (HISTORIAL 328 a 3
 ## 22/12/2026 17:40 · Navidad
 - 96 borradores "Feliz Navidad" creados en Gmail, SIN enviar. Salen el 23/12 a las 08:06 desde esta sesión (recordatorio trig_01WhWkyAbhM1q19xP62APmFg). OK de Agustín en `decisiones/2026-12-22_1740_gmail.md` y `_1741_`. Antes de mandar, revisar Enviados para no duplicar; después, rebotes y avisarle.
 - Sin mail, y Agustín no los tiene (no volver a pedirlos), 6 personas: Matías Leonetti (Aerolíneas Argentinas), Ciro (Emirates), Pablo Tortosa Rivas, Gonzalo Yrurtia, Claudia Gonzalez (Ladevi), Laura (Jumping).
+
+## 22/12/2026 17:47 · cierre del día
+- Comunidad VIETUR 2027 definida (B-137 hecho). B-138, 23/12: agendar la reunión con los comerciales. Política de comisiones por escalas descartada (B-126), no traerla más.
+- B-139, 23/12: responderle a Naty por la planilla de Acciones 2027 (hilo 1a29f7c2797ab65d).
