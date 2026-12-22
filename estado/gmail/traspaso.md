@@ -120,7 +120,7 @@ Tablero actualizado con las respuestas a la bandeja del 21/12 (HISTORIAL 328 a 3
 - 22/12/2026 · ACTUALIZACIÓN: respuesta a Miguel Braña (gruposfit@europamundo.com, CC Lola y Lucas) ENVIADA con OK de Agustín, en el hilo 1a29dfaa721543ca. Se le pidió un valor estimado del tramo final. F-127 pasa a Miguel, FUP 28/12. Agustín tiene que confirmarle la fecha del FAM cuando la defina.
 
 ## 22/12/2026 · bandeja respondida
-- 4 borradores en Gmail esperando el OK de Agustín: Alberto (corrige la estimación de Lara, hilo 1a2994a5d4f64588), Sebastián de ORBIS (propuesta completa, 1a1f459c8c2fdf4e), Majo de UA (GSA, 1a2197d229511202) y Alberto (estadísticas de noviembre de Newton, 1a2984252386ac17, solo a él). Al enviarlos: F-111 con nota, F-008 al próximo FUP, FUP nuevo por ORBIS y por las estadísticas.
+- Enviados con OK de Agustín: Alberto (corrige la estimación de Lara), Sebastián de ORBIS (propuesta completa, F-130 al 04/01), Majo de UA (GSA, F-008 al 28/12) y Alberto solo (estadísticas de noviembre de Newton, F-131 al 23/12, tema reservado). Sin borradores pendientes.
 - No volver a traer: Ricky Viñas (responde Vanesa), Martesa y Araucarias (los da por resueltos), Mercado Pago de Ezequiel (no va), Exploria Panamá y Phoenix Armenia (descartados), minutas del 21/12 (ninguna).
 - Corrientes: Naty es de VIETUR, falta el OK de las otras empresas. Agustín no tiene que hacer nada.
 - Tablero al día. Mailing: Agustín arma su cuadro comparativo, solo avisarle cuando llegue cada cotización.
