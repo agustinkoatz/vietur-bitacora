@@ -2,9 +2,10 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 18:47)
+## Para la bandeja (juntos, actualizado 19:15)
 ### Vence hoy o mañana
-- Mañana 24/12 8:23 sale el mail a Cin con Vanesa en copia que programó Agustín. Ojo, el asunto dice 22 DIC y la reunión fue el 23/12. Quedó además el borrador viejo "Lo que acordamos hoy", para borrar.
+- Mañana 24/12 8:23 sale el mail a Cin con Vanesa en copia que programó Agustín. El asunto ya dice 23 DIC y el borrador viejo ya no está.
+- Mañana 24/12 8:40 sale otro mail programado a Cin, "Comentarios web": bajar los cupos que figuran como últimos lugares o pasarlos a una pastilla nueva de completos con consulta por cotización (hilo 1a2a49a2c3891cac). Cuando salga, cargar el FUP.
 - Mañana 24/12: pasarle a Gustavo la propuesta 2027 (la reunión ya se hizo).
 - Mañana 24/12: ingresos y egresos de Newton, facturación de las marcas blancas de Newton, reunión con Cin y Mati 10:15 (Mati sin aceptar), preguntarle a Cele por Mupu y Málaga.
 - Mañana en la reunión con Mati y Cin: prueba de enero a marzo, redes, videos, herramienta de IA, mail con dominio de VIETUR y los puntos de diseño de grupales.
@@ -13,7 +14,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 ### Recibidos importantes que le tocan a Agustín
 0. PRIMERO, Aero en Europamundo (hilo 1a2a373385bf93d6): va operador nuevo hijo de VIETUR. Agustín espera los datos del formulario que le pidió a Facu por WhatsApp. Cuando lleguen, completarlo y contestarle a Angélica. Aero arranca el 01/01 y Europamundo cierra el 24 y 25/12.
 1. FAM China: Europamundo cotizó Zhangjiajie a Shanghái en 235 euros netos por persona (hilo 1a2a3210c618ff3a). Faltan las tarifas especiales de Amparo (hilo 1a29e2b64d3f2f23) y después el número final a Zhou Fan. En backlog para el 28/12.
-2. Nemo (Gabriela Schroder) invitó a una reunión en FITUR el 20/01, stand 12C02, con Miguel Natali y José de Oca. Falta que Agustín acepte. Ojo con la hora: en el calendario figura 13:00 de Argentina, que son las 17:00 de Madrid, y ese día a las 16 está ORBIS (12E03). Conviene confirmar con Gabriela que sean las 17:00 de Madrid y no las 13:00.
+2. Nemo (Gabriela Schroder) invitó a una reunión en FITUR el 20/01, stand 12C02, con Miguel Natali y José de Oca. Falta que Agustín acepte. Ojo con la hora: en el calendario figura 13:00 de Argentina, que son las 17:00 de Madrid, y ese día a las 16 está ORBIS (12E03). Conviene confirmar con Gabriela que sean las 17:00 de Madrid y no las 13:00 (hilo 1a2a4cbd5c22867a).
 3. Ventas: queda Irazoqui, circuito a Turquía, lo tiene Maribel (hilo 1a29fadd10725e80).
 4. Mary Fuks (Conexión Travel): cuando vuelvas pasa por VIETUR y quiere agendarte en FITUR una reunión con Marcelo y Arthur, director de Bits. La semana del 11/01 es la única antes de FITUR. No hace falta contestarle hoy (hilo 1a2a31dc200c1644).
 5. Naty le pidió a Sandra (ya le confirmó) capacitaciones de Mi Gestión y Newton para las comerciales, Agustín en copia, no tiene que contestar: lunes 28/12 10:30 en la oficina (Narella, Celeste y Victoria) y martes 29/12 10:30 virtual (Eli y Abril). Después siguen con las agencias. Ojo, el lunes a las 10:00 están los anuncios de producto de Cin (hilo 1a2a43080a3734f7).
@@ -64,3 +65,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 17:43 · Vigía: Agustín le dio el OK a Lula por Columbia y archivó, FUP cerrado (lo sigue Lula). Naty les mandó a las comerciales los pasos para las vidrieras de Europamundo, Agustín en copia y ya archivado, sin acción.
 - 18:16 · Vigía: Fede mandó el comprobante que cancela la factura de B2 de noviembre, FUP a Respondieron para el 24/12 y a la bandeja, porque en los mails no se ve quién lo autorizó.
 - 18:47 · Vigía: Agustín le contestó a Majo (UA) que ya les escribió a los dos contactos de GSA, FUP a Esperando para el 28/12. Invitación de Nemo para FITUR el 20/01, sin responder, a la bandeja con la duda de la hora.
+- 19:15 · Pasada 19:10: Agustín corrigió el asunto del mail programado a Cin y programó otro, "Comentarios web", para mañana 8:40 (el FUP se carga cuando salga). Sin borradores. Naaloo archivado (pedido de ausencia). La alerta de Google por posible suplantación (dos mails a Sheila y Sandra) es del Gmail personal de Agustín, que tiene su casilla de VIETUR como recuperación, sin acción. Saludos de Catalonia, Bloom, Evenpro, Arabian Connections y Jessi (UA), sin acción. Sin Tip Travel en Principal, sin eventos verdes, sin repetitivas en Hecho, sin mails sin leer con etiqueta fuera de Recibidos.
