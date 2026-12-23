@@ -48,3 +48,8 @@ Agustín respondió la bandeja a las 11:46 (ver traspaso.md). Queda solo lo que 
 - 18:07 · Vigía: Mensajero avisó que no cotiza envíos solos, a la bandeja, falta solo Giganet. Agustín le respondió "Sii dale" a Naty por la planilla de Acciones 2027, sin fecha elegida, queda la revisión para mañana (fecha asumida). iWeb (Tranett), venta en frío, sin acción.
 - 18:39 · Vigía: Vanesa reenvió dos avisos de firma de Universal Assistance. El acuerdo 2026 ya figura firmado por todas las partes, y a las 18:16 le llegó a ella un segundo documento para firmar, la aceptación del acuerdo. El tema ya estaba cerrado, los dos hilos están etiquetados y archivados, sin acción de Agustín.
 - 19:12 · Pasada: barrido desde las 16:20, sin novedades fuera de lo que ya trajo el vigía. Agustín archivó el listado de Grupo GEA. Salió el mail de VENTAS con 3 casos para Agustín (dueño VENTAS). Los únicos borradores son los de Feliz Navidad, que salen mañana con su OK. Agenda sin cambios, sin eventos verdes, sin repetitivas para mover, sin no leídos archivados con etiqueta ni hilos de Tip Travel en Principal.
+
+## 23/12/2026
+- 08:20 · Vigía: salieron los saludos de Feliz Navidad (los hilos enviados del aviso son todos esos), sin rebotes a esta hora y sin acción. Vanesa sacó del Calendar la Reunión Planificación de mañana 24/12, sigue la del 31/12. En el Arranque: ver las dos repetitivas de la Reunión Gerencial con fecha 24/12, que se quedaron sin reunión.
+- Sin procesar, lo toma el Arranque: Zhou Fan (Fantástica China) contestó 01:26 con un descuento para el FAM China, a respondieron y a la bandeja (hilo 1a29a6304bb57481).
+- Para revisar en el Arranque: la reunión con Cinthia y Mati del 24/12 10:15 figura en Hecho y todavía no ocurrió.
