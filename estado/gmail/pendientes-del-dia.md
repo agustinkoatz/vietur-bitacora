@@ -2,36 +2,29 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 11:58)
+## Para la bandeja (juntos, actualizado 12:25)
 ### Vence hoy o mañana
 - Hoy: armar con Cin el master de Juntas a Marruecos 2027 y pasarle la propuesta a Vale Kusnier (AMO VIAJAR). Male ya confirmó el aéreo con UX, 03/11 al 14/11/2027, 15+1 lugares, USD 1.311 neto, cancelación sin gastos hasta el 02/09/2027 (hilo 1a24115ec1c25c12).
-- Hoy: Alberto y Vanesa no confirmaron Facilitatrip ni la reunión de mañana 24/12 a la mañana. A las 10:15 ya están Cin y Mati (hilo 1a2994a5d4f64588).
-- Hoy: avance de los 18 puntos de comunicación de grupales, vuelve Cin.
-- Hoy: comprar los premios pendientes de la Comunidad.
-- Hoy: agendar la reunión con los comerciales por la Comunidad 2027. Falta día, hora e invitados.
-- Hoy: pedirle a Europamundo las credenciales de Aero como hijo de VIETUR. Facu ya habló con Carla.
-- Hoy: revisar con Naty la planilla de Acciones 2027. Falta fijar si es hoy o la primera semana de enero (hilo 1a29f7c2797ab65d).
-- Mañana 24/12, antes de las vacaciones: mandarle a Eli (BHI) el resumen de los canjes de sus agencias. Lo pidió hoy, cree que Salomé de Coope también canjeó. También había preguntado por Buda, Araucarias y Turmalina (hilo 1a2a2f2a3d0f111d).
+- Hoy: avance de los 18 puntos de comunicación de grupales, vuelve Cin. En cuántos de los 18 avanzó?
+- Hoy 15:00: reunión con Gustavo por Newton 2027. Las planillas de noviembre están en el hilo 1a2a00ffaf3f8320.
 - Mañana 24/12: ingresos y egresos de Newton, facturación de las marcas blancas de Newton, reunión con Cin y Mati 10:15 (Mati sin aceptar), preguntarle a Cele por Mupu y Málaga.
 ### FUP de hoy
-- Alberto y Vanesa (Facilitatrip), Naty (Froid Viajes, Turespaña y DET), Naty y Cele (Melincué), Lula (Columbia Viajes), Gabi (Civitatis), Fede (conciliaciones), Cin (Molt), Santi de Erkitech (backups de YCIX, hoy atienden hasta las 14), Sudameria, Nites, TUI y Turismocity.
+- Naty (Froid Viajes), Naty y Cele (Melincué), Cin (Molt).
 ### Recibidos importantes que le tocan a Agustín
-1. FAM China: Europamundo cotizó el vuelo de Zhangjiajie a Shanghái en 235 euros netos por persona. El traslado de salida en Zhangjiajie, si el circuito no lo incluye, va aparte (hilo 1a2a3210c618ff3a). Ya les contestaste que avisás si avanzamos cuando respondan las tarifas especiales, que siguen pendientes de Amparo (hilo 1a29e2b64d3f2f23). A Zhou Fan le debés una respuesta con el número final con aéreos. Todo en backlog para el 28/12.
-2. Gustavo mandó las planillas de Newton de noviembre, sirven para la reunión de hoy a las 15 (hilo 1a2a00ffaf3f8320).
-3. GSA del interior: escribirles a Gastón Benavides (Cuyo, orienta por NOA) y a Rocío Alvidez (NEA). Los teléfonos están en el mail de Majo (hilo 1a2197d229511202).
-4. Mailing 2027: Mensajero no cotiza (hilo 1a29a765d5229fa4), falta solo Giganet. 12 envíos: HSM $720.000 con IVA, El Enviador $985.000, Report $1.586.310 final (hilo 1a29e5d6103f227c), Ladevi $3.195.672 más IVA (hilo 1a275a386c2060c0, escribió "IVA 2.5%", confirmar la alícuota). Se decide el 28/12.
+1. Giganet cotizó, ya están todas las propuestas de mailing (hilo 1a29a765884f8510). OJO, el 2x1 vence el 31/12 y la decisión está para el 09/01. Por 4 envíos $40.000 cada uno con el 2x1, final con factura C. Por 8 o 12, $60.000 por envío (12 darían $720.000). Prepago, base aprox 20.000 de Argentina, aperturas y clics 3 a 5%. No aclaró si segmenta por zona ni si los $40.000 ya tienen aplicado el 2x1. Para comparar, 12 envíos: HSM $720.000 con IVA, El Enviador $985.000, Report $1.586.310 final, Ladevi $3.195.672 más IVA (alícuota a confirmar). Mensajero no cotiza. Falta cargar Giganet en la planilla.
+2. Tour Partner Group: Fernando Breyter contestó el reporte de Newton, con Cin en copia. Pregunta por qué bajaron de 31 circuitos en junio a 14 en noviembre, qué circuitos de Reino Unido, Irlanda y nórdicos hay publicados, y si hay datos de búsquedas, consultas o reservas. Dice que había hablado con Cin de que nosotros subíamos 23 circuitos 2027. Falta contestarle, el dato lo tiene que confirmar Cin (hilo 1a2a331c8a39b2f9).
+3. FAM China: Europamundo cotizó Zhangjiajie a Shanghái en 235 euros netos por persona (hilo 1a2a3210c618ff3a). Faltan las tarifas especiales de Amparo (hilo 1a29e2b64d3f2f23) y después el número final a Zhou Fan. En backlog para el 28/12.
+4. GSA del interior: queda en Recibidos, lo mira Agustín (hilo 1a2197d229511202).
 5. Ventas: queda Irazoqui, circuito a Turquía, lo tiene Maribel (hilo 1a29fadd10725e80).
-6. info@: Viet Prestige Travel, DMC de Vietnam, pide reunión en FITUR (hilo 1a2a21161fe31aa7).
-7. Newton: Carlos Vidal (VPT) agradeció el reporte de noviembre y pide más detalle de las búsquedas, por ejemplo el circuito más popular, por cantidad de días o por precio. Falta contestarle si se le puede dar. Se ven en Madrid (hilo 1a2a33280b49621a).
 ### Duda para preguntarle
-- Pasamos los FUP de Sudameria, Nites, TUI y Turismocity a la primera semana de enero? Vencen hoy y mañana es Nochebuena.
-- Vacaciones: a Mary Fuks (Conexión Travel) le escribiste que salís el lunes 28/12 y volvés el 09/01. Hay tareas y FUP con fecha entre el 28/12 y el 08/01 (FAM China, mailing 2027, avisarle a Lara de Benteveo, TRAZA, factura VIE, comisiones del dpto comercial, canjes de Eli, Numbers, filtro por región). Qué cerrás antes, qué delegás y qué pasamos al lunes 11/01?
+- Giganet: cierra el 2x1 antes del 31/12 o lo deja pasar y decide el 09/01?
 ### En espera, sin nada que hacer
-- 28/12: FAM China (responde Amparo, y Agustín les avisa a Zhou Fan y a Europamundo), mailing 2027 (avisarle a Agustín cuando llegue Giganet), Uri por la base de Turismo Religioso, Cele por Partners y Mini Brunch, Eli por Traza, factura de Tije por B2 (Vanesa y Alberto), notebook para Abril (Gabi), FYA.
-- 04/01: canjes de la Comunidad para Eli (BHI). Se envían en enero, el día es asumido y cae en las vacaciones (hilo 1a2a2f2a3d0f111d).
+- 28/12: Aero, alta como operador hijo en Europamundo (hilo 1a2a373385bf93d6), Lula por Columbia y Euroriente (hilo 1a289118a037057c), Amparo por FAM China, Uri por la base de Turismo Religioso, Cele por Partners y Mini Brunch, Eli por Traza, factura de Tije por B2 (Vanesa y Alberto), notebook para Abril (Gabi), FYA.
 - 04/01: propuesta completa de ORBIS (hilo 1a1f459c8c2fdf4e). Reunión el 20/01 16 hs, Pabellón 12, Stand 12E03.
+- 09/01: premios de la Comunidad (los 11 ya están avisados, a 10 se les pidió la dirección de entrega y se carga en la planilla cuando contesten), Facilitatrip, backups YCIX, Civitatis (Gabi, no escribirle antes), Turespaña y DET.
+- Agustín viaja el 28/12 a la tarde y vuelve a trabajar el 09/01.
 ### Cerrado por Agustín, no volver a traer
-- Ricky Viñas, Martesa y Araucarias, Mercado Pago de Ezequiel, Exploria Panamá, Phoenix Armenia, avisos de Google de emergencias.vietur, canjes de Dcarnevale59, Tierra Santa y paridad euro dólar de Uri, gift cards de Pago24.
+- Ricky Viñas, Martesa y Araucarias, Mercado Pago de Ezequiel, Exploria Panamá, Phoenix Armenia, avisos de Google de emergencias.vietur, canjes de Dcarnevale59, Tierra Santa y paridad euro dólar de Uri, gift cards de Pago24, Viet Prestige Travel, resumen de canjes de Eli, conciliaciones de Fede (ya le va a responder). Sin FUP por ahora: Sudameria, Nites, TUI, Turismocity.
 
 ## 23/12/2026
 - 08:20 · Vigía: salieron los saludos de Feliz Navidad (los hilos enviados del aviso son todos esos), sin rebotes a esta hora y sin acción. Vanesa sacó del Calendar la Reunión Planificación de mañana 24/12, sigue la del 31/12. En el Arranque: ver las dos repetitivas de la Reunión Gerencial con fecha 24/12, que se quedaron sin reunión.
@@ -49,3 +42,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - Europamundo le pasó a Gabi las cuentas actualizadas, Agustín en copia, sin acción. Marcelo Costa (GEA) saludó por Navidad y mandó saludos a Alberto, Agustín ya se los pasó. Reunión con Cin y Mati de mañana 10:15 sigue igual, Cin aceptó y Mati falta.
 - 11:26 · Vigía: terminaron de salir los mails de NEWTON PROV. VPT contestó con un pedido, a la bandeja. Rebotó Borealis (único destinatario, no lo recibieron) y una copia de Tour Partner Group, avisado a NEWTON PROV. Rosa de la Fuente (SATO) agradeció, sin acción. Cin le contestó el saludo de fiestas a Florencia Quinteros (Mapa Group), sin acción.
 - 11:58 · Vigía: Cin reenvió a Operaciones, Ventas y Agustín el aviso de Miller Incoming por el ciberataque del 17/12. Según ellos no hubo filtración de datos y ya responden por mail. Agustín lo vio (pulgar), sin acción (hilo 1a2a352a78f2cb6e). Relatur (Decameron) saludó por Navidad, sin acción.
+- 12:25 · Pasada 12:20: Giganet cotizó, FUP de mailing a respondieron, avisado a GMAIL para la planilla. Tour Partner Group contestó el reporte con preguntas, a la bandeja y avisado a NEWTON PROV. Aero, Columbia y los 11 mails de premios que mandó Agustín ya estaban en el Tablero. Bandeja rehecha con las respuestas de Agustín de las 12:05. Sin borradores, sin eventos verdes, sin repetitivas en Hecho, sin Tip Travel en Principal. Saludos de Navidad de Moris Tourism, Grupo AGIL y Special Tours, sin acción.
