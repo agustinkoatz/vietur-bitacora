@@ -2,11 +2,17 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 14:36)
+## Para la bandeja (juntos, actualizado 15:30)
 ### Vence hoy o mañana
 - Hoy 15:00: reunión con Gustavo por Newton 2027. Las planillas de noviembre están en el hilo 1a2a00ffaf3f8320.
 - Mañana 24/12: ingresos y egresos de Newton, facturación de las marcas blancas de Newton, reunión con Cin y Mati 10:15 (Mati sin aceptar), preguntarle a Cele por Mupu y Málaga.
-- Lo de Cin de hoy (master de Marruecos, 18 puntos de grupales, Molt) se lo cuenta Agustín a MINUTADOR, no preguntarle.
+- Mañana en la reunión con Mati y Cin: prueba de enero a marzo, redes, videos, herramienta de IA, mail con dominio de VIETUR y los puntos de diseño de grupales.
+- Trabajar en los 18 puntos de grupales, mañana 24/12.
+### Cargado de la minuta con Cin de hoy (contárselo, los días con asterisco son fecha asumida)
+- Te cargué FUP con Cin: 28/12* anuncios de producto de los lunes y valores finales de Marruecos con Mundi Maroc. 04/01 cenas de FITUR* y Juntas a Grecia publicada. 11/01* salida a China, Turquía con Abreu y Turquía barata con Onvia o Euroriente. 01/02* Auroras Boreales 2028.
+- Te cargué backlog: 28/12* pasarle a Vale Kusnier los precios finales de Marruecos, cuando Cin confirme. 21/01* preguntarle a The Molt Collection en FITUR por la carga en Newton.
+- Preguntarle 1: los 18 puntos de grupales te los sigo trayendo todos los días o los paso al 11/01, para verlos con Cin a la vuelta?
+- Preguntarle 2: la minuta dice Valeria Guznier, es Vale Kusnier de AMO VIAJAR?
 ### FUP de hoy
 - Ninguno para mostrarle.
 ### Recibidos importantes que le tocan a Agustín
@@ -46,3 +52,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 13:54 · GMAIL avisó que lo del 09/01 y 10/01 pasó al lunes 11/01 y la pauta anual al 10/02. Bandeja al día, sin tocar el Tablero. Giganet y Tour Partner Group ya contestados por Agustín.
 - 14:06 · Vigía: Mary Fuks contestó, a la bandeja y a la nota del backlog. Gabi le reclamó a Eurovips un saldo pendiente, Agustín en copia, lo maneja Administración, sin acción (hilo 1a2a3d1d2454d636, etiquetado). Mati Yaskowiak mandó un logo navideño, Agustín y Cin ya respondieron. Salió la bienvenida automática a una agencia desde info@. Giganet y Tour Partner Group, ya registrados por GMAIL.
 - 14:36 · Vigía: Valentina Frette pasó la dirección de su canje, cargada en la planilla de la Comunidad (hilo 1a2a3730611661a2).
+- 15:30 · MINUTADOR pasó 12 puntos de la minuta con Cin. Cargados: 8 FUP y 1 backlog nuevos, 3 unificados con lo que ya estaba (Marruecos, reunión con Mati, 18 puntos). El FUP de Molt se cerró, unificado. Los 18 puntos siguen diarios (regla de Agustín del 17/12) hasta que él confirme si pasan al 11/01.
