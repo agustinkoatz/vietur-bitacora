@@ -2,12 +2,12 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 08:27)
+## Para la bandeja (juntos, actualizado 09:52)
 ### Vence hoy o mañana
 - Hoy: armar con Cin el master de Juntas a Marruecos 2027 (AMO VIAJAR). IB USD 1.306 neto, vence mañana 24/12, sin liberado (unos USD 1.393 prorrateado). UX USD 1.311 neto, vence el 30/12, 1 liberado cada 15. Conviene UX. Las cotizaciones de octubre ya vencieron, si esa fecha sigue hay que pedirle a Male que recotice (hilo 1a24115ec1c25c12).
 - Hoy: Alberto y Vanesa no confirmaron Facilitatrip ni la reunión de mañana 24/12 a la mañana. A las 10:15 ya están Cin y Mati (hilo 1a2994a5d4f64588).
 - Hoy: avance de los 18 puntos de comunicación de grupales, vuelve Cin.
-- Hoy: mandarle a Eli (BHI) todos los canjes juntos (hilo 1a27a4586b23c092).
+- Hoy, antes de despachar: Eli (BHI) pide frenar el envío de los canjes y hacerlo la semana que viene. No está el finde largo para recibirlo y Vicky, de Maneiro, espera facturar algo más para canjear. También pregunta por los canjes de Buda, Araucarias y Turmalina. Falta contestarle (hilo 1a2a2f2a3d0f111d).
 - Hoy: comprar los premios pendientes de la Comunidad.
 - Hoy: agendar la reunión con los comerciales por la Comunidad 2027. Falta día, hora e invitados.
 - Hoy: pedirle a Europamundo las credenciales de Aero como hijo de VIETUR. Facu ya habló con Carla.
@@ -16,17 +16,16 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 ### FUP de hoy
 - Alberto y Vanesa (Facilitatrip), Naty (Froid Viajes, Turespaña y DET), Naty y Cele (Melincué), Lula (Columbia Viajes), Gabi (Civitatis), Fede (conciliaciones), Cin (Molt), Santi de Erkitech (backups de YCIX, hoy atienden hasta las 14), Sudameria, Nites, TUI y Turismocity.
 ### Recibidos importantes que le tocan a Agustín
-1. Zhou Fan (Fantástica China) ofrece USD 160 de descuento por persona para el FAM, en el tour regular 39, mayo o junio, llegada un martes, 15 lugares pagos (14 + 1). Falta lo de Europamundo para comparar (hilo 1a29a6304bb57481).
-2. FAM China con Europamundo: definir la fecha y confirmársela a Miguel Braña (hilo 1a29dfaa721543ca).
-3. Gustavo mandó las planillas de Newton de noviembre, sirven para la reunión de hoy a las 15 (hilo 1a2a00ffaf3f8320).
-4. GSA del interior: escribirles a Gastón Benavides (Cuyo, orienta por NOA) y a Rocío Alvidez (NEA). Los teléfonos están en el mail de Majo (hilo 1a2197d229511202).
-5. Mailing 2027: Mensajero no cotiza (hilo 1a29a765d5229fa4), falta solo Giganet. 12 envíos: HSM $720.000 con IVA, El Enviador $985.000, Report $1.586.310 final (hilo 1a29e5d6103f227c), Ladevi $3.195.672 más IVA (hilo 1a275a386c2060c0, escribió "IVA 2.5%", confirmar la alícuota). Se decide el 28/12.
-6. Ventas: queda Irazoqui, circuito a Turquía, lo tiene Maribel (hilo 1a29fadd10725e80).
-7. info@: Viet Prestige Travel, DMC de Vietnam, pide reunión en FITUR (hilo 1a2a21161fe31aa7).
+1. FAM China con Europamundo: definir la fecha y confirmársela a Miguel Braña (hilo 1a29dfaa721543ca). Amparo dio por bueno el circuito de 11 días y consulta las fechas con operaciones, todavía no pasó tarifas (hilo 1a29e2b64d3f2f23). A Zhou Fan ya le contestaste que evaluás el número final con los aéreos y le avisás, queda en backlog para el 28/12 (hilo 1a29a6304bb57481).
+2. Gustavo mandó las planillas de Newton de noviembre, sirven para la reunión de hoy a las 15 (hilo 1a2a00ffaf3f8320).
+3. GSA del interior: escribirles a Gastón Benavides (Cuyo, orienta por NOA) y a Rocío Alvidez (NEA). Los teléfonos están en el mail de Majo (hilo 1a2197d229511202).
+4. Mailing 2027: Mensajero no cotiza (hilo 1a29a765d5229fa4), falta solo Giganet. 12 envíos: HSM $720.000 con IVA, El Enviador $985.000, Report $1.586.310 final (hilo 1a29e5d6103f227c), Ladevi $3.195.672 más IVA (hilo 1a275a386c2060c0, escribió "IVA 2.5%", confirmar la alícuota). Se decide el 28/12.
+5. Ventas: queda Irazoqui, circuito a Turquía, lo tiene Maribel (hilo 1a29fadd10725e80).
+6. info@: Viet Prestige Travel, DMC de Vietnam, pide reunión en FITUR (hilo 1a2a21161fe31aa7).
 ### Duda para preguntarle
 - Pasamos los FUP de Sudameria, Nites, TUI y Turismocity a la primera semana de enero? Vencen hoy y mañana es Nochebuena.
 ### En espera, sin nada que hacer
-- 28/12: FAM China (Miguel, Amparo y Zhou Fan), mailing 2027 (avisarle a Agustín cuando llegue Giganet), Uri por la base de Turismo Religioso, Cele por Partners y Mini Brunch, Eli por Traza, factura de Tije por B2 (Vanesa y Alberto), notebook para Abril (Gabi), FYA.
+- 28/12: FAM China (responden Miguel y Amparo, y Agustín le avisa a Zhou Fan), mailing 2027 (avisarle a Agustín cuando llegue Giganet), Uri por la base de Turismo Religioso, Cele por Partners y Mini Brunch, Eli por Traza, factura de Tije por B2 (Vanesa y Alberto), notebook para Abril (Gabi), FYA.
 - 04/01: propuesta completa de ORBIS (hilo 1a1f459c8c2fdf4e). Reunión el 20/01 16 hs, Pabellón 12, Stand 12E03.
 ### Cerrado por Agustín, no volver a traer
 - Ricky Viñas, Martesa y Araucarias, Mercado Pago de Ezequiel, Exploria Panamá, Phoenix Armenia, avisos de Google de emergencias.vietur, canjes de Dcarnevale59, Tierra Santa y paridad euro dólar de Uri, gift cards de Pago24.
@@ -40,3 +39,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - Informe de proveedores de noviembre avisado a NEWTON PROV (hilo 1a2a00ffaf3f8320). Trello de Nico Rosso por DigitalOcean, espera a Gus, sin acción de Agustín.
 - 08:52 · Vigía: contestaron el saludo de Feliz Navidad SATO Tours (Markus Martinek), VPT (Carlos Vidal) y Europamundo (Manuel Ávila). Solo saludos, sin acción.
 - 09:22 · Vigía: contestaron el saludo de Feliz Navidad Patricia Azia (Ladevi) y Facundo Carassale (Aero). Solo saludos, sin acción.
+- 09:52 · Vigía: salieron los Tu día de VENTAS (Lula, Maribel, Aixa, Nicolás), sin acción. Agustín les contestó a Zhou Fan (cerrado como FUP, unificado en la tarea del FAM China del 28/12) y a Amparo (sigue esperando al 28/12). Eli pidió frenar el envío de los canjes, a la bandeja arriba de todo. Civitatis (Mariana Obesio) y Special Tours (Laura Santo) contestaron el saludo de Navidad, sin acción.
