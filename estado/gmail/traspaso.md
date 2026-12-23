@@ -151,3 +151,6 @@ Tablero actualizado con las respuestas a la bandeja del 21/12 (HISTORIAL 328 a 3
 - Preguntarle después de la reunión con Cin de las 12:00: master de Marruecos, 18 puntos de grupales y Molt.
 - Hummus: todo unificado al 09/01. Carpeta FITUR (agenda, ventas por proveedor, calendario de eventos): 09/01.
 - Cuando llegue Giganet, cargar su propuesta en la planilla de mailing y avisarle.
+- ACTUALIZACIÓN 23/12: Carlos Vidal y Lula ENVIADOS. Aero rehecho sin porcentajes (borrador r2956743161613497241), SIN enviar, espera OK de Agustín. Al enviarse: tarea de Aero hecha y FUP a Europamundo.
+- 11 borradores "Comunidad VIETUR | Recibimos tu canje": los manda Agustín desde info@. No enviarlos ni borrarlos. Las direcciones que contesten van a la planilla de la Comunidad.
+- Gabi por Civitatis: OK para el 24/12 a la mañana, borrador r4112824196696190865.
