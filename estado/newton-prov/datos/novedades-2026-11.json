@@ -1,0 +1,6 @@
+[
+ {"titulo": "Importante reducción en los tiempos de respuesta", "texto": "Se han implementado mejoras a partir de las cuales se redujo sustancialmente el tiempo de respuesta y las actualizaciones automáticas de información al front."},
+ {"titulo": "Búsqueda por ciudades", "texto": "Las agencias pueden buscar circuitos por ciudad de inicio, por ciudad de fin y por cualquier ciudad que recorra el itinerario, combinando los filtros. Así encuentran más fácil la programación de cada proveedor por destino."},
+ {"titulo": "Reserva más simple", "texto": "Al cargar los pasajeros, la edad se completa sola a partir de la fecha de nacimiento y la fecha de salida."},
+ {"titulo": "Nuevo proveedor en Newton", "texto": "Sumamos a ONVIA, una nueva marca de circuitos internacionales, con programación por Europa, Japón y Corea y Oriente Medio."}
+]
