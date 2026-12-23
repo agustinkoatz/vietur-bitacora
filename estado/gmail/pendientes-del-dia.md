@@ -2,7 +2,7 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 17:14)
+## Para la bandeja (juntos, actualizado 17:43)
 ### Vence hoy o mañana
 - Mañana 24/12 8:23 sale el mail a Cin con Vanesa en copia que programó Agustín. Ojo, el asunto dice 22 DIC y la reunión fue el 23/12. Quedó además el borrador viejo "Lo que acordamos hoy", para borrar.
 - Mañana 24/12: pasarle a Gustavo la propuesta 2027 (la reunión ya se hizo).
@@ -19,8 +19,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 5. Naty le pidió a Sandra (ya le confirmó) capacitaciones de Mi Gestión y Newton para las comerciales, Agustín en copia, no tiene que contestar: lunes 28/12 10:30 en la oficina (Narella, Celeste y Victoria) y martes 29/12 10:30 virtual (Eli y Abril). Después siguen con las agencias. Ojo, el lunes a las 10:00 están los anuncios de producto de Cin (hilo 1a2a43080a3734f7).
 6. Naty le contestó a Carlos Guillemot, que pide otra comercial que no sea la de su zona (Narella). Le pidió el motivo para evaluar una excepción. Agustín en copia, no tiene que contestar (hilo 1a2a4666fcd649fd).
 7. Cin avisó a Ventas y Operaciones que Río de Janeiro cobra tasa turística desde el 23/03/2027, R$ 20 por persona y por noche, hasta 7 noches. Hay que avisar a las agencias con reservas desde esa fecha. Informativo (hilo 1a2a45df9baa0401).
-8. Columbia y Euroriente: Lula contestó que no se cerró, parece que la consulta pasa a la grupal y lo está viendo con Ale (hilo 1a289118a037057c).
-9. Cin avisó que Budget cambia la comisión de prepago a 18% desde el 02/01/2027, las reservas sin emitir valen hasta el 29/12. Pide confirmar recepción (hilo 1a2a4719bb56fcc6).
+8. Cin avisó que Budget cambia la comisión de prepago a 18% desde el 02/01/2027, las reservas sin emitir valen hasta el 29/12. Pide confirmar recepción (hilo 1a2a4719bb56fcc6).
 ### En espera, sin nada que hacer
 - 28/12: anuncios de producto y valores finales de Marruecos (Cin), después pasarle los precios a Vale Kusnier, Amparo por FAM China, Uri por la base de Turismo Religioso, Cele por Partners y Mini Brunch, Eli por Traza, factura de Tije por B2 (Vanesa y Alberto), notebook para Abril (Gabi), FYA.
 - 04/01: propuesta completa de ORBIS (hilo 1a1f459c8c2fdf4e). Reunión el 20/01 16 hs, Pabellón 12, Stand 12E03.
@@ -61,3 +60,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 16:25 · Pasada 16:20: sin mails nuevos fuera de lo ya visto por el vigía. Naaloo ya estaba archivado. 2 borradores (Paola Nicolino y el viejo de la minuta con Cin). Sin Tip Travel en Principal, sin recurrentes en Hecho, sin eventos verdes. Avisado a GMAIL el asunto con fecha equivocada del mail programado a Cin. En ese mail Grecia pasa a publicarse la primera semana de enero, anotado en el FUP.
 - 16:41 · Vigía: salió el aviso de canje a Paola Nicolino, ya no hay borrador. Naty a Carlos Guillemot y la tasa turística de Río, a la bandeja como información. El evento de Calendar avisado ya no existe.
 - 17:14 · Vigía: Lula contestó por Columbia, FUP a Respondieron. Griselda Palacios pasó la dirección de su canje, cargada en la planilla de la Comunidad. Novedad de Budget de Cin, a la bandeja. TravelConnect (publicidad) y tarifas de Decameron (envío masivo), sin acción.
+- 17:43 · Vigía: Agustín le dio el OK a Lula por Columbia y archivó, FUP cerrado (lo sigue Lula). Naty les mandó a las comerciales los pasos para las vidrieras de Europamundo, Agustín en copia y ya archivado, sin acción.
