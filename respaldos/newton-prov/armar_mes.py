@@ -63,8 +63,8 @@ def circ(n):
     return "circuito" if n == 1 else "circuitos"
 
 
-def sus(n):
-    return "Su circuito publicado" if n == 1 else "Sus circuitos publicados"
+def sus(n):  # Agustín, 23/12/2026
+    return "Vuestro circuito publicado al cierre del mes" if n == 1 else "Vuestros circuitos publicados al cierre del mes"
 
 
 def var(a, b):
@@ -127,12 +127,16 @@ def detalle(lineas, rot_ant, rot_aa):
 
 def html(prov, meses13, total, lineas, novedades):
     rot_mes, rot_ant, rot_aa = largo(meses13[-1]), largo(meses13[-2]), largo(meses13[0])
-    mes_solo = rot_mes.split()[0]
+    # Cada novedad en su propia tarjeta numerada (Agustín, 23/12/2026: que no sea todo texto plano).
     nov = "".join(
-        f'<tr><td style="padding:0 0 14px 0;font-family:Arial,Helvetica,sans-serif;">'
-        f'<div style="font-size:15px;font-weight:bold;color:{AZUL};">{n["titulo"]}</div>'
-        f'<div style="font-size:14px;line-height:21px;color:#333;padding-top:3px;">{n["texto"]}</div></td></tr>'
-        for n in novedades)
+        f'<tr><td style="padding:0 0 12px 0;">'
+        f'<table width="100%" cellpadding="0" cellspacing="0" bgcolor="#f1f6fb" style="background-color:#f1f6fb;border-left:4px solid {AZUL};border-radius:6px;"><tr>'
+        f'<td width="34" valign="top" style="padding:14px 0 14px 14px;">'
+        f'<div style="width:26px;height:26px;line-height:26px;border-radius:13px;background-color:{AZUL};color:#ffffff;text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;">{i}</div></td>'
+        f'<td valign="top" style="padding:14px 16px 14px 12px;font-family:Arial,Helvetica,sans-serif;">'
+        f'<div style="font-size:15px;font-weight:bold;color:{AZUL};line-height:20px;">{n["titulo"]}</div>'
+        f'<div style="font-size:14px;line-height:21px;color:#333;padding-top:4px;">{n["texto"]}</div></td></tr></table></td></tr>'
+        for i, n in enumerate(novedades, 1))
     det = detalle(lineas, rot_ant, rot_aa) if len(lineas) > 1 else ""
     return f"""<!doctype html><html><body style="margin:0;padding:0;background-color:#eef2f5;">
 <table width="100%" cellpadding="0" cellspacing="0" bgcolor="#eef2f5" style="background-color:#eef2f5;"><tr><td align="center" style="padding:24px 12px;">
@@ -143,11 +147,11 @@ def html(prov, meses13, total, lineas, novedades):
 <div style="font-family:Arial,Helvetica,sans-serif;font-size:24px;font-weight:bold;color:#ffffff;padding-top:6px;">{prov} en Newton</div>
 </td></tr>
 <tr><td style="padding:26px 30px 6px 30px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:23px;color:#333;">
-Estimado equipo de {prov},<br><br>Les compartimos la información de {prov} en Newton y las novedades y mejoras que implementamos en el buscador en el último mes.
+Estimado equipo de {prov},<br><br>Les compartimos información de {prov} en Newton y las novedades y mejoras que se han implementado en el buscador en el último mes.
 </td></tr>
 <tr><td align="center" style="padding:14px 30px 4px 30px;font-family:Arial,Helvetica,sans-serif;">
 <div style="font-size:48px;font-weight:bold;color:{AZUL};line-height:52px;">{miles(total[-1])}</div>
-<div style="font-size:14px;color:#4d5d6a;">{sus(total[-1])} al cierre de {mes_solo}</div>
+<div style="font-size:14px;color:#4d5d6a;">{sus(total[-1])}</div>
 </td></tr>
 <tr><td style="padding:12px 24px 0 24px;"><table width="100%" cellpadding="0" cellspacing="0"><tr>
 {tile('vs. ' + rot_ant, total[-2], var(total[-1], total[-2]))}{tile('vs. ' + rot_aa, total[0], var(total[-1], total[0]))}
@@ -172,11 +176,12 @@ Newton: el buscador inteligente de circuitos
 def texto_plano(prov, meses13, total, novedades):
     rm, ra, raa = largo(meses13[-1]), largo(meses13[-2]), largo(meses13[0])
     lin = [f"Estimado equipo de {prov},", "",
-           f"Les compartimos la información de {prov} en Newton y las novedades y mejoras que implementamos en el buscador en el último mes.", "",
-           f"{miles(total[-1])} · {sus(total[-1])} al cierre de {rm.split()[0]}",
+           f"Les compartimos información de {prov} en Newton y las novedades y mejoras que se han implementado en el buscador en el último mes.", "",
+           f"{miles(total[-1])} · {sus(total[-1])}",
            f"Vs. {ra}: {fmt_var(var(total[-1], total[-2]))[0]}",
            f"Vs. {raa}: {fmt_var(var(total[-1], total[0]))[0]}", "", "Novedades de Newton"]
-    lin += [f"{n['titulo']}. {n['texto']}" for n in novedades]
+    for i, n in enumerate(novedades, 1):
+        lin += ["", f"{i}. {n['titulo']}", n["texto"]]
     lin += ["", "Estamos a disposición.", "", "Cordiales saludos,", "Agustín Koatz", "Director Comercial", "",
             "Newton: el buscador inteligente de circuitos"]
     return "\n".join(lin)
