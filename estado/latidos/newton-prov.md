@@ -10,3 +10,4 @@
 - 2026-12-21 11:21 · sin-informe (revisión extra; NOV no está y no hay archivos nuevos en DATOS 2026)
 - 2026-12-22 11:19 · sin-informe (revisión extra; NOV no está y no hay archivos nuevos en DATOS 2026)
 - 2026-12-23 08:30 · ok (informe NOV apareció; hoja 1 y contactos listos, pedido a NEWTON PM, tarea extra borrada)
+- 2026-12-23 11:03 · ok (noviembre enviado: 42 mails, Meridian excluido por Agustín; fuera de horario por su orden)
