@@ -1,5 +1,42 @@
 {
   "env": {
     "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "35"
+  },
+  "permissions": {
+    "allow": [
+      "Bash(git status *)",
+      "Bash(git log *)",
+      "Bash(git diff *)",
+      "Bash(git show *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git pull *)",
+      "Bash(git fetch *)",
+      "Bash(git push)",
+      "Bash(git push -q)",
+      "Bash(git push origin main)",
+      "Bash(git push -q origin main)",
+      "Bash(git push origin HEAD:main)",
+      "Bash(git push -q origin HEAD:main)",
+      "Bash(git rebase --continue)",
+      "Bash(git stash *)",
+      "Bash(python3 *)",
+      "Bash(cat *)",
+      "Bash(grep *)",
+      "Bash(ls *)",
+      "Bash(head *)",
+      "Bash(tail *)",
+      "Bash(wc *)",
+      "Bash(date *)",
+      "Bash(echo *)",
+      "Bash(mkdir -p *)",
+      "Bash(cd /home/user/vietur-bitacora)",
+      "Bash(TZ=America/Argentina/Buenos_Aires date *)"
+    ],
+    "deny": [
+      "Bash(git push --force*)",
+      "Bash(git push -f*)",
+      "Bash(git reset --hard*)"
+    ]
   }
 }
