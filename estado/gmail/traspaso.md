@@ -143,3 +143,11 @@ Tablero actualizado con las respuestas a la bandeja del 21/12 (HISTORIAL 328 a 3
 
 ## 23/12/2026 08:11 · Navidad enviado
 - Salieron los 96 "Feliz Navidad" entre las 08:06 y las 08:11, uno por persona. No quedan borradores. Sin rebotes a las 08:11. No reenviar. Año Nuevo necesita su propio OK de Agustín.
+
+## 23/12/2026 12:05 · GMAIL · bandeja respondida
+- Detalle en `decisiones/2026-12-23_1205_gmail.md`. Agustín viaja el 28/12 a la tarde y vuelve a trabajar el 09/01.
+- Borradores SIN enviar, esperan su OK: Carlos Vidal de VPT (r-6059310102937983148), alta de Aero a Europamundo (r-4598722879399894276), Lula por Columbia y Euroriente (r-913320420601883836), Gabi por Civitatis (r4112824196696190865, es para el 24/12 a la mañana).
+- Mail a los 11 con canjes sin comprar: texto mostrado, sin borradores. Falta definir cómo sale desde info@ (el conector no permite elegir remitente).
+- Preguntarle después de la reunión con Cin de las 12:00: master de Marruecos, 18 puntos de grupales y Molt.
+- Hummus: todo unificado al 09/01. Carpeta FITUR (agenda, ventas por proveedor, calendario de eventos): 09/01.
+- Cuando llegue Giganet, cargar su propuesta en la planilla de mailing y avisarle.
