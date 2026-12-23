@@ -2,7 +2,7 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 13:54)
+## Para la bandeja (juntos, actualizado 14:06)
 ### Vence hoy o mañana
 - Hoy 15:00: reunión con Gustavo por Newton 2027. Las planillas de noviembre están en el hilo 1a2a00ffaf3f8320.
 - Mañana 24/12: ingresos y egresos de Newton, facturación de las marcas blancas de Newton, reunión con Cin y Mati 10:15 (Mati sin aceptar), preguntarle a Cele por Mupu y Málaga.
@@ -13,6 +13,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 1. FAM China: Europamundo cotizó Zhangjiajie a Shanghái en 235 euros netos por persona (hilo 1a2a3210c618ff3a). Faltan las tarifas especiales de Amparo (hilo 1a29e2b64d3f2f23) y después el número final a Zhou Fan. En backlog para el 28/12.
 2. GSA del interior: queda en Recibidos, lo mira Agustín (hilo 1a2197d229511202).
 3. Ventas: queda Irazoqui, circuito a Turquía, lo tiene Maribel (hilo 1a29fadd10725e80).
+4. Mary Fuks (Conexión Travel): cuando vuelvas pasa por VIETUR y quiere agendarte en FITUR una reunión con Marcelo y Arthur, director de Bits. La semana del 11/01 es la única antes de FITUR. No hace falta contestarle hoy (hilo 1a2a31dc200c1644).
 ### En espera, sin nada que hacer
 - 28/12: Aero, alta como operador hijo en Europamundo (hilo 1a2a373385bf93d6), Lula por Columbia y Euroriente (hilo 1a289118a037057c), Amparo por FAM China, Uri por la base de Turismo Religioso, Cele por Partners y Mini Brunch, Eli por Traza, factura de Tije por B2 (Vanesa y Alberto), notebook para Abril (Gabi), FYA.
 - 04/01: propuesta completa de ORBIS (hilo 1a1f459c8c2fdf4e). Reunión el 20/01 16 hs, Pabellón 12, Stand 12E03.
@@ -43,3 +44,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 13:02 · Vigía: contestaron dos de los canjes de la Comunidad con la dirección, Salomé Baridon (Coope, hilo 1a2a37311949137d) y Sergio Katz (Turmalina, hilo 1a2a3730cf2ce7d8, si conviene se le manda a Eli). Cargadas en la planilla de la Comunidad como Pendiente de Compra. No hay que contestarles.
 - 13:34 · Vigía: David (Travel Quil) pasó la dirección de sus 3 canjes, cargada en la planilla de la Comunidad (hilo 1a2a37314401d50d). Agustín reenvió a Taglit una consulta de un pasajero por el pasaje de regreso, rutina, sin FUP. Promperú es un envío masivo y Kalaa saludó por las fiestas, sin acción.
 - 13:54 · GMAIL avisó que lo del 09/01 y 10/01 pasó al lunes 11/01 y la pauta anual al 10/02. Bandeja al día, sin tocar el Tablero. Giganet y Tour Partner Group ya contestados por Agustín.
+- 14:06 · Vigía: Mary Fuks contestó, a la bandeja y a la nota del backlog. Gabi le reclamó a Eurovips un saldo pendiente, Agustín en copia, lo maneja Administración, sin acción (hilo 1a2a3d1d2454d636, etiquetado). Mati Yaskowiak mandó un logo navideño, Agustín y Cin ya respondieron. Salió la bienvenida automática a una agencia desde info@. Giganet y Tour Partner Group, ya registrados por GMAIL.
