@@ -156,3 +156,4 @@ Tablero actualizado con las respuestas a la bandeja del 21/12 (HISTORIAL 328 a 3
 - Gabi por Civitatis: OK para el 24/12 a la mañana, borrador r4112824196696190865.
 - ACTUALIZACIÓN 23/12: Aero ENVIADO (hilo 1a2a373385bf93d6, F-132 al 28/12). Los 11 de premios los mandó Agustín desde info@. Gabi por Civitatis: sin mail, FUP al 09/01. No quedan borradores de esta tanda.
 - ACTUALIZACIÓN 23/12: propuesta de Giganet cargada en la planilla de mailing (columna GIGANET). El 2x1 de 4 envíos vence el 31/12, antes de que Agustín decida (09/01): avisado. Tour Partner Group (hilo 1a2a331c8a39b2f9) espera respuesta, depende de Cinthia por los 23 circuitos 2027.
+- 23/12 13:40: borrador a Fernando Breyter (Tour Partner Group), CC Cinthia, r-8322079132862371732, SIN enviar, espera OK de Agustín. Pedido vía MAILS VIE.
