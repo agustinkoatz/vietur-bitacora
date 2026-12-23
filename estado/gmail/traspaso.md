@@ -154,3 +154,4 @@ Tablero actualizado con las respuestas a la bandeja del 21/12 (HISTORIAL 328 a 3
 - ACTUALIZACIÓN 23/12: Carlos Vidal y Lula ENVIADOS. Aero rehecho sin porcentajes (borrador r2956743161613497241), SIN enviar, espera OK de Agustín. Al enviarse: tarea de Aero hecha y FUP a Europamundo.
 - 11 borradores "Comunidad VIETUR | Recibimos tu canje": los manda Agustín desde info@. No enviarlos ni borrarlos. Las direcciones que contesten van a la planilla de la Comunidad.
 - Gabi por Civitatis: OK para el 24/12 a la mañana, borrador r4112824196696190865.
+- ACTUALIZACIÓN 23/12: Aero ENVIADO (hilo 1a2a373385bf93d6, F-132 al 28/12). Los 11 de premios los mandó Agustín desde info@. Gabi por Civitatis: sin mail, FUP al 09/01. No quedan borradores de esta tanda.
