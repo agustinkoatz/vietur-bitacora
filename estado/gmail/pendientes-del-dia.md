@@ -2,20 +2,23 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 16:12)
+## Para la bandeja (juntos, actualizado 16:25)
 ### Vence hoy o mañana
-- Hoy 15:30 (se corrió de las 15:00): reunión con Gustavo por Newton 2027. Las planillas de noviembre están en el hilo 1a2a00ffaf3f8320.
+- Mañana 24/12 8:23 sale el mail a Cin con Vanesa en copia que programó Agustín. Ojo, el asunto dice 22 DIC y la reunión fue el 23/12. Quedó además el borrador viejo "Lo que acordamos hoy", para borrar.
+- Mañana 24/12: pasarle a Gustavo la propuesta 2027 (la reunión ya se hizo).
 - Mañana 24/12: ingresos y egresos de Newton, facturación de las marcas blancas de Newton, reunión con Cin y Mati 10:15 (Mati sin aceptar), preguntarle a Cele por Mupu y Málaga.
 - Mañana en la reunión con Mati y Cin: prueba de enero a marzo, redes, videos, herramienta de IA, mail con dominio de VIETUR y los puntos de diseño de grupales.
 ### FUP de hoy
 - Ninguno para mostrarle.
 ### Recibidos importantes que le tocan a Agustín
-0. PRIMERO, Aero en Europamundo (hilo 1a2a373385bf93d6): Angélica contestó que ya tienen un operador Aero en el sistema y pregunta si queremos crear uno nuevo como hijo de VIETUR. Si es así, hay que mandarle completo el formulario adjunto (razón social, datos fiscales, contactos administrativo, comercial y operativo, moneda, comisión y logo GIF). Los datos los tiene que pasar Facu. Aero arranca el 01/01 y Europamundo cierra el 24 y 25/12. No contestó por comisiones, usuarios ni credenciales WS.
+0. PRIMERO, Aero en Europamundo (hilo 1a2a373385bf93d6): va operador nuevo hijo de VIETUR. Agustín espera los datos del formulario que le pidió a Facu por WhatsApp. Cuando lleguen, completarlo y contestarle a Angélica. Aero arranca el 01/01 y Europamundo cierra el 24 y 25/12.
 1. FAM China: Europamundo cotizó Zhangjiajie a Shanghái en 235 euros netos por persona (hilo 1a2a3210c618ff3a). Faltan las tarifas especiales de Amparo (hilo 1a29e2b64d3f2f23) y después el número final a Zhou Fan. En backlog para el 28/12.
 2. GSA del interior: queda en Recibidos, lo mira Agustín (hilo 1a2197d229511202).
 3. Ventas: queda Irazoqui, circuito a Turquía, lo tiene Maribel (hilo 1a29fadd10725e80).
 4. Mary Fuks (Conexión Travel): cuando vuelvas pasa por VIETUR y quiere agendarte en FITUR una reunión con Marcelo y Arthur, director de Bits. La semana del 11/01 es la única antes de FITUR. No hace falta contestarle hoy (hilo 1a2a31dc200c1644).
 5. Naty le pidió a Sandra (ya le confirmó) capacitaciones de Mi Gestión y Newton para las comerciales, Agustín en copia, no tiene que contestar: lunes 28/12 10:30 en la oficina (Narella, Celeste y Victoria) y martes 29/12 10:30 virtual (Eli y Abril). Después siguen con las agencias. Ojo, el lunes a las 10:00 están los anuncios de producto de Cin (hilo 1a2a43080a3734f7).
+### Borradores
+- "Comunidad VIETUR | Recibimos tu canje" a Paola Nicolino (Turismo Nico), lo manda Agustín desde info@.
 ### En espera, sin nada que hacer
 - 28/12: anuncios de producto y valores finales de Marruecos (Cin), después pasarle los precios a Vale Kusnier, Lula por Columbia y Euroriente (hilo 1a289118a037057c), Amparo por FAM China, Uri por la base de Turismo Religioso, Cele por Partners y Mini Brunch, Eli por Traza, factura de Tije por B2 (Vanesa y Alberto), notebook para Abril (Gabi), FYA.
 - 04/01: propuesta completa de ORBIS (hilo 1a1f459c8c2fdf4e). Reunión el 20/01 16 hs, Pabellón 12, Stand 12E03.
@@ -53,3 +56,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 15:35 · GMAIL: Agustín pasó los 18 puntos al lunes 11/01 (se corta el recordatorio diario) y el nombre es Vale Kusnier, error de dictado. Lo cargado de la minuta ya se lo contó. El mail a Cin con Vanesa en copia lo programó Agustín para mañana a la mañana.
 - 15:39 · Vigía: Naty pidió a Sandra las capacitaciones de Mi Gestión y Newton (28 y 29/12), Agustín en copia, a la bandeja como información. La reunión con Gustavo pasó a 15:30 a 16:00.
 - 16:12 · Vigía: Europamundo contestó por Aero, FUP a Respondieron, primero en la bandeja y avisado a GMAIL. Sandra confirmó las capacitaciones del 28 y 29/12. El evento de Calendar que avisó el vigía ya no existe (borrado), sin nada en el Tablero que dependa de él.
+- 16:25 · Pasada 16:20: sin mails nuevos fuera de lo ya visto por el vigía. Naaloo ya estaba archivado. 2 borradores (Paola Nicolino y el viejo de la minuta con Cin). Sin Tip Travel en Principal, sin recurrentes en Hecho, sin eventos verdes. Avisado a GMAIL el asunto con fecha equivocada del mail programado a Cin. En ese mail Grecia pasa a publicarse la primera semana de enero, anotado en el FUP.
