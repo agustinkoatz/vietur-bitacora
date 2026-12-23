@@ -2,7 +2,7 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 15:39)
+## Para la bandeja (juntos, actualizado 16:12)
 ### Vence hoy o mañana
 - Hoy 15:30 (se corrió de las 15:00): reunión con Gustavo por Newton 2027. Las planillas de noviembre están en el hilo 1a2a00ffaf3f8320.
 - Mañana 24/12: ingresos y egresos de Newton, facturación de las marcas blancas de Newton, reunión con Cin y Mati 10:15 (Mati sin aceptar), preguntarle a Cele por Mupu y Málaga.
@@ -10,13 +10,14 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 ### FUP de hoy
 - Ninguno para mostrarle.
 ### Recibidos importantes que le tocan a Agustín
+0. PRIMERO, Aero en Europamundo (hilo 1a2a373385bf93d6): Angélica contestó que ya tienen un operador Aero en el sistema y pregunta si queremos crear uno nuevo como hijo de VIETUR. Si es así, hay que mandarle completo el formulario adjunto (razón social, datos fiscales, contactos administrativo, comercial y operativo, moneda, comisión y logo GIF). Los datos los tiene que pasar Facu. Aero arranca el 01/01 y Europamundo cierra el 24 y 25/12. No contestó por comisiones, usuarios ni credenciales WS.
 1. FAM China: Europamundo cotizó Zhangjiajie a Shanghái en 235 euros netos por persona (hilo 1a2a3210c618ff3a). Faltan las tarifas especiales de Amparo (hilo 1a29e2b64d3f2f23) y después el número final a Zhou Fan. En backlog para el 28/12.
 2. GSA del interior: queda en Recibidos, lo mira Agustín (hilo 1a2197d229511202).
 3. Ventas: queda Irazoqui, circuito a Turquía, lo tiene Maribel (hilo 1a29fadd10725e80).
 4. Mary Fuks (Conexión Travel): cuando vuelvas pasa por VIETUR y quiere agendarte en FITUR una reunión con Marcelo y Arthur, director de Bits. La semana del 11/01 es la única antes de FITUR. No hace falta contestarle hoy (hilo 1a2a31dc200c1644).
-5. Naty le pidió a Sandra capacitaciones de Mi Gestión y Newton para las comerciales, Agustín en copia, no tiene que contestar: lunes 28/12 10:30 en la oficina (Narella, Celeste y Victoria) y martes 29/12 10:30 virtual (Eli y Abril). Después siguen con las agencias. Ojo, el lunes a las 10:00 están los anuncios de producto de Cin (hilo 1a2a43080a3734f7).
+5. Naty le pidió a Sandra (ya le confirmó) capacitaciones de Mi Gestión y Newton para las comerciales, Agustín en copia, no tiene que contestar: lunes 28/12 10:30 en la oficina (Narella, Celeste y Victoria) y martes 29/12 10:30 virtual (Eli y Abril). Después siguen con las agencias. Ojo, el lunes a las 10:00 están los anuncios de producto de Cin (hilo 1a2a43080a3734f7).
 ### En espera, sin nada que hacer
-- 28/12: anuncios de producto y valores finales de Marruecos (Cin), después pasarle los precios a Vale Kusnier, Aero, alta como operador hijo en Europamundo (hilo 1a2a373385bf93d6), Lula por Columbia y Euroriente (hilo 1a289118a037057c), Amparo por FAM China, Uri por la base de Turismo Religioso, Cele por Partners y Mini Brunch, Eli por Traza, factura de Tije por B2 (Vanesa y Alberto), notebook para Abril (Gabi), FYA.
+- 28/12: anuncios de producto y valores finales de Marruecos (Cin), después pasarle los precios a Vale Kusnier, Lula por Columbia y Euroriente (hilo 1a289118a037057c), Amparo por FAM China, Uri por la base de Turismo Religioso, Cele por Partners y Mini Brunch, Eli por Traza, factura de Tije por B2 (Vanesa y Alberto), notebook para Abril (Gabi), FYA.
 - 04/01: propuesta completa de ORBIS (hilo 1a1f459c8c2fdf4e). Reunión el 20/01 16 hs, Pabellón 12, Stand 12E03.
 - 04/01 también: cenas de FITUR y Juntas a Grecia (Cin).
 - 11/01: 18 puntos de grupales (no traerlos antes), salida a China y las 2 de Turquía (Cin), premios de la Comunidad (los 11 ya están avisados, a 10 se les pidió la dirección. Contestaron Salomé de Coope, Sergio de Turmalina, David de Travel Quil y Valentina Frette, cargadas en la planilla, faltan 6), decisión de mailing, Facilitatrip, backups YCIX, Civitatis (Gabi, no escribirle antes), Turespaña y DET, Froid Viajes y Melincué (no escribirles antes), Cin por los circuitos 2027 de Tour Partner Group.
@@ -51,3 +52,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 15:30 · MINUTADOR pasó 12 puntos de la minuta con Cin. Cargados: 8 FUP y 1 backlog nuevos, 3 unificados con lo que ya estaba (Marruecos, reunión con Mati, 18 puntos). El FUP de Molt se cerró, unificado. Los 18 puntos siguen diarios (regla de Agustín del 17/12) hasta que él confirme si pasan al 11/01.
 - 15:35 · GMAIL: Agustín pasó los 18 puntos al lunes 11/01 (se corta el recordatorio diario) y el nombre es Vale Kusnier, error de dictado. Lo cargado de la minuta ya se lo contó. El mail a Cin con Vanesa en copia lo programó Agustín para mañana a la mañana.
 - 15:39 · Vigía: Naty pidió a Sandra las capacitaciones de Mi Gestión y Newton (28 y 29/12), Agustín en copia, a la bandeja como información. La reunión con Gustavo pasó a 15:30 a 16:00.
+- 16:12 · Vigía: Europamundo contestó por Aero, FUP a Respondieron, primero en la bandeja y avisado a GMAIL. Sandra confirmó las capacitaciones del 28 y 29/12. El evento de Calendar que avisó el vigía ya no existe (borrado), sin nada en el Tablero que dependa de él.
