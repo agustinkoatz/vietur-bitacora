@@ -2,7 +2,7 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 11:26)
+## Para la bandeja (juntos, actualizado 11:58)
 ### Vence hoy o mañana
 - Hoy: armar con Cin el master de Juntas a Marruecos 2027 y pasarle la propuesta a Vale Kusnier (AMO VIAJAR). Male ya confirmó el aéreo con UX, 03/11 al 14/11/2027, 15+1 lugares, USD 1.311 neto, cancelación sin gastos hasta el 02/09/2027 (hilo 1a24115ec1c25c12).
 - Hoy: Alberto y Vanesa no confirmaron Facilitatrip ni la reunión de mañana 24/12 a la mañana. A las 10:15 ya están Cin y Mati (hilo 1a2994a5d4f64588).
@@ -48,3 +48,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - Seguridad: Sergio Quiroga (HIGHSTAR) avisó que le entraron a la cuenta y que el mail "Invoice #22890" es falso. Hay un mail de HIGHSTAR en spam que no se pudo ver, puede ser ese. No abrir enlace ni audio (hilo 1a2a32e37566e728).
 - Europamundo le pasó a Gabi las cuentas actualizadas, Agustín en copia, sin acción. Marcelo Costa (GEA) saludó por Navidad y mandó saludos a Alberto, Agustín ya se los pasó. Reunión con Cin y Mati de mañana 10:15 sigue igual, Cin aceptó y Mati falta.
 - 11:26 · Vigía: terminaron de salir los mails de NEWTON PROV. VPT contestó con un pedido, a la bandeja. Rebotó Borealis (único destinatario, no lo recibieron) y una copia de Tour Partner Group, avisado a NEWTON PROV. Rosa de la Fuente (SATO) agradeció, sin acción. Cin le contestó el saludo de fiestas a Florencia Quinteros (Mapa Group), sin acción.
+- 11:58 · Vigía: Cin reenvió a Operaciones, Ventas y Agustín el aviso de Miller Incoming por el ciberataque del 17/12. Según ellos no hubo filtración de datos y ya responden por mail. Agustín lo vio (pulgar), sin acción (hilo 1a2a352a78f2cb6e). Relatur (Decameron) saludó por Navidad, sin acción.
