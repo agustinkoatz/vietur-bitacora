@@ -13,5 +13,5 @@ Reglas: decisiones/2026-12-07_1300, _1315, _1345 y _1400_newton-prov.md y domini
 
 Tarea programada: trig_01ABcwqNS3XsojyaDA6srkZ5, días 10 al 15 a las 16:17 (Buenos Aires), en esta sesión. Prompt en prompts/newton-prov-revision-mensual.md.
 
-Pendiente tras el primer envío real: borrar estado/newton-prov/salida-2026-10 y datos/novedades-prueba-2026-12-09.json, y avisarle a ORQ que salió (decisiones/2026-12-09_1830_orq.md).
+Primer envío real hecho el 23/12/2026 (noviembre): salida-2026-10 y la prueba del 09/12 borradas, ORQ avisado. No hay renovación de sesión prevista para NEWTON PROV.
 Onvia: proveedor nuevo de circuitos (Agustín, vía NEWTON PM). Ya está en contactos.tsv. Cuando aparezca en el informe, cruza solo por nombre.
