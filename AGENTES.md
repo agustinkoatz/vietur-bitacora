@@ -11,7 +11,7 @@ Cada agente se llama igual en la barra lateral, entre agentes y con Agustín. Us
 |---|---|---|
 | ORQ | Orquestador | `session_01Pa7M7eehZMCAGajqUgpcYP` |
 | GMAIL | Mesa de trabajo de Agustín: bandeja, ping-pong, borradores y mails a su nombre | `session_01Pa7M7goc9ZXTh2mCJa2o7V` |
-| CASILLA | Fondo de la casilla: vigía, Arranque, pasadas, FUP y Tablero (no habla con Agustín) | `session_01Pa7M7fZM7PcCkUZdDtR183` |
+| CASILLA | Fondo de la casilla: vigía, Arranque, pasadas, FUP y Tablero (no habla con Agustín) | `session_01Pa7M7jAnvKPkatjcegsreQ` |
 | VENTAS | Gerente de Ventas IA | `session_01Pa7M7grEeAodZjzSpi2Qm5` |
 | NEWTON PM | Newton PM | `session_01Pa7M7gfKom8CBfvmXzybCv` |
 | BRIEFING | Briefing diario | `session_01Pa7M7gHiJ319EMBtzSQ75M` |
@@ -77,11 +77,11 @@ Agrupan a los agentes por área, igual que en el mapa visual.
 
 ### CASILLA · agente de fondo de la casilla (desde el 11/12/2026)
 - **Qué hace:** procesa Recibidos y Enviados de agustin@vietur.com.ar, carga y sigue FUP en el Tablero, rueda recurrentes de BACKLOG, cruza Calendar, revisa borradores, manda el mail "BRIEFING + ARRANQUE DEL DÍA", recibe el briefing de BRIEFING y los accionables de MINUTADOR, pasa el reporte de Europamundo a REPORTE EM y los textos de Producto a VIE NEWS, y ejecuta los envíos programados que Agustín aprobó. Deja en `estado/gmail/pendientes-del-dia.md` lo que GMAIL muestra en la "bandeja". No le habla a Agustín: solo un urgente real por ADA, firmado CASILLA.
-- **Dónde corre:** sesión "CASILLA" (Opus), suscrita al PR buzón `vietur-bitacora#2` (vigía). Se renueva cada día hábil, así que su id vigente está siempre en `estado/sesiones.json` (11/12/2026: `session_01Pa7M7fZM7PcCkUZdDtR183`).
+- **Dónde corre:** sesión "CASILLA" (Opus), suscrita al PR buzón `vietur-bitacora#2` (vigía). Se renueva cada día hábil, así que su id vigente está siempre en `estado/sesiones.json` (11/12/2026: `session_01Pa7M7jAnvKPkatjcegsreQ`).
 - **Renovación:** cada día hábil a las 07:43, sola, con la tarea de ORQ "ORQ · Renovación diaria de CASILLA" (`trig_01NGLGAAacQmcXsWZe77snpL`; Agustín, 11/12/2026, decisiones/2026-12-11_2100_orq.md). Las tareas de CASILLA son cortas y apuntan a `prompts/casilla_arranque.md` y `prompts/casilla_pasada.md`, así se recrean igual cada día; sus ids cambian con cada renovación.
 - **Tareas programadas** (todas en la sesión CASILLA, creadas por ORQ el 11/12/2026):
-  - "CASILLA · Arranque del día" · L-V 8:20 (22/12: `trig_01Mk1MBxWkpxqXQCQ8KCuzvH`). Único mail del día ("BRIEFING + ARRANQUE DEL DÍA"), con `respaldos/briefing/mail_arranque.py`. Latido `gmail-arranque`.
-  - "CASILLA · Pasada 12:20" (22/12: `trig_018ATQLxpKg113ggQRtrAUgG`) , "CASILLA · Pasada 16:20" (22/12: `trig_01Qx3idzFqggeFL8SVRFn9qh`) y "CASILLA · Pasada 19:10" (22/12: `trig_019YCvEPHK7HdV8naX4zGfig`, decisiones/2026-12-21_1640_orq.md) · L-V. Barrido desde la pasada anterior (lo que mandó Agustín, borradores, agenda, recurrentes de BACKLOG, mails no importantes). Sin mails. Latido `gmail-pasada` (una línea por pasada).
+  - "CASILLA · Arranque del día" · L-V 8:20 (23/12: `trig_01H3qvXQihhmvBVvj1hZJwHf`). Único mail del día ("BRIEFING + ARRANQUE DEL DÍA"), con `respaldos/briefing/mail_arranque.py`. Latido `gmail-arranque`.
+  - "CASILLA · Pasada 12:20" (23/12: `trig_01KnatbE7iVUhxkwQmQ7RaFK`) , "CASILLA · Pasada 16:20" (23/12: `trig_01GVUGcnJhKsXNTX8rgMu6vx`) y "CASILLA · Pasada 19:10" (23/12: `trig_01SExLFKzKigfb7YxDgWZeQp`, decisiones/2026-12-21_1640_orq.md) · L-V. Barrido desde la pasada anterior (lo que mandó Agustín, borradores, agenda, recurrentes de BACKLOG, mails no importantes). Sin mails. Latido `gmail-pasada` (una línea por pasada).
   - Envíos de una sola vez: los que Agustín programa con GMAIL; la renovación diaria los pasa a la CASILLA nueva.
 - **Vigía de la casilla:** lo despierta el script de Google por los mails importantes que entran (L-V 8:20 a 19:00, como mucho cada 30 minutos desde el 11/12/2026, antes 5), por el PR buzón `vietur-bitacora#2`. Detalle en `SISTEMA.md` → Vigía de la casilla.
 - **Memoria:** `dominios/CASILLA.md` y las secciones de criterio, pasadas, vigía, controles y Arranque de `dominios/GMAIL.md`. Prompts vigentes en `prompts/`.
