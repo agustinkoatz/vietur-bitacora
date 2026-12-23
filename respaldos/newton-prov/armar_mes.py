@@ -144,7 +144,6 @@ def html(prov, meses13, total, lineas, novedades):
 <tr><td align="center" bgcolor="{AZUL_OSC}" style="background-color:{AZUL_OSC};padding:24px 20px 22px 20px;">
 <img src="cid:att0" width="120" height="120" alt="Newton" style="display:block;border:0;width:120px;height:120px;">
 <div style="font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;color:#ffffff;letter-spacing:1.5px;text-transform:uppercase;padding-top:12px;">Actualización mensual · {rot_mes}</div>
-<div style="font-family:Arial,Helvetica,sans-serif;font-size:24px;font-weight:bold;color:#ffffff;padding-top:6px;">{prov} en Newton</div>
 </td></tr>
 <tr><td style="padding:26px 30px 6px 30px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:23px;color:#333;">
 Estimado equipo de {prov},<br><br>Les compartimos información de {prov} en Newton y las novedades y mejoras que se han implementado en el buscador en el último mes.
