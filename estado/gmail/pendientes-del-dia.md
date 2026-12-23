@@ -2,7 +2,7 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 13:02)
+## Para la bandeja (juntos, actualizado 13:34)
 ### Vence hoy o mañana
 - Hoy: armar con Cin el master de Juntas a Marruecos 2027 y pasarle la propuesta a Vale Kusnier (AMO VIAJAR). Male ya confirmó el aéreo con UX, 03/11 al 14/11/2027, 15+1 lugares, USD 1.311 neto, cancelación sin gastos hasta el 02/09/2027 (hilo 1a24115ec1c25c12).
 - Hoy: avance de los 18 puntos de comunicación de grupales, vuelve Cin. En cuántos de los 18 avanzó?
@@ -21,7 +21,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 ### En espera, sin nada que hacer
 - 28/12: Aero, alta como operador hijo en Europamundo (hilo 1a2a373385bf93d6), Lula por Columbia y Euroriente (hilo 1a289118a037057c), Amparo por FAM China, Uri por la base de Turismo Religioso, Cele por Partners y Mini Brunch, Eli por Traza, factura de Tije por B2 (Vanesa y Alberto), notebook para Abril (Gabi), FYA.
 - 04/01: propuesta completa de ORBIS (hilo 1a1f459c8c2fdf4e). Reunión el 20/01 16 hs, Pabellón 12, Stand 12E03.
-- 09/01: premios de la Comunidad (los 11 ya están avisados, a 10 se les pidió la dirección. Contestaron Salomé de Coope y Sergio de Turmalina, cargadas en la planilla, faltan 8), Facilitatrip, backups YCIX, Civitatis (Gabi, no escribirle antes), Turespaña y DET.
+- 09/01: premios de la Comunidad (los 11 ya están avisados, a 10 se les pidió la dirección. Contestaron Salomé de Coope, Sergio de Turmalina y David de Travel Quil, cargadas en la planilla, faltan 7), Facilitatrip, backups YCIX, Civitatis (Gabi, no escribirle antes), Turespaña y DET.
 - Agustín viaja el 28/12 a la tarde y vuelve a trabajar el 09/01.
 ### Cerrado por Agustín, no volver a traer
 - Ricky Viñas, Martesa y Araucarias, Mercado Pago de Ezequiel, Exploria Panamá, Phoenix Armenia, avisos de Google de emergencias.vietur, canjes de Dcarnevale59, Tierra Santa y paridad euro dólar de Uri, gift cards de Pago24, Viet Prestige Travel, resumen de canjes de Eli, conciliaciones de Fede (ya le va a responder). Sin FUP por ahora: Sudameria, Nites, TUI, Turismocity.
@@ -45,3 +45,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 12:25 · Pasada 12:20: Giganet cotizó, FUP de mailing a respondieron, avisado a GMAIL para la planilla. Tour Partner Group contestó el reporte con preguntas, a la bandeja y avisado a NEWTON PROV. Aero, Columbia y los 11 mails de premios que mandó Agustín ya estaban en el Tablero. Bandeja rehecha con las respuestas de Agustín de las 12:05. Sin borradores, sin eventos verdes, sin repetitivas en Hecho, sin Tip Travel en Principal. Saludos de Navidad de Moris Tourism, Grupo AGIL y Special Tours, sin acción.
 - 12:28 · Vigía: todo lo que trajo ya estaba procesado en la pasada de las 12:20. Agustín le contestó a Carlos Vidal (VPT) que la información de búsquedas se va sumando de a poco, cerrado sin fecha (hilo 1a2a33280b49621a).
 - 13:02 · Vigía: contestaron dos de los canjes de la Comunidad con la dirección, Salomé Baridon (Coope, hilo 1a2a37311949137d) y Sergio Katz (Turmalina, hilo 1a2a3730cf2ce7d8, si conviene se le manda a Eli). Cargadas en la planilla de la Comunidad como Pendiente de Compra. No hay que contestarles.
+- 13:34 · Vigía: David (Travel Quil) pasó la dirección de sus 3 canjes, cargada en la planilla de la Comunidad (hilo 1a2a37314401d50d). Agustín reenvió a Taglit una consulta de un pasajero por el pasaje de regreso, rutina, sin FUP. Promperú es un envío masivo y Kalaa saludó por las fiestas, sin acción.
