@@ -2,7 +2,7 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 14:06)
+## Para la bandeja (juntos, actualizado 14:36)
 ### Vence hoy o mañana
 - Hoy 15:00: reunión con Gustavo por Newton 2027. Las planillas de noviembre están en el hilo 1a2a00ffaf3f8320.
 - Mañana 24/12: ingresos y egresos de Newton, facturación de las marcas blancas de Newton, reunión con Cin y Mati 10:15 (Mati sin aceptar), preguntarle a Cele por Mupu y Málaga.
@@ -17,7 +17,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 ### En espera, sin nada que hacer
 - 28/12: Aero, alta como operador hijo en Europamundo (hilo 1a2a373385bf93d6), Lula por Columbia y Euroriente (hilo 1a289118a037057c), Amparo por FAM China, Uri por la base de Turismo Religioso, Cele por Partners y Mini Brunch, Eli por Traza, factura de Tije por B2 (Vanesa y Alberto), notebook para Abril (Gabi), FYA.
 - 04/01: propuesta completa de ORBIS (hilo 1a1f459c8c2fdf4e). Reunión el 20/01 16 hs, Pabellón 12, Stand 12E03.
-- 11/01: premios de la Comunidad (los 11 ya están avisados, a 10 se les pidió la dirección. Contestaron Salomé de Coope, Sergio de Turmalina y David de Travel Quil, cargadas en la planilla, faltan 7), decisión de mailing, Facilitatrip, backups YCIX, Civitatis (Gabi, no escribirle antes), Turespaña y DET, Froid Viajes y Melincué (no escribirles antes), Cin por los circuitos 2027 de Tour Partner Group.
+- 11/01: premios de la Comunidad (los 11 ya están avisados, a 10 se les pidió la dirección. Contestaron Salomé de Coope, Sergio de Turmalina, David de Travel Quil y Valentina Frette, cargadas en la planilla, faltan 6), decisión de mailing, Facilitatrip, backups YCIX, Civitatis (Gabi, no escribirle antes), Turespaña y DET, Froid Viajes y Melincué (no escribirles antes), Cin por los circuitos 2027 de Tour Partner Group.
 - 10/02: LADEVI y Report por la pauta anual 2027.
 - Agustín viaja el 28/12 a la tarde y vuelve a trabajar el 09/01.
 ### Cerrado por Agustín, no volver a traer
@@ -45,3 +45,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 13:34 · Vigía: David (Travel Quil) pasó la dirección de sus 3 canjes, cargada en la planilla de la Comunidad (hilo 1a2a37314401d50d). Agustín reenvió a Taglit una consulta de un pasajero por el pasaje de regreso, rutina, sin FUP. Promperú es un envío masivo y Kalaa saludó por las fiestas, sin acción.
 - 13:54 · GMAIL avisó que lo del 09/01 y 10/01 pasó al lunes 11/01 y la pauta anual al 10/02. Bandeja al día, sin tocar el Tablero. Giganet y Tour Partner Group ya contestados por Agustín.
 - 14:06 · Vigía: Mary Fuks contestó, a la bandeja y a la nota del backlog. Gabi le reclamó a Eurovips un saldo pendiente, Agustín en copia, lo maneja Administración, sin acción (hilo 1a2a3d1d2454d636, etiquetado). Mati Yaskowiak mandó un logo navideño, Agustín y Cin ya respondieron. Salió la bienvenida automática a una agencia desde info@. Giganet y Tour Partner Group, ya registrados por GMAIL.
+- 14:36 · Vigía: Valentina Frette pasó la dirección de su canje, cargada en la planilla de la Comunidad (hilo 1a2a3730611661a2).
