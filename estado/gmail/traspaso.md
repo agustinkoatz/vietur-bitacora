@@ -1,26 +1,31 @@
-# CASILLA · traspaso a la sesión nueva (actualizado martes 22/12/2026, renovación diaria)
+# CASILLA · traspaso a la sesión nueva (actualizado miércoles 23/12/2026, renovación diaria)
 
-Leer junto con REGLAS_VIGENTES.md, dominios/CASILLA.md, decisiones/ posteriores a _consolidado_hasta.txt y estado/gmail/pendientes-del-dia.md (detalle hora por hora del 21/12). CASILLA hace el fondo: vigía del PR #2, Arranque 8:20 y pasadas 12:20, 16:20 y 19:10 (la de las 19:10 es nueva, desde el 21/12). Textos en prompts/casilla_arranque.md y prompts/casilla_pasada.md: las tareas programadas son punteros a esos archivos.
+Leer junto con REGLAS_VIGENTES.md, dominios/CASILLA.md, decisiones/ posteriores a _consolidado_hasta.txt y estado/gmail/pendientes-del-dia.md (bandeja vigente y detalle hora por hora del 22/12). CASILLA hace el fondo: vigía del PR #2, Arranque 8:20 y pasadas 12:20, 16:20 y 19:10. Textos en prompts/casilla_arranque.md y prompts/casilla_pasada.md: las tareas programadas son punteros a esos archivos.
 
 ## Estado
-- Última pasada: lunes 21/12 a las 19:10, ok, con latido. Vigías procesadas hasta la de las 18:37. Todo subido.
-- Sin barrer: Gmail, Enviados y Calendar desde el 21/12 19:10. Lo toma el Arranque del 22/12 a las 8:20, que ahora incluye el paso 4 bis (control de ayer).
-- Sin envíos pendientes ni dudas abiertas de CASILLA. No había borradores en Gmail a las 19:10.
-- Tablero al cierre: último FUP F-126 (fila 127), último BACKLOG B-134 (fila 135). GMAIL también carga: releer las últimas filas antes de agregar.
+- Última pasada: martes 22/12 a las 19:10, ok, con latido. Vigías procesadas hasta la de las 18:39. Todo subido.
+- Sin barrer: Gmail, Enviados y Calendar desde el 22/12 19:10. Lo toma el Arranque del 23/12 a las 8:20.
+- Sin envíos pendientes, dudas abiertas ni avisos sin procesar de CASILLA. A las 19:10 los únicos borradores eran los de Feliz Navidad: los manda GMAIL el 23/12 a las 08:06 con OK de Agustín, así que el Arranque va a ver esos enviados y sus rebotes o respuestas automáticas. No son compromisos ni FUP.
+- Tablero al cierre: último FUP F-131 (fila 132), último BACKLOG B-139 (fila 140), HISTORIAL hasta la fila 421. GMAIL también carga: releer las últimas filas antes de agregar.
 
 ## Abierto
-- emergencias.vietur@gmail.com: dos avisos de Google el 21/12 (11:56 cambio de contraseña e inicio de sesión en Windows, 18:07 otro inicio de sesión en Windows), los dos avisados por ADA. No consta respuesta de Agustín (hilo 1a2991ab9ce3e69a).
-- Corrientes, presentación Europamundo: el presupuesto que mandó Naty al pool el 21/12 vale 3 días y espera el OK de todos, Agustín en copia (hilo 1a29a6dced71d89e).
-- VENTAS le mandó a Agustín 2 casos para intervenir, Martesa Tours y Araucarias (hilo 1a29a874675ee833, en Recibidos, sin leer a las 19:10). El dueño es VENTAS.
-- Mi Gestión 17925: piden la factura del saldo (hilo 1a29a1a93a39f037).
-- FUP con fecha 22/12: GSA del interior (Universal), Propuesta Partners (Cele), Aero y Piamonte (Facu), Conatus y Artemis (Cele), Camila.
-- BACKLOG con fecha 22/12: propuestas de mailing y newsletters, 18 puntos de Accionables de grupales, difusión de WhatsApp, política de comisiones de la Comunidad 2027.
-- Aéreos de la Caravana: cerrado, Male emitió los tres el 21/12.
+- Mailing 2027: Mensajero no cotiza, falta solo Giganet (FUP 28/12). Report, Ladevi, HSM y El Enviador ya pasaron precios. Avisarle a Agustín cuando llegue Giganet. El hilo de Mensajero (1a29a765d5229fa4) quedó en Recibidos sin leer.
+- Acciones 2027 con Naty: Agustín le contestó "Sii dale" sin elegir entre el 23/12 y la primera semana de enero (hilo 1a29f7c2797ab65d). Fecha 23/12 asumida.
+- Marruecos 2027 (AMO VIAJAR): master con Cin el 23/12. La cotización de Iberia vence el 24/12, la de Air Europa el 30/12 (hilo 1a24115ec1c25c12).
+- FAM China 2027: Agustín tiene que definir la fecha y confirmársela a Miguel Braña (hilo 1a29dfaa721543ca).
+- FUP con fecha 23/12: Sudameria, backups YCIX (Erkitech), Nites, Molt (Cin), TUI, Turismocity, Turespaña y DET (Naty), Froid Viajes, Melincué, Columbia Viajes, Facilitatrip (Alberto y Vanesa), Civitatis (Gabi), conciliaciones (Fede).
+- BACKLOG con fecha 23/12: reunión con los comerciales por la Comunidad 2027, planilla de Acciones 2027, canjes a Eli, premios de la Comunidad, master de Marruecos, credenciales de Aero a Europamundo, 18 puntos de Accionables de grupales.
+- 23/12 15:00: reunión con Gustavo por el proyecto Newton 2027. El 24/12 están Mati y Cin 10:15 y Reunión Planificación 12:00. El 25/12 es feriado.
+- Universal Assistance: el acuerdo 2026 quedó firmado y Vanesa recibió a firmar la aceptación. Es de ella, sin FUP.
+
+## No volver a traer
+- Está detallado más abajo, en "22/12/2026 · bandeja respondida" y en "22/12/2026 17:47 · cierre del día". Las gift cards de Pago24 que reenvió Vanesa: Agustín las archivó todas, sin acción.
 
 ## Notas de trabajo
-- Conectores: mcp__Gmail__*, mcp__Google_Sheets__*, mcp__Google_Calendar__* (hay que cargarlos con ToolSearch).
+- Conectores: Gmail, Google Sheets y Google Calendar (hay que cargarlos con ToolSearch).
 - Todo mail que manda Agustín termina en BACKLOG, FUP o nada (decisiones/2026-12-21_1640_orq.md).
-- La bitácora se escribe sin datos de pagos, cuentas, credenciales ni CUIT. Los mails de bienvenida de Newton traen usuario y clave: no copiarlos.
+- Antes de cargar o corregir una entrada, buscar si ya existe otra del mismo tema y mirar HISTORIAL y git log por lo que hizo GMAIL en paralelo.
+- La bitácora se escribe sin datos de pagos, cuentas, tarjetas, credenciales ni CUIT. Los mails de bienvenida de Newton traen usuario y clave, y los de Pago24 los datos de la tarjeta: no copiarlos.
 - No anotar opiniones sobre personas del equipo. Escribir solo hechos neutros.
 
 ---
