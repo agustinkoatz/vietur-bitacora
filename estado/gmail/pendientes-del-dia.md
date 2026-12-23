@@ -2,17 +2,11 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 15:30)
+## Para la bandeja (juntos, actualizado 15:35)
 ### Vence hoy o mañana
 - Hoy 15:00: reunión con Gustavo por Newton 2027. Las planillas de noviembre están en el hilo 1a2a00ffaf3f8320.
 - Mañana 24/12: ingresos y egresos de Newton, facturación de las marcas blancas de Newton, reunión con Cin y Mati 10:15 (Mati sin aceptar), preguntarle a Cele por Mupu y Málaga.
 - Mañana en la reunión con Mati y Cin: prueba de enero a marzo, redes, videos, herramienta de IA, mail con dominio de VIETUR y los puntos de diseño de grupales.
-- Trabajar en los 18 puntos de grupales, mañana 24/12.
-### Cargado de la minuta con Cin de hoy (contárselo, los días con asterisco son fecha asumida)
-- Te cargué FUP con Cin: 28/12* anuncios de producto de los lunes y valores finales de Marruecos con Mundi Maroc. 04/01 cenas de FITUR* y Juntas a Grecia publicada. 11/01* salida a China, Turquía con Abreu y Turquía barata con Onvia o Euroriente. 01/02* Auroras Boreales 2028.
-- Te cargué backlog: 28/12* pasarle a Vale Kusnier los precios finales de Marruecos, cuando Cin confirme. 21/01* preguntarle a The Molt Collection en FITUR por la carga en Newton.
-- Preguntarle 1: los 18 puntos de grupales te los sigo trayendo todos los días o los paso al 11/01, para verlos con Cin a la vuelta?
-- Preguntarle 2: la minuta dice Valeria Guznier, es Vale Kusnier de AMO VIAJAR?
 ### FUP de hoy
 - Ninguno para mostrarle.
 ### Recibidos importantes que le tocan a Agustín
@@ -21,9 +15,10 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 3. Ventas: queda Irazoqui, circuito a Turquía, lo tiene Maribel (hilo 1a29fadd10725e80).
 4. Mary Fuks (Conexión Travel): cuando vuelvas pasa por VIETUR y quiere agendarte en FITUR una reunión con Marcelo y Arthur, director de Bits. La semana del 11/01 es la única antes de FITUR. No hace falta contestarle hoy (hilo 1a2a31dc200c1644).
 ### En espera, sin nada que hacer
-- 28/12: Aero, alta como operador hijo en Europamundo (hilo 1a2a373385bf93d6), Lula por Columbia y Euroriente (hilo 1a289118a037057c), Amparo por FAM China, Uri por la base de Turismo Religioso, Cele por Partners y Mini Brunch, Eli por Traza, factura de Tije por B2 (Vanesa y Alberto), notebook para Abril (Gabi), FYA.
+- 28/12: anuncios de producto y valores finales de Marruecos (Cin), después pasarle los precios a Vale Kusnier, Aero, alta como operador hijo en Europamundo (hilo 1a2a373385bf93d6), Lula por Columbia y Euroriente (hilo 1a289118a037057c), Amparo por FAM China, Uri por la base de Turismo Religioso, Cele por Partners y Mini Brunch, Eli por Traza, factura de Tije por B2 (Vanesa y Alberto), notebook para Abril (Gabi), FYA.
 - 04/01: propuesta completa de ORBIS (hilo 1a1f459c8c2fdf4e). Reunión el 20/01 16 hs, Pabellón 12, Stand 12E03.
-- 11/01: premios de la Comunidad (los 11 ya están avisados, a 10 se les pidió la dirección. Contestaron Salomé de Coope, Sergio de Turmalina, David de Travel Quil y Valentina Frette, cargadas en la planilla, faltan 6), decisión de mailing, Facilitatrip, backups YCIX, Civitatis (Gabi, no escribirle antes), Turespaña y DET, Froid Viajes y Melincué (no escribirles antes), Cin por los circuitos 2027 de Tour Partner Group.
+- 04/01 también: cenas de FITUR y Juntas a Grecia (Cin).
+- 11/01: 18 puntos de grupales (no traerlos antes), salida a China y las 2 de Turquía (Cin), premios de la Comunidad (los 11 ya están avisados, a 10 se les pidió la dirección. Contestaron Salomé de Coope, Sergio de Turmalina, David de Travel Quil y Valentina Frette, cargadas en la planilla, faltan 6), decisión de mailing, Facilitatrip, backups YCIX, Civitatis (Gabi, no escribirle antes), Turespaña y DET, Froid Viajes y Melincué (no escribirles antes), Cin por los circuitos 2027 de Tour Partner Group.
 - 10/02: LADEVI y Report por la pauta anual 2027.
 - Agustín viaja el 28/12 a la tarde y vuelve a trabajar el 09/01.
 ### Cerrado por Agustín, no volver a traer
@@ -53,3 +48,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 14:06 · Vigía: Mary Fuks contestó, a la bandeja y a la nota del backlog. Gabi le reclamó a Eurovips un saldo pendiente, Agustín en copia, lo maneja Administración, sin acción (hilo 1a2a3d1d2454d636, etiquetado). Mati Yaskowiak mandó un logo navideño, Agustín y Cin ya respondieron. Salió la bienvenida automática a una agencia desde info@. Giganet y Tour Partner Group, ya registrados por GMAIL.
 - 14:36 · Vigía: Valentina Frette pasó la dirección de su canje, cargada en la planilla de la Comunidad (hilo 1a2a3730611661a2).
 - 15:30 · MINUTADOR pasó 12 puntos de la minuta con Cin. Cargados: 8 FUP y 1 backlog nuevos, 3 unificados con lo que ya estaba (Marruecos, reunión con Mati, 18 puntos). El FUP de Molt se cerró, unificado. Los 18 puntos siguen diarios (regla de Agustín del 17/12) hasta que él confirme si pasan al 11/01.
+- 15:35 · GMAIL: Agustín pasó los 18 puntos al lunes 11/01 (se corta el recordatorio diario) y el nombre es Vale Kusnier, error de dictado. Lo cargado de la minuta ya se lo contó. El mail a Cin con Vanesa en copia lo programó Agustín para mañana a la mañana.
