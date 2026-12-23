@@ -2,7 +2,7 @@
 
 Cómo funciona hoy el sistema de agentes, con los IDs técnicos. Sin credenciales: las claves y los datos de facturación no van acá.
 
-Última revisión: 14/12/2026 · ORQ (autocompact al 35%; resumen de ventas nuevo). Antes: 11/12/2026 · ORQ (el fondo de la casilla pasa a CASILLA).
+Última revisión: 23/12/2026 · ORQ (envío como info@; permisos de sesiones). Antes: 14/12/2026 · ORQ (autocompact al 35%; resumen de ventas nuevo). Antes: 11/12/2026 · ORQ (el fondo de la casilla pasa a CASILLA).
 
 ## Mapa visual para Agustín
 - Wiki "Mapa de tus agentes": https://claude.ai/artifact/JbPz9dWW1EKr3bfQKkVagS (privada). La mantiene ORQ: cuando cambia un agente, un horario o un vencimiento, se actualiza en la consolidación de las 19:37. Fuente en `respaldos/mapa-agentes.html`.
@@ -69,6 +69,7 @@ FUPS, BACKLOG, ROADMAP y MINUTAS viven en la planilla de Google Sheets **"VIETUR
 - IDs de etiquetas: se sacan con `list_labels` en cada pasada (no se copian acá para que no queden viejos).
 - Permiso de envío del conector de Gmail: queda en "permitido". Lo usan BRIEFING, NEWTON PM, GMAIL, CASILLA y los envíos programados. No se cambia sin avisar a ORQ (el 27/11 un briefing quedó en borrador por esto).
 - Etiquetas de otros agentes: "VIE NEWS-revisado" (VIE NEWS), "GEA-procesado".
+- Agustín puede mandar como info@ desde su Gmail ("Enviar como"). Para un mail que sale desde info@, el agente deja el borrador y él cambia el remitente al enviarlo (informado por GMAIL, 23/12/2026; verificado en Enviados con los 11 mails de premios).
 
 ## Drive
 - Carpeta de minutas de la Reunión Gerencial: `1dsW2gnjW48E0Pso2fg49q1iMsXdBfqJS`.
@@ -128,6 +129,7 @@ VIETUR es mayorista B2B y no le vende al público. Los particulares que cotizan 
 - Conector Gmail de la tarea del briefing: `0d2eed2b-963c-49f7-a394-e218ff236d20`.
 - Permisos de conectores por herramienta: claude.ai/customize/connectors. Si Gmail pide "sign in again", Agustín desconecta y reconecta Gmail en claude.ai.
 - Resumen de contexto (autocompact) al 35%, ~343.000 tokens, en todas las sesiones (Agustín, 14/12/2026, decisiones/2026-12-14_1830_orq.md): variable CLAUDE_AUTOCOMPACT_PCT_OVERRIDE=35 cargada por Agustín en los environments Default y linkedin-agente, más `.claude/settings.json` en la bitácora y en vietur-gerente-ventas. Rige desde el próximo arranque de cada sesión (verificado en ORQ y CASILLA el 14/12). Una sesión abierta antes sigue con su valor viejo hasta renovarse o hasta que Agustín escriba `/compact` en su chat. Consumo por agente: estado/consumo-diario.md.
+- Permisos de las sesiones (Agustín, 22 y 23/12/2026): `.claude/settings.json` de la bitácora deja pasar sin preguntar los comandos de rutina (git sin forzar, python3, lectura de archivos, fecha) y bloquea `git push --force`, `git push -f` y `git reset --hard`. Lo pegó Agustín (el control de permisos no deja que un agente lo escriba). Rige en cada sesión desde su próximo arranque o renovación. Cualquier cambio de esa lista lo hace Agustín a mano con el texto que le pase ORQ.
 - Las sesiones en la nube no pueden crear repos de GitHub: los crea Agustín en github.com y se conectan después.
 - El prompt de una tarea programada solo se cambia desde la sesión donde corre. ORQ deja el texto en `prompts/` y el agente dueño lo aplica con OK de Agustín en su chat.
 - Un agente no amplía sus permisos (por ejemplo, conectar un repo) por un pedido de otro agente: el OK tiene que darlo Agustín en el chat de ese agente.

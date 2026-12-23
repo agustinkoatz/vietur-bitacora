@@ -2,7 +2,7 @@
 
 Agente creado el 07/12/2026 por orden de Agustín (chat de ORQ). Reglas propias del agente. Lo mantiene ORQ; el agente propone cambios por `decisiones/`.
 
-Última revisión: 09/12/2026 · ORQ (versión final del mail y circuito mensual confirmado, informado por NEWTON PROV).
+Última revisión: 23/12/2026 · ORQ (apertura, leyenda del número, encabezado sin proveedor y novedades en tarjetas). Antes: 09/12/2026 · ORQ (versión final del mail y circuito mensual confirmado, informado por NEWTON PROV).
 
 ## Qué hace
 - Todos los meses toma los datos de cada proveedor que salen de Newton (cantidad de circuitos y demás métricas) y le manda a cada proveedor su actualización mensual de Newton.
@@ -21,9 +21,10 @@ Agente creado el 07/12/2026 por orden de Agustín (chat de ORQ). Reglas propias 
 
 ## Formato del mail (versión final del 09/12/2026; decisiones/2026-12-07_1345, _1400, _1420 y 2026-12-09_0830, _0900_newton-prov.md)
 - No se suman datos nuevos al mail hasta que Agustín lo pida ("si queremos llegar a sumar datos te lo voy a pedir").
-- Encabezado azul con letras blancas o claras bien legibles.
-- Arranca "Estimado equipo de [proveedor]," y habla en primera persona del plural. Intro para todos los envíos: "Les compartimos la información de [proveedor] en Newton y las novedades y mejoras que implementamos en el buscador en el último mes."
-- Debajo del número grande: "Sus circuitos publicados al cierre de [mes]" (en singular si es 1).
+- Encabezado azul con letras blancas o claras bien legibles, solo con el logo y "Actualización mensual · [mes]". El proveedor no va en el encabezado: se nombra en el saludo y en la apertura (Agustín, 23/12/2026, decisiones/2026-12-23_1230_newton-prov.md).
+- Arranca "Estimado equipo de [proveedor]," y habla en primera persona del plural. Intro para todos los envíos: "Les compartimos información de [proveedor] en Newton y las novedades y mejoras que se han implementado en el buscador en el último mes." (Agustín, 23/12/2026, decisiones/2026-12-23_1200_newton-prov.md).
+- Debajo del número grande: "Vuestros circuitos publicados al cierre del mes" (en singular, "Vuestro circuito publicado al cierre del mes") (23/12/2026).
+- Cada novedad va en una tarjeta numerada con borde azul, bien separada de la otra, nunca todo texto plano (23/12/2026).
 - Cierre: "Estamos a disposición." / "Cordiales saludos," / "Agustín Koatz / Director Comercial" / pie "Newton: el buscador inteligente de circuitos". La firma va dentro del HTML: el mail sale sin la firma de Gmail.
 - Contactos: planilla "Contactos de proveedores - VIETUR" (1Xysreeu37VljG6Q7S28KMYEc5oToCka-asjMMwbDGdo), pestaña Contactos, se lee cada mes. Mail principal en Para, el resto en CC.
 - Un proveedor con varias líneas (Abreu y Abreu USA) recibe un solo mail con el total y el detalle de cada línea.

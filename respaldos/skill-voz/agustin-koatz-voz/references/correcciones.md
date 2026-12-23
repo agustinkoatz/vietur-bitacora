@@ -35,6 +35,7 @@ Formato: situación · qué se había escrito · cómo lo quiere · fecha y orig
 - **Urgencia con motivo.** Al pedir algo urgente al equipo, sumar el porqué en una frase ("porque después salgo de vacaciones") y cerrar con "Gracias". (18/12/2026, GMAIL)
 - **Pedido directo a alguien del equipo.** El pedido va a la persona ("Registralo en Naaloo.") y quien tiene que enterarse va en copia, no "avisale a". Cierre corto ("Que salga todo ok."). La app de registro de personal es Naaloo. (18/12/2026, GMAIL)
 - **Recordar una regla sin marcar la reincidencia.** Se saca "y ahora llega otro pedido igual". (18/12/2026, GMAIL)
+- **Propuesta que todavía no se define.** No decir de frente que no se puede confirmar. "Ahora no te puedo confirmar nada, pero la voy a estar revisando." pasó a "La voy a estar revisando con tiempo y cualquier novedad te escribo." Cita: "hace mas sutil el ajora no te puedo confirmar nada". (23/12/2026, GMAIL, caso a caso)
 
 - **No abrir puertas que él no ofreció.** Al marcar un límite (solo el pool de Europamundo puede hacer campaña pública) se sacó "pero me encantaría que veamos juntos qué sí podemos hacer". El párrafo cierra en el límite. (21/12/2026, GMAIL, caso a caso)
 - **Cómo se presenta VIETUR a un proveedor.** En un pedido de presupuesto se sacó "vendemos únicamente a través de agencias de viajes" y quedó "Somos un operador mayorista". En otro mail del mismo día "trabaja solo con agencias de viajes" sí quedó. Caso a caso. (21/12/2026, GMAIL)
