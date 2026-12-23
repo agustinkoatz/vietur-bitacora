@@ -140,3 +140,6 @@ Tablero actualizado con las respuestas a la bandeja del 21/12 (HISTORIAL 328 a 3
 - B-139, 23/12: responderle a Naty por la planilla de Acciones 2027 (hilo 1a29f7c2797ab65d).
 - CASILLA, no volver a traer (Agustín los cerró en el chat, aviso de GMAIL 17:49): avisos de Google del 21/12 en emergencias.vietur (hilo 1a2991ab9ce3e69a, una alerta nueva sí se avisa), canjes de Dcarnevale59 (1a29e4990cfc3364, ya en su planilla), Tierra Santa de Uri (1a29e5c5318fb2f0) y paridad euro dólar de Uri (1a29e955f7d3564f). Sin FUP ni backlog.
 - Cerrados por Agustín, no traerlos más: paridad euro/dólar y Tierra Santa (Uri) y los tres canjes nuevos (ya en su planilla). Ver decisiones/2026-12-22_1750_gmail.md.
+
+## 23/12/2026 08:11 · Navidad enviado
+- Salieron los 96 "Feliz Navidad" entre las 08:06 y las 08:11, uno por persona. No quedan borradores. Sin rebotes a las 08:11. No reenviar. Año Nuevo necesita su propio OK de Agustín.
