@@ -2,12 +2,11 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 09:52)
+## Para la bandeja (juntos, actualizado 10:23)
 ### Vence hoy o mañana
-- Hoy: armar con Cin el master de Juntas a Marruecos 2027 (AMO VIAJAR). IB USD 1.306 neto, vence mañana 24/12, sin liberado (unos USD 1.393 prorrateado). UX USD 1.311 neto, vence el 30/12, 1 liberado cada 15. Conviene UX. Las cotizaciones de octubre ya vencieron, si esa fecha sigue hay que pedirle a Male que recotice (hilo 1a24115ec1c25c12).
+- Hoy: armar con Cin el master de Juntas a Marruecos 2027 y pasarle la propuesta a Vale Kusnier (AMO VIAJAR). Male ya confirmó el aéreo con UX, 03/11 al 14/11/2027, 15+1 lugares, USD 1.311 neto, cancelación sin gastos hasta el 02/09/2027 (hilo 1a24115ec1c25c12).
 - Hoy: Alberto y Vanesa no confirmaron Facilitatrip ni la reunión de mañana 24/12 a la mañana. A las 10:15 ya están Cin y Mati (hilo 1a2994a5d4f64588).
 - Hoy: avance de los 18 puntos de comunicación de grupales, vuelve Cin.
-- Hoy, antes de despachar: Eli (BHI) pide frenar el envío de los canjes y hacerlo la semana que viene. No está el finde largo para recibirlo y Vicky, de Maneiro, espera facturar algo más para canjear. También pregunta por los canjes de Buda, Araucarias y Turmalina. Falta contestarle (hilo 1a2a2f2a3d0f111d).
 - Hoy: comprar los premios pendientes de la Comunidad.
 - Hoy: agendar la reunión con los comerciales por la Comunidad 2027. Falta día, hora e invitados.
 - Hoy: pedirle a Europamundo las credenciales de Aero como hijo de VIETUR. Facu ya habló con Carla.
@@ -26,6 +25,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - Pasamos los FUP de Sudameria, Nites, TUI y Turismocity a la primera semana de enero? Vencen hoy y mañana es Nochebuena.
 ### En espera, sin nada que hacer
 - 28/12: FAM China (responden Miguel y Amparo, y Agustín le avisa a Zhou Fan), mailing 2027 (avisarle a Agustín cuando llegue Giganet), Uri por la base de Turismo Religioso, Cele por Partners y Mini Brunch, Eli por Traza, factura de Tije por B2 (Vanesa y Alberto), notebook para Abril (Gabi), FYA.
+- 04/01: canjes de la Comunidad para Eli (BHI). Agustín le contestó que se envían en enero, el día es asumido. Eli también preguntó por los canjes de Buda, Araucarias y Turmalina y eso quedó sin respuesta (hilo 1a2a2f2a3d0f111d).
 - 04/01: propuesta completa de ORBIS (hilo 1a1f459c8c2fdf4e). Reunión el 20/01 16 hs, Pabellón 12, Stand 12E03.
 ### Cerrado por Agustín, no volver a traer
 - Ricky Viñas, Martesa y Araucarias, Mercado Pago de Ezequiel, Exploria Panamá, Phoenix Armenia, avisos de Google de emergencias.vietur, canjes de Dcarnevale59, Tierra Santa y paridad euro dólar de Uri, gift cards de Pago24.
@@ -40,3 +40,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 08:52 · Vigía: contestaron el saludo de Feliz Navidad SATO Tours (Markus Martinek), VPT (Carlos Vidal) y Europamundo (Manuel Ávila). Solo saludos, sin acción.
 - 09:22 · Vigía: contestaron el saludo de Feliz Navidad Patricia Azia (Ladevi) y Facundo Carassale (Aero). Solo saludos, sin acción.
 - 09:52 · Vigía: salieron los Tu día de VENTAS (Lula, Maribel, Aixa, Nicolás), sin acción. Agustín les contestó a Zhou Fan (cerrado como FUP, unificado en la tarea del FAM China del 28/12) y a Amparo (sigue esperando al 28/12). Eli pidió frenar el envío de los canjes, a la bandeja arriba de todo. Civitatis (Mariana Obesio) y Special Tours (Laura Santo) contestaron el saludo de Navidad, sin acción.
+- 10:23 · Vigía: Agustín le contestó a Eli que los canjes van en enero (pasa al 04/01, fecha asumida). Male confirmó el aéreo de Marruecos con UX, queda el master con Cin y la propuesta. Agustín avisó un pago a Administración, sin acción. Soul Reps (Laura Pasquale) y Jumping (Moira) mandaron saludos de Navidad, sin acción.
