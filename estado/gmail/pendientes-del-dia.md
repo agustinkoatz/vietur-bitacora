@@ -2,7 +2,7 @@
 
 Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agustín en el momento.
 
-## Para la bandeja (juntos, actualizado 18:16)
+## Para la bandeja (juntos, actualizado 18:47)
 ### Vence hoy o mañana
 - Mañana 24/12 8:23 sale el mail a Cin con Vanesa en copia que programó Agustín. Ojo, el asunto dice 22 DIC y la reunión fue el 23/12. Quedó además el borrador viejo "Lo que acordamos hoy", para borrar.
 - Mañana 24/12: pasarle a Gustavo la propuesta 2027 (la reunión ya se hizo).
@@ -13,7 +13,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 ### Recibidos importantes que le tocan a Agustín
 0. PRIMERO, Aero en Europamundo (hilo 1a2a373385bf93d6): va operador nuevo hijo de VIETUR. Agustín espera los datos del formulario que le pidió a Facu por WhatsApp. Cuando lleguen, completarlo y contestarle a Angélica. Aero arranca el 01/01 y Europamundo cierra el 24 y 25/12.
 1. FAM China: Europamundo cotizó Zhangjiajie a Shanghái en 235 euros netos por persona (hilo 1a2a3210c618ff3a). Faltan las tarifas especiales de Amparo (hilo 1a29e2b64d3f2f23) y después el número final a Zhou Fan. En backlog para el 28/12.
-2. GSA del interior: queda en Recibidos, lo mira Agustín (hilo 1a2197d229511202).
+2. Nemo (Gabriela Schroder) invitó a una reunión en FITUR el 20/01, stand 12C02, con Miguel Natali y José de Oca. Falta que Agustín acepte. Ojo con la hora: en el calendario figura 13:00 de Argentina, que son las 17:00 de Madrid, y ese día a las 16 está ORBIS (12E03). Conviene confirmar con Gabriela que sean las 17:00 de Madrid y no las 13:00.
 3. Ventas: queda Irazoqui, circuito a Turquía, lo tiene Maribel (hilo 1a29fadd10725e80).
 4. Mary Fuks (Conexión Travel): cuando vuelvas pasa por VIETUR y quiere agendarte en FITUR una reunión con Marcelo y Arthur, director de Bits. La semana del 11/01 es la única antes de FITUR. No hace falta contestarle hoy (hilo 1a2a31dc200c1644).
 5. Naty le pidió a Sandra (ya le confirmó) capacitaciones de Mi Gestión y Newton para las comerciales, Agustín en copia, no tiene que contestar: lunes 28/12 10:30 en la oficina (Narella, Celeste y Victoria) y martes 29/12 10:30 virtual (Eli y Abril). Después siguen con las agencias. Ojo, el lunes a las 10:00 están los anuncios de producto de Cin (hilo 1a2a43080a3734f7).
@@ -22,7 +22,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 8. Cin avisó que Budget cambia la comisión de prepago a 18% desde el 02/01/2027, las reservas sin emitir valen hasta el 29/12. Pide confirmar recepción (hilo 1a2a4719bb56fcc6).
 9. Factura de B2 de noviembre (Tije): Fede les mandó hoy 17:43 a Lucas Klenk y Federico Guglielmi el comprobante que la cancela, Agustín en copia oculta. Vanesa y Alberto habían dicho de esperar el reclamo, y Alberto hablaba de negociar la mitad. En los mails no se ve quién autorizó el pago. Preguntarle si ya lo sabía, y se cierra (hilo 1a27f0fd1d743b90).
 ### En espera, sin nada que hacer
-- 28/12: anuncios de producto y valores finales de Marruecos (Cin), después pasarle los precios a Vale Kusnier, Amparo por FAM China, Uri por la base de Turismo Religioso, Cele por Partners y Mini Brunch, Eli por Traza, notebook para Abril (Gabi), FYA.
+- 28/12: anuncios de producto y valores finales de Marruecos (Cin), después pasarle los precios a Vale Kusnier, Amparo por FAM China, Uri por la base de Turismo Religioso, Cele por Partners y Mini Brunch, Eli por Traza, GSA del interior (Agustín ya les escribió a Gastón Benavides y Rocío Alvidez), notebook para Abril (Gabi), FYA.
 - 04/01: propuesta completa de ORBIS (hilo 1a1f459c8c2fdf4e). Reunión el 20/01 16 hs, Pabellón 12, Stand 12E03.
 - 04/01 también: cenas de FITUR y Juntas a Grecia (Cin).
 - 11/01: 18 puntos de grupales (no traerlos antes), salida a China y las 2 de Turquía (Cin), premios de la Comunidad (los 11 ya están avisados, a 10 se les pidió la dirección. Contestaron Salomé de Coope, Sergio de Turmalina, David de Travel Quil, Valentina Frette y Griselda Palacios, cargadas en la planilla. Faltan 6, contando a Paola Nicolino de Turismo Nico, canje de hoy ya avisado), decisión de mailing, Facilitatrip, backups YCIX, Civitatis (Gabi, no escribirle antes), Turespaña y DET, Froid Viajes y Melincué (no escribirles antes), Cin por los circuitos 2027 de Tour Partner Group.
@@ -63,3 +63,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 17:14 · Vigía: Lula contestó por Columbia, FUP a Respondieron. Griselda Palacios pasó la dirección de su canje, cargada en la planilla de la Comunidad. Novedad de Budget de Cin, a la bandeja. TravelConnect (publicidad) y tarifas de Decameron (envío masivo), sin acción.
 - 17:43 · Vigía: Agustín le dio el OK a Lula por Columbia y archivó, FUP cerrado (lo sigue Lula). Naty les mandó a las comerciales los pasos para las vidrieras de Europamundo, Agustín en copia y ya archivado, sin acción.
 - 18:16 · Vigía: Fede mandó el comprobante que cancela la factura de B2 de noviembre, FUP a Respondieron para el 24/12 y a la bandeja, porque en los mails no se ve quién lo autorizó.
+- 18:47 · Vigía: Agustín le contestó a Majo (UA) que ya les escribió a los dos contactos de GSA, FUP a Esperando para el 28/12. Invitación de Nemo para FITUR el 20/01, sin responder, a la bandeja con la duda de la hora.
