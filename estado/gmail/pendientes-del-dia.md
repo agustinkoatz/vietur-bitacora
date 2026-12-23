@@ -39,3 +39,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - Tablero: Zhou Fan a respondieron, reunión con Cin y Mati del 24/12 de Hecho a Pendiente, y las dos repetitivas de la Reunión Gerencial del 24/12 al 31/12 porque Vanesa canceló la de mañana. Los tres puntos que dejó el vigía de las 08:20 quedaron resueltos. Sin borradores ni eventos verdes.
 - Informe de proveedores de noviembre avisado a NEWTON PROV (hilo 1a2a00ffaf3f8320). Trello de Nico Rosso por DigitalOcean, espera a Gus, sin acción de Agustín.
 - 08:52 · Vigía: contestaron el saludo de Feliz Navidad SATO Tours (Markus Martinek), VPT (Carlos Vidal) y Europamundo (Manuel Ávila). Solo saludos, sin acción.
+- 09:22 · Vigía: contestaron el saludo de Feliz Navidad Patricia Azia (Ladevi) y Facundo Carassale (Aero). Solo saludos, sin acción.
