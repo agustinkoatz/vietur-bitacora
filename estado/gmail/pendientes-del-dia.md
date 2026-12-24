@@ -39,3 +39,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 11:02 · MINUTADOR: la reunión de las 10:15 con Cin y Mati quedó sin minuta, a la bandeja.
 - 11:04 · Vigía: Agustín le contestó a Narella por los puntos de Turismo Nico (se pueden pasar de un usuario a otro, y el 31/12 vencen todos, automático por sistema) y archivó, sale de la bandeja, sin FUP. El evento de Calendar avisado no se encontró (borrado o inexistente), sin acción.
 - 11:37 · Vigía: Male va a reemitir los aéreos como están reprogramados sin contestar por el de Agustín, avisado a GMAIL. Cele pidió seguir con Málaga, sumado a la bandeja. Uri compartió el boletín de Lamroth, Agustín reaccionó con un aplauso, sin acción. Davetur: 34 enviados, 0 errores. El evento de Calendar avisado no se encontró, sin acción.
+- 12:08 · Vigía: newsletter de Turespaña, sin acción. Los dos eventos de Calendar avisados no se encontraron, sin acción.
