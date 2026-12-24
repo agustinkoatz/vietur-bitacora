@@ -178,3 +178,4 @@ Tablero actualizado con las respuestas a la bandeja del 21/12 (HISTORIAL 328 a 3
 - 24/12: Agustín confirmó que el mail a Gustavo sale el 28/12, lo programa él. Ese día a la mañana verificar en Enviados.
 - 24/12: respuesta a Cele, Lula y Naty por Mupu y Málaga ENVIADA con OK de Agustín, hilo archivado, sale de la bandeja. FUP a Cele por Mupu y tarea de Málaga con Naty, los dos al 11/01.
 - 24/12: se le avisó lo de Male y su ticket a Neuquén, no contestó todavía.
+- 24/12: Male ya reemitió el ticket de Agustín a Neuquén (lo avisó él por chat). FUP cerrado, no volver a traerlo.
