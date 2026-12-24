@@ -25,6 +25,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 10/02: LADEVI y Report por la pauta anual 2027.
 - Agustín viaja el 28/12 a la tarde y vuelve a trabajar el 09/01.
 ### Cerrado por Agustín, no volver a traer
+- 24/12: la agencia de Marruecos es Vale Kusnier (AMO VIAJAR), confirmado por Agustín a MINUTADOR. No preguntarle más. Pasarle los precios sigue en pie para el 28/12.
 - 24/12: factura de Tije por B2 (la autorizó él, pagada), reuniones de comerciales del 04/01 (ya las canceló él), ausencias de Naaloo (las hace Vanesa) y alertas de agustinkoatz@gmail.com (es su cuenta). Ingresos y egresos y facturación de Newton de noviembre, completos, próximo 25/01. Minuta y repaso de la Gerencial, 14/01. Canjes para Eli, 11/01.
 - Ricky Viñas, Martesa y Araucarias, Mercado Pago de Ezequiel, Exploria Panamá, Phoenix Armenia, avisos de Google de emergencias.vietur, canjes de Dcarnevale59, Tierra Santa y paridad euro dólar de Uri, gift cards de Pago24, Viet Prestige Travel, resumen de canjes de Eli, conciliaciones de Fede (ya le va a responder). El 2x1 de Giganet (ya le contestó, decide después). Sin FUP por ahora: Sudameria, Nites, TUI, Turismocity.
 
@@ -40,3 +41,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 11:04 · Vigía: Agustín le contestó a Narella por los puntos de Turismo Nico (se pueden pasar de un usuario a otro, y el 31/12 vencen todos, automático por sistema) y archivó, sale de la bandeja, sin FUP. El evento de Calendar avisado no se encontró (borrado o inexistente), sin acción.
 - 11:37 · Vigía: Male va a reemitir los aéreos como están reprogramados sin contestar por el de Agustín, avisado a GMAIL. Cele pidió seguir con Málaga, sumado a la bandeja. Uri compartió el boletín de Lamroth, Agustín reaccionó con un aplauso, sin acción. Davetur: 34 enviados, 0 errores. El evento de Calendar avisado no se encontró, sin acción.
 - 12:08 · Vigía: newsletter de Turespaña, sin acción. Los dos eventos de Calendar avisados no se encontraron, sin acción.
+- 12:17 · MINUTADOR: Agustín confirmó que la de Marruecos es Vale Kusnier, anotado para no volver a preguntarle.
