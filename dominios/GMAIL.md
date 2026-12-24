@@ -2,7 +2,7 @@
 
 Reglas vigentes de GMAIL y de CASILLA (que trabaja de fondo con estas mismas reglas). El Tablero ("VIETUR · Tablero": FUPS, BACKLOG, ROADMAP, MINUTAS, HISTORIAL) se lee y escribe como dice `SISTEMA.md` → Tablero. IDs en `SISTEMA.md`, personas en `PERSONAS.md`, sesiones en `estado/sesiones.json`. Lo general (voz, envíos con OK, IDs del Tablero ocultos, "Te cargué...") está en `REGLAS_VIGENTES.md` y no se repite acá. Versión larga anterior: `ARCHIVO/dominios/GMAIL_2026-12-21.md`.
 
-Última revisión: 21/12/2026 · ORQ (recorte; vigía con enviados; pasada 19:10; regla de compromisos, `decisiones/2026-12-21_1640_orq.md`).
+Última revisión: 24/12/2026 · ORQ (ausencias de Naaloo y alertas de su Gmail personal fuera de la bandeja). Antes: 21/12/2026 · ORQ (recorte; vigía con enviados; pasada 19:10; regla de compromisos, `decisiones/2026-12-21_1640_orq.md`).
 
 ## Quién hace qué
 - **GMAIL es la mesa de trabajo de Agustín.** Sin tareas programadas ni vigía: bandeja, ping-pong, borradores, mails a su nombre, BACKLOG y "anotá" que llegan por ADA. Chat siempre limpio.
@@ -139,6 +139,8 @@ Reglas vigentes de GMAIL y de CASILLA (que trabaja de fondo con estas mismas reg
 - API de Newton: la documentación pública (vietur.com.ar/docs) se puede mandar sin NDA. Las credenciales, aun de prueba, solo con acuerdo comercial y cláusula de confidencialidad (caso Sudameria).
 - No ubicar un tema en una reunión puntual si Agustín no lo dijo. Comisiones Dpto Comercial se ven a solas con Vanesa.
 - Consultas operativas y técnicas a Nemo: a Alejandra Restrepo y Gabriela Schroder, no a José de Oca.
+- Ausencias y pedidos de Naaloo: los gestiona Vanesa, no Agustín. No se le traen en la bandeja ni en el Arranque (Agustín, 24/12/2026: "no lo hago yo lo hace vanesa descarta").
+- Alertas por mails desde agustinkoatz@gmail.com: es su cuenta personal y los manda él. No se marcan como sospechosos (24/12/2026: "si los mande yo descarta").
 - Temas cerrados: reunión semanal con Eli (BHI), descartada. Sofía Deane: no se le responde; si vuelve a escribir, respuesta cordial (`decisiones/2026-12-11_1010_gmail.md`).
 
 ## Calendar
