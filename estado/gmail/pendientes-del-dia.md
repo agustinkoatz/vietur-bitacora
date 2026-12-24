@@ -54,3 +54,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 14:45 · Vigía: publicidad de TravelDocs a info@, sin acción.
 - 15:16 · Vigía: Naty reaccionó con un emoji al cambio de nombre en Traza, tema cerrado, sin acción.
 - 16:23 · Pasada 16:20: sin mails nuevos que le toquen a Agustín. Alarma automática de Mi Gestión por una pre-reserva de más de 72 hs (gestión 17994), una newsletter y la publicidad de TravelDocs, sin acción. Un borrador trabado, el de Male por el reembolso, arriba de todo en la bandeja. Sin repetitivas en Hecho, sin eventos nuevos en Calendar, sin Tip Travel en Principal. Sin cambios en el Tablero.
+- 18:05 · Vigía: Alberto les reenvió a Vanesa y Agustín el saludo de fiestas de Mati Yaskowiak (el mismo que le llegó a Agustín), solo para que lo vean, sin acción.
