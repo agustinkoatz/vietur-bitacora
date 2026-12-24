@@ -176,3 +176,5 @@ Tablero actualizado con las respuestas a la bandeja del 21/12 (HISTORIAL 328 a 3
 - Cerrado Tije por B2. No traer: ausencias de Naaloo, alertas de agustinkoatz@gmail.com. Detalle en `decisiones/`, archivo del 24/12.
 - ACTUALIZACIÓN 24/12: mail a Cele y Lula ENVIADO con OK de Agustín. El de Gustavo (r157783967066187836) lo programa Agustín desde Gmail, no enviarlo ni borrarlo. Dijo "28/01", se interpretó 28/12, a confirmar.
 - 24/12: Agustín confirmó que el mail a Gustavo sale el 28/12, lo programa él. Ese día a la mañana verificar en Enviados.
+- 24/12: respuesta a Cele, Lula y Naty por Mupu y Málaga ENVIADA con OK de Agustín, hilo archivado, sale de la bandeja. FUP a Cele por Mupu y tarea de Málaga con Naty, los dos al 11/01.
+- 24/12: se le avisó lo de Male y su ticket a Neuquén, no contestó todavía.
