@@ -1,25 +1,28 @@
-# CASILLA · traspaso a la sesión nueva (actualizado miércoles 23/12/2026, renovación diaria)
+# CASILLA · traspaso a la sesión nueva (actualizado jueves 24/12/2026, renovación diaria)
 
-Leer junto con REGLAS_VIGENTES.md, dominios/CASILLA.md, decisiones/ posteriores a _consolidado_hasta.txt y estado/gmail/pendientes-del-dia.md (bandeja vigente y detalle hora por hora del 22/12). CASILLA hace el fondo: vigía del PR #2, Arranque 8:20 y pasadas 12:20, 16:20 y 19:10. Textos en prompts/casilla_arranque.md y prompts/casilla_pasada.md: las tareas programadas son punteros a esos archivos.
+Leer junto con REGLAS_VIGENTES.md, dominios/CASILLA.md, decisiones/ posteriores a _consolidado_hasta.txt y estado/gmail/pendientes-del-dia.md (bandeja vigente y detalle hora por hora del 23/12). CASILLA hace el fondo: vigía del PR #2, Arranque 8:20 y pasadas 12:20, 16:20 y 19:10. Textos en prompts/casilla_arranque.md y prompts/casilla_pasada.md: las tareas programadas son punteros a esos archivos.
 
 ## Estado
-- Última pasada: martes 22/12 a las 19:10, ok, con latido. Vigías procesadas hasta la de las 18:39. Todo subido.
-- Sin barrer: Gmail, Enviados y Calendar desde el 22/12 19:10. Lo toma el Arranque del 23/12 a las 8:20.
-- Sin envíos pendientes, dudas abiertas ni avisos sin procesar de CASILLA. A las 19:10 los únicos borradores eran los de Feliz Navidad: los manda GMAIL el 23/12 a las 08:06 con OK de Agustín, así que el Arranque va a ver esos enviados y sus rebotes o respuestas automáticas. No son compromisos ni FUP.
-- Tablero al cierre: último FUP F-131 (fila 132), último BACKLOG B-139 (fila 140), HISTORIAL hasta la fila 421. GMAIL también carga: releer las últimas filas antes de agregar.
+- Última pasada: miércoles 23/12 a las 19:10, ok, con latido. Vigías procesadas hasta la de las 18:43. Todo subido.
+- Sin barrer: Gmail, Enviados y Calendar desde el 23/12 19:10. Lo toma el Arranque del 24/12 a las 8:20. Visto por arriba al cierre, sin procesar: Zhou Fan contestó el mail mensual de Newton (hilo 1a2a322472f5b479, ver si le toca a NEWTON PROV), Giganet solo agradeció (1a29a765884f8510), informe de backup para archivar (1a2a65512d828fc4).
+- Sin envíos pendientes ni avisos sin procesar de CASILLA. A las 19:10 no había borradores.
+- Tablero al cierre: último FUP F-141 (fila 142), último BACKLOG B-144 (fila 145), HISTORIAL hasta la fila 454. GMAIL también carga: releer las últimas filas antes de agregar.
 
 ## Abierto
-- Mailing 2027: Mensajero no cotiza, falta solo Giganet (FUP 28/12). Report, Ladevi, HSM y El Enviador ya pasaron precios. Avisarle a Agustín cuando llegue Giganet. El hilo de Mensajero (1a29a765d5229fa4) quedó en Recibidos sin leer.
-- Acciones 2027 con Naty: Agustín le contestó "Sii dale" sin elegir entre el 23/12 y la primera semana de enero (hilo 1a29f7c2797ab65d). Fecha 23/12 asumida.
-- Marruecos 2027 (AMO VIAJAR): master con Cin el 23/12. La cotización de Iberia vence el 24/12, la de Air Europa el 30/12 (hilo 1a24115ec1c25c12).
-- FAM China 2027: Agustín tiene que definir la fecha y confirmársela a Miguel Braña (hilo 1a29dfaa721543ca).
-- FUP con fecha 23/12: Sudameria, backups YCIX (Erkitech), Nites, Molt (Cin), TUI, Turismocity, Turespaña y DET (Naty), Froid Viajes, Melincué, Columbia Viajes, Facilitatrip (Alberto y Vanesa), Civitatis (Gabi), conciliaciones (Fede).
-- BACKLOG con fecha 23/12: reunión con los comerciales por la Comunidad 2027, planilla de Acciones 2027, canjes a Eli, premios de la Comunidad, master de Marruecos, credenciales de Aero a Europamundo, 18 puntos de Accionables de grupales.
-- 23/12 15:00: reunión con Gustavo por el proyecto Newton 2027. El 24/12 están Mati y Cin 10:15 y Reunión Planificación 12:00. El 25/12 es feriado.
-- Universal Assistance: el acuerdo 2026 quedó firmado y Vanesa recibió a firmar la aceptación. Es de ella, sin FUP.
+- Dos mails a Cin programados por Agustín para hoy 24/12, no tocarlos: 8:23 "Lo que acordamos 23 DIC 2026", con Vanesa en copia (hilo 1a2a42b429dc94fb, ya está todo cargado en el Tablero), y 8:40 "Comentarios web" (hilo 1a2a49a2c3891cac). Salen después del Arranque. Cuando salga el segundo, cargar el FUP a Cin: bajar los cupos que figuran como últimos lugares o pasarlos a una pastilla nueva de completos con consulta por cotización. Gmail ya los muestra con la hora futura: no contarlos como enviados antes.
+- Aero en Europamundo, primero en la bandeja (hilo 1a2a373385bf93d6): Agustín espera los datos del formulario que le pidió a Facu. Aero arranca el 01/01.
+- Factura de B2 de noviembre (F-103, hilo 1a27f0fd1d743b90): Fede ya mandó el comprobante que la cancela. En los mails no se ve quién lo autorizó. Falta que Agustín diga si lo sabía, y se cierra.
+- Nemo, reunión en FITUR el 20/01 (hilo 1a2a4cbd5c22867a), invitación sin responder. Duda de la hora: 13:00 de Argentina son las 17:00 de Madrid, y a las 16 de Madrid está ORBIS. No está cargada en BACKLOG.
+- GSA del interior (F-008): Agustín ya les escribió a los dos contactos, FUP 28/12. La respuesta no entra por mail.
+- Vencen hoy 24/12: propuesta a Gustavo, ingresos y egresos de Newton, facturación de marcas blancas, reunión con Cin y Mati 10:15 (Mati sin aceptar al 23/12), preguntarle a Cele por Mupu y Málaga.
+- Canjes de la Comunidad: faltan 6 direcciones (Lucía Buda, Margarita Luque, AIdiart61, VictoriaDodero, Lucila Balaguer, Paola Nicolino). Cuando contesten: planilla de la Comunidad, hoja 2026, estado "Pendiente de Compra" y dirección en la columna J, más la nota de B-105.
+- FUP con fecha 23/12 que siguen en Esperando y Agustín no quiere por ahora: Sudameria, Nites, TUI, Turismocity y conciliaciones (Fede ya le va a responder). No traerlos.
+- 18 puntos de grupales: 11/01, sin recordatorio diario ni en la bandeja ni en el Arranque.
+- 25/12 feriado. La Reunión Planificación de hoy se canceló, sigue la del 31/12. Agustín viaja el 28/12 a la tarde y vuelve a trabajar el 09/01.
 
 ## No volver a traer
-- Está detallado más abajo, en "22/12/2026 · bandeja respondida" y en "22/12/2026 17:47 · cierre del día". Las gift cards de Pago24 que reenvió Vanesa: Agustín las archivó todas, sin acción.
+- La lista vigente está en pendientes-del-dia.md, "Cerrado por Agustín, no volver a traer". Lo anterior, más abajo en "22/12/2026 · bandeja respondida" y "22/12/2026 17:47 · cierre del día".
+- La alerta de Google por posible suplantación del 23/12 es del Gmail personal de Agustín, sin acción.
 
 ## Notas de trabajo
 - Conectores: Gmail, Google Sheets y Google Calendar (hay que cargarlos con ToolSearch).
