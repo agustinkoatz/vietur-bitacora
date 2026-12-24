@@ -5,10 +5,9 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 ## Para la bandeja (juntos, actualizado con el Arranque del 24/12)
 ### Vence hoy
 - La propuesta 2027 a Gustavo tiene el texto aprobado y la programa Agustín en Gmail para el 28/12. No enviar ni borrar ese borrador.
-- PRIMERO, Male (hilo 1a2a81c6b2ea92d0, archivado): va a reemitir los aéreos de la Caravana como están reprogramados y no contestó por otras opciones para la ida de Agustín a Neuquén del 17/02 (Ezeiza 12:10). Conviene que él le aclare que el suyo no se reemite todavía. Te cargué FUP para el lunes 28/12, fecha asumida. Abril y Naty quedaron OK.
 - Te cargué FUP: Cin, por qué bajaron los circuitos de Fantástica China, para el lunes 28/12, fecha asumida (hilo 1a2a322472f5b479). Cuando conteste, falta responderle a Zhou Fan.
 ### FUP de hoy
-- Cele y Lula contestaron por Mupu (hilo 1a24297c86e7a454): Marce les da otra oportunidad después de 3 problemas de hace unos años. Le compra sobre todo a Aero La Plata. Proponen pasarle grupales y promociones, acciones en redes y una promoción por meta con bloqueo. A Málaga no fueron, es zona de Narella. Falta que Agustín diga si avanza con ese plan. Cele además pidió evaluar si puede seguir ella con Málaga. Naty le dijo que la zona ya la había revisado con Agustín.
+- Nada pendiente.
 ### Recibidos importantes que le tocan a Agustín
 3. Nemo (hilo 1a2a4cbd5c22867a): Agustín ya aceptó la reunión del 20/01 en FITUR, stand 12C02. Quedó a las 13:00 de Argentina, 17:00 de Madrid, después de ORBIS a las 16:00. Si le queda duda, confirmar con Gabriela que sean las 17:00 de Madrid.
 - Reunión de hoy sin minuta: 10:15 con Cin y Mati, prueba de redes de enero a marzo. Tactiq la cortó al minuto y MINUTADOR ya le pidió a Agustín por ADA que la dicte. No marcarla como hecha hasta tener el dictado o que él la desestime.
@@ -25,6 +24,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 10/02: LADEVI y Report por la pauta anual 2027.
 - Agustín viaja el 28/12 a la tarde y vuelve a trabajar el 09/01.
 ### Cerrado por Agustín, no volver a traer
+- 24/12: ticket de Agustín a Neuquén, Male ya lo reemitió. Mupu y Málaga, ya les contestó, siguen el 11/01.
 - 24/12: la agencia de Marruecos es Vale Kusnier (AMO VIAJAR), confirmado por Agustín a MINUTADOR. No preguntarle más. Pasarle los precios sigue en pie para el 28/12.
 - 24/12: factura de Tije por B2 (la autorizó él, pagada), reuniones de comerciales del 04/01 (ya las canceló él), ausencias de Naaloo (las hace Vanesa) y alertas de agustinkoatz@gmail.com (es su cuenta). Ingresos y egresos y facturación de Newton de noviembre, completos, próximo 25/01. Minuta y repaso de la Gerencial, 14/01. Canjes para Eli, 11/01.
 - Ricky Viñas, Martesa y Araucarias, Mercado Pago de Ezequiel, Exploria Panamá, Phoenix Armenia, avisos de Google de emergencias.vietur, canjes de Dcarnevale59, Tierra Santa y paridad euro dólar de Uri, gift cards de Pago24, Viet Prestige Travel, resumen de canjes de Eli, conciliaciones de Fede (ya le va a responder). El 2x1 de Giganet (ya le contestó, decide después). Sin FUP por ahora: Sudameria, Nites, TUI, Turismocity.
@@ -42,3 +42,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 11:37 · Vigía: Male va a reemitir los aéreos como están reprogramados sin contestar por el de Agustín, avisado a GMAIL. Cele pidió seguir con Málaga, sumado a la bandeja. Uri compartió el boletín de Lamroth, Agustín reaccionó con un aplauso, sin acción. Davetur: 34 enviados, 0 errores. El evento de Calendar avisado no se encontró, sin acción.
 - 12:08 · Vigía: newsletter de Turespaña, sin acción. Los dos eventos de Calendar avisados no se encontraron, sin acción.
 - 12:17 · MINUTADOR: Agustín confirmó que la de Marruecos es Vale Kusnier, anotado para no volver a preguntarle.
+- 12:19 · GMAIL: cerró el ticket a Neuquén y Agustín contestó por Mupu y Málaga, sacados de la bandeja.
