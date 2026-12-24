@@ -51,3 +51,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 13:10 · Vigía: Agustín le pidió a Male opciones de Aerolíneas y el reembolso de JetSMART, y Male ya cotizó, FUP reabierto en Respondieron para el 28/12. Naty (autorrespuesta) y Victoria (nombre de agencia en Traza), a la bandeja. Cele agradeció por Mupu, sin acción. El evento de Calendar avisado no se encontró.
 - 13:42 · Vigía: Agustín contestó los tres. Male, FUP en Esperando para el 28/12. Autorrespuesta de Naty y nombre de agencia en Traza, cerrados y fuera de la bandeja. El cambio en YCIX quedó en Adri, delegación de rutina, sin FUP.
 - 14:45 · Vigía: publicidad de TravelDocs a info@, sin acción.
+- 15:16 · Vigía: Naty reaccionó con un emoji al cambio de nombre en Traza, tema cerrado, sin acción.
