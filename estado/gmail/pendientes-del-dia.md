@@ -9,6 +9,9 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 ### FUP de hoy
 - Nada pendiente.
 ### Recibidos importantes que le tocan a Agustín
+- Male, aéreo a Neuquén (hilo 1a2a81c6b2ea92d0): ya pasó Aerolíneas sin esperar al lunes. Ida 17/02 AR1638 Aeroparque 07:15, llega 09:15. Vuelta 18/02 AR1641 11:15, llega 12:55. ARS 823.066,50 con bolso de mano y carry on de 8 kg. Falta el OK de Agustín, y que Male confirme el reembolso de JetSMART que él ya le pidió. FUP para el 28/12. Los dos vuelos de JetSMART siguen en su Calendar, hay que cambiarlos cuando se emita.
+- Naty, autorrespuesta (hilo 1a2a8bee48ea6ece): le mandó el texto que él pidió, dice acceso limitado el lunes 4 de enero y deriva urgencias a comercial@. Espera que le diga si agrega otra dirección. OJO: a la casilla de Agustín le llegan mails dirigidos a comercial@, y él está de viaje ese día, conviene que ponga a otra persona.
+- Victoria, Traza (hilo 1a2a8c6c89289726): pide cambiar el nombre de la agencia "Rajate" por "Rumbos a Medida", o tener acceso para hacerlo. Naty probó y no la deja, dice que quizás Agustín pueda.
 3. Nemo (hilo 1a2a4cbd5c22867a): Agustín ya aceptó la reunión del 20/01 en FITUR, stand 12C02. Quedó a las 13:00 de Argentina, 17:00 de Madrid, después de ORBIS a las 16:00. Si le queda duda, confirmar con Gabriela que sean las 17:00 de Madrid.
 - Reunión de hoy sin minuta: 10:15 con Cin y Mati, prueba de redes de enero a marzo. Tactiq la cortó al minuto y MINUTADOR ya le pidió a Agustín por ADA que la dicte. No marcarla como hecha hasta tener el dictado o que él la desestime.
 4. Mati Yaskowiak, "Redes" (hilo 1a2a854c289b3bc7, a Agustín y Cin, sin leer): manda tres contenidos ya hechos para sumar interacción fuera de producto. Un reel de humor para el primer lunes del año (04/01), un carrusel de feriados 2027 (9 placas, los archivos dicen 06/01) y uno de playas de Brasil (8 placas). No pregunta nada puntual, pero el reel es para el 04/01 y Agustín viaja el 28/12, conviene darle una devolución antes.
@@ -25,7 +28,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 10/02: LADEVI y Report por la pauta anual 2027.
 - Agustín viaja el 28/12 a la tarde y vuelve a trabajar el 09/01.
 ### Cerrado por Agustín, no volver a traer
-- 24/12: ticket de Agustín a Neuquén, Male ya lo reemitió. Mupu y Málaga, ya les contestó, siguen el 11/01.
+- 24/12: Mupu y Málaga, ya les contestó, siguen el 11/01. (El ticket a Neuquén se reabrió a las 12:54, está arriba.)
 - 24/12: la agencia de Marruecos es Vale Kusnier (AMO VIAJAR), confirmado por Agustín a MINUTADOR. No preguntarle más. Pasarle los precios sigue en pie para el 28/12.
 - 24/12: factura de Tije por B2 (la autorizó él, pagada), reuniones de comerciales del 04/01 (ya las canceló él), ausencias de Naaloo (las hace Vanesa) y alertas de agustinkoatz@gmail.com (es su cuenta). Ingresos y egresos y facturación de Newton de noviembre, completos, próximo 25/01. Minuta y repaso de la Gerencial, 14/01. Canjes para Eli, 11/01.
 - Ricky Viñas, Martesa y Araucarias, Mercado Pago de Ezequiel, Exploria Panamá, Phoenix Armenia, avisos de Google de emergencias.vietur, canjes de Dcarnevale59, Tierra Santa y paridad euro dólar de Uri, gift cards de Pago24, Viet Prestige Travel, resumen de canjes de Eli, conciliaciones de Fede (ya le va a responder). El 2x1 de Giganet (ya le contestó, decide después). Sin FUP por ahora: Sudameria, Nites, TUI, Turismocity.
@@ -46,3 +49,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 12:19 · GMAIL: cerró el ticket a Neuquén y Agustín contestó por Mupu y Málaga, sacados de la bandeja.
 - 12:22 · Pasada 12:20: "Redes" de Mati a la bandeja. La propuesta a Gustavo figura con fecha 28/12 09:53 y ya no está en borradores. Cin confirmó la reunión de Nemo en la agenda de FITUR, sin acción. El resto (saludos, avisos automáticos, informativos) sin acción. Sin borradores, sin repetitivas en Hecho, sin eventos verdes nuevos, sin Tip Travel en Principal. Sin cambios en el Tablero.
 - 12:37 · Vigía: el mail de Agustín por Mupu y Málaga ya estaba procesado. Sus vuelos a Neuquén quedaron actualizados en Calendar con la reprogramación (ida 17/02 12:10 desde Ezeiza, vuelta 18/02 09:55 a Aeroparque), sin acción. Los otros tres eventos avisados no se encontraron.
+- 13:10 · Vigía: Agustín le pidió a Male opciones de Aerolíneas y el reembolso de JetSMART, y Male ya cotizó, FUP reabierto en Respondieron para el 28/12. Naty (autorrespuesta) y Victoria (nombre de agencia en Traza), a la bandeja. Cele agradeció por Mupu, sin acción. El evento de Calendar avisado no se encontró.
