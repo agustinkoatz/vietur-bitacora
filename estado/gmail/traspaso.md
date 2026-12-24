@@ -174,3 +174,4 @@ Tablero actualizado con las respuestas a la bandeja del 21/12 (HISTORIAL 328 a 3
 - Dos borradores SIN enviar, esperan OK de Agustín: propuesta 2027 a Gustavo Cabral (r157783967066187836) y pregunta a Cele y Lula por Mupu y Málaga (r-3786083886876289166).
 - Ingresos y egresos de Newton de noviembre: ya estaban cargados. Falta solo el N° de factura de TKT de noviembre.
 - Cerrado Tije por B2. No traer: ausencias de Naaloo, alertas de agustinkoatz@gmail.com. Detalle en `decisiones/`, archivo del 24/12.
+- ACTUALIZACIÓN 24/12: mail a Cele y Lula ENVIADO con OK de Agustín. El de Gustavo (r157783967066187836) lo programa Agustín desde Gmail, no enviarlo ni borrarlo. Dijo "28/01", se interpretó 28/12, a confirmar.
