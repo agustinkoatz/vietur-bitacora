@@ -5,10 +5,10 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 ## Para la bandeja (juntos, actualizado con el Arranque del 24/12)
 ### Vence hoy
 - La propuesta 2027 a Gustavo tiene el texto aprobado y la programa Agustín en Gmail para el 28/12. No enviar ni borrar ese borrador.
-- Te cargué FUP: Male, otras opciones para tu ida a Neuquén del 17/02 (la pasaron a Ezeiza 12:10), para el lunes 28/12, fecha asumida (hilo 1a2a81c6b2ea92d0). Abril y Naty quedaron OK.
+- PRIMERO, Male (hilo 1a2a81c6b2ea92d0, archivado): va a reemitir los aéreos de la Caravana como están reprogramados y no contestó por otras opciones para la ida de Agustín a Neuquén del 17/02 (Ezeiza 12:10). Conviene que él le aclare que el suyo no se reemite todavía. Te cargué FUP para el lunes 28/12, fecha asumida. Abril y Naty quedaron OK.
 - Te cargué FUP: Cin, por qué bajaron los circuitos de Fantástica China, para el lunes 28/12, fecha asumida (hilo 1a2a322472f5b479). Cuando conteste, falta responderle a Zhou Fan.
 ### FUP de hoy
-- Cele y Lula contestaron por Mupu (hilo 1a24297c86e7a454): Marce les da otra oportunidad después de 3 problemas de hace unos años. Le compra sobre todo a Aero La Plata. Proponen pasarle grupales y promociones, acciones en redes y una promoción por meta con bloqueo. A Málaga no fueron, es zona de Narella. Falta que Agustín diga si avanza con ese plan.
+- Cele y Lula contestaron por Mupu (hilo 1a24297c86e7a454): Marce les da otra oportunidad después de 3 problemas de hace unos años. Le compra sobre todo a Aero La Plata. Proponen pasarle grupales y promociones, acciones en redes y una promoción por meta con bloqueo. A Málaga no fueron, es zona de Narella. Falta que Agustín diga si avanza con ese plan. Cele además pidió evaluar si puede seguir ella con Málaga. Naty le dijo que la zona ya la había revisado con Agustín.
 ### Recibidos importantes que le tocan a Agustín
 3. Nemo (hilo 1a2a4cbd5c22867a): Agustín ya aceptó la reunión del 20/01 en FITUR, stand 12C02. Quedó a las 13:00 de Argentina, 17:00 de Madrid, después de ORBIS a las 16:00. Si le queda duda, confirmar con Gabriela que sean las 17:00 de Madrid.
 - Reunión de hoy sin minuta: 10:15 con Cin y Mati, prueba de redes de enero a marzo. Tactiq la cortó al minuto y MINUTADOR ya le pidió a Agustín por ADA que la dicte. No marcarla como hecha hasta tener el dictado o que él la desestime.
@@ -38,3 +38,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 10:33 · Vigía: contestaron Lula y Cele por Mupu, FUP en Respondieron. Narella consultó por los puntos de Turismo Nico, a la bandeja. Nile Dahabya Cruise (Egipto) ofrece sus servicios a info@, propuesta comercial general, sin acción. En la reunión con Cin y Mati solo se agregó el link de la transcripción de Tactiq.
 - 11:02 · MINUTADOR: la reunión de las 10:15 con Cin y Mati quedó sin minuta, a la bandeja.
 - 11:04 · Vigía: Agustín le contestó a Narella por los puntos de Turismo Nico (se pueden pasar de un usuario a otro, y el 31/12 vencen todos, automático por sistema) y archivó, sale de la bandeja, sin FUP. El evento de Calendar avisado no se encontró (borrado o inexistente), sin acción.
+- 11:37 · Vigía: Male va a reemitir los aéreos como están reprogramados sin contestar por el de Agustín, avisado a GMAIL. Cele pidió seguir con Málaga, sumado a la bandeja. Uri compartió el boletín de Lamroth, Agustín reaccionó con un aplauso, sin acción. Davetur: 34 enviados, 0 errores. El evento de Calendar avisado no se encontró, sin acción.
