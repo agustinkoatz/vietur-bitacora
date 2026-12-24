@@ -36,3 +36,4 @@ Formato: fecha · sesión · cost_usd acumulado · diferencia · contexto used_t
 2026-12-23 · CASILLA (cierre) · sesión DtR183 · cost_usd final 26,30 · used_tokens 300.083
 2026-12-23 · GMAIL · sesión Ja2o7V · 88,42 · +34,71 · 178.439
 2026-12-23 · CASILLA · sesión egsreQ (renovada hoy) · 26,31 · +26,31 (sesión nueva) · 252.546 · despertadas del vigía hoy: 20 (08:20 a 18:43)
+2026-12-24 · CASILLA (cierre) · sesión gsreQ · cost_usd final 26,31 · used_tokens 252.546
