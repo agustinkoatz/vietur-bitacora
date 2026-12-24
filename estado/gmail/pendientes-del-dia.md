@@ -4,7 +4,6 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 
 ## Para la bandeja (juntos, actualizado con el Arranque del 24/12)
 ### Vence hoy
-- Reunión con Mati y Cin 10:15 (Mati sin responder): prueba de enero a marzo, redes, videos, herramienta de IA, mail con dominio de VIETUR y los puntos de diseño de grupales.
 - La propuesta 2027 a Gustavo tiene el texto aprobado y la programa Agustín en Gmail para el 28/12. No enviar ni borrar ese borrador.
 - Te cargué FUP: Male, otras opciones para tu ida a Neuquén del 17/02 (la pasaron a Ezeiza 12:10), para el lunes 28/12, fecha asumida (hilo 1a2a81c6b2ea92d0). Abril y Naty quedaron OK.
 - Te cargué FUP: Cin, por qué bajaron los circuitos de Fantástica China, para el lunes 28/12, fecha asumida (hilo 1a2a322472f5b479). Cuando conteste, falta responderle a Zhou Fan.
@@ -13,6 +12,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 ### Recibidos importantes que le tocan a Agustín
 - Narella (hilo 1a2a829998aeb674, a Naty y Agustín): Turismo Nico pregunta si se pueden pasar puntos de la Comunidad de un usuario a otro, y si el 31/12 vencen todos o solo una parte según la fecha en que se sumaron. Conviene contestar antes del 31/12.
 3. Nemo (hilo 1a2a4cbd5c22867a): Agustín ya aceptó la reunión del 20/01 en FITUR, stand 12C02. Quedó a las 13:00 de Argentina, 17:00 de Madrid, después de ORBIS a las 16:00. Si le queda duda, confirmar con Gabriela que sean las 17:00 de Madrid.
+- Reunión de hoy sin minuta: 10:15 con Cin y Mati, prueba de redes de enero a marzo. Tactiq la cortó al minuto y MINUTADOR ya le pidió a Agustín por ADA que la dicte. No marcarla como hecha hasta tener el dictado o que él la desestime.
 5. Reunión de ayer sin minuta: 15:30 con Gustavo, Proyecto Newton 2027.
 6. Budget: comisión de prepago a 18% desde el 02/01/2027, Cin pide confirmar recepción (hilo 1a2a4719bb56fcc6).
 7. FAM China: Europamundo cotizó Zhangjiajie a Shanghái en 235 euros netos por persona (hilo 1a2a3210c618ff3a). Faltan las tarifas de Amparo (hilo 1a29e2b64d3f2f23) y después el número final a Zhou Fan. En backlog para el 28/12.
@@ -37,3 +37,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 09:43 · GMAIL: Agustín contestó la bandeja, sacado de acá lo que cerró. Detalle en decisiones/2026-12-24_0942_gmail.md.
 - 10:03 · Vigía: Agustín le mandó a Angélica el formulario de Aero y les preguntó a Cele y Lula por Mupu y Málaga, los dos ya cargados por GMAIL. Male avisó reprogramaciones de los aéreos de la Caravana: Agustín dio OK a los de Abril y Naty y pidió otras opciones para el suyo, FUP cargado para el 28/12 (fecha asumida). Naty y Sandra por los mails de Mi Gestión, en copia, sin acción. Salieron 4 "Tu día" de VENTAS. En Calendar, las reuniones de comerciales y de Abril ya no figuran el 28/12 ni el 04/01, siguen el 11/01.
 - 10:33 · Vigía: contestaron Lula y Cele por Mupu, FUP en Respondieron. Narella consultó por los puntos de Turismo Nico, a la bandeja. Nile Dahabya Cruise (Egipto) ofrece sus servicios a info@, propuesta comercial general, sin acción. En la reunión con Cin y Mati solo se agregó el link de la transcripción de Tactiq.
+- 11:02 · MINUTADOR: la reunión de las 10:15 con Cin y Mati quedó sin minuta, a la bandeja.
