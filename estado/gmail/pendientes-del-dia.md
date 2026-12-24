@@ -5,12 +5,12 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 ## Para la bandeja (juntos, actualizado con el Arranque del 24/12)
 ### Vence hoy
 - Reunión con Mati y Cin 10:15 (Mati sin responder): prueba de enero a marzo, redes, videos, herramienta de IA, mail con dominio de VIETUR y los puntos de diseño de grupales.
-- Dos borradores esperan el OK de Agustín: la propuesta 2027 a Gustavo, y Cele con Lula por Mupu y Málaga. No enviarlos ni borrarlos.
+- La propuesta 2027 a Gustavo tiene el texto aprobado y la programa Agustín en Gmail para el 28/12. No enviar ni borrar ese borrador.
+- Te cargué FUP: Male, otras opciones para tu ida a Neuquén del 17/02 (la pasaron a Ezeiza 12:10), para el lunes 28/12, fecha asumida (hilo 1a2a81c6b2ea92d0). Abril y Naty quedaron OK.
 - Te cargué FUP: Cin, por qué bajaron los circuitos de Fantástica China, para el lunes 28/12, fecha asumida (hilo 1a2a322472f5b479). Cuando conteste, falta responderle a Zhou Fan.
 ### FUP de hoy
-- Cele: ya está el borrador, esperando el OK.
+- Cele y Lula por Mupu y Málaga: Agustín ya les preguntó a las 09:44. Próximo 28/12, fecha asumida.
 ### Recibidos importantes que le tocan a Agustín
-0. PRIMERO, Aero en Europamundo (hilo 1a2a373385bf93d6): va operador nuevo hijo de VIETUR. Agustín espera los datos del formulario que le pidió a Facu por WhatsApp. Cuando lleguen, completarlo y contestarle a Angélica. Aero arranca el 01/01 y Europamundo cierra el 24 y 25/12.
 3. Nemo (hilo 1a2a4cbd5c22867a): Agustín ya aceptó la reunión del 20/01 en FITUR, stand 12C02. Quedó a las 13:00 de Argentina, 17:00 de Madrid, después de ORBIS a las 16:00. Si le queda duda, confirmar con Gabriela que sean las 17:00 de Madrid.
 5. Reunión de ayer sin minuta: 15:30 con Gustavo, Proyecto Newton 2027.
 6. Budget: comisión de prepago a 18% desde el 02/01/2027, Cin pide confirmar recepción (hilo 1a2a4719bb56fcc6).
@@ -18,7 +18,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 8. Mary Fuks (Conexión Travel, hilo 1a2a31dc200c1644): reunión en FITUR con Marcelo y Arthur, de Bits. No hace falta contestarle hoy.
 9. Informativos: capacitaciones de Naty 28 y 29/12 10:30 (hilo 1a2a43080a3734f7, el lunes a las 10:00 están los anuncios de producto de Cin), Carlos Guillemot (hilo 1a2a4666fcd649fd), tasa turística de Río (hilo 1a2a45df9baa0401), Irazoqui con Maribel (hilo 1a29fadd10725e80).
 ### En espera, sin nada que hacer
-- 28/12: anuncios de producto y valores finales de Marruecos (Cin), después pasarle los precios a Vale Kusnier, Amparo por FAM China, Uri por la base de Turismo Religioso, Cele por Partners y Mini Brunch, Eli por Traza, GSA del interior (Agustín ya les escribió a Gastón Benavides y Rocío Alvidez), notebook para Abril (Gabi), FYA.
+- 28/12: Europamundo por el alta de Aero (Agustín ya le mandó el formulario a Angélica, hilo 1a2a373385bf93d6), anuncios de producto y valores finales de Marruecos (Cin), después pasarle los precios a Vale Kusnier, Amparo por FAM China, Uri por la base de Turismo Religioso, Cele por Partners y Mini Brunch, Eli por Traza, GSA del interior (Agustín ya les escribió a Gastón Benavides y Rocío Alvidez), notebook para Abril (Gabi), FYA.
 - 04/01: propuesta completa de ORBIS (hilo 1a1f459c8c2fdf4e). Reunión el 20/01 16 hs, Pabellón 12, Stand 12E03.
 - 04/01 también: cenas de FITUR y Juntas a Grecia (Cin).
 - 11/01: 18 puntos de grupales (no traerlos antes), salida a China y las 2 de Turquía (Cin), premios de la Comunidad (los 11 ya están avisados, a 10 se les pidió la dirección. Contestaron Salomé de Coope, Sergio de Turmalina, David de Travel Quil, Valentina Frette y Griselda Palacios, cargadas en la planilla. Faltan 6, contando a Paola Nicolino de Turismo Nico, canje de hoy ya avisado), decisión de mailing, Facilitatrip, backups YCIX, Civitatis (Gabi, no escribirle antes), Turespaña y DET, Froid Viajes y Melincué (no escribirles antes), Cin por los circuitos 2027 de Tour Partner Group.
@@ -34,3 +34,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 08:58 · Vigía: salió "Comentarios web" a Cin, FUP cargado para el 28/12 (fecha asumida). Florencia Quinteros (Mapa Group, Wamos) reaccionó con un pulgar al mail mensual de Newton, sin acción. Los tres eventos de Calendar que avisó el vigía ya no existen, y la agenda sigue igual.
 - 09:30 · Vigía: Cin contestó "Comentarios web", ya puso la pastilla de Salida completa y Agustín archivó, FUP cerrado. Agustín le reenvió a Cin la consulta de Zhou Fan, FUP cargado para el 28/12 (fecha asumida) y avisado a NEWTON PROV. Aceptó la reunión de Nemo en FITUR. De los eventos de Calendar avisados, ese es el único que sigue en la agenda; se consultaron dos de los otros y ya no existen, sin efecto en el Tablero.
 - 09:43 · GMAIL: Agustín contestó la bandeja, sacado de acá lo que cerró. Detalle en decisiones/2026-12-24_0942_gmail.md.
+- 10:03 · Vigía: Agustín le mandó a Angélica el formulario de Aero y les preguntó a Cele y Lula por Mupu y Málaga, los dos ya cargados por GMAIL. Male avisó reprogramaciones de los aéreos de la Caravana: Agustín dio OK a los de Abril y Naty y pidió otras opciones para el suyo, FUP cargado para el 28/12 (fecha asumida). Naty y Sandra por los mails de Mi Gestión, en copia, sin acción. Salieron 4 "Tu día" de VENTAS. En Calendar, las reuniones de comerciales y de Abril ya no figuran el 28/12 ni el 04/01, siguen el 11/01.
