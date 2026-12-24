@@ -4,13 +4,14 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 
 ## Para la bandeja (juntos, actualizado con el Arranque del 24/12)
 ### Vence hoy
-- La propuesta 2027 a Gustavo tiene el texto aprobado y la programa Agustín en Gmail para el 28/12. No enviar ni borrar ese borrador.
+- La propuesta 2027 a Gustavo ya no figura como borrador y aparece con fecha 28/12 09:53, todo indica que Agustín la dejó programada (hilo 1a2a81235ee19367). No tocarla.
 - Te cargué FUP: Cin, por qué bajaron los circuitos de Fantástica China, para el lunes 28/12, fecha asumida (hilo 1a2a322472f5b479). Cuando conteste, falta responderle a Zhou Fan.
 ### FUP de hoy
 - Nada pendiente.
 ### Recibidos importantes que le tocan a Agustín
 3. Nemo (hilo 1a2a4cbd5c22867a): Agustín ya aceptó la reunión del 20/01 en FITUR, stand 12C02. Quedó a las 13:00 de Argentina, 17:00 de Madrid, después de ORBIS a las 16:00. Si le queda duda, confirmar con Gabriela que sean las 17:00 de Madrid.
 - Reunión de hoy sin minuta: 10:15 con Cin y Mati, prueba de redes de enero a marzo. Tactiq la cortó al minuto y MINUTADOR ya le pidió a Agustín por ADA que la dicte. No marcarla como hecha hasta tener el dictado o que él la desestime.
+4. Mati Yaskowiak, "Redes" (hilo 1a2a854c289b3bc7, a Agustín y Cin, sin leer): manda tres contenidos ya hechos para sumar interacción fuera de producto. Un reel de humor para el primer lunes del año (04/01), un carrusel de feriados 2027 (9 placas, los archivos dicen 06/01) y uno de playas de Brasil (8 placas). No pregunta nada puntual, pero el reel es para el 04/01 y Agustín viaja el 28/12, conviene darle una devolución antes.
 5. Reunión de ayer sin minuta: 15:30 con Gustavo, Proyecto Newton 2027.
 6. Budget: comisión de prepago a 18% desde el 02/01/2027, Cin pide confirmar recepción (hilo 1a2a4719bb56fcc6).
 7. FAM China: Europamundo cotizó Zhangjiajie a Shanghái en 235 euros netos por persona (hilo 1a2a3210c618ff3a). Faltan las tarifas de Amparo (hilo 1a29e2b64d3f2f23) y después el número final a Zhou Fan. En backlog para el 28/12.
@@ -43,3 +44,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 12:08 · Vigía: newsletter de Turespaña, sin acción. Los dos eventos de Calendar avisados no se encontraron, sin acción.
 - 12:17 · MINUTADOR: Agustín confirmó que la de Marruecos es Vale Kusnier, anotado para no volver a preguntarle.
 - 12:19 · GMAIL: cerró el ticket a Neuquén y Agustín contestó por Mupu y Málaga, sacados de la bandeja.
+- 12:22 · Pasada 12:20: "Redes" de Mati a la bandeja. La propuesta a Gustavo figura con fecha 28/12 09:53 y ya no está en borradores. Cin confirmó la reunión de Nemo en la agenda de FITUR, sin acción. El resto (saludos, avisos automáticos, informativos) sin acción. Sin borradores, sin repetitivas en Hecho, sin eventos verdes nuevos, sin Tip Travel en Principal. Sin cambios en el Tablero.
