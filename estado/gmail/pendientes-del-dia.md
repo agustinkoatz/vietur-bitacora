@@ -33,3 +33,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 
 ## 24/12/2026
 - 08:26 · Arranque enviado (briefing + arranque). Barrido desde el 23/12 19:10. Control de los mails enviados el 23/12: nada escapado. Sin cambios en el Tablero. Informe de backup archivado, etiquetados Fantástica China, Nemo y Europamundo. Sin borradores, sin eventos verdes, sin repetitivas en Hecho, sin Tip Travel en Principal. Giganet solo agradece, y el resto son saludos y publicidad, sin acción. Mañana 25/12 es feriado.
+- 08:26 · Vigía: salió el mail programado a Cin con Vanesa en copia (hilo 1a2a42b429dc94fb), ya estaba todo cargado en el Tablero. Falta el de las 8:40, "Comentarios web".
