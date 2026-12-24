@@ -7,7 +7,7 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - Ingresos y egresos de Newton y facturación de las marcas blancas de Newton (son del 25, adelantadas por el feriado).
 - Reunión con Mati y Cin 10:15 (Mati sin responder): prueba de enero a marzo, redes, videos, herramienta de IA, mail con dominio de VIETUR y los puntos de diseño de grupales.
 - Pasarle a Gustavo Cabral la propuesta 2027.
-- 8:40 sale el mail programado a Cin "Comentarios web" (hilo 1a2a49a2c3891cac). CUANDO SALGA, cargar el FUP a Cin: bajar los cupos que figuran como últimos lugares o pasarlos a una pastilla nueva de completos con consulta por cotización. El de las 8:23 con Vanesa en copia ya tiene todo cargado.
+- Te cargué FUP: Cin, cupos que figuran como últimos lugares en la web (bajarlos o pastilla nueva de completos), para el lunes 28/12, fecha asumida (hilo 1a2a49a2c3891cac). Los dos mails programados a Cin ya salieron.
 ### FUP de hoy
 - Cele: cómo les fue en Mupu y Málaga (hilo 1a24297c86e7a454).
 ### Recibidos importantes que le tocan a Agustín
@@ -34,3 +34,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 ## 24/12/2026
 - 08:26 · Arranque enviado (briefing + arranque). Barrido desde el 23/12 19:10. Control de los mails enviados el 23/12: nada escapado. Sin cambios en el Tablero. Informe de backup archivado, etiquetados Fantástica China, Nemo y Europamundo. Sin borradores, sin eventos verdes, sin repetitivas en Hecho, sin Tip Travel en Principal. Giganet solo agradece, y el resto son saludos y publicidad, sin acción. Mañana 25/12 es feriado.
 - 08:26 · Vigía: salió el mail programado a Cin con Vanesa en copia (hilo 1a2a42b429dc94fb), ya estaba todo cargado en el Tablero. Falta el de las 8:40, "Comentarios web".
+- 08:58 · Vigía: salió "Comentarios web" a Cin, FUP cargado para el 28/12 (fecha asumida). Florencia Quinteros (Mapa Group, Wamos) reaccionó con un pulgar al mail mensual de Newton, sin acción. Los tres eventos de Calendar que avisó el vigía ya no existen, y la agenda sigue igual.
