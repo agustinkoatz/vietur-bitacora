@@ -4,12 +4,13 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 
 ## Para la bandeja (juntos, actualizado con el Arranque del 24/12)
 ### Vence hoy
+- Borrador sin enviar desde las 13:40 a Male, con Naty en copia: "no pidas todavía el reembolso de JA porfa. Lo definimos el lunes con las tarifas" (hilo 1a2a81c6b2ea92d0). Falta el OK de Agustín. Hasta que salga, lo último que Male tiene escrito sobre el reembolso es que lo pida.
 - La propuesta 2027 a Gustavo ya no figura como borrador y aparece con fecha 28/12 09:53, todo indica que Agustín la dejó programada (hilo 1a2a81235ee19367). No tocarla.
 - Te cargué FUP: Cin, por qué bajaron los circuitos de Fantástica China, para el lunes 28/12, fecha asumida (hilo 1a2a322472f5b479). Cuando conteste, falta responderle a Zhou Fan.
 ### FUP de hoy
 - Nada pendiente.
 ### Recibidos importantes que le tocan a Agustín
-- Male, aéreo a Neuquén (hilo 1a2a81c6b2ea92d0): Agustín le dijo que Aerolíneas (ARS 823.066,50) es muy caro y le pidió para el lunes la tarifa del ticket anterior de JetSMART. Si hay mucha diferencia, va con JetSMART desde Ezeiza. OJO: a las 12:54 le había pedido el reembolso de JetSMART y no lo frenó de forma expresa, conviene avisarle a Male que lo espere hasta definir. FUP para el 28/12.
+- Male, aéreo a Neuquén (hilo 1a2a81c6b2ea92d0): Agustín le dijo que Aerolíneas (ARS 823.066,50) es muy caro y le pidió para el lunes la tarifa del ticket anterior de JetSMART. Si hay mucha diferencia, va con JetSMART desde Ezeiza. OJO: a las 12:54 le había pedido el reembolso de JetSMART y el mail para frenarlo sigue en borrador, ver arriba. FUP para el 28/12.
 3. Nemo (hilo 1a2a4cbd5c22867a): Agustín ya aceptó la reunión del 20/01 en FITUR, stand 12C02. Quedó a las 13:00 de Argentina, 17:00 de Madrid, después de ORBIS a las 16:00. Si le queda duda, confirmar con Gabriela que sean las 17:00 de Madrid.
 - Reunión de hoy sin minuta: 10:15 con Cin y Mati, prueba de redes de enero a marzo. Tactiq la cortó al minuto y MINUTADOR ya le pidió a Agustín por ADA que la dicte. No marcarla como hecha hasta tener el dictado o que él la desestime.
 4. Mati Yaskowiak, "Redes" (hilo 1a2a854c289b3bc7, a Agustín y Cin, sin leer): manda tres contenidos ya hechos para sumar interacción fuera de producto. Un reel de humor para el primer lunes del año (04/01), un carrusel de feriados 2027 (9 placas, los archivos dicen 06/01) y uno de playas de Brasil (8 placas). No pregunta nada puntual, pero el reel es para el 04/01 y Agustín viaja el 28/12, conviene darle una devolución antes.
@@ -52,3 +53,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 13:42 · Vigía: Agustín contestó los tres. Male, FUP en Esperando para el 28/12. Autorrespuesta de Naty y nombre de agencia en Traza, cerrados y fuera de la bandeja. El cambio en YCIX quedó en Adri, delegación de rutina, sin FUP.
 - 14:45 · Vigía: publicidad de TravelDocs a info@, sin acción.
 - 15:16 · Vigía: Naty reaccionó con un emoji al cambio de nombre en Traza, tema cerrado, sin acción.
+- 16:23 · Pasada 16:20: sin mails nuevos que le toquen a Agustín. Alarma automática de Mi Gestión por una pre-reserva de más de 72 hs (gestión 17994), una newsletter y la publicidad de TravelDocs, sin acción. Un borrador trabado, el de Male por el reembolso, arriba de todo en la bandeja. Sin repetitivas en Hecho, sin eventos nuevos en Calendar, sin Tip Travel en Principal. Sin cambios en el Tablero.
