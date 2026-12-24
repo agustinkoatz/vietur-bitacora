@@ -169,3 +169,8 @@ Tablero actualizado con las respuestas a la bandeja del 21/12 (HISTORIAL 328 a 3
 - Aero: ya habló con Piamonte (confirmado por Agustín). Va operador nuevo hijo de VIETUR. Agustín le pidió por WhatsApp los datos del formulario y los espera. En el formulario de alta de operador hijo, el contacto administrativo es siempre Gabi Curto (VIETUR), y el comercial y el operativo son del operador. La comisión va en blanco, sin porcentajes. Cuando lleguen los datos, completar el formulario y armar la respuesta a Angélica (hilo 1a2a373385bf93d6), con su OK. No quedan borradores de Aero.
 - Gustavo Cabral: ya se reunieron. El 24/12 Agustín le pasa la propuesta 2027 (cargado en BACKLOG, sin el monto).
 - 23/12 16:25 · Canje nuevo de Paola Nicolino (Turismo Nico, Trípode con aro de luz): cargado en la planilla de la Comunidad. El borrador "Comunidad VIETUR | Recibimos tu canje" lo manda Agustín desde info@. No enviarlo ni borrarlo.
+
+## 24/12 · GMAIL · bandeja respondida
+- Dos borradores SIN enviar, esperan OK de Agustín: propuesta 2027 a Gustavo Cabral (r157783967066187836) y pregunta a Cele y Lula por Mupu y Málaga (r-3786083886876289166).
+- Ingresos y egresos de Newton de noviembre: ya estaban cargados. Falta solo el N° de factura de TKT de noviembre.
+- Cerrado Tije por B2. No traer: ausencias de Naaloo, alertas de agustinkoatz@gmail.com. Detalle en `decisiones/`, archivo del 24/12.
