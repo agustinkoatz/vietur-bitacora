@@ -9,8 +9,9 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - Te cargué FUP: Male, otras opciones para tu ida a Neuquén del 17/02 (la pasaron a Ezeiza 12:10), para el lunes 28/12, fecha asumida (hilo 1a2a81c6b2ea92d0). Abril y Naty quedaron OK.
 - Te cargué FUP: Cin, por qué bajaron los circuitos de Fantástica China, para el lunes 28/12, fecha asumida (hilo 1a2a322472f5b479). Cuando conteste, falta responderle a Zhou Fan.
 ### FUP de hoy
-- Cele y Lula por Mupu y Málaga: Agustín ya les preguntó a las 09:44. Próximo 28/12, fecha asumida.
+- Cele y Lula contestaron por Mupu (hilo 1a24297c86e7a454): Marce les da otra oportunidad después de 3 problemas de hace unos años. Le compra sobre todo a Aero La Plata. Proponen pasarle grupales y promociones, acciones en redes y una promoción por meta con bloqueo. A Málaga no fueron, es zona de Narella. Falta que Agustín diga si avanza con ese plan.
 ### Recibidos importantes que le tocan a Agustín
+- Narella (hilo 1a2a829998aeb674, a Naty y Agustín): Turismo Nico pregunta si se pueden pasar puntos de la Comunidad de un usuario a otro, y si el 31/12 vencen todos o solo una parte según la fecha en que se sumaron. Conviene contestar antes del 31/12.
 3. Nemo (hilo 1a2a4cbd5c22867a): Agustín ya aceptó la reunión del 20/01 en FITUR, stand 12C02. Quedó a las 13:00 de Argentina, 17:00 de Madrid, después de ORBIS a las 16:00. Si le queda duda, confirmar con Gabriela que sean las 17:00 de Madrid.
 5. Reunión de ayer sin minuta: 15:30 con Gustavo, Proyecto Newton 2027.
 6. Budget: comisión de prepago a 18% desde el 02/01/2027, Cin pide confirmar recepción (hilo 1a2a4719bb56fcc6).
@@ -35,3 +36,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 09:30 · Vigía: Cin contestó "Comentarios web", ya puso la pastilla de Salida completa y Agustín archivó, FUP cerrado. Agustín le reenvió a Cin la consulta de Zhou Fan, FUP cargado para el 28/12 (fecha asumida) y avisado a NEWTON PROV. Aceptó la reunión de Nemo en FITUR. De los eventos de Calendar avisados, ese es el único que sigue en la agenda; se consultaron dos de los otros y ya no existen, sin efecto en el Tablero.
 - 09:43 · GMAIL: Agustín contestó la bandeja, sacado de acá lo que cerró. Detalle en decisiones/2026-12-24_0942_gmail.md.
 - 10:03 · Vigía: Agustín le mandó a Angélica el formulario de Aero y les preguntó a Cele y Lula por Mupu y Málaga, los dos ya cargados por GMAIL. Male avisó reprogramaciones de los aéreos de la Caravana: Agustín dio OK a los de Abril y Naty y pidió otras opciones para el suyo, FUP cargado para el 28/12 (fecha asumida). Naty y Sandra por los mails de Mi Gestión, en copia, sin acción. Salieron 4 "Tu día" de VENTAS. En Calendar, las reuniones de comerciales y de Abril ya no figuran el 28/12 ni el 04/01, siguen el 11/01.
+- 10:33 · Vigía: contestaron Lula y Cele por Mupu, FUP en Respondieron. Narella consultó por los puntos de Turismo Nico, a la bandeja. Nile Dahabya Cruise (Egipto) ofrece sus servicios a info@, propuesta comercial general, sin acción. En la reunión con Cin y Mati solo se agregó el link de la transcripción de Tactiq.
