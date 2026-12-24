@@ -45,3 +45,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 12:17 · MINUTADOR: Agustín confirmó que la de Marruecos es Vale Kusnier, anotado para no volver a preguntarle.
 - 12:19 · GMAIL: cerró el ticket a Neuquén y Agustín contestó por Mupu y Málaga, sacados de la bandeja.
 - 12:22 · Pasada 12:20: "Redes" de Mati a la bandeja. La propuesta a Gustavo figura con fecha 28/12 09:53 y ya no está en borradores. Cin confirmó la reunión de Nemo en la agenda de FITUR, sin acción. El resto (saludos, avisos automáticos, informativos) sin acción. Sin borradores, sin repetitivas en Hecho, sin eventos verdes nuevos, sin Tip Travel en Principal. Sin cambios en el Tablero.
+- 12:37 · Vigía: el mail de Agustín por Mupu y Málaga ya estaba procesado. Sus vuelos a Neuquén quedaron actualizados en Calendar con la reprogramación (ida 17/02 12:10 desde Ezeiza, vuelta 18/02 09:55 a Aeroparque), sin acción. Los otros tres eventos avisados no se encontraron.
