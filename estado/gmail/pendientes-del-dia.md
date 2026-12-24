@@ -7,14 +7,13 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - Ingresos y egresos de Newton y facturación de las marcas blancas de Newton (son del 25, adelantadas por el feriado).
 - Reunión con Mati y Cin 10:15 (Mati sin responder): prueba de enero a marzo, redes, videos, herramienta de IA, mail con dominio de VIETUR y los puntos de diseño de grupales.
 - Pasarle a Gustavo Cabral la propuesta 2027.
-- Te cargué FUP: Cin, cupos que figuran como últimos lugares en la web (bajarlos o pastilla nueva de completos), para el lunes 28/12, fecha asumida (hilo 1a2a49a2c3891cac). Los dos mails programados a Cin ya salieron.
+- Te cargué FUP: Cin, por qué bajaron los circuitos de Fantástica China, para el lunes 28/12, fecha asumida (hilo 1a2a322472f5b479). Cuando conteste, falta responderle a Zhou Fan.
 ### FUP de hoy
 - Cele: cómo les fue en Mupu y Málaga (hilo 1a24297c86e7a454).
 ### Recibidos importantes que le tocan a Agustín
 0. PRIMERO, Aero en Europamundo (hilo 1a2a373385bf93d6): va operador nuevo hijo de VIETUR. Agustín espera los datos del formulario que le pidió a Facu por WhatsApp. Cuando lleguen, completarlo y contestarle a Angélica. Aero arranca el 01/01 y Europamundo cierra el 24 y 25/12.
-1. Zhou Fan (Fantástica China, hilo 1a2a322472f5b479), nuevo: pregunta por qué bajó de 50 a 43 circuitos en Newton entre octubre y noviembre, pide el detalle de los que dejaron de publicarse y las acciones para reactivarlos. Avisado a NEWTON PROV.
 2. Factura de B2 de noviembre (Tije, hilo 1a27f0fd1d743b90): Fede mandó el comprobante que la cancela. En los mails no se ve quién autorizó el pago. Preguntarle si ya lo sabía, y se cierra.
-3. Nemo (Gabriela Schroder, hilo 1a2a4cbd5c22867a): invitación a FITUR el 20/01, stand 12C02, sin responder. Figura 13:00 de Argentina, 17:00 de Madrid. Confirmar la hora, a las 16:00 de Madrid está ORBIS (12E03).
+3. Nemo (hilo 1a2a4cbd5c22867a): Agustín ya aceptó la reunión del 20/01 en FITUR, stand 12C02. Quedó a las 13:00 de Argentina, 17:00 de Madrid, después de ORBIS a las 16:00. Si le queda duda, confirmar con Gabriela que sean las 17:00 de Madrid.
 4. Duda: las reuniones semanales del lunes 04/01 (comerciales de Buenos Aires 10:30 y Abril 17:00) las organiza Agustín y caen en sus vacaciones. Las cancela o las toma otro?
 5. Reunión de ayer sin minuta: 15:30 con Gustavo, Proyecto Newton 2027.
 6. Budget: comisión de prepago a 18% desde el 02/01/2027, Cin pide confirmar recepción (hilo 1a2a4719bb56fcc6).
@@ -35,3 +34,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 - 08:26 · Arranque enviado (briefing + arranque). Barrido desde el 23/12 19:10. Control de los mails enviados el 23/12: nada escapado. Sin cambios en el Tablero. Informe de backup archivado, etiquetados Fantástica China, Nemo y Europamundo. Sin borradores, sin eventos verdes, sin repetitivas en Hecho, sin Tip Travel en Principal. Giganet solo agradece, y el resto son saludos y publicidad, sin acción. Mañana 25/12 es feriado.
 - 08:26 · Vigía: salió el mail programado a Cin con Vanesa en copia (hilo 1a2a42b429dc94fb), ya estaba todo cargado en el Tablero. Falta el de las 8:40, "Comentarios web".
 - 08:58 · Vigía: salió "Comentarios web" a Cin, FUP cargado para el 28/12 (fecha asumida). Florencia Quinteros (Mapa Group, Wamos) reaccionó con un pulgar al mail mensual de Newton, sin acción. Los tres eventos de Calendar que avisó el vigía ya no existen, y la agenda sigue igual.
+- 09:30 · Vigía: Cin contestó "Comentarios web", ya puso la pastilla de Salida completa y Agustín archivó, FUP cerrado. Agustín le reenvió a Cin la consulta de Zhou Fan, FUP cargado para el 28/12 (fecha asumida) y avisado a NEWTON PROV. Aceptó la reunión de Nemo en FITUR. De los eventos de Calendar avisados, ese es el único que sigue en la agenda; se consultaron dos de los otros y ya no existen, sin efecto en el Tablero.
