@@ -60,3 +60,4 @@ Lo escribe CASILLA. Se reescribe cada día. Lo que llegó y no necesitaba a Agus
 
 ## 25/12/2026 (feriado)
 - 08:31 · Vigía: el aviso de "enviado por Agustín" no es de él, es la bienvenida automática de info@ a un alta falsa en la web (@example.com, tercera del mes). Queda en la bandeja para el lunes, sin urgencia.
+- 10:43 · Vigía: Branson Real Estate ofrece a Alberto, por info@, oficinas en alquiler en Lex Tower (hilo 1a2ad6f7f7a532f3). Mail comercial en frío, sin acción de Agustín. Calendar: cambio en la reunión con Report del 09/12, ya pasada (Verónica figura aceptada), sin acción.
